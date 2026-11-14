@@ -1,0 +1,160 @@
+040C|1|"Revistaste os estábulos direito?"
+040C|2|"O que encontraste?"
+040C|3|um corpo
+040C|4|um balde
+040C|5|nada
+040C|6|uma chave
+040C|7|"Hmmm, uma chave. Talvez o filho de Christopher saiba para que serve, se lhe perguntares."
+040C|8|"Pergunta a Spark. Ele pode saber de alguma coisa."
+040C|9|"Isso eu já sei! O que MAIS encontraste? Deves olhar de novo, Avatar!"*
+040C|10|"Sim, é óbvio que está cheio do sangue do pobre Christopher. Mas com certeza havia mais alguma coisa que pudesse nos levar ao assassino ou aos assassinos. Deves olhar de novo, Avatar."*
+040C|11|"Deves olhar de novo, 'Avatar'!"*
+040C|12|"Pois faz isso e depois vem falar comigo!"*
+040C|13|"Hmmm. Reconsideraste minha proposta de investigar o assassinato?"
+040C|14|"Esplêndido. Então deves mesmo ser o Avatar, afinal!"
+040C|15|"Então deixa que nosso povo resolva isso sozinho."*
+040C|16|"Avatar! Tenho vergonha de ti! Deves reconsiderar!"*
+040C|17|Vês um nobre de meia-idade.
+040C|18|"Iolo! Quem é este estranho?"*
+040C|19|"Ora, este é o Avatar!", proclama Iolo com orgulho. "Consegues acreditar? Permite que eu apresente: este é Finnigan, o Prefeito da cidade. E este é
+040C|20|, o Avatar!
+040C|21|"Simplesmente não consigo acreditar que ela está aqui!"*
+040C|22|"Simplesmente não consigo acreditar que ele está aqui!"*
+040C|23|O Prefeito te olha de cima a baixo, sem saber se acredita em Iolo. Ele olha para Iolo com ceticismo.
+040C|24|"Eu te juro, é o Avatar!"
+040C|25|"Ouvi dizer que és o Avatar. Não tenho certeza se acredito.
+040C|26|O prefeito te olha de novo, como se estudasse cada poro do teu rosto. Por fim, ele sorri.
+040C|27|"Bem-vindo, Avatar."
+040C|28|Mas, de repente, o rosto de Finnigan fica sério.
+040C|29|"Ocorreu um assassinato horrível. Se és mesmo o Avatar, talvez possas nos ajudar a solucioná-lo. Eu me sentiria melhor se assumisses este caso. Serás bem recompensado se descobrires o nome do assassino. Aceitas?"
+040C|30|"Petre, aqui, sabe alguma coisa sobre tudo isso."*
+040C|31|O camponês intervém. "Encontrei o pobre Christopher e a gárgula Inamo hoje cedo."*
+040C|32|"Petre, que cuida dos estábulos, encontrou o pobre Christopher e Inamo hoje cedo."
+040C|33|O Prefeito continua. "Já revistaste os estábulos?"
+040C|34|"Bem, então não podes ser o verdadeiro Avatar!"*
+040C|35|"Sim, Avatar?", pergunta Finnigan.
+040C|36|adeus
+040C|37|assassinato
+040C|38|ofício
+040C|39|nome
+040C|40|relatório
+040C|42|Irmandade
+040C|43|senha
+040C|44|Pague-me agora
+040C|45|"Meu nome é Finnigan."
+040C|46|"Sou o Prefeito de Trinsic desde que cheguei aqui, há três anos."
+040C|48|por alguém que dizia ser o Avatar.
+040C|49|por alguém que dizia ser o Avatar.
+040C|50|"Trinsic já foi a cidade da Honra. Suponho que ainda seja. Nossa Runa da Honra foi levada há muitos anos
+040C|51| Creio que hoje está no Museu Real, em Britain, mas o pedestal vazio continua no centro da cidade. Acho isso um símbolo da própria cidade. Ela anda bastante vazia: de gente, de vida e de honra. É triste, na verdade."
+040C|52|"E ainda há este assassinato, é claro. Fechamos temporariamente os portões da cidade, e é preciso uma senha para entrar ou sair."
+040C|53|"Claro,
+040C|54|. Aqui está teu ouro."
+040C|55|"Ah, sinto muito,
+040C|56|. Ainda não consegues carregar essa quantia. Terás de voltar mais tarde."
+040C|57|"Aqui está."
+040C|58|"Nunca aconteceu um crime assim em Trinsic. Não consigo acreditar no que houve com Christopher e Inamo. Por favor, explora a cidade! Eu agradeceria se me trouxesses um relatório do teu progresso. Não deixes de perguntar a todos da cidade sobre o assassinato. Depois de falar com o filho de Christopher, talvez devas falar com Gilberto, o guarda de vigia no cais ontem à noite."
+040C|59|O prefeito hesita e depois se inclina para falar baixinho.
+040C|60|"Na verdade, já vi algo assim antes. Foi há uns quatro anos, em Britain."
+040C|65|"Espero que estejas avançando na investigação do assassinato."
+040C|66|"Foi antes de eu vir para Trinsic. Houve um assassinato com aspectos muito parecidos. Encontraram um corpo mutilado exatamente como o do pobre Christopher. Parecia um assassinato ritual. Eu apostaria que o responsável por aquele crime é o culpado por este."
+040C|67|filho
+040C|68|"O filho de Christopher se chama Spark. A casa deles fica na parte noroeste da cidade."
+040C|69|"Ele foi atingido pelas costas hoje cedo e ficou desacordado. Johnson, da vigia da manhã, o encontrou inconsciente. Ele está se recuperando na casa de Chantu, o Curandeiro, no lado oeste da cidade."
+040C|72|"É o curandeiro da nossa cidade. Está aqui há anos. Sujeito agradável."
+040C|73|"Estou satisfeito com teu relatório. Por favor, continua tua investigação, Avatar."
+040C|74|"Estás pronto para responder a algumas perguntas sobre a investigação?"
+040C|75|"Ah. Bem, continua tua investigação."
+040C|76|"Vamos continuar teu relatório?"
+040C|77|"Ora, é um grupo extremamente prestativo. A filial deles fica logo a leste da minha casa. Gente muito otimista."
+040C|78|"É o líder da filial da Irmandade. Homem bondoso."
+040C|79|"Ele deve estar no cais agora."
+040C|80|"Christopher era o ferreiro local. Ele mora, ou melhor, -morava-, com o filho na parte noroeste da cidade. A ferraria fica no canto sudoeste. Christopher não era rico, de modo algum: mal sustentava a si mesmo e ao filho. Mas com certeza gostava do que fazia."
+040C|81|"A gárgula Inamo dormia nos estábulos, pelo que sei. Creio que emigrou de Terfin para cá há alguns meses. Parece que foi só uma vítima do acaso, nas mãos de alguém disposto à violência."
+040C|82|"Ah, queres a senha agora?"
+040C|83|"Excelente! Agora não tenho dúvidas de que és o único e verdadeiro Avatar!"
+040C|84|"Ah, quase me esqueci! A senha para sair ou entrar na cidade é `Blackbird'!"*
+040C|85|"Hmmm. Receio ainda ter dúvidas de que sejas o Avatar. Meu dever público me proíbe de te dar a senha. Sinto muito."
+040C|86|O Prefeito dá de ombros e te olha como se estivesses louco.*
+040C|87|"Dou-te a senha quando me trouxeres um relatório do progresso da tua investigação."
+040C|88|O Prefeito acena com a cabeça e volta aos seus afazeres.*
+040C|89|@Que dia...@
+040C|90|@Mais um dia, mais uma moeda de ouro...@
+040C|91|@Vou revistar a área aqui...@
+040C|92|@Estou velho demais para isto...@
+0883|1|"Petre, aqui, sabe alguma coisa sobre tudo isso."*
+0883|2|O camponês intervém. "Encontrei o pobre Christopher e a gárgula Inamo hoje cedo."*
+0883|3|"Petre, que cuida dos estábulos, encontrou o pobre Christopher e Inamo hoje cedo."
+0883|4|O Prefeito continua. "Já revistaste os estábulos?"
+0884|1|"Muito bem. Qual era o ofício de Christopher?"
+0884|2|taverneiro
+0884|3|fornecedor
+0884|4|ferreiro
+0884|5|alfaiate
+0884|6|"Não está certo. Precisas trabalhar mais."*
+0884|7|"O que encontraste no local do crime?"
+0884|8|um balde
+0884|9|uma chave
+0884|10|um corpo
+0884|11|nada
+0884|12|"Isso eu já sei! O que MAIS encontraste? Deves olhar de novo, Avatar!"*
+0884|13|"Sim, é óbvio que está cheio do sangue do pobre Christopher. Mas com certeza havia mais alguma coisa que pudesse nos levar ao assassino ou aos assassinos. Deves olhar de novo, Avatar."*
+0884|14|"Deves olhar de novo, 'Avatar'!"*
+0884|15|"O que a chave abria?"
+0884|16|um baú
+0884|17|um alçapão
+0884|18|uma porta
+0884|19|um livro
+0884|20|"Não acho que esteja correto."*
+0884|21|"O que encontraste no baú?"
+0884|22|todos estes
+0884|23|nenhum destes
+0884|24|um pergaminho
+0884|25|um medalhão
+0884|26|ouro
+0884|27|"Tens algum suspeito?"
+0884|28|"Bem, continua reunindo informações até ter um."*
+0884|29|"Hmmm. Não acredito que era só isso. Talvez devas procurar de novo."*
+0884|30|"Não creio que tenhas procurado direito."*
+0884|31|"Como é esse vilão?"
+0884|32|tapa-olho
+0884|33|perna de pau
+0884|34|cicatriz
+0884|35|Não sei
+0884|36|gancho
+0884|37|"Isso não basta. Precisas continuar tua busca, Avatar."*
+0884|38|"Hmmm. Alguma pista para encontrar esse vilão?"
+0884|39|Ninguém o viu
+0884|40|Pode estar em qualquer lugar
+0884|41|Joia da Coroa
+0884|42|O Prefeito fica satisfeito.~~"Parece que estás conduzindo a investigação com genuíno fervor. A meu ver, deves ir a Britain e ver se encontras esse Homem do Gancho."
+0884|43|"Aqui está metade do dinheiro da tua recompensa. Receberás o resto quando provares que o assassino foi levado à justiça!"
+0884|44|"Não tens companheiros suficientes para carregar tua recompensa! Volta mais tarde, e te darei o ouro."
+0884|45|O Prefeito te entrega 100 moedas de ouro.
+0884|46|"Precisas da senha?"
+0884|47|"Excelente! Agora não tenho dúvidas de que és o único e verdadeiro Avatar!"
+0884|48|"Ah, quase me esqueci! A senha para sair ou entrar na cidade é `Blackbird'!"*
+0884|49|"Hmmm. Receio ainda ter dúvidas de que sejas o Avatar. Meu dever público me proíbe de te dar a senha. Sinto muito."
+0884|50|"Muito bem. Sabes que precisas da senha para sair ou entrar na cidade? Pergunto de novo: queres saber a senha?"
+0884|51|"Muito bem,
+0884|52|. Agradeço por toda a tua ajuda."*
+0884|53|"Hmmm. A meu ver, deves continuar a investigação. Não deixes de falar com Gilberto e Johnson. Interroga-os bem."*
+0885|1|"O que encontraste?"
+0885|2|um corpo
+0885|3|um balde
+0885|4|nada
+0885|5|uma chave
+0885|6|"Hmmm, uma chave. Talvez o filho de Christopher saiba para que serve, se lhe perguntares."
+0885|7|"Isso eu já sei! O que -mais- encontraste? Deves olhar de novo, Avatar!"*
+0885|8|"Sim, é óbvio que está cheio do sangue do pobre Christopher. Mas com certeza havia mais alguma coisa que pudesse nos levar ao assassino ou aos assassinos. Deves olhar de novo, Avatar."*
+0885|9|"Deves olhar de novo, `Avatar'!"*
+0885|10|"Então sugiro que olhes lá dentro e voltes a falar comigo."*
+0886|1|Que longitude passa pelo centro de Skara Brae? (Resposta: 60)
+0886|2|Que latitude passa pelo centro de Buccaneer's Den? (Resposta: 60)
+0886|3|Que latitude passa pelo centro da Floresta Profunda? (Resposta: 60)
+0886|4|Que latitude passa pelo centro de Skara Brae? (Resposta: 30)
+0886|5|Que latitude passa pelo centro da Ilha Dagger? (Resposta: 0)
+0886|6|Que longitude passa pelo centro da ilha de Terfin? (Resposta: 120)
+0886|7|Que longitude passa pelo centro da ilha de Buccaneer's Den? (Resposta: 60)
+0886|8|Qual é a latitude do ponto mais ao norte da ilha de Spektran? (Resposta: 120)
+0886|9|"Antes de te dar a senha, devo admitir que tive minhas dúvidas sobre seres mesmo o Avatar. Peço que me faças a vontade, para satisfazer minha natureza um tanto desconfiada. Farei algumas perguntas sobre a geografia de Britannia. Responde com o número da longitude ou da latitude do teu mapa de pano. Lembra-te: a longitude se refere às linhas que vão de norte a sul, determinadas pelos números na parte de baixo do mapa. A latitude se refere às linhas que vão de leste a oeste, determinadas pelos números no lado esquerdo do mapa. Se responderes corretamente, deixarei de lado todas as minhas dúvidas."

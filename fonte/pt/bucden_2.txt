@@ -1,0 +1,489 @@
+04E0|1|Avatar
+04E0|2|O homem ergue o olhar, surpreso, e diz: "Não estou trabalhando no momento e peço que respeites minha privacidade. Se desejas falar comigo, vem aos Banhos no fim da noite."*
+04E0|3|adeus
+04E0|4|ofício
+04E0|5|nome
+04E0|6|O homem olha para ti com surpresa e diz: "Espera,
+04E0|7|! Acabaste de te divertir, não foi? Por favor, volta quando estiveres descansado!"*
+04E0|8|Vês um homem incrivelmente belo, com olhos que atravessam tua alma.
+04E0|9|"Olá, beldade!
+04E0|10|"Olá. Hum, tens certeza de que não preferes falar com Wench ou Martine?"
+04E0|11|"Tudo bem, marujo, o que fizer teu sangue ferver...
+04E0|12|"Então é melhor falares com uma delas. Provavelmente são mais do teu gosto!"*
+04E0|13|"Qual é o teu nome?"
+04E0|14|"Bem, é um grande prazer te conhecer,
+04E0|15|."
+04E0|16|"Olá,
+04E0|17|Roberto olha duas vezes, espantado. "O Avatar, é? E eu achando que já tinha ouvido de tudo..."
+04E0|18|"Olá de novo,
+04E0|19|", diz Roberto.
+04E0|20|"Sou conhecido por estas bandas como Roberto."
+04E0|21|Roberto pega tua mão e diz: "E tu és a mulher mais bela em quem já pus os olhos!"
+04E0|22|Roberto abre um largo sorriso. "Não queres mesmo saber disso, queres?" Ele balança a cabeça, contendo o riso. "Pois bem -- minha tarefa é garantir que fiques realmente confortável enquanto estiveres nos Banhos."
+04E0|23|confortável
+04E0|24|Os Banhos
+04E0|25|belas mulheres
+04E0|26|homens bonitos
+04E0|27|"Belo lugar, não é? Certamente adoro trabalhar aqui! Traz-me muita riqueza, e tenho muitas oportunidades de conhecer
+04E0|28|como tu!"
+04E0|29|"O que te agradaria? Poderíamos nadar nas piscinas termais, ou eu poderia te fazer uma massagem. Se preferires conversar, podemos apenas conversar. Ou, se quiseres, podemos ir até a Sala Comunitária e... nos comunicar!"
+04E0|30|Sala Comunitária
+04E0|31|conversar
+04E0|32|massagem
+04E0|33|nadar
+04E0|34|"Queres me acompanhar até a Sala Comunitária?"
+04E0|35|Roberto te conduz a uma sala reservada.~~"Na verdade, não tem nada de Sala Comunitária. Ficaremos completamente a sós!" ~~Algum tempo depois, após receberes toda a atenção do homem, sais da Sala Comunitária um Avatar muito mais feliz.
+04E0|36|"Não te preocupes com isso,
+04E0|37|. Podemos fazer outra coisa."
+04E0|38|Roberto te ajuda com tuas roupas e te conduz à água morna da fonte termal. A sensação é maravilhosa e te dá vontade de dormir, mas sabes que tens uma missão a cumprir. Depois de um tempo, Roberto te ajuda a sair da água e tu te vestes.
+04E0|39|Roberto te ajuda com tuas roupas e te conduz a uma mesa confortável. Deitas de bruços e o homem amassa e massageia com maestria teus músculos doloridos, levando-te aos poucos a um estado de relaxamento total. Depois de um tempo, Roberto te ajuda a levantar e tu te vestes.
+04E0|40|Roberto sorri. "Tudo bem. Sobre o que vamos conversar? Aventuras? Passagens secretas e masmorras?"~~ Roberto se inclina para mais perto e sussurra: "Sabias que há passagens secretas ligando os prédios de Buccaneer's Den? É verdade! Tenho quase certeza de que a entrada fica na Casa de Jogos, e tenho plena certeza de que há um caminho para dentro dos Banhos."~~Tu e Roberto conversam sobre vários outros assuntos até perceberes que estás passando tempo demais nas termas. Há uma missão a cumprir!
+04E0|41|"Espero te ver novamente,
+04E0|42|."*
+04E1|1|adeus
+04E1|2|ofício
+04E1|3|nome
+04E1|4|Gancho
+04E1|5|Vês o guarda mais mal-encarado e durão que já viste em Britannia.
+04E1|6|"O quê?", grunhe Sintag.
+04E1|7|"Sintag", grunhe o homem.
+04E1|8|"Sou o guarda da Casa de Jogos. Livro o lugar de encrenqueiros."
+04E1|9|encrenqueiros
+04E1|10|Casa de Jogos
+04E1|11|"Trabalho para a Casa de Jogos desde que O Senhor concordou em me pagar e me pediu para ficar. Conheço todos que entram ou saem. Vejo tudo."
+04E1|12|O Senhor
+04E1|13|"Seria o Senhor Gordy, o supervisor da Casa de Jogos. Talvez o encontres em seu escritório durante o horário comercial."
+04E1|14|"Vemos todo tipo de encrenqueiros neste lugar. Especialmente não gosto de gente que diz ser o Avatar. Acho isso uma blasfêmia. O último sujeito que disse ser um Avatar foi pego trapaceando. Não vai fazer isso de novo!"
+04E1|15|de novo não
+04E1|16|todo tipo
+04E1|17|"Há um homem chamado Robin que costumava vir aqui e trapacear nos jogos. Ele tinha dois capangas chamados Battles e Leavell para intimidar qualquer um que tentasse impedi-lo. Um dia meus irmãos vieram me visitar e expulsamos Robin, Battles e Leavell da ilha! Nunca mais os vimos desde então!"
+04E1|18|O Cubo vibra um pouco. "Ele está nas cavernas, na câmara de tortura. O que sobrou dele."
+04E1|19|sobrou dele
+04E1|20|câmara de tortura
+04E1|21|"Não precisas saber de mais nada."
+04E1|22|Sintag te fuzila com o olhar.
+04E1|23|O Cubo vibra. "É onde a Irmandade interroga seus prisioneiros."
+04E1|24|"Que câmara de tortura? Eu disse câmara de tortura?"
+04E1|25|"Ele está sob nossos cuidados já faz um tempo." Sintag sorri de modo enigmático.
+04E1|26|O Cubo vibra enquanto Sintag fala. "Gancho mora na caverna atrás da Casa de Jogos. Há uma porta trancada no salão de jogos que leva até lá. Eu tenho a chave. Também há uma porta secreta no escritório de Gordy que Gancho usa para ir para casa."
+04E1|27|chave
+04E1|28|"Não conheço nenhum homem com essa descrição."
+04E1|29|"Pareço estar trabalhando agora? Deixa-me em paz. Vem à Casa de Jogos durante o horário comercial normal."
+04E1|30|"Queres a chave?"
+04E1|31|"Aqui está."
+04E1|32|"Estás carregando peso demais!"
+04E1|33|"Como quiseres."
+04E1|34|Sintag grunhe.*
+04E1|35|@Estou de olho nas tuas mãos!@
+04E1|36|@Sem trapaça!@
+04E1|37|@Mantém as mãos onde eu possa vê-las.@
+04E1|38|@Nada de gracinhas nos jogos.@
+04E2|1|Avatar
+04E2|2|adeus
+04E2|3|ofício
+04E2|4|nome
+04E2|5|Mole disse...
+04E2|6|Este pirata alto, de meia-idade, olha para ti com desconfiança.~~"Antes que eu olhe duas vezes para ti, preciso saber quem és." Sua voz é ameaçadora.
+04E2|7|O pirata mastiga algo antes de responder. "Oi", diz ele por fim.
+04E2|8|O pirata te olha como se tivesses acabado de insultar a mãe dele.~~"Eu... não... gosto... de Avatares!!"~~O pirata cospe no chão. "Mas não pareces tanta isca de peixe quanto o último Avatar com quem falei. Está bem. Vou falar contigo."
+04E2|9|"O que queres?", pergunta Blacktooth em tom ameaçador. "Ah, és tu,
+04E2|10|."
+04E2|11|"Achei que não quisesses ser meu amigo!", resmunga Blacktooth.
+04E2|12|"Sou Blacktooth. Vês?" O pirata sorri, mostrando os dentes.
+04E2|13|"Fazer isca de peixe com Avatares!" Ele ri alto. "Já aguentei o bastante de fracotes mirrados correndo por aí dizendo que são um Avatar! Estou procurando um certo Avatar que esteve aqui na semana passada. Um certo Avatar que é membro da Irmandade!"
+04E2|14|Irmandade
+04E2|15|"Ele passou por aqui há uma semana. Tentou afanar um pouco de ouro de mim! Imagina! A audácia daquele bastardo! Já tinha sumido antes que eu percebesse o que havia feito."
+04E2|16|afanar
+04E2|17|"Estávamos jogando cartas na taverna. Que eu seja amaldiçoado se ele não deu cartas pelo fundo do baralho. Costumo perceber truques assim, mas ele era bom!"
+04E2|18|O pirata nota teu medalhão da Irmandade. "Vejo que és um deles também!"
+04E2|19|@Sem ofensa a ti, mas
+04E2|20|@Entre mim e ti,
+04E2|21|não confio neles. Acho que estão todos escondendo alguma coisa. Acho que são todos trapaceiros. Pega meu velho amigo Mole, por exemplo. Bem, meu velho ex-amigo Mole. Ele mudou muito desde que se juntou a eles."
+04E2|22|mudou
+04E2|23|Mole
+04E2|24|"É outro pirata envelhecido que se aposentou e mora na ilha. Fomos companheiros por anos, mas então ele entrou para aquela maldita Irmandade. Agora acha que a sujeira dele não fede, se é que me entendes."
+04E2|25|"Ele abandonou todos os seus modos de pirata! Virou um maldito santo agora, e sempre que me vê tenta me convencer a entrar para a Irmandade. Eu o evito a todo custo agora. Não suporto vê-lo desse jeito. Isso me ferve o sangue!"~~Então, num momento de fraqueza, o pirata durão diz com a voz baixa: "Sinto falta dele também. Éramos os melhores amigos." Poderias jurar que há lágrimas nos olhos dele.*
+04E2|26|Spark sussurra: "Ah, qual é, seja homem!"*
+04E2|27|Dupre vira o rosto para esconder um sorriso irônico.*
+04E2|28|Percebes que o pirata está abalado, então decides deixá-lo em paz.~~"É, vai embora. Isso mesmo! Nunca consigo manter nenhum amigo!
+04E2|29|"Bem típico de um Avatar me deixar assim!
+04E2|30|"Típico membro da Irmandade! Isso mesmo! Deixa-me sozinho! Vai embora!
+04E2|31|"Vou ficar aqui sozinho e desamparado! Onde está minha adaga? Vou cortar minha garganta!!"
+04E2|32|"Ele disse isso? De verdade?" Blacktooth parece prestes a chorar de novo.~~"Preciso ir procurá-lo. Agradeço-te,
+04E2|33|, por levares em conta meus sentimentos neste assunto." Blacktooth te dá um forte abraço e se afasta para procurar Mole.*
+04E2|34|"Outra hora, então."*
+04E2|35|"É, adeus! Vai! Todos acabam me deixando sozinho no fim!"*
+04E2|36|@Har!@
+04E2|37|@Alto lá!@
+04E2|38|@Raios!@
+04E2|39|@Malditas cacas de papagaio...@
+04E3|1|adeus
+04E3|2|ofício
+04E3|3|nome
+04E3|4|Ele sente tua falta
+04E3|5|Vês um pirata envelhecido que deve ter parecido extremamente perigoso no passado.
+04E3|6|"O que foi?", pergunta Mole.
+04E3|7|"Meu nome é Mole, isso mesmo! Não me perguntes como o consegui. É uma longa história."
+04E3|8|história
+04E3|9|"Por anos e anos vaguei pelos mares, pilhando, saqueando e aterrorizando. Agora que passei dos cinquenta, quero viver o resto da minha vida em relativa paz e sossego aqui em Buccaneer's Den."
+04E3|10|Buccaneer's Den
+04E3|11|paz e sossego
+04E3|12|"Queres mesmo ouvir? É muito longa."
+04E3|13|"Está bem. Nasci numa caverna. Então minha mãe me chamou de Mole."*
+04E3|14|"Achei que tinhas dito que era uma longa história."*
+04E3|15|"Pois bem. Que tal se eu apenas disser que nasci numa caverna, então minha mãe me chamou de Mole."
+04E3|16|Mole dá de ombros. "Achei melhor encurtar uma longa história."
+04E3|17|"É uma boa vida. Cansei da pirataria. Cansei da água salgada, da carne crua, da imundície no convés, das cacas de papagaio e do fato de que uma em cada duas palavras que se ouvia era 'Har!'"
+04E3|18|"Passo meu tempo na Casa de Jogos ou na Virgem Caída. Adoro o som do dado quicando no feltro. Adoro o gosto da cerveja morna descendo pela garganta! E... tenho a Irmandade."
+04E3|19|Irmandade
+04E3|20|"O grupo me deu um novo ânimo de vida. Eu achava que tinha companheiros quando era pirata na ativa, mas não eram nada comparados aos meus irmãos na Irmandade.
+04E3|21|"Ora, vejo que és um membro! Deves ter bom caráter!
+04E3|22|"Meus velhos companheiros, como meu amigo Blacktooth, ficaram pelo caminho."
+04E3|23|companheiros
+04E3|24|Blacktooth
+04E3|25|"Blacktooth mora aqui na ilha. Costumávamos ser carne e unha, entendes o que digo? Mas, desde que entrei para a Irmandade, ele nem olha na minha cara! Age como se eu tivesse a peste ou algo assim. Não entendo. Dá-me vontade de picar alguma coisa em pedacinhos!"
+04E3|26|"Blacktooth era como meu irmão. Não como meus irmãos na Irmandade, mas um irmão 'de verdade', entendes o que digo? Fazíamos 'tudo' juntos. Dividíamos a pilhagem! Dividíamos as mulheres! Fazíamos de tudo!"
+04E3|27|irmão
+04E3|28|"Bem, ele não é mais um irmão agora! Ele me odeia! Se não quer nada comigo, que assim seja!" Mas Mole logo acrescenta: "Ele não percebe o que fiz por ele. Tornei a vida dele suportável! Quem foi que cuidou dele quando teve escorbuto? Eu! Quem foi que o remendou quando foi fatiado em pedaços por aquele açougueiro Silverbeard? Eu!"
+04E3|29|Silverbeard
+04E3|30|vida
+04E3|31|"Ah, era um velho pirata esquentado. Provavelmente está morto agora, se sabe o que é bom para ele!"
+04E3|32|"Sim, era uma vida diferente naqueles tempos..." Mole reflete sobre alguma lembrança do passado enquanto seu olhar fica distante por um instante. Por fim, diz: "Talvez eu tenha insistido demais nas minhas coisas da Irmandade. Talvez o tenha pressionado demais. Sinto muito. Se ele me desse outra chance, eu provavelmente deixaria a Irmandade. Eles não são tão maravilhosos quanto fiz parecer. São mais desonestos do que os piratas com quem eu navegava!" Mole franze a testa. "Deixaste-me de mau humor."
+04E3|33|*
+04E3|34|Contas a Mole o que Blacktooth disse. Uma mudança toma conta do velho lobo do mar, como se acabasses de lhe entregar um buquê de flores.~~"Só podes estar brincando comigo! O Blackie sente minha falta? Achei que ele odiasse minhas tripas! Vou dar uma caminhada e talvez esbarre naquele cachorro velho! Agradeço-te, forasteiro, por me passares essa informação."~~Com isso, Mole se afasta de ti, dando um passo animado.*
+04E3|35|"Adeus, forasteiro."*
+04E3|36|@Har!@
+04E3|37|@Alto lá!@
+04E3|38|@Raios!@
+04E3|39|@Malditas cacas de papagaio...@
+04E4|1|adeus
+04E4|2|ofício
+04E4|3|nome
+04E4|4|Vês um homem cujo corpo fibroso parece feito de aço. O brilho em seu olhar te diz que ele não é nenhum tolo.
+04E4|5|"O que queres com Lucky?", pergunta o pirata.
+04E4|6|"Sou Lucky... sortudo em tudo."
+04E4|7|"Ganho a vida às custas do mundo! Ele dá... e eu pego!" O pirata ri estrondosamente. "Sou um cavalheiro do mundo, amigos -- esse é meu 'ofício'! Ah, e quero treinar iniciantes por uns trocados."
+04E4|8|treinar
+04E4|9|mundo
+04E4|10|"Os caminhos do mundo, quero dizer. Sou um homem da estrada; sou um viajante experiente. Viajo pelo mundo como cem homens diferentes."
+04E4|11|diferentes
+04E4|12|viajante
+04E4|13|"Na verdade, há poucos lugares onde não estive e pouco que não tenha feito."
+04E4|14|"Podes ser uma pessoa diferente apenas assumindo o papel. É uma atitude. Sou especialista na arte da comunicação carismática para fins de enganação. Isso dá muitas habilidades. Por exemplo, posso entrar em qualquer loja e fazer uma compra. Mas sairei com muito mais do que comprei, pois sei como enganar o lojista. Pequenas coisas assim."
+04E4|15|"Cobro 35 moedas de ouro por uma sessão de treino. Isto tem tua aprovação?"
+04E4|16|Lucky dá de ombros. "Não encontrarás outro treinador na ilha!"
+04E4|17|"Terei prazer em te mostrar meus caminhos do mundo durante o horário normal em minha residência -- à tarde e à noite."
+04E4|18|"Tem cuidado, meu amigo."*
+04E4|19|@Har!@
+04E4|20|@Alto lá!@
+04E4|21|@Raios!@
+04E4|22|@Malditas cacas de papagaio...@
+04E5|1|adeus
+04E5|2|ofício
+04E5|3|nome
+04E5|4|Joia da Coroa
+04E5|5|Vês um mercador gordo e de aparência alegre.
+04E5|6|"Olá, olá, meu amigo! Pareces alguém que precisa gastar dinheiro!"*
+04E5|7|"Este lugar parece bem próspero."*
+04E5|8|"A ilha inteira está muito opulenta. Não é a mesma ilha que conhecíamos."*
+04E5|9|"Olá! Como estás, meu amigo?"
+04E5|10|"Como posso te ajudar?", pergunta Budo.
+04E5|11|"Budo, o Quarto, a teu serviço! Está um belo dia hoje, não está?"
+04E5|12|vieste ao lugar certo!@
+04E5|13|escritura de navio
+04E5|14|provisões
+04E5|15|armaduras
+04E5|16|armas
+04E5|17|deves vir à minha loja quando
+04E5|18|estiver aberta! Terei o maior prazer em
+04E5|19|te ajudar então.@
+04E5|20|"Sou vendedor de provisões, como meu pai antes de mim, e como o pai dele antes dele, e como o pai dele antes dele. A loja do Budo é uma tradição da ilha! Assim como a Irmandade será um dia!~~"Se tens interesse em armas, armaduras, provisões ou uma escritura de navio,
+04E5|21|Irmandade
+04E5|22|"A loja do Budo só trabalha com armaduras da mais fina qualidade em toda Britannia. Tenho todos os melhores tipos de equipamento disponíveis."
+04E5|23|"A loja do Budo te oferece excelente armamento de soberba fabricação. Não encontrarás melhor compra pelo teu dinheiro em nenhum outro lugar!"
+04E5|24|"A loja do Budo também tem uma variedade de coisas úteis para tua conveniência."
+04E5|25|"Mas já te vendi a escritura do 'The Lusty Wench'! Ela era o único navio que eu tinha no momento! Sinto muito!"
+04E5|26|"Posso te vender a escritura do meu navio, 'The Lusty Wench'. Ela é uma beleza, meu amigo. Tem garantia de durabilidade e é a embarcação mais elegante dos mares! Sai por 800 moedas de ouro. Queres levá-la?"
+04E5|27|"Uma sábia decisão. Um navio magnífico para ti!" Ele pega teu ouro.
+04E5|28|"Estás carregando peso demais, meu amigo! Desfaz-te de alguns dos teus pertences e te venderei a escritura deste belo navio."
+04E5|29|"Mas não tens ouro suficiente! Talvez devas visitar a Casa de Jogos e aumentar o volume nos teus bolsos!"
+04E5|30|"Mas nunca verás um navio como este em lugar algum do mundo! Que pena!"
+04E5|31|"A Irmandade me ajudou a me tornar um homem rico! Embora o negócio seja uma empresa herdada, devo tudo à Irmandade!"
+04E5|32|tudo
+04E5|33|herdada
+04E5|34|homem rico
+04E5|35|"Meu bisavô começou este negócio há muitos e muitos anos. Teve um sucesso moderado, graças à Guilda dos Ladrões. Mas essa era já passou."
+04E5|36|Guilda dos Ladrões
+04E5|37|"Meu bisavô passou a loja para o filho, e assim por diante, até chegar a mim. Somos mercadores natos! É por isso que sei por que vieste ao Budo! Queres fazer parte do grande Legado Budo! Precisas comprar alguma coisa!"
+04E5|38|"Houve um período logo após a morte do meu pai, quando eu acabara de herdar a loja, em que os negócios iam mal. Havia o risco de eu não conseguir manter a loja aberta. Mas a Irmandade me convenceu a me juntar a eles. Provei meu mérito e a Irmandade me ajudou financeiramente."
+04E5|39|mérito
+04E5|40|"Não me importo de te contar. A Irmandade fica com metade do meu lucro."
+04E5|41|"Não existe mais. Eles foram minguando no tempo do meu avô. Quando a Irmandade chegou, na minha infância, não havia mais sinal deles, exceto em lembranças de família. Até os piratas são diferentes."
+04E5|42|O cubo vibra por um momento.~~"Esse navio vem para cá com frequência. Sei que faz viagens regulares ao continente, para aqui e segue para a Ilha do Avatar na manhã seguinte. Depois repete a viagem na direção oposta."
+04E5|43|"Ele para aqui regularmente. Não sei muito mais sobre ele. A tripulação é muito reservada." Budo desvia o olhar, obviamente sem querer falar sobre o navio.
+04E5|44|"Espero poder te ajudar novamente outra hora, meu amigo!"*
+04E5|45|@Armas? Armaduras?@
+04E5|46|@Provisões aqui!@
+04E5|47|@A loja do Budo está aberta!@
+04E5|48|@Podem entrar! Estamos abertos!@
+04E6|1|Avatar
+04E6|2|um pseudônimo
+04E6|3|adeus
+04E6|4|ofício
+04E6|5|nome
+04E6|6|Gancho
+04E6|7|Vês um pirata elegantemente vestido e obviamente rico. Ele fede a pomada.
+04E6|8|"Sim?", pergunta Gordy.
+04E6|9|"Sou Gordy." Ele abre um sorriso largo, oferecendo-te a mão. Notas que ela não está nada limpa.
+04E6|10|"Sou 'O Senhor' da Casa de Jogos. Dentro da minha Casa podes desafiar tua habilidade em jogos de azar." Ele te avalia com cuidado, medindo tua riqueza e tua ingenuidade.
+04E6|11|"Entra e diverte-te! Mas primeiro precisas te registrar. Por favor, assina o livro para que possamos verificar tua riqueza declarada." Que nome assinas?
+04E6|12|Assinas teu nome. "Muito bem,
+04E6|13|. Bem-vindo à Casa de Jogos!" Gordy abre os braços num gesto expansivo, obviamente satisfeito em dar as boas-vindas ao teu dinheiro em seu salão de jogos.
+04E6|14|Gordy franze a testa ao ver o que escreveste. "Avatar, é? Tivemos um desses há uma semana. Foi pego trapaceando nas mesas!" Ele dá um passo para trás e fecha a cara. "Vais nos dar trabalho?"
+04E6|15|"Então não podes entrar!"*
+04E6|16|"Isso é o que veremos!"
+04E6|17|Assinas um nome falso. "Ótimo,
+04E6|18|. Fico feliz em te dar as boas-vindas!" Gordy abre os braços num gesto expansivo, obviamente satisfeito em dar as boas-vindas ao teu dinheiro em seu salão de jogos.
+04E6|19|"Espero te ver lá durante o horário de funcionamento."
+04E6|20|"Ah, és membro da Irmandade. Certamente encontrarás tua recompensa nestas mesas!" Gordy pisca, dá-te uma cotovelada e solta uma gargalhada alta.
+04E6|21|habilidade
+04E6|22|Casa de Jogos
+04E6|23|O Senhor
+04E6|24|"A Casa de Jogos foi fundada há seis anos com os fundos de... uma parte interessada. Ela atrai pessoas de toda Britannia que desejam viver perigosamente com seu dinheiro. O negócio é muito lucrativo." Ele dá tapinhas na bolsa, e moedas tilintam. "Muito lucrativo." Ele abre um sorriso.
+04E6|25|lucrativo
+04E6|26|parte
+04E6|27|"Refere-se ao fato de eu ser o supervisor, mas todos aqui sempre me chamaram de 'O Senhor'. Não sei bem por quê. Mas me agrada." Ele estufa o peito como um galo garnisé, tentando parecer importante. Quase consegue.
+04E6|28|"E é 'Senhor' Gordy para ti!"
+04E6|29|Senhor Gordy
+04E6|30|"Sim, o que posso fazer por ti?"
+04E6|31|Ele sorri, muito satisfeito consigo mesmo.
+04E6|32|"Cada jogo exige uma habilidade específica para determinar a forma mais lucrativa de fazer uma aposta. Muitos visitantes da Casa de Jogos descobrem que têm habilidade. Outros, infelizmente, não."
+04E6|33|Ele aponta para teu medalhão da Irmandade. "Não deves ter nenhum problema." Ele pisca e mexe as sobrancelhas.
+04E6|34|"Bem, Buccaneer's Den não está sob a jurisdição do Conselho Fiscal Britaniano. Não estamos sujeitos aos impostos de Britannia." Gordy sorri maliciosamente. "E isso... é muito lucrativo!"
+04E6|35|O Cubo vibra por um momento. "Sim, conheço muito bem o Gancho. Ele mora embaixo da Casa de Jogos. Fala com Sintag. Ele pode te indicar o caminho."
+04E6|36|"Não conheço ninguém com essa descrição." Gordy olha ao redor, nervoso, e afrouxa o colarinho como se de repente tivesse ficado apertado demais.
+04E6|37|O Cubo vibra por um momento. "Seria a Irmandade, é claro."
+04E6|38|"Ora, vamos... isso seria revelar o segredo do meu negócio e do meu lucro, não seria?" Sua postura se torna ameaçadora quando ele se inclina para perto de ti e rosna: "Arranja teus próprios financiadores, pirralho!"*
+04E6|39|"Adeus, amigo. Aguardo teu retorno."*
+04E7|1|adeus
+04E7|2|ofício
+04E7|3|nome
+04E7|4|comprar
+04E7|5|quarto
+04E7|6|bebida
+04E7|7|comida
+04E7|8|Vês uma mulher na casa dos cinquenta anos que deve ter sido uma moça pirata na juventude. Embora seja rude, tem certo jeito maternal.
+04E7|9|"Olá de novo", diz Mandy.
+04E7|10|"Sou Mandy."
+04E7|11|"Administro a Estalagem e Taverna da Virgem Caída. Abrimos no café da manhã, no jantar e até altas horas da noite.
+04E7|12|"Se quiseres comida ou bebida, ou talvez um quarto, é só dizer."
+04E7|13|Mandy olha para Dupre e diz: "Eu não te conheço?"*
+04E7|14|"Sim, milady. Estive aqui há alguns meses."*
+04E7|15|"Eu me lembro! Trabalhas para os guias de viagem britanianos de Brommer! És crítico de tavernas!"*
+04E7|16|"Isso mesmo, milady."*
+04E7|17|"Bem-vindo de volta! Por favor, experimenta qualquer coisa do cardápio. Continua tudo muito bom."*
+04E7|18|"Agradeço-te, milady."*
+04E7|19|"És um patife, Dupre."*
+04E7|20|"Por favor, vem à Taverna neste horário e terei prazer em te servir."
+04E7|21|Virgem Caída
+04E7|22|"Servimos uma boa gororoba no prato, modéstia à parte! Aquela Folha-de-Prata é especial. Deverias experimentar."
+04E7|23|Folha-de-Prata
+04E7|24|"Posso te oferecer vinho e cerveja."
+04E7|25|"Nossos quartos custam 10 moedas de ouro por pessoa. O único disponível agora é o quarto sudoeste. Os outros dois já têm hóspedes. Queres um?"
+04E7|26|"Olha só. Estás com pacotes demais para pegar a chave do quarto!"
+04E7|27|"Aqui está a chave do quarto. Só vale até saíres da estalagem."
+04E7|28|"Parece que estás um pouco curto de ouro,
+04E7|29|."
+04E7|30|"Está bem. Fica para outra hora."
+04E7|31|"A melhor maldita lavagem que vais comer na face da terra!"
+04E7|32|"Sim, administro esta taverna e estalagem desde os meus tempos de moça de taverna." Mandy ri. "Eu era uma beldade naquela época, mas não dá para notar agora. Conheço todo mundo na cidade e todos me conhecem. Se precisares saber algo sobre alguém, é só me dizer."
+04E7|33|Danag
+04E7|34|Blacktooth
+04E7|35|Mole
+04E7|36|Budo
+04E7|37|Glenno
+04E7|38|Wench
+04E7|39|Martine
+04E7|40|Roberto
+04E7|41|Lucky
+04E7|42|Gordy
+04E7|43|Sintag
+04E7|44|Smithy
+04E7|45|Gancho
+04E7|46|"Ele ajuda naquele lugar da Irmandade. Está sempre como líder interino da filial por algum motivo. O verdadeiro líder, um sujeito chamado Abraham, nunca está aqui. Danag é boa gente. Meio ingênuo."
+04E7|47|"É um ex-pirata e patife, e pode ser bem maldoso. Se não simpatizar contigo de imediato, talvez nunca simpatize. Mas, quando simpatiza, descobres que é um homem bastante sensível."
+04E7|48|"Eu andava com o bando de piratas de Mole há... bem, parece que foi há um século. Mole era bruto, durão e encrenqueiro. Até entrar para a Irmandade. Isso o transformou em...", Mandy dá de ombros. "Sei lá, um ex-pirata de meia-idade ou coisa assim."
+04E7|49|"A família dele está em Buccaneer's Den há gerações. Exagera um pouco ao apregoar as mercadorias, se queres saber."
+04E7|50|"Ele me faz rir. É um querido. Não encontrarias homem mais agradável e prestativo na ilha. É uma pessoa surpreendentemente boa." Mandy faz uma pausa e acrescenta: "Para um cafetão."
+04E7|51|"Ela é muito reservada. Trabalha nos Banhos. Ouvi dizer que ganhou algum tipo de concurso -- por isso teve a sorte de ir para lá. Pelo que sei, Glenno paga muito bem por lá."
+04E7|52|"Ela é muito reservada. Trabalha nos Banhos. Não troquei três palavras com ela na vida."
+04E7|53|"Ele é muito reservado, mas, ah, que homem atraente, devo dizer! Trabalha nos Banhos. Confesso que sou uma de suas clientes. Ele realmente limpa minha louça, se é que me entendes."
+04E7|54|"É um ex-ladrão, isso posso te garantir! E pensar que agora ganha a vida ensinando outros a fazer o mesmo!" Mandy dá de ombros. "Cada um na sua."
+04E7|55|"Não o conheço tão bem, embora pareça um homem sincero. Administra a Casa de Jogos como um navio. Também é ex-pirata. Deve ter sido capitão."
+04E7|56|"Era outro pirata. Sei que trabalha na Casa de Jogos. Suponho que seja o responsável pelos jogos em si. Não o conheço bem."
+04E7|57|"Brrrr! É um homem assustador. Dá para ver que já matou. É o guarda da Casa de Jogos. Não vais querer ser pego trapaceando por ele!"
+04E7|58|Sentes teu Cubo vibrar, mas de algum modo sabes que Mandy te teria dito a verdade sem ele.
+04E7|59|Mandy sussurra para ti. "Sei de quem estás falando. Ele mora em algum lugar da ilha, mas não sei bem onde. Raramente vem à taverna, mas já o vi algumas vezes."
+04E7|60|"Ele me assusta de morte."
+04E7|61|assusta
+04E7|62|"Bem, ele é um assassino. Alguns acham que ele é o responsável pelo assassinato que aconteceu no ano passado."
+04E7|63|assassinato
+04E7|64|assassino
+04E7|65|"Esse homem que chamam de Gancho tem jeito de assassino. Dá para ver nos olhos dele. Eu teria muitíssimo cuidado se cruzasse o caminho dele."
+04E7|66|"Havia um ladrão chamado Duncan que tinha roubado fundos da Casa de Jogos e dos Banhos. Acho que também invadiu o Salão da Irmandade. Enfim, ele foi preso. Mas certa manhã, quando o guarda lhe levou o café, ele tinha sumido! Todos acharam que havia escapado, até que seu corpo foi encontrado na casa onde o velho Blacktooth mora. Isso foi antes de Blacktooth morar lá."
+04E7|67|corpo
+04E7|68|"Estava mutilado -- os braços e as pernas tinham sido decepados, e ele literalmente perdera a cabeça! Até hoje ninguém sabe quem fez isso. Mas, quando o Gancho está por perto, as pessoas falam pelas costas. Ele certamente é capaz de fazer isso!"
+04E7|69|"Foi bom conversar contigo. Espero te ver mais tarde."*
+04E8|1|adeus
+04E8|2|ofício
+04E8|3|nome
+04E8|4|Vês um pirata bem-vestido com óleo no cabelo.
+04E8|5|"Posso te ajudar?", pergunta Smithy.
+04E8|6|"Sou Smithy."
+04E8|7|"Coordeno os jogos na Casa de Jogos.
+04E8|8|"Posso te explicar as regras e como jogar. Também garanto que ninguém vá trapacear."
+04E8|9|trapacear
+04E8|10|jogos
+04E8|11|"Por favor, vem testar tua habilidade quando o estabelecimento estiver aberto."
+04E8|12|"Se fores pego trapaceando, serás preso. E nós processamos mesmo!"
+04E8|13|"Há três jogos que podes jogar. O primeiro é a Roleta das Virtudes. O segundo é a Corrida de Ratos. O terceiro é Triplos. Gostarias de ouvir alguma regra?"
+04E8|14|"De qual jogo queres ouvir as regras?"
+04E8|15|Triplos
+04E8|16|Corrida de Ratos
+04E8|17|Roleta das Virtudes
+04E8|18|Nenhum
+04E8|19|"Tudo bem."
+04E8|20|"Basta colocar a quantidade de moedas de ouro que desejas apostar em uma ou mais cores. Gira a roleta e teu dinheiro aumentará se tiveres apostado corretamente."
+04E8|21|"Coloca tua aposta no ponto verde no final da pista que corresponde à raia em que teu rato está correndo."
+04E8|22|"Podes apostar em um triplo, isto é, três uns, três dois ou três três. Este tem o maior pagamento. Um '1, 2, 3' paga um pouco menos. Uma soma total de '4', '5', '7' ou '8' paga menos ainda. Não coloques teu dinheiro entre os números, especialmente entre o '4' e o '5'. Um '6' formado por qualquer coisa que não sejam três dois perde. Depois de fazer tua aposta, gira a roleta."
+04E8|23|"Ótimo, então. Estás por tua conta."
+04E8|24|"Até a próxima,
+04E8|25|."*
+04E8|26|@Façam suas apostas.@
+04E8|27|@Não há mais apostas.@
+04E8|28|@O vencedor leva tudo.@
+04E8|29|@A Casa vence.@
+0855|1|vinho
+0855|2|cerveja
+0855|3|peixe
+0855|4|hidromel
+0855|5|carne-seca
+0855|6|nada
+0855|7| a garrafa
+0855|8| a unidade
+0855|9| por dez pedaços
+0855|10|"O que queres para te refrescar?"
+0855|11|"Certo."
+0855|12|"^
+0855|13| Ainda tens interesse?"
+0855|14|Quantos
+0855|15|pacotes
+0855|16|gostarias de levar?
+0855|17|"
+0855|18|"É teu!"
+0855|19|"Não consegues carregar tudo isso!"
+0855|20|"Não tens ouro suficiente,
+0855|21|."
+0855|22|"Gostarias de mais alguma coisa?"
+0858|1|virotes
+0858|2|flechas
+0858|3|alabarda
+0858|4|espada
+0858|5|arco
+0858|6|adaga
+0858|7|clava
+0858|8|nada
+0858|9|cada
+0858|10| a dúzia
+0858|11|"O que gostarias de comprar?"
+0858|12|"Tsc, tsc... Partes meu coração..."
+0858|13|"^
+0858|14| Ainda tens interesse?"
+0858|15|"Quantas dúzias queres?"
+0858|16|"Feito!"
+0858|17|"Não consegues carregar tudo isso!"
+0858|18|"Não tens ouro suficiente para isso!"
+0858|19|"Queres mais alguma coisa?"
+0859|1|manoplas
+0859|2|cota de escamas
+0859|3|gorjal
+0859|4|grevas de placas
+0859|5|armadura de placas
+0859|6| grande elmo
+0859|7|nada
+0859|8|cada
+0859|9| o par
+0859|10|"O que gostarias de comprar?"
+0859|11|"Tsc, tsc... Partes meu coração..."
+0859|12|"^
+0859|13| Isso é aceitável?"
+0859|14|"Feito!"
+0859|15|"Não consegues carregar tudo isso!"
+0859|16|"Não tens ouro suficiente para isso!"
+0859|17|"Queres mais alguma coisa?"
+085A|1|gazua
+085A|2|tocha
+085A|3|nada
+085A|4|cada
+085A|5|Gazua
+085A|6|Tocha
+085A|7|Nada
+085A|8|"O que gostarias de comprar?"
+085A|9|"Tsc, tsc... Partes meu coração..."
+085A|10|"^
+085A|11| Ainda tens interesse?"
+085A|12|"Quantos queres?"
+085A|13|"Feito!"
+085A|14|"Não consegues carregar tudo isso!"
+085A|15|"Não tens ouro suficiente para isso!"
+085A|16|"Queres mais alguma coisa?"
+088F|1|cerveja
+088F|2|vinho
+088F|3|nada
+088F|4| a caneca
+088F|5| a garrafa
+088F|6|"O que gostarias para abrir o apetite?"
+088F|7|"Bela escolha."
+088F|8|"^
+088F|9| Achas que vale o preço?"
+088F|10|"Estás certo!"
+088F|11|"Feito!"
+088F|12|"Não consegues carregar tudo isso!"
+088F|13|"Não tens ouro suficiente para isso!"
+088F|14|"Queres mais alguma coisa?"
+08B6|1|"Ah! Mas não tens experiência prática para treinar comigo neste momento! Vai viver a vida e volta mais tarde."
+08B6|2|Reúnes teu ouro e o contas, e vês que tens
+08B6|3| moedas de ouro no total.
+08B6|4|"Hmm. Estás um pouco curto de ouro. Talvez possas visitar a Casa de Jogos, ganhar algum butim e depois voltar!"
+08B6|5|"Já és tão talentoso quanto eu! Não tens necessidade dos meus serviços!"
+08B6|6|Pagas
+08B6|7| moedas de ouro, e a sessão de treino começa.
+08B6|8|Lucky tira um baralho de cartas, três conchas do mar e uma pedrinha, e um par de dados. Por vez, o pirata pega cada item e começa a mostrar vários métodos de utilizá-los. Ele mostra como dar cartas pelo fundo do baralho e como fazer um embaralhamento falso. Com as conchas e a pedrinha, exibe manobras rápidas como um raio que escondem a pedra sob uma das conchas, aquela onde jamais poderia estar. Por fim, mostra como usar saliva para viciar os dados de modo que sempre deem sorte.
+08B6|9|devolve alegremente teu Ankh, que
+08B6|10|havia escorregado do teu pescoço durante
+08B6|11|a sessão.
+08B6|12|estende alegremente a mão para apertar a tua,
+08B6|13|mas a puxa rapidamente quando vais
+08B6|14|apertá-la.
+08B6|15|Quando a sessão de treino termina, Lucky
+08B9|1|cerveja
+08B9|2|vinho
+08B9|3|Folha-de-Prata
+08B9|4|linguado
+08B9|5|pão
+08B9|6|carneiro
+08B9|7|nada
+08B9|8| a garrafa
+08B9|9| a porção
+08B9|10| o pão
+08B9|11|"O que te apetece?"
+08B9|12|"Mmmm. Vais adorar."
+08B9|13|"Não me resta mais nada,
+08B9|14|. As árvores de Folha-de-Prata não estão mais sendo derrubadas e meu estoque acabou."
+08B9|15|"^
+08B9|16| Caro demais para o teu bolso?"
+08B9|17|"Quantos queres?"
+08B9|18|"Feito!"
+08B9|19|"Não consegues carregar tudo isso!"
+08B9|20|"Não tens ouro suficiente para isso!"
+08B9|21|"Queres mais alguma coisa?"

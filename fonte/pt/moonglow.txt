@@ -1,0 +1,835 @@
+0496|1|adeus
+0496|2|ofício
+0496|3|nome
+0496|4|pedra-negra
+0496|5|anel
+0496|6|A maga, tendo dormido por 200 anos, tem a mesma aparência da tua última visita a Britannia.~~"Avatar! Não acredito que és tu! Vieste me despertar! Eu sabia que virias!"
+0496|7|De repente, Penumbra segura a cabeça de dor. "Ah!", grita ela. "Minha cabeça! Que dor! O que está acontecendo? O que fizeste comigo?" Ela fecha os olhos e se concentra. "Há uma perturbação no éter! Sinto meus poderes mágicos se esvaindo! Ajuda-me,
+0496|8|! Ajuda-me!!"
+0496|9|éter
+0496|10|Penumbra sente tanta dor que mal consegue falar. "Sim,
+0496|11|?"
+0496|12|"Ah! Sinto-me muito melhor! A dor está passando. Agora podemos conversar com muito mais facilidade."
+0496|13|"Sim,
+0496|14|"Eu sou Penumbra. Decerto te lembras de mim?"
+0496|15|Penumbra sente dor. "Não consigo pensar direito enquanto o éter está perturbado. Não posso fazer nada até que volte a fluir livremente!"
+0496|16|"Sou uma maga praticante. Assim que meu negócio voltar a funcionar, poderei vender feitiços e reagentes. Afinal, dormi por 200 anos!"
+0496|17|"O éter controla toda a magia do mundo. Quando há uma perturbação no éter, nenhum mago consegue lançar feitiços com sucesso. Um mago pode até perder o juízo depois de muito tempo! Precisas encontrar um jeito de me proteger das ondas etéreas distorcidas!"
+0496|18|proteger
+0496|19|"Sinto-me muito melhor. As ondas etéreas danificadas não estão atingindo minha mente. Mas agora precisamos destruir o que está causando este problema!"
+0496|20|Penumbra pensa um momento. "Sinto que as ondas etéreas danificadas vêm de uma fonte muito perto daqui. Suspeito que haja algo em uma masmorra nestas ilhas causando o estrago. Tenta a Masmorra Deceit. Tenho uma forte intuição de que teu objetivo está lá.
+0496|21|Ela fecha os olhos por um momento.
+0496|22|"Nos olhos da mente, vejo um grande objeto em forma de tetraedro. Estou começando a entender o que é isso."
+0496|23|"Nos olhos da mente, vejo um grande objeto em uma masmorra ao norte daqui. Sabes do que falo, não sabes?"
+0496|24|Tetraedro
+0496|25|"O éter flui livremente agora. Eu te agradeço,
+0496|26|. Salvaste os magos de toda parte!"
+0496|27|Draxinusom
+0496|28|"Tu o encontrarás na ilha de Terfin. Pergunta a ele sobre o anel."
+0496|29|"Por favor! Não posso te ajudar até estar protegida do éter danificado!"
+0496|30|"Sim, essa é a forma da coisa que vi nos olhos da mente. Parece ser algum tipo de gerador mágico que danifica o fluxo etéreo."
+0496|31|Penumbra pensa um momento. "Este gerador está produzindo ondas etéreas perigosas. Precisas encontrar o Anel Etéreo e usá-lo para romper a defesa do gerador. Agora, onde está esse anel...?"
+0496|32|Penumbra consulta alguns livros e cruza as referências com um mapa. "Acredito que o Anel Etéreo esteve por último em posse do Rei Draxinusom das Gárgulas. Assim que encontrares o anel, deves trazê-lo de volta para mim. Preciso realizar um encantamento nele para que funcione para ti."
+0496|33|"O anel encantado te protegerá."
+0496|34|"O anel etéreo precisa ser encantado."
+0496|35|"Tu o destruíste! Todos os magos te agradecem!"
+0496|36|"Preciso de algum tipo de barreira para me proteger das ondas etéreas. Deve haver um material que possamos usar!"~~ Penumbra aperta as têmporas. Está claramente sentindo muita dor.
+0496|37|"Conheces algum material que seja impenetrável?"
+0496|38|"Qual é?"
+0496|39|chumbo
+0496|40|ouro
+0496|41|minério de ferro
+0496|42|"Sim! É disso que precisamos!
+0496|43|"Não, acho que isso não vai funcionar. Ah, não consigo pensar, a dor é grande demais!
+0496|44|"Deve haver alguma coisa! Ah, não consigo pensar, a dor é grande demais!
+0496|45|"Por favor -- podes encontrar alguns pedaços de pedra-negra para espalhar pelo meu quarto? Precisarei de quatro pedaços! Mas depressa! Não acho que eu aguente muito mais! Por favor, vai!"
+0496|46|"Trouxeste a pedra-negra! Não achei que fosse aguentar muito mais! Depressa! Coloca os pedaços nos pedestais nas pontas norte, sul, leste e oeste do quarto! Vou esperar aqui!"*
+0496|47|"Mas não tens a pedra-negra! Precisas conseguir quatro pedaços e me ajudar! Terás de colocar os pedaços nos pedestais nas pontas norte, sul, leste e oeste do quarto! Depressa!"*
+0496|48|"A pedra-negra está funcionando! Não sinto mais a dor do éter!"
+0496|49|"É um baita material, não é? Imagino que possa ser usado para muitas coisas mágicas."
+0496|50|"Tens o anel etéreo? Ótimo! Preciso encantá-lo! Depressa!"~~Penumbra pega o anel de ti e entoa algumas palavras mágicas sobre ele. Depois de um momento, ela o devolve a ti.
+0496|51|"Agora deves ir até o gerador. Certifica-te de estar usando o anel! Agora ele deve te proteger dos ataques etéreos. Fica sabendo que ele só funciona perto do Tetraedro. E diz aos teus companheiros que esperem fora de alcance. Deves entrar no gerador sozinho!"
+0496|52|Penumbra pensa um momento. "A propósito. Como soubeste que devias vir a mim sobre este problema?"
+0496|53|Senhor do Tempo
+0496|54|Nicodemus
+0496|55|Contas a Penumbra a história de como precisas encantar a ampulheta.
+0496|56|"Entendo. Bem, é melhor seguires teu caminho, para que possas mesmo encantar tua ampulheta!"
+0496|57|"Onde está o anel? Não o tens? Não podemos fazer nada sem o anel! Vai encontrá-lo! Por favor!"*
+0496|58|"O que queres? Já encantei o anel!"
+0496|59|"O que queres? Já encantei o anel. Ele não pode fazer mais nada por ti!"
+0496|60|Penumbra acena para ti e depois fecha os olhos de dor.*
+0496|61|"Adeus,
+0496|62|! E boa sorte para ti!"*
+0497|1|adeus
+0497|2|ofício
+0497|3|nome
+0497|4|Esta fada alegre esvoaça ao teu redor, salpicando algum tipo de pó brilhante na tua cabeça enquanto dá risadinhas.~~ "Eu te amo! Sim, amo! Eu te amo!"
+0497|5|"Sim, meu amor?", pergunta Kissme.
+0497|6|"Kissme! Beija-me!" Ela dá risadinhas.
+0497|7|"Não faças isso,
+0497|8|! Quem sabe que mal esta criatura estranha pode ter!" Ele examina a fada mais de perto. "Talvez eu deva tentar primeiro, para ter certeza de que é seguro..."*
+0497|9|"Ei, -eu- a beijo! Ela não me assusta!"*
+0497|10|"Ela -parece- mesmo bem convidativa, não parece?"*
+0497|11|"Meu suserano te perguntou teu -nome-, criatura vil!"*
+0497|12|"Mas esse -é- meu nome! Kissme! Beija-me! É verdade!"
+0497|13|"Meu propósito é espalhar pó do amor por toda parte e te dar as boas-vindas a Ambrosia! Eu te amo! Sim, amo!"
+0497|14|Ela esvoaça sobre a cabeça de Shamino.~~"Eu amo a -ti- também!"*
+0497|15|"Se ao menos fosses um pouco maior..."*
+0497|16|Então ela voa ao redor de Spark.~~"Oooh, e amo a -ti- também!"*
+0497|17|Spark cora. "Ah, para com isso!"*
+0497|18|Kissme então voa para perto de Dupre.~~"Homem bonito! Homem bonito! Eu te amo! É verdade! É verdade!"*
+0497|19|Dupre enxota a fada com a mão. "Sai para lá! Tu não me amas! Nem sequer me -conheces-!"*
+0497|20|Kissme desliza pelo ar até Iolo e planta um beijão na bochecha dele.~~"Sim! Eu te amo! Sim, amo!"*
+0497|21|Iolo faz uma careta azeda e limpa a bochecha.~~ "Avatar, esse foi o beijo mais babado, molhado e... -nojento- que já senti!"*
+0497|22|pó do amor
+0497|23|Ambrosia
+0497|24|"É onde estás! É verdade! Ah, sim! Ambrosia!"
+0497|25|"Ambrosia! Então ela existe mesmo!"*
+0497|26|"Ambrosia, a ilha perdida de Britannia! Estás mesmo aqui!"
+0497|27|ilha perdida
+0497|28|"Não faz nada que eu saiba! Mas é bonito!" Kissme dá risadinhas como uma criança. "É como te mostro que te amo! É verdade!"
+0497|29|"Ambrosia foi atingida por pedras do céu há centenas de anos! Ah, sim, de fato! A ilha inteira foi despedaçada! É verdade!"
+0497|30|centenas de anos
+0497|31|pedras
+0497|32|"Acredito que se chame Caddellite. Sim, acredito que é verdade!~~"E eu te amo -mesmo-, é tão verdade!"
+0497|33|Caddellite
+0497|34|"A maior parte fica recolhida no fosso onde está a hidra. Terás de perguntar à hidra sobre ela. É verdade!"
+0497|35|hidra
+0497|36|"A hidra é formada por três irmãos -- todos dragões! É verdade! Toma cuidado para não deixá-los irritados, pois eles têm gênio forte! Ah, sim, de fato têm! Eles protegem muito a Caddellite deles, então fala com eles a respeito primeiro!"
+0497|37|"Ambrosia já foi muito bonita! Sim, foi! Todos os meus ancestrais viviam aqui naquela época! Havia pó do amor por toda parte, e cada dia era como uma joia! Sim, é verdade! Sim, verás!~~"Ah, preciso te beijar de novo!"
+0497|38|"Não importa se és homem ou mulher! Não, não importa! Vou te beijar mesmo assim!"
+0497|39|beijar
+0497|40|"Não! Não faças isso,
+0497|41|."*
+0497|42|"Puxa, lá vamos nós de novo!"*
+0497|43|"Ei, eu acho ela fofa!"*
+0497|44|"Se fores fazer isso,
+0497|45|, faz logo. Não temos tempo a perder com tamanha tolice." Dupre parece claramente enojado com a coisa toda.*
+0497|46|Permites que Kissme te beije?
+0497|47|Kissme dá na tua boca o estalo mais molhado, babado, gosmento e melado que já sentiste. ~~"Ah, sim! Isso foi divertido! Eu te amo! Sim, é verdade!"
+0497|48|"Eu te amo mesmo assim! É verdade!" Kissme dá risadinhas e salpica mais pó do amor no teu cabelo.
+0497|49|"Adeus, meu amor! Ah, sim! Eu te amo! É verdade!"*
+0497|50|@Eu te amo!@
+0497|51|@Quero te beijar!@
+0497|52|@Eu te amo, sim, amo!@
+0497|53|@Tu és meu amor!@
+0498|1|adeus
+0498|2|ofício
+0498|3|nome
+0498|4|Vês uma mulher que corresponde ao teu olhar com uma expressão glacial.
+0498|5|"De que precisas agora?"
+0498|6|o que Brion sente
+0498|7|o que Nelson sente
+0498|8|"Eu sou Zelda."
+0498|9|"Sou a conselheira do Liceu."
+0498|10|conselheira
+0498|11|Liceu
+0498|12|mar do Nordeste
+0498|13|Ela revira os olhos. "O Liceu é o prédio em que te encontras. É uma grande biblioteca projetada para abrigar um tesouro de conhecimento. Embora a estrutura tenha mudado um pouco nos últimos duzentos anos, a essência do aprendizado não mudou."
+0498|14|"Sim", diz ela. "Meu ofício é administrar e regular os eventos no Liceu. E", acrescenta, "prestar assistência aos moradores daqui de Moonglow -- quando precisam!"
+0498|15|moradores
+0498|16|eventos
+0498|17|"Sou encarregada de manter as áreas de leitura e trazer livros novos. Além disso, ajudo a organizar sessões especiais em grupo para as aulas de Jillian e monto programas educativos de entretenimento."
+0498|18|Jillian
+0498|19|"Não tenho tempo para essas perguntas mesquinhas de geografia. Consulta um atlas!"
+0498|20|"Tenho pouco tempo para isso", suspira ela. "Só conheço bem o diretor do Liceu e seu irmão gêmeo, Brion. A treinadora também estuda aqui no Liceu." Ela olha para o teto, como se lesse uma lista invisível no alto.~~"Já sabes sobre Penumbra. Mariah está aqui. Se desejas saber sobre um membro da Irmandade, pergunta à secretária de lá. Caso contrário", ela te olha com frieza, "deixa-me voltar aos meus deveres." Como quem lembra de última hora, acrescenta: "E fala baixo. As pessoas estão tentando ler."
+0498|21|Penumbra
+0498|22|Brion
+0498|23|diretor do Liceu
+0498|24|Mariah
+0498|25|treinadora
+0498|26|"Bem, dizem que ela costumava ser uma maga habilidosa, mas tudo o que vejo é uma mulher que vaga por aí elogiando a mobília. Podes falar com ela se quiseres, mas duvido que faça sentido para ti. E não desarrumes as estantes enquanto a procuras!"
+0498|27|"Jillian? Ela é muito bem-comportada. Também é silenciosa e organizada. Acredito que seja uma excelente acadêmica. Se vais procurá-la, tenta não derrubar nenhuma estante. Alguns livros novos acabaram de chegar e ainda não terminei de guardar todos."
+0498|28|livros novos
+0498|29|"Sim, chegaram há pouco tempo, incluindo o exemplar recém-redescoberto da obra de DeMaria e Spector, 'As Aventuras do Avatar'. Se conseguires evitar causar muita confusão, eu a recomendo a ti."
+0498|30|Aventuras do Avatar
+0498|31|"Se eu te contar esta última coisa, vais embora para que eu possa voltar ao meu ofício?"
+0498|32|sua
+0498|33|sua
+0498|34|"Descobrimos o tomo nas profundezas do porão. Não temos como comprovar a exatidão do conteúdo, mas notamos muitos paralelos entre os eventos da obra e os eventos da história recente de Britannia.~~ "O livro é uma cópia do diário do Avatar, escrito há cerca de duzentos anos durante
+0498|35|visita mais recente a Britannia. É claro", ela dá um sorriso sardônico, "foi anotado por outros.~~"Foi publicado recentemente para dar ao público em geral mais coragem e confiança.~~"E agora, adeus."
+0498|36|"Está bem."
+0498|37|ela
+0498|38|ele
+0498|39|Ela balança a cabeça, resmungando: "Por que
+0498|40|desperdiça meu tempo desse jeito?" Voltando a olhar para ti, ela diz: "Penumbra é a sábia que se pôs para dormir há dois séculos. Corre o boato de que só o Avatar pode despertá-la."
+0498|41|"Nelson é muito competente, embora um pouco excêntrico. Eu bem que gostaria que ele deixasse de exibir sua coleção de quinquilharias para todo mundo que entra no prédio. Isso sempre causa tanto alvoroço."
+0498|42|A expressão gélida dela se derrete. "Brion", diz ela, sorrindo, "tem a mente muito aberta e é idealista. Ele conhece muito bem os céus." Ela olha para cima para dar ênfase aos 'céus'. "Acho-o muito atraente. Mas não sei como transmitir minhas intenções." Ela desvia o olhar, tímida.~~"A menos que, quem sabe,
+0498|43|possas me ajudar?", pergunta ela, esperançosa. "Concordas em contar a ele por mim,
+0498|44|?"
+0498|45|"Obrigada,
+0498|46|. Obrigada." Ela cora.
+0498|47|"Por tua gentileza, vou te dar esta poção branca que encontrei uma vez enquanto arrumava o porão."
+0498|48|O olhar glacial dela retorna. "Muito bem."*
+0498|49|Ela olha para baixo por um momento. "Foi o que imaginei." Quando ergue a cabeça, vês lágrimas em seus olhos. "Agradeço por tentares."*
+0498|50|"Nelson? Nunca pensei muito nele." Ela dá de ombros. "Hmm, suponho que não seja uma má segunda opção. Vou tentar", diz ela, sorrindo.
+0498|51|segunda opção?
+0498|52|"Bem, o irmão dele, Brion, é bastante atraente, eu acho."
+0498|53|"Bom dia."*
+0499|1|adeus
+0499|2|ofício
+0499|3|nome
+0499|4|Vês tua velha amiga Mariah.
+0499|5|"Sim,
+0499|6|? Como posso te ajudar?", cumprimenta-te Mariah.
+0499|7|?" Mariah sorri, com doçura um tanto exagerada.
+0499|8|"Decerto reconheces tua velha companheira, Mariah?"*
+0499|9|"Já te esqueceste de mim,
+0499|10|? Eu sou Mariah."
+0499|11|"Vendo feitiços, reagentes e às vezes algumas poções aqui no Liceu. Desejas comprar algum destes,
+0499|12|?"
+0499|13|Liceu
+0499|14|poções
+0499|15|reagentes
+0499|16|feitiços
+0499|17|Reagentes
+0499|18|"Receio,
+0499|19|, que minha seleção seja muito escassa."
+0499|20|Poções
+0499|21|Ela balança a cabeça com tristeza. "Faz tanto tempo que não sou 'eu mesma' que já não reconheço esta cidade." Os olhos dela se arregalam.~~ "Há tantos prédios ao redor do Liceu agora, já os viste?"~~Ela faz uma pausa, olhando para ti.~~"A propósito, velho amigo. Presumo que sejas o responsável por devolver o éter ao estado normal. Eu te agradeço."
+0499|22|"Bons dias pela frente, amigo
+0499|23|."*
+0499|24|"Sim, não me reconheces?" Ela faz uma pausa, fuzilando-te com o olhar. "Mas quem és tu, e onde estão meus doces?"
+0499|25|"Sim, podes me dizer teu nome", diz ela, olhando ao redor do prédio. "Os muitos livros não são lindos?"
+0499|26|Ela sorri. "Tenho um ofício muito importante, sim. Nossa, aquelas estantes não são lindas? Tão limpas e arrumadas." Ela volta a olhar para ti.~~"Cuidado! Os tinteiros estão cheios, e as penas, tão afiadas." Ela dá risadinhas.
+0499|27|penas
+0499|28|tinteiros
+0499|29|estantes
+0499|30|"Não são as estantes mais limpas, arrumadas e bem cuidadas que já viste? Eles fazem um excelente trabalho cuidando delas!"
+0499|31|eles
+0499|32|"Estão sempre tão cheios e prontos para o uso. Eles são tão bons em mantê-los cheios e limpos!"
+0499|33|"Ah, sim, são bem afiadas! Sempre lá quando alguém precisa escrever uma missiva. Eles fazem um excelente trabalho deixando várias prontas a qualquer momento!"
+0499|34|"Sim, eles fazem!" O rosto dela fica triste. "Mas só me cabe vender."
+0499|35|vender
+0499|36|"Sim", concorda ela, "eu vendo mesmo. Até soletro encantos. Aliás, até vendo feitiços! Mas, se desejas reagentes, estás sem sorte, pois só os vendo em um dos sete dias da semana. Gostarias de saber em qual dia?~~"Que linda coleção de livros deves ter! Tenho o item perfeito para combinar com tuas estantes -- uma poção. Se comprares um feitiço ou reagente de mim, eu te venderei uma poção por apenas seu preço normal!"
+0499|37|qual dia
+0499|38|"Ora, hoje. Estás com sorte. Compra um feitiço."
+0499|39|"Certamente, volta quando quiseres para comprar."*
+0499|40|@Onde -estão- aqueles doces!@
+0499|41|@Lindas, lindas estantes!@
+0499|42|@Lindos, lindos tinteiros!@
+0499|43|@A magia está no ar...@
+049A|1|adeus
+049A|2|Irmandade
+049A|3|ofício
+049A|4|nome
+049A|5|O troll rosna para ti, claramente descontente com tua presença.
+049A|6|"Que tu quer?", pergunta Grod.
+049A|7|"Eu Grod. Por que tu quer saber? A voz está descontente?"
+049A|8|Ele parece realmente preocupado.~~"Eu faz trabalho melhor. Eu promete! Eu bate mais forte e mais vezes!"
+049A|9|*
+049A|10|Anton,
+049A|11|um prisioneiro,
+049A|12|"Muitíssimo obrigado,
+049A|13|", diz
+049A|14|com sarcasmo.*
+049A|15|"Ora, ora, Anton, a boa pessoa só estava respondendo a uma pergunta."*
+049A|16|"Bom. Eu faz meu trabalho bem!"
+049A|17|"Eu Grod. Quem tu?"
+049A|18|o Avatar
+049A|19|"Eu não conhece tu." Ele dá de ombros.
+049A|20|"Nome engraçado. Mas todo humano tem nome engraçado." Ele dá de ombros.
+049A|21|"O Avatar?" Ele começa a rir. "O Avatar não vem aqui faz...", começa a contar nos dedos. Depois de várias tentativas, desiste, dizendo: "faz muitos anos!~~"Tu não Avatar."
+049A|22|"Eu tortura prisioneiros", diz ele, batendo no peito com orgulho.*
+049A|23|Os olhos de Spark brilham.~"Tortura? Uau! Ele olha depressa para ti e muda de expressão.~~ "Digo, hã, isso é muito horrível."*
+049A|24|"Quer ajudar?"
+049A|25|Ele aponta para um dos prisioneiros.~~"Ele não divertido como o outro. Tortura o outro primeiro."*
+049A|26|"O quê? Não, tudo bem,
+049A|27|. Tortura a mim primeiro."*
+049A|28|"Sim,
+049A|29|. Tortura a ele primeiro."*
+049A|30|"Eu te agradeço", diz ele ao outro.*
+049A|31|"Vai em frente", diz Grod.*
+049A|32|Ele te entrega um chicote.
+049A|33|"Tu fracote demais para usar chicote!"
+049A|34|"Ninguém aqui para maltratar." Ele parece desapontado.
+049A|35|"Tu faz piada engraçada. Vai em frente, tortura."*
+049A|36|prisioneiros
+049A|37|tortura
+049A|38|"Sim", ele assente. "Eu pertence também. Eu busca a unidade. Eu é digno da recompensa. E eu confia no irmão."~~ Ele sorri, claramente satisfeito consigo mesmo."
+049A|39|confia
+049A|40|digno
+049A|41|busca
+049A|42|"Grupo grande, muita gente. Tu devia entrar!"
+049A|43|entrar
+049A|44|"Tu não sabe?" Ele franze a testa.~~ "Tu devia aprender antes que a voz fique brava!"
+049A|45|"Bom, entra. Procura Abraham ou Danag para entrar."
+049A|46|"Nenhum aqui no momento..." Ele parece realmente desconcertado.
+049A|47|"Ali um!", diz ele, apontando para um homem.*
+049A|48|"Ali outro!", diz ele, indicando o outro homem.
+049A|49|"Como estás hoje,
+049A|50|?", diz ele, sorrindo.
+049A|51|"Muito divertido! Prisioneiros gritam alto."*
+049A|52|"Menos aquele. Ele não grita. Só fala. E fala. Eu fica tão entediado que fica bravo. Aí eu tortura mais. E", ele joga as mãos para o alto, "ele só fala mais! Não sei o que fazer."*
+049A|53|"Isso é terrível,
+049A|54|. Devemos ordenar que ele pare de torturar!"*
+049A|55|"Eu tenta fazer ele parar. Mas ele fala e fala. Tu tenta? Talvez ele pare."
+049A|56|parar de torturar
+049A|57|"Ah, não! Grod ama ofício! Grod nunca para. Tu vai embora agora."*
+049A|58|"Volta para visitar Grod. Ouvir vítimas guincharem!"*
+049B|1|adeus
+049B|2|ofício
+049B|3|nome
+049B|4|"
+049B|5|? Tu também te juntaste a essa organização maligna? Mas como é possível? Não vês que os preceitos deles rivalizam com as próprias virtudes? Não te sentes mais como uma ovelha do que como um homem? Lamento de verdade, pois se um dos maiores heróis de Britannia caiu no meio de tal imundície, então não há esperança para nossa grande terra!" Ele se vira, enojado.*
+049B|6|Vês um homem com uma expressão infeliz no rosto.
+049B|7|Cubolt ergue o olhar. "Sim,
+049B|8|?"
+049B|9|"Sou Cubolt de Moonglow."
+049B|10|Moonglow
+049B|11|"Sou fazendeiro,
+049B|12|. Cuido da minha fazenda com a ajuda de Tolemac, meu irmão, e Morz, amigo da família."
+049B|13|Morz
+049B|14|Tolemac
+049B|15|"A cidade ocupa a ilha inteira agora, incluindo o Liceu. A maioria dos moradores ainda vive no sul, porém. Ficamos bem a leste de Britain propriamente dita."
+049B|16|moradores
+049B|17|"Meu irmão e eu conhecemos Morz há quase toda a nossa vida. Ele é muito simpático quando não está ocupado demais se preocupando com a gagueira. Infelizmente, dá ouvidos demais a Tolemac."
+049B|18|gagueira
+049B|19|Cubolt olha para o chão, balançando a cabeça com tristeza. "Começou quando ele tinha cinco anos. Ele e meu irmão estavam lutando na traseira de uma carroça conduzida pelos pais dele. Passaram por um solavanco e ele caiu -- e bateu de cabeça no chão. Desde então, tem essa gagueira." Ele volta a olhar para ti. "O estranho é que nem ele nem Tolemac se lembram do acidente. Ou, pelo menos, Tolemac não se lembra. Não consigo convencer Morz a falar sobre isso."
+049B|20|"Zelda, a secretária do Liceu, seria a melhor pessoa com quem falar sobre os moradores de Moonglow. Ou o taverneiro, embora eu não saiba o nome dele. Sei que o diretor do Observatório e o diretor do Liceu são gêmeos, mas nunca conheci nenhum dos dois. Sei, porém, que não vais querer falar com Rankin ou Balayna na Irmandade. Eles são más notícias para nossa cidade, que já foi tão agradável."
+049B|21|Irmandade
+049B|22|"É meu irmão mais novo. Preciso dizer mais? Estou um pouco preocupado com ele, porém. Estou acostumado ao comportamento rebelde dele, mas recentemente ele entrou para a Irmandade. Isso me assusta. Eles me assustam. Tentei fazê-lo cair em si, mas ele está ocupado demais se divertindo em me preocupar para dar ouvidos. Além disso, está tentando fazer Morz entrar. Queria conseguir fazê-lo reconsiderar."
+049B|23|reconsiderar
+049B|24|Ele cospe no chão. "Uma praga para Britannia, é o que a Irmandade é. Eles têm uma filosofia estranha que te ensina a esquecer quem és e a segui-los. O processo é desumanizante, e acho que combina muito mal com as oito virtudes. Não só isso, mas o líder deles aqui em Moonglow convenceu Tolemac a entrar."
+049B|25|"Infelizmente, Tolemac não me dá ouvidos. Contudo", ele começa a sorrir com esperança, "talvez ele dê ouvidos a ti,
+049B|26|. Talvez pudesses convencê-lo a se reconverter. Eu agradeceria muito! Talvez", acrescenta ele, "pudesses também pedir a Morz para não entrar."
+049B|27|"Cuida-te,
+049B|28|."*
+049C|1|adeus
+049C|2|Irmandade
+049C|3|ofício
+049C|4|nome
+049C|5|Fuzilando-te com o olhar, ela põe o dedo sobre os lábios, indicando que deves ficar em silêncio.*
+049C|6|"Não posso conversar agora, preciso correr para a reunião da Irmandade."*
+049C|7|Vês uma mulher com um ar muito sério.
+049C|8|"Como posso ser útil,
+049C|9|?"
+049C|10|licor
+049C|11|Ela te lança um olhar desconfiado. "Meu nome é Balayna."
+049C|12|"Sou a secretária da filial de Moonglow da Irmandade."
+049C|13|Moonglow
+049C|14|secretária
+049C|15|"Meu trabalho é manter os registros durante as reuniões e administrar as decisões desta filial."
+049C|16|reuniões
+049C|17|"O que é isto?", pergunta ela, pegando o frasco de ti. Ela o abre e cheira. "Muito boa qualidade. Por que será que ele..." Ela agarra a própria garganta e arfa. Notas um fio de fumaça subir do bico do frasco que agora se derrama das mãos dela. Sufocando, ela cai no chão e morre.*
+049C|18|"Receio que primeiro eu precise ver a que te referes antes de poder responder à tua pergunta."
+049C|19|Ela te encara com desconfiança.
+049C|20|"Fazemos nossas reuniões às 9 da noite -- o horário de costume. Depois da palestra de Rankin, todos discutimos os aspectos maravilhosos da nossa vida que foram aprimorados pela Irmandade."
+049C|21|Rankin
+049C|22|"Este pareceu ser um lugar... apropriado para abrir uma filial. Há muitos bons cidadãos aqui em Moonglow."
+049C|23|cidadãos
+049C|24|bons
+049C|25|Ela parece surpresa com a afirmação. "Bem, acredito que muitas pessoas aqui têm mente e caráter fortes. São exatamente o tipo de gente de que a Irmandade precisa para sair e espalhar orientação e prosperidade por toda Britannia."
+049C|26|prosperidade
+049C|27|orientação
+049C|28|"Muitas pessoas carecem da disciplina necessária para alcançar seu potencial máximo."
+049C|29|"A Irmandade foi concebida para enriquecer a vida de todos os que residem nesta bela terra."
+049C|30|"Ando tão ocupada com meus deveres que conheço pouquíssimas pessoas aqui. Phearcy, o taverneiro, é um membro exemplar da comunidade, assim como o fazendeiro, Tolemac. O amigo de Tolemac, Morz, embora tímido, é muito bem falado. Além disso, Morz tem um irmão." Ela olha para cima, pensativa. "Ou será irmão de Tolemac?~~ "Não tenho certeza de quem ele é irmão, mas sei bem que não sei muita coisa sobre ele", funga ela, com desdém.
+049C|31|"Nossa filial está aberta aqui em Moonglow há aproximadamente meia década. Rankin esteve aqui o tempo todo, mas eu comecei nesta filial há apenas alguns meses."
+049C|32|"A Irmandade é uma sociedade de buscadores espirituais que se esforçam para alcançar os níveis mais elevados do potencial humano. Defendemos o neorrealismo por meio da Tríade da Força Interior. Além disso, gerimos e organizamos muitos festivais e também mantemos um abrigo para os necessitados.~"Rankin é o líder da filial aqui em Moonglow. Ele pode responder às tuas perguntas."
+049C|33|Tríade
+049C|34|A Tríade consiste basicamente em três princípios que, quando aplicados em conjunto, permitem ao indivíduo alcançar melhor a criatividade, a satisfação e o sucesso na vida."
+049C|35|princípios
+049C|36|"Os três princípios são: Busca a Unidade, Confia em Teu Irmão -- e irmã -- e O Mérito Precede a Recompensa."
+049C|37|Mérito
+049C|38|Confia
+049C|39|Busca
+049C|40|"Essencialmente, isso significa que a cooperação entre as pessoas não é apenas um meio desejável de alcançar o potencial humano em si, mas também facilita todo o processo."
+049C|41|"Este preceito ilustra que, como pessoas, somos todos iguais, e que nem o ódio nem o medo uns dos outros são produtivos. Pelo contrário, são destrutivos."
+049C|42|"Isso significa basicamente que os indivíduos devem buscar ser dignos daquilo que querem na vida. Muitas vezes é citado erroneamente como 'recebes o que mereces', mas isso costuma ter conotações negativas."
+049C|43|"Ele é o líder da filial aqui em Moonglow."~Ela olha ao redor com cautela. "Estás de passagem pela cidade, certo? E pretendes visitar outra cidade -- Britain, talvez?" Ela lança outro olhar ao redor, aparentemente conferindo alguma coisa. Por fim, inclina-se para a frente, falando num sussurro.~"Não tenho certeza se Rankin é digno do cargo. Ouvi-o conversando com o novo membro, Tolemac, pouco antes de Rankin convencê-lo a entrar. Ele admitiu ter dúvidas sobre a Irmandade. Disse a Tolemac que achava que, talvez, a Irmandade incentivasse seus membros a não passarem de ovelhas, e que os que realmente 'mandam' eram charlatães que estavam nisso apenas pelo dinheiro. O que achas disso?" Ela se recosta.
+049C|44|"Adeus,
+049C|45|. Lembra do que te contei."*
+049C|46|."*
+049D|1|adeus
+049D|2|Irmandade
+049D|3|ofício
+049D|4|nome
+049D|5|"Afasta-te! Não ouvirei mais tuas mentiras!"*
+049D|6|"Estou tentando prestar atenção!", diz ele, fuzilando-te com o olhar.
+049D|7|"Desculpa,
+049D|8|, não posso conversar agora. Preciso ir à reunião da Irmandade!"
+049D|9|Vês um fazendeiro de aparência simpática.
+049D|10|"Bom dia,
+049D|11|."
+049D|12|reconverter
+049D|13|"Chamo-me Tolemac,
+049D|14|"Ajudo meu irmão a cuidar da nossa fazenda aqui em Moonglow."
+049D|15|Moonglow
+049D|16|irmão
+049D|17|"Meu irmão é Cubolt." Ele franze a testa por um momento. "Ele pode ser um pouco mandão às vezes, tentando 'cuidar' de mim. Mas", ele dá de ombros, "talvez tenha boas intenções. Sei que já lhe causei alguns problemas de vez em quando", diz com um sorriso largo, "mas ele merece."
+049D|18|"Sim,
+049D|19|. Esse é o nome da cidade em que estás. Tens perguntas sobre os moradores?"
+049D|20|moradores
+049D|21|"Conheço apenas algumas pessoas aqui,
+049D|22|. Meu irmão, Cubolt, toca a fazenda comigo. Morz também nos ajuda -- nós o conhecemos há muitos anos. E agora que entrei para a Irmandade, conheci mais algumas pessoas. Rankin é o líder da filial aqui em Moonglow, e Balayna é sua assistente. Se quiseres saber sobre outras pessoas, talvez queiras perguntar ao taverneiro. O nome dele é Phearcy."
+049D|23|Rankin
+049D|24|Balayna
+049D|25|Morz
+049D|26|"Rankin é muito inteligente. Foi ele quem me convenceu a entrar para a Irmandade. Tenho muito respeito por ele."
+049D|27|"Ela é a secretária da filial. Na maior parte do tempo, é simpática. Às vezes, porém, parece um pouco fria."
+049D|28|"Morz e eu crescemos juntos. Ele é muito sensível quanto à gagueira, porém, então eu não tocaria no assunto."
+049D|29|gagueira
+049D|30|"É difícil fazê-lo falar sobre isso. Acho que foi causada por um acidente que ele sofreu quando era criança. Mal me lembro do incidente. Meu irmão talvez se lembre de mais."
+049D|31|"Rankin ou Balayna seriam as melhores pessoas para perguntar,
+049D|32|, mas posso te dizer nossos preceitos principais.~~"Acreditamos fortemente no neorrealismo, que é uma forma de visão otimista que pode ser alcançada por meio da Tríade da Força Interior.~~"Espero em breve conseguir ouvir a voz que vem ao se alcançar um potencial mais elevado.~~"Além disso,
+049D|33|, a Irmandade patrocina muitos banquetes e festivais. Recomendo fortemente que perguntes a Rankin sobre como entrar."
+049D|34|"Reconverter? Por que eu ia querer fazer isso? Foi meu irmão que pediu isso? Ele sempre teve dificuldade em me deixar tomar minhas próprias decisões. Não,
+049D|35|. Não abandonarei minhas crenças. A Irmandade já fez demais pela minha vida."
+049D|36|"E pensar que és um colega membro. Não há unidade em tuas palavras!"
+049D|37|*
+049D|38|"Até a próxima,
+049D|39|."*
+049E|1|adeus
+049E|2|ofício
+049E|3|nome
+049E|4|O homem diante de ti desvia o olhar com timidez.
+049E|5|"C-c-como p-p-posso te a-a-ajudar,
+049E|6|?"
+049E|7|gagueira
+049E|8|"Que g-g-gagueira?" Ele se vira para ir embora.*
+049E|9|Moonglow
+049E|10|Ele aponta para o chão. "É aqui!"
+049E|11|"M-M-Morz."
+049E|12|"Trabalho com C-C-Cubolt, na l-l-lavoura aqui."
+049E|13|aqui
+049E|14|C-C-Cubolt
+049E|15|Cubolt
+049E|16|"M-M-Moonglow."
+049E|17|T-T-Tolemac
+049E|18|"Isso n-n-não tem g-g-graça!" Ele cora e se vira, irritado.*
+049E|19|"Ele é o ir-ir-irmão mais velho de T-T-Tolemac. Eu c-c-confio nele."
+049E|20|Tolemac
+049E|21|"T-T-Tolemac é m-m-meu a-a-amigo. Eu o c-c-conheço há m-m-muito t-t-tempo. Ele acabou de entrar para a I-I-Irmandade. Quer que eu e-e-entre t-t-também."
+049E|22|Irmandade
+049E|23|"T-T-Tolemac diz que eles f-f-fazem m-m-muitas coisas b-b-boas e me a-a-ajudariam a f-f-fazer a-a-amigos com m-m-mais facilidade. C-C-Cubolt acha que eles são m-m-maus. N-n-não s-s-sei o que f-f-fazer."
+049E|24|não entres
+049E|25|"Achas que eu n-n-não devo entrar? C-C-Cubolt também não quer que eu e-e-entre. S-s-suponho que não vou entrar. Eu te agradeço."
+049E|26|"A-a-adeus."*
+049F|1|adeus
+049F|2|ofício
+049F|3|nome
+049F|4|Vês uma jovem de porte intelectual.
+049F|5|"Saudações,
+049F|6|. Como de costume, tenho muito que fazer. Contudo, posso te ceder um momento, se necessário."
+049F|7|"Eu sou Jillian,
+049F|8|."
+049F|9|"Sou uma acadêmica,
+049F|10|. Também dou aulas e treino os que buscam conhecimento aqui em Moonglow."
+049F|11|aulas
+049F|12|Moonglow
+049F|13|mar do Nordeste
+049F|14|"A cidade ocupa quase toda a ilha de mesmo nome. A ilha fica diretamente a leste e alguns graus ao sul da cidade de Britain."
+049F|15|"Há muito tempo havia um pequeno continente -- uma ilha, na verdade -- chamado Ambrosia. Contudo, meteoritos o atingiram, destruindo sua cidade principal. A ilha ficava no mar do Nordeste. Suponho que as ruínas ainda jazam bem debaixo dos escombros."
+049F|16|"Meu preço é de 35 moedas de ouro por cada sessão de treino. Estás disposto a pagar isso?"
+049F|17|"Então realmente devo voltar aos meus estudos."
+049F|18|"Um momento melhor para te treinar seria quando eu estiver em meu gabinete de estudos."
+049F|19|"Passa bem,
+049F|20|", diz ela, voltando à atividade anterior.*
+04A0|1|o Avatar
+04A0|2|mulher
+04A0|3|ela
+04A0|4|homem
+04A0|5|ele
+04A0|6|adeus
+04A0|7|ofício
+04A0|8|nome
+04A0|9|Vês um homem com uma expressão azeda no rosto segurando um bebê. Quando ele te vê, seu rosto se ilumina.
+04A0|10|"Olá de novo,
+04A0|11|. Estou aqui como sempre, cuidando do pequeno Mikhail." Effrem faz uma careta.
+04A0|12|"Eu sou Effrem,
+04A0|13|. Sou apenas um simples morador de Moonglow.
+04A0|14|"Qual é o teu nome?"
+04A0|15|"Olá,
+04A0|16|." Ele se vira para o bebê.~~ "Diz 'olá' para
+04A0|17|, Mikhail."
+04A0|18|"Muito bem,
+04A0|19|, se é esse o título pelo qual desejas ser chamado." Ele olha para o bebê. "Que
+04A0|20|mais esnobe
+04A0|21|é, não, Mikhail?"
+04A0|22|"Ahá, o Avatar, dizes tu. Seja lá o que penses..." Ele se vira para o bebê.~~"Esta pobre pessoa aqui quer ser o Avatar. Pena que só exista um Avatar, hein, Mikhail?"
+04A0|23|Moonglow
+04A0|24|Mikhail
+04A0|25|"Eu? Não tenho um ofício. Não um de verdade como minha esposa tem. Tudo o que faço o dia inteiro é cuidar do meu pequeno Mikhail, aqui." Ele se vira para olhar o bebê, adotando um tom condescendente. "Sim, eu cuido de ti, não cuido? Sim, cuido. Com certeza cuido." Ele beija o menino e depois volta a olhar para ti, sem graça.~~"Onde eu estava? Ah, sim. Tudo o que faço é cuidar do menino. O que eu devia estar fazendo é trabalhando, não ficando em casa. Esse devia ser o trabalho de Jillian. O lugar dela é aqui em casa, não o meu."
+04A0|26|Jillian
+04A0|27|"É o nome do meu filho. É um bom nome, não?"
+04A0|28|esposa
+04A0|29|"Minha esposa? Jillian? Ela é a acadêmica. E das muito boas, aliás. Não que eu não pudesse ter me saído bem. Eu poderia. Melhor, na verdade. Mas não vale a pena discutir isso agora. Ela tem a ocupação dela, mesmo que eu não tenha uma. Eu devia ter um ofício, porém. Não concordas,
+04A0|30|? Não é isto que um homem devia estar fazendo. Ficar em casa criando os filhos, assim. É uma vergonha!"~~Ele começa a acariciar o pequeno tufo de cabelo do bebê.*
+04A0|31|"Ora, Effrem! Sabes perfeitamente bem o que combinamos quando o pequeno Mikhail nasceu. Devias ter vergonha de falar tamanha bobagem."*
+04A0|32|Ele encolhe os ombros, parecendo bem encabulado.
+04A0|33|"O que tem Moonglow?" Ele dá de ombros. "É uma boa cidade, mas um pouco cheia demais hoje em dia. Ouvi dizer que era um lugar muito mais agradável quando Moonglow era separada do Liceu. Muito menor.~~"Este lugar é grande demais para conhecer alguém de verdade. Não que eu tenha tido muita oportunidade, tendo de ficar em casa cuidando do meu filho." Ele olha para o menino, sorri e faz cócegas no nariz do bebê.
+04A0|34|"Isto não é trabalho para um homem. Minha esposa é que devia estar em casa com o menino, não eu. Eu devia estar lá fora ganhando a vida. É isso que eu devia estar fazendo!"
+04A0|35|"Já vais tão cedo? Está bem, deixa-me com o bebê. Vai, deixa-me. Igualzinho à minha esposa!"*
+04A0|36|"Já vais tão cedo? Ah, tudo bem,
+04A0|37|. Eu entendo, tens coisas de homem de verdade para fazer."*
+04A1|1|Avatar
+04A1|2|adeus
+04A1|3|ofício
+04A1|4|nome
+04A1|5|Vês um guerreiro de porte ágil sorrir na tua direção.
+04A1|6|Chad sorri. "Olá,
+04A1|7|. Espero que teus dias estejam correndo bem."
+04A1|8|"Chad, ao teu dispor,
+04A1|9|. E qual é o teu nome?"
+04A1|10|"Saudações,
+04A1|11|. Estou ao teu dispor."
+04A1|12|." Ele dá de ombros.
+04A1|13|"É claro, é claro", sorri ele. "Eu devia ter percebido que eras o Avatar. Ora, já deve fazer, ah, pelo menos duas semanas desde tua última visita!" Ele pisca.*
+04A1|14|"És um tolo! Teus olhos fracos não veem que este é o Avatar?"*
+04A1|15|"Sim, sim! Estou vendo", ri ele. "Então eu devo ser Iolo!"*
+04A1|16|"Não, patife! Ele é Iolo!" Ele aponta com a cabeça para Iolo. "Tu... és um idiota cego!"*
+04A1|17|"Não, patife, tu és um idiota cego!"*
+04A1|18|"Ensino e treino perícia com armas leves aqui em Moonglow."
+04A1|19|Moonglow
+04A1|20|treinar
+04A1|21|"Queres saber a localização da cidade ou sobre os moradores?"
+04A1|22|moradores
+04A1|23|localização
+04A1|24|"Moonglow fica em uma ilha diretamente a leste da divisa entre Britain e Paws."
+04A1|25|"A pessoa para quem perguntar essa informação seria Phearcy, o taverneiro. Só conheço outros frequentadores do bar: Tolemac e Morz, dois fazendeiros."
+04A1|26|"Sim, eu treino pessoas. Mas só durante o dia. Agora é hora de beber!"
+04A1|27|"Pagarás as 45 moedas de ouro pela sessão de treino?"
+04A1|28|"Bem, talvez da próxima vez estejas disposto."
+04A1|29|"Lembra-te: mantém sempre a mente alerta e a lâmina pronta."*
+04A2|1|adeus
+04A2|2|ofício
+04A2|3|nome
+04A2|4|O homem olha para ti com olhos risonhos.
+04A2|5|Elad faz uma reverência na tua direção.~"É um prazer te ver de novo."
+04A2|6|"Elad é meu nome,
+04A2|7|."
+04A2|8|"Sou o curandeiro dos moradores desta comunidade."
+04A2|9|comunidade
+04A2|10|curar
+04A2|11|moradores
+04A2|12|"Moonglow é meu lar. Vivi nesta cidade a vida inteira. Mas estou cansado da minha vida aqui. É hora, acho eu, de seguir em frente. Se ao menos eu não tivesse laços tão fortes aqui."~Ele suspira com tristeza.
+04A2|13|"Há um viajante de Yew de visita. Ele já viu muitas coisas empolgantes em Britannia. Gosto de ouvir suas muitas histórias de aventura."
+04A2|14|viajante
+04A2|15|laços
+04A2|16|"O nome dele é Addom. Enquanto está na cidade, estou deixando que fique em uma das minhas camas."
+04A2|17|"Sim, vendo meus serviços de cura aos que precisam deles."
+04A2|18|serviços
+04A2|19|"Talvez possas vir buscar cura quando eu estiver trabalhando na minha loja."
+04A2|20|"Meus pacientes aqui em Moonglow. Quem vai ajudá-los se não eu?"
+04A2|21|"Há muitas pessoas em Moonglow. Meu pai me contou uma vez que a cidade era muito menor no tempo dele. Aliás, disse que Moonglow costumava ser separada do Liceu!~~"Mas estou divagando. Perguntaste sobre o povo. Conheço a maioria dos moradores daqui. Queres saber sobre o Liceu, o observatório, a Irmandade, os fazendeiros, o treinador ou a taverna?"
+04A2|22|taverna
+04A2|23|treinador
+04A2|24|fazendeiros
+04A2|25|Irmandade
+04A2|26|observatório
+04A2|27|Liceu
+04A2|28|"O Liceu é dirigido por um homem gentil chamado Nelson. Sua conselheira é Zelda. Não quebres nenhuma regra na presença dela ou receberás uma bela repreensão!~"Jillian também estuda lá. Ela pode te ensinar muitas coisas. E não te preocupes com Mariah. Ela é inofensiva se apenas a deixares em paz."
+04A2|29|"O diretor de lá é Brion. Ele é irmão gêmeo do diretor do Liceu. Gosto dele, embora tanto ele quanto o irmão sejam um pouco excêntricos."
+04A2|30|"São as pessoas que menos conheço. A filial abriu aqui há uns cinco anos sob a direção de um homem chamado Rankin. Há alguns meses, uma secretária juntou-se a ele. O nome dela é Balayna."
+04A2|31|"Cubolt é o dono da fazenda. Ele a administra com seu irmão mais novo, Tolemac, e o amigo deles, Morz. Não tenho certeza absoluta, mas acredito que Tolemac entrou recentemente para a Irmandade."
+04A2|32|"Phearcy cuida do balcão lá. Ele é outra boa pessoa com quem devias falar sobre os moradores. Contudo, ele gosta de fofoca e pode ser um pouco obstinado."
+04A2|33|"O treinador se chama Chad. Acredito que seja especialista em luta rápida e habilidosa, com facas, espadas e coisas assim. Procura-o se quiseres aprimorar tuas habilidades."
+04A2|34|"Já vais tão cedo,
+04A2|35|? Muito bem, que tuas jornadas sejam repletas de prosperidade."~Ele suspira. De repente, seu rosto se ilumina.~ "Espera! Talvez eu pudesse me juntar a ti?"~Ele se levanta depressa, sorrindo. Então, tão de repente quanto surgiu, seu sorriso desaparece.~"Não. Não posso. Tenho coisas demais para fazer, gente demais de quem cuidar. Talvez no futuro?"~Ele força um sorriso.~"Espero que, quando nos encontrarmos da próxima vez,
+04A2|36|, eu tenha a oportunidade de me juntar a ti. Boa viagem, meu amigo."*
+04A3|1|"Desculpa,
+04A3|2|, posso falar contigo mais tarde. Mas agora quero prestar atenção à reunião."
+04A3|3|, preciso ir à reunião da Irmandade!"
+04A3|4|adeus
+04A3|5|Irmandade
+04A3|6|ofício
+04A3|7|nome
+04A3|8|"Ora, olá, Sir Dupre. Tudo vai bem, espero?"
+04A3|9|"Saudações, caro Phearcy. Sim, obrigado, tudo vai bem."
+04A3|10|Vês um homem que te dá um sorriso simpático.
+04A3|11|"Como posso te ajudar,
+04A3|12|?", pergunta Phearcy.
+04A3|13|"Descobriste o motivo dos humores de Zelda?"
+04A3|14|"Excelente. Podes me contar enquanto busco teu refresco." Enquanto ele prepara tua refeição, contas a ele o que sabes sobre Zelda e Brion.
+04A3|15|"Que pena,
+04A3|16|. Quando estiveres carregando coisas menos pesadas, eu te darei tua carne-seca."
+04A3|17|"E quando tua carga estiver mais leve, poderei te dar tuas bebidas."
+04A3|18|"É uma pena,
+04A3|19|. Talvez saibas da próxima vez."
+04A3|20|"Eu sou Phearcy, ao teu dispor." Ele faz uma breve reverência.
+04A3|21|"Sou o taverneiro aqui em Moonglow."
+04A3|22|comprar
+04A3|23|Moonglow
+04A3|24|"Ah, te referes a isto?", pergunta ele, apontando para o medalhão. "Não ouviste falar da Irmandade? Recomendo fortemente que fales com Rankin ou Balayna no escritório da filial. A Irmandade fez muitas coisas por nossa cidade, se não por toda Britannia. Sou um firme crente no neorrealismo."
+04A3|25|neorrealismo
+04A3|26|"Esse é o princípio fundamental da Irmandade. É composto pela Tríade da Força Interior, que é busca a unidade, confia em teu irmão e... mais um... Ah, sim, recebes o que mereces, ou algo assim."
+04A3|27|"Queres saber sobre alguém da cidade? Perguntaste à pessoa certa. Sei tudo sobre os moradores daqui de Moonglow. Terei prazer em te falar sobre qualquer comerciante, os acadêmicos ou os fazendeiros que moram aqui. Ou tens interesse no treinador, no curandeiro, na maga ou nos líderes da Irmandade?
+04A3|28|líderes
+04A3|29|maga
+04A3|30|curandeiro
+04A3|31|treinador
+04A3|32|fazendeiros
+04A3|33|acadêmicos
+04A3|34|comerciante
+04A3|35|ninguém
+04A3|36|"Ah, os doutos acadêmicos. Posso te falar sobre Brion, Nelson, Zelda e Jillian."
+04A3|37|Jillian
+04A3|38|Zelda
+04A3|39|Nelson
+04A3|40|Brion
+04A3|41|"Queres saber sobre o responsável ou sobre a secretária dele?"
+04A3|42|secretária
+04A3|43|responsável
+04A3|44|"Ah, sim, Mariah é muito simpática."
+04A3|45|"Ela pode te vender muitos feitiços."
+04A3|46|"Mas tenho mais interesse em conversar sobre Zelda."
+04A3|47|"Ela é alfaiate. Mulher encantadora, essa Carlyn. Ela cuida do balcão quando vou às reuniões da Irmandade à noite."
+04A3|48|"Mas eu preferiria conversar sobre Zelda."
+04A3|49|"Acadêmica maravilhosa. Mulher muito simpática. Casada com Effrem."
+04A3|50|Effrem
+04A3|51|"Sujeito simpático -- gosto dele."
+04A3|52|"Ele fica em casa cuidando do filho deles."
+04A3|53|"Mas tenho mais interesse em conversar sobre Brion."
+04A3|54|"Chad é um sujeito simpático -- gosto dele."
+04A3|55|"Mas eu preferiria conversar sobre Brion."
+04A3|56|"Tolemac e Cubolt são irmãos. Com a ajuda de Morz, cuidam de uma fazenda."
+04A3|57|"Mas eu preferiria falar sobre Brion."
+04A3|58|"Sujeito simpático -- gosto dele. O nome dele é Elad."
+04A3|59|"Infelizmente, o verdadeiro desejo dele é deixar Moonglow em busca de aventuras. Mas ele não parte, pois sente obrigação demais para com seus pacientes." Phearcy dá de ombros.~"Talvez não sem razão."
+04A3|60|"Mas Brion é mais interessante para mim."
+04A3|61|"Ele é o irmão gêmeo de Brion."
+04A3|62|"Falando nisso, eu gostaria de conversar sobre Brion."
+04A3|63|"Rankin é o responsável por toda a filial local. Se tiveres qualquer pergunta sobre a Irmandade, ele pode responder."
+04A3|64|"Se tiveres qualquer pergunta sobre a Irmandade, Balayna pode responder."
+04A3|65|"Bem, como sabes, Brion é o diretor do Observatório, e Zelda, a conselheira do Liceu, está apaixonada por ele."
+04A3|66|"Ah, então também tens curiosidade. Tudo o que sei é que, toda vez que alguém menciona o nome de Brion para Zelda, a expressão séria dela muda para um sorriso.~~"Tenho um trato para ti. Descobre qual é a história deles, e darei a ti e aos teus amigos comida e bebida de graça. Podes encontrar Brion no observatório e Zelda no Liceu."
+04A3|67|"Comida ou bebida,
+04A3|68|?"
+04A3|69|bebida
+04A3|70|comida
+04A3|71|"Lembra-te! Diz a eles que comeste no Valete Amigável!"*
+04A4|1|adeus
+04A4|2|ofício
+04A4|3|nome
+04A4|4|Vês um homem bonito, calejado e musculoso que, surpreendentemente, traz um sorriso simpático no rosto.
+04A4|5|"Por favor,
+04A4|6|. Faz-me companhia."
+04A4|7|cristal
+04A4|8|"Chamo-me Addom,
+04A4|9|.
+04A4|10|"Costumo viajar pelo mundo em busca de itens raros e únicos para vender a museus. Não sou morador de Moonglow."
+04A4|11|itens
+04A4|12|viajar
+04A4|13|Moonglow
+04A4|14|"Já estive por toda Britannia,
+04A4|15|. Nada nesta terra me assusta mais."~~ Ele abre um sorriso. "O mesmo não vale para alguns dos moradores."
+04A4|16|moradores
+04A4|17|"Foi uma piada,
+04A4|18|."
+04A4|19|"Já encontrei muitos artefatos curiosos. Muitas das coisas que viste no Salão de Música e no Liceu foram levadas a eles por mim."
+04A4|20|"Aliás,
+04A4|21|, tenho este cristal único que encontrei no continente perto de Jhelom e espero conseguir um bom preço de Nelson por ele."~~Ele tira um pequeno cristal transparente e o mostra a ti.~~As facetas brilham à luz.
+04A4|22|Nelson
+04A4|23|"Ele é o diretor do Liceu. Adora quinquilharias e raridades."
+04A4|24|"Receio,
+04A4|25|, não saber nada sobre esta bela cidade. Moro em Yew com minha esposa, Penni, que é a treinadora de lá.~~"Na verdade,
+04A4|26|, conheci duas pessoas aqui, além de Nelson."
+04A4|27|Penni
+04A4|28|pessoas
+04A4|29|Conheci o taverneiro e o curandeiro."
+04A4|30|curandeiro
+04A4|31|taverneiro
+04A4|32|"Phearcy é bastante simpático. Mas adora fofocar. Ele me ofereceu um trato pelo qual eu ganharia refeições de graça se descobrisse por que a assistente de Nelson reage de modo diferente a certo homem, ou algo assim. Não vou me dar ao trabalho, mas, por favor, não contes isso a Phearcy!"
+04A4|33|"Elad é muito generoso. Aliás, está me deixando dormir em uma de suas camas vagas enquanto estou na cidade. A única cobrança dele", ri ele, "são as histórias que lhe conto sobre minhas aventuras.~~"Não é uma má troca, modéstia à parte", ele dá de ombros.
+04A4|34|"Ela ensina combate corpo a corpo. Tudo o que precisei saber para sobreviver em minhas jornadas aprendi com ela."
+04A4|35|"Queres dizer isto?" Ele tira uma pequena gema transparente e multifacetada de uma bolsa sob a capa. "Acabei de encontrá-la recentemente. Esperava vendê-la ao Liceu, mas, infelizmente, não têm utilidade para ela. Queres ficar com ela, talvez?", pergunta, esperançoso. "Vendo-a para ti por 20 moedas de ouro."
+04A4|36|"Eu te agradeço."
+04A4|37|"Sinto muito mesmo,
+04A4|38|, mas não tens espaço suficiente."
+04A4|39|, mas não tens ouro suficiente."
+04A4|40|"Muito bem", suspira ele, desapontado.
+04A4|41|"Que teus dias sejam sempre agradáveis,
+04A4|42|."*
+04A5|1|adeus
+04A5|2|ofício
+04A5|3|nome
+04A5|4|"Acho que fazes perguntas demais."
+04A5|5|Vês uma raposa de pé nas patas traseiras, olhando diretamente para ti.
+04A5|6|"Meu nome é Frank, devoto seguidor da honestidade." Ele faz uma leve reverência.
+04A5|7|"E quem serias tu?"
+04A5|8|não vou dizer
+04A5|9|"É bom que tenhas me contado. Deve-se ser sempre honesto no trato com os outros. A propósito, tua voz falha demais."
+04A5|10|"Lamento ver que não tens confiança suficiente para revelar teu nome." Ele dá de ombros. "A propósito, tua voz falha demais."
+04A5|11|"Eu", diz ele, "estou em uma missão. Uma missão pela honestidade." Ele fareja o ar e depois se vira para ti.~~ "A propósito, talvez tivesses mais amigos se tomasses banho com um pouco mais de frequência."
+04A5|12|amigos
+04A5|13|banho
+04A5|14|"Sim, como em 'tomar um banho'. Devo te informar que tu realmente fedes!"
+04A5|15|"Falando nos teus amigos, ouvi dizer que teu companheiro, Dupre, é um beberrão."
+04A5|16|"Ei, não acho que --"*
+04A5|17|"Sim, pelo que me disseram, esse Dupre não tem força de vontade alguma diante de um caneco de, bem, qualquer coisa.~~"Aliás, tens um gosto bem fraco para companheiros em geral."
+04A5|18|companheiros
+04A5|19|"Fico feliz que tenhas perguntado,
+04A5|20|. Teu amigo, Iolo, cobra caro demais pelos arcos dele. Talvez pudesses ter uma conversa com ele."
+04A5|21|"Caro demais? Como assim, caro --"*
+04A5|22|"Os arcos e bestas dele simplesmente não têm qualidade que valha a quantidade de ouro que ele cobra."~~Ele dá um passo para trás.~~"Pelos céus! Teu hálito engasgaria um boi. Devias cuidar melhor dos teus dentes, ou teus companheiros vão te deixar."
+04A5|23|dentes
+04A5|24|"Esse é o motivo do mau cheiro ofensivo da tua boca. Não vejo nada tão amarelo desde a vez em que teu companheiro Shamino fugiu de uma batalha, acovardado."
+04A5|25|"Deves estar louco!" Shamino se vira para ti. "Este patife precisa aprender uma lição."*
+04A5|26|"E teu amigo Shamino,
+04A5|27|, tem um gênio bem belicoso."
+04A5|28|belicoso
+04A5|29|"E", ele faz uma pausa, olhando teu rosto bem de perto, "nunca tinha notado como teu nariz é grande. É incrível que encontres ar suficiente para respirar."
+04A5|30|nariz
+04A5|31|"Sim, belicoso, guerreiro, colérico. Se não sabes isso, creio que precisas melhorar teu vocabulário. És muito inculto."
+04A5|32|inculto
+04A5|33|"Acredita em mim,
+04A5|34|, és ignorante demais para discutir comigo."
+04A5|35|"Ah, isso já é demais!"*
+04A5|36|"Realmente bem grande, e nem um pouco atraente."
+04A5|37|"Tens os modos de um porco. Não é educado interromper uma conversa tão abruptamente."*
+085F|1|o Avatar
+085F|2|"Parece que precisas de um pouco mais de tempo para apurar teus reflexos. Se quiseres voltar mais tarde, quando tiveres mais experiência, terei muito prazer em te treinar."
+085F|3|Reúnes teu ouro e o contas, e vês que tens
+085F|4|moedas de ouro no total.
+085F|5|"Não tens ouro suficiente para me pagar. Sinto muito, mas não posso te treinar agora."
+085F|6|"Pelos céus! Tu és rápido. Rápido demais, aliás, para que eu consiga te ajudar a ficar mais veloz. Sinto muito,
+085F|7|."
+085F|8|Pagas
+085F|9|moedas de ouro, e a sessão de treino começa.
+085F|10|Você
+085F|11|você
+085F|12|e Chad treinam combate por alguns minutos. Ele ensina a
+085F|13|várias manobras avançadas que aproveitam melhor a velocidade e a agilidade em combate.
+0879|1|"Precisas de cura, tratamento de veneno ou ressurreição?"
+0879|2|"De qual dos meus serviços precisas?"
+0879|3|ressuscitar
+0879|4|curar veneno
+0879|5|curar
+0879|6|curado
+0879|7|curado do veneno
+0879|8|"Quem desejas que seja
+0879|9|?"
+0879|10|"Embora eu queira tua clientela, fico feliz em ver que meus serviços não são necessários!"
+0879|11|"Bem, parece que não vejo ninguém que precise da minha ajuda. A menos que estejas carregando alguém nas mochilas..." Ele ri.*
+0879|12|"Meu preço é de
+0879|13|moedas de ouro. Concordas?"
+0879|14|"Não tens todo esse ouro! Talvez possas voltar com mais e comprar o serviço então."
+0879|15|"Então deves procurar esse serviço em outro lugar."
+0879|16|"Muito bem. Se precisares dos meus serviços mais tarde, estarei disponível."
+08A2|1|"Sinto muito, mas parece que não tens conhecimento suficiente de estudos elementares para treinar neste momento. Se puderes voltar em uma data futura, poderei te instruir então."
+08A2|2|Reúnes teu ouro e o contas, e vês que tens
+08A2|3|moedas de ouro no total.
+08A2|4|"Sinto muito, mas parece que não tens ouro suficiente para treinar agora."
+08A2|5|Depois de fazer algumas perguntas de teste, ela exclama: "És facilmente tão instruído quanto eu! Não há nada que eu tenha que possa te ajudar."
+08A2|6|Pagas
+08A2|7|moedas de ouro, e a sessão de treino começa.
+08A2|8|Você
+08A2|9|você
+08A2|10|, sim,
+08A2|11|e Jillian estudam por algum tempo. Além disso, ela ensina um pouco sobre a teoria da magia. Depois,
+08A2|12|nota
+08A2|13|um aumento no conhecimento e na compreensão mágica.
+08BB|1|"Em que círculo tens interesse?"
+08BB|2|Oitavo
+08BB|3|Sétimo
+08BB|4|Sexto
+08BB|5|Quinto
+08BB|6|Quarto
+08BB|7|Terceiro
+08BB|8|Segundo
+08BB|9|Primeiro
+08BB|10|nada
+08BB|11|Detectar Armadilha
+08BB|12|Curar Veneno
+08BB|13|Criar Comida
+08BB|14|Luz
+08BB|15|Destruir Armadilha
+08BB|16|Proteção
+08BB|17|Telecinese
+08BB|18|Olho Mágico
+08BB|19|Proteger Todos
+08BB|20|Sono
+08BB|21|Perscrutar
+08BB|22|Curar
+08BB|23|Destrancar Magia
+08BB|24|Sessão Espírita
+08BB|25|Retorno
+08BB|26|Marca
+08BB|27|Dança
+08BB|28|Campo de Fogo
+08BB|29|Encantar
+08BB|30|Invisibilidade
+08BB|31|Tempestade Mágica
+08BB|32|Causar Medo
+08BB|33|Campo do Sono
+08BB|34|Clone
+08BB|35|Campo de Energia
+08BB|36|Restauração
+08BB|37|Névoa de Energia
+08BB|38|Força em Massa
+08BB|39|Invisíveis Todos
+08BB|40|Golpe de Espada
+08BB|41|Parar o Tempo
+08BB|42|Ressuscitar
+08BB|43|"Que feitiço queres comprar?"
+08BB|44|"Certo."
+08BB|45|"O feitiço
+08BB|46|custará
+08BB|47|moedas de ouro."
+08BB|48|"Feito!"
+08BB|49|"Não tens um grimório."
+08BB|50|"Não tens ouro suficiente para isso!"
+08BB|51|"Já tens esse feitiço!"
+08BB|52|"Queres outro feitiço?"
+08BC|1|Reagentes
+08BC|2|Pérola Negra
+08BC|3|Beladona
+08BC|4|Raiz de Mandrágora
+08BC|5|Ginseng
+08BC|6|Alho
+08BC|7|Nada
+08BC|8|cada
+08BC|9|por um botão
+08BC|10|por uma porção
+08BC|11|por um dente
+08BC|12|poção preta
+08BC|13|poção laranja
+08BC|14|nada
+08BC|15|cada
+08BC|16|por um frasco
+08BC|17|"O que queres comprar?"
+08BC|18|"Certo."
+08BC|19|"
+08BC|20|Agradou-te o preço?"
+08BC|21|"Quantos queres?"
+08BC|22|"Feito!"
+08BC|23|"Não consegues carregar tudo isso!"
+08BC|24|"Não tens ouro suficiente para isso!"
+08BC|25|"Queres mais alguma coisa?"
+08CB|1|presunto
+08CB|2|bolo
+08CB|3|Folha-de-Prata
+08CB|4|truta
+08CB|5|rações de carneiro
+08CB|6|nada
+08CB|7|a fatia
+08CB|8|o pedaço
+08CB|9|a porção
+08CB|10|por dez porções
+08CB|11|"O que queres comprar?"
+08CB|12|"Muito bem,
+08CB|13|."
+08CB|14|"Sinto muito mesmo,
+08CB|15|, mas já faz algum tempo que não consigo nada disso. Parece que o homem que costumava cortar as árvores de Folha-de-Prata parou."
+08CB|16|"^
+08CB|17|. Estás satisfeito com o preço?"
+08CB|18|"Quantos queres?"
+08CB|19|"Combinado."
+08CB|20|"Não consegues carregar tudo isso!"
+08CB|21|"Não tens ouro para isso!"
+08CB|22|"Queres mais alguma coisa?"
+08CC|1|cerveja
+08CC|2|vinho
+08CC|3|nada
+08CC|4|a garrafa
+08CC|5|"O que queres comprar?"
+08CC|6|"Muito bem,
+08CC|7|."
+08CC|8|"^
+08CC|9|. Esse preço é aceitável?"
+08CC|10|"Combinado."
+08CC|11|"Não consegues carregar tudo isso!"
+08CC|12|"Não tens ouro para isso!"
+08CC|13|"Queres mais alguma coisa?"
+090D|1|Ninguém

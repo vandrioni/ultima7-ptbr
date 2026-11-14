@@ -1,0 +1,232 @@
+0441|1|adeus
+0441|2|ofício
+0441|3|nome
+0441|4|Vês uma imponente gárgula alada, de porte majestoso.
+0441|5|"Saudar-te de novo", diz Wislem.
+0441|6|"Ser conhecido como Wislem."
+0441|8|Ser a palavra para `homem sábio.'"
+0441|9|"Ser conselheiro de Lord British e representante da minha raça aqui em Britain. Ter a honra de fazer parte de uma longa linhagem de conselheiros do rei."
+0441|10|conselheiro
+0441|11|"Garantir que a raça das gárgulas seja ouvida no castelo. Ter sido longo o caminho até a aceitação e a integração na sociedade britaniana."
+0441|12|sociedade
+0441|13|integração
+0441|14|"Contar que, pouco depois da tua última visita, as gárgulas se instalaram em Terfin, uma ilha a sudeste. Ter passado, pouco a pouco, para o continente."
+0441|15|"Ser aceitos na maioria dos lugares. Sentir tristeza, porém, por ainda haver cidades que não nos aceitam. Mas nosso Senhor e Rei, Draxinusom, ainda vive e faz um trabalho magnífico. Conhecer e ajudar todas as gárgulas vivas."
+0441|17|Wislem ouve tua história sobre os assassinatos em Trinsic. "Sentir tristeza ao ouvir isso. Sugerir que visites Lord Draxinusom em Terfin e lhe contes sobre Inamo. Ele saberá quem é a gárgula-mãe de Inamo. Recomendar que leves a notícia o quanto antes.~~"Ir logo contar a Draxinusom sobre Inamo?"
+0441|18|"Saber que és confiável."
+0441|19|"Temer que a gárgula-mãe de Inamo nunca saiba o que aconteceu." Ele parece entristecido.
+0441|20|"Despedir-me."*
+0443|1|adeus
+0443|2|ofício
+0443|3|nome
+0443|4|carneiro
+0443|5|É uma senhora idosa, que é a própria imagem de uma avó.
+0443|6|"Olá de novo!", diz Boots.
+0443|7|"Todos os meus irmãos e irmãs me chamavam de 'Boots' quando eu era bebê, e o nome ficou desde então."
+0443|8|"Ora, sou a cozinheira pessoal de Lord British! Preparo as refeições de todo o castelo."
+0443|9|refeições
+0443|10|"Basta ir à sala de jantar na hora do café da manhã ou do jantar, e meu marido Bennie vai te servir!"
+0443|12|jantar
+0443|13|café da manhã
+0443|14|"No café da manhã costumo preparar um prato que meu Soberano trouxe da terra natal dele. Aqui o chamamos de Ovos Britânicos. É servido com frutas variadas e chá, é claro. É o favorito do Rei."
+0443|15|"Esta refeição costuma ser a carne, a caça ou o peixe que Lord British pedir, com vários outros pratos e uma bela sobremesa."
+0443|16|"Ele é um amor, mas ficou meio distraído na velhice. Nunca lembra de trazer carne suficiente do matadouro de Paws. Aliás, estamos com pouca esta semana!"
+0443|17|pouca
+0443|18|distraído
+0443|19|"Na semana passada pedi que pusesse um pouco de alho em uma sopa. Ele pôs o alho e esqueceu. Então pôs mais. Depois esqueceu que tinha posto. Então pôs mais ainda. Bem, podes imaginar a cara de Lord British quando provou a sopa! Ainda bem que moramos e trabalhamos no castelo de um soberano tão justo."
+0443|20|"É isso mesmo, não temos o bastante. Se puderes me trazer carneiro do matadouro, pago 5 moedas de ouro por porção. Certo?"
+0443|21|"Ótimo, aguardarei tua volta!"
+0443|22|"Ah, querido. Bem, sei que estás ocupado. Fica para outra hora, então."
+0443|23|"Esplêndido! Vejamos, combinamos 5 moedas de ouro por porção, se bem me lembro."
+0443|24|"Até logo!"*
+0444|1|adeus
+0444|2|ofício
+0444|3|nome
+0444|4|distraído
+0444|5|Vês um homem idoso, bem-humorado e de sorriso caloroso.
+0444|6|"Sim, Avatar?", pergunta Bennie, com autoridade.
+0444|7|"Todos os meus amigos me chamam de Bennie."
+0444|8|"Sou o Chefe dos Criados do castelo. Meu trabalho é manter os outros criados na linha e servir as refeições."
+0444|9|refeições
+0444|10|Chefe dos Criados
+0444|11|"Sim, sou Chefe dos Criados há muitos anos. Toda a minha família trabalha para Lord British. Meu filho é o valete do rei. Minha filha é a Camareira Real. Minha esposa é a Cozinheira-Chefe. Temos prazer em trabalhar para Lord British."
+0444|12|"Minha esposa, Boots, é a cozinheira-chefe. A especialidade dela é rosbife. Ela também faz doces maravilhosos. Muitos deles te dariam um físico bem pouco de Avatar!
+0444|13|"Gostarias de pedir uma refeição?"
+0444|14|"Para ti, é de graça!"~~Bennie serve a ti e ao teu grupo uma deliciosa refeição de carne e doces.
+0444|15|"Volta amanhã, e terás outra refeição de graça."
+0444|16|"Estás carregando coisas demais para pegar a carne e os doces!"
+0444|17|"Sinto muito,
+0444|18|, mas só posso te servir uma vez por dia. Volta amanhã para uma refeição."
+0444|19|"Ah. Bem, volta quando estiveres com fome."
+0444|20|"Vem à sala de jantar no café da manhã ou no jantar, e terei muita honra em te servir!"
+0444|21|"Sim, suponho que sim. Também estou ficando meio surdo. Quando se viveu tantos anos quanto eu, as faculdades já não são perfeitas."
+0444|22|"Boa viagem,
+0445|1|adeus
+0445|2|ofício
+0445|3|nome
+0445|4|Vês um jovem completamente desanimado, definhando atrás das grades.
+0445|5|"Olá de novo,
+0445|6|", diz Weston.
+0445|7|"Eu sou Weston."
+0445|8|"Não tenho nenhum, enquanto me deixarem apodrecer nesta prisão."
+0445|9|"Teu ofício é pagar pelo crime que cometeste."*
+0445|10|prisão
+0445|11|"Meu crime foi roubar maçãs dos Pomares Reais. Fiz isso, e admito livremente. Nas mesmas circunstâncias, faria de novo."
+0445|12|"Rá! Além de criminoso sem remorso, é um possível ladrão profissional! Parece que este veio parar no lugar certo, bem na hora."*
+0445|13|circunstâncias
+0445|14|roubar maçãs
+0445|15|"Primeiro me ofereci para comprá-las, mas Figg, o zelador do pomar, pediu um preço exorbitante, que tenho certeza de que embolsaria. Então, sim, admito que as roubei."
+0445|16|"Vê como o criminoso comum culpa os outros pelo próprio comportamento imoral, enquanto o nega em si mesmo! Este não tem salvação, não tem."*
+0445|17|admito
+0445|19|"Tenho plena certeza de que ele dá cestos de frutas de graça à Irmandade, sem o consentimento de Lord British."
+0445|20|"Não devias dar ouvidos a esta calúnia óbvia,
+0445|21|! É boato!"*
+0445|22|"Só lamento não ter tentado roubar algo maior e não ter escapado impune."
+0445|23|"Não sou de Britain,
+0445|24|. Sou de Paws, e é mais um motivo para acharem que podem me tratar assim."
+0445|25|"Este prisioneiro é de Paws! Eu sabia, droga! A favor dele, passou quase um dia inteiro na cidade antes de roubar alguma coisa. Para um cidadão de Paws, é o máximo da honestidade!"*
+0445|27|"Paws é uma cidade onde podes sentir a mão gelada da pobreza no coração."
+0445|28|pobreza
+0445|29|cidade
+0445|30|"Ah, que droga! Agora suponho que vai nos contar toda a sua história patética! Podes esperar eu pegar o lenço, para não te interromper com meu choro?"*
+0445|31|"Não faz muito tempo, Paws era uma próspera vila rústica à beira-mar. Mas, conforme Britain cresceu, a maioria dos nossos negócios se mudou para lá. Viramos uma cidade agrícola, e a seca de sete anos nos deu uma surra da qual ainda não nos recuperamos."
+0445|32|"Não quero lamentar minha sina, mas minha família mora em Paws: minha esposa Alina e minha filha Cassie. Estavam passando fome, e vim a Britain buscar comida para elas."
+0445|33|"Ah, ora! Não venhas usar a pobreza como desculpa para o crime! Meu pai era tão pobre que ele e a família comiam terra. Mas ele me criou direito. Me batia até dizer chega se ao menos imaginasse que fiz algo errado, isso eu te digo!"*
+0445|34|fome
+0445|35|família
+0445|36|"Não quero piedade para mim. Admiti minha culpa. Mas minha vida não pertence só a mim. Pertence também à minha esposa e à minha família. Sem mim, sofrerão privações insuportáveis, a que talvez nem sobrevivam."
+0445|37|"Embora haja tolos que digam o contrário, o povo de Britannia está sendo esmagado pela tirania cruel do sistema de classes. Enquanto poucos têm mais do que jamais poderiam aproveitar, muitos dormem com fome toda noite. Minha esposa e minha filha, por exemplo."
+0445|38|"Ah, isso me lembra que está quase na hora da minha refeição! Dizem que a truta está deliciosa hoje na Feira dos Fazendeiros."
+0445|39|sistema de classes
+0445|40|tolos
+0445|41|"Tolos como nosso bom amigo guarda querem nos fazer crer que nada mudou em Britannia em mais de duzentos anos. Que podemos viver como se nossos problemas não existissem. Eu te digo que é gente assim que causa nossos problemas, para começo de conversa."
+0445|42|"Embora eu tenha certeza de que Lord British é um soberano justo, ele deve desconhecer tudo o que acontece no reino. Com certeza não toleraria tamanha injustiça."
+0445|43|"Muito bem! Chega de barulho! O dia inteiro nesse blá-blá-blá sobre o terrível sistema de classes! Ora, daqui a pouco vais dizer que a sociedade é culpada pelos teus crimes. Ninguém diz uma palavra de gratidão por manter a lei e a ordem. Não, claro que não! Mas toda a pena do mundo para os perigosos infratores, que são a verdadeira ameaça à sociedade."*
+0445|44|"Falarias com Lord British sobre mim? Aposto que ele nem sabe do meu caso! Por favor! Vais falar com ele?"
+0445|45|"Ah, obrigado, Avatar! Meu destino e o da minha esposa e da minha filha estão em tuas mãos!"
+0445|46|Weston abaixa a cabeça. "Então por que estás falando comigo? Vai embora e deixa-me com minha miséria."*
+0445|47|"Agradeço pela visita." *
+0446|1|adeus
+0446|2|ofício
+0446|3|nome
+0446|4|assinado
+0446|5|É uma mulher adorável e simples, de sorriso caloroso.
+0446|6|"A notícia da tua chegada se espalhou depressa, Avatar! Bem-vindo!"
+0446|7|"Olá,
+0446|8|", diz Miranda. "Que bom te ver de novo."
+0446|9|"Eu sou Miranda."
+0446|10|"Faço parte do Grande Conselho. Hoje trabalhamos em um projeto de lei. Quando não estou aqui no castelo, cuido de uma criança pequena."
+0446|11|criança
+0446|12|projeto de lei
+0446|13|Grande Conselho
+0446|14|"O Grande Conselho apoia Lord British na criação das leis de Britannia. Tenho a honra de ser uma das três mulheres do Conselho."
+0446|15|mulheres
+0446|16|"Preocupo-me especialmente com os deveres e os direitos das mulheres e com as oportunidades que têm nestas terras. Nossa história tem sido gentil com as mulheres em geral, mas ainda há o que melhorar."
+0446|17|melhorar
+0446|18|"Mais mulheres poderiam ocupar cargos públicos, para começar. E eu pessoalmente gostaria de me livrar daquelas mulheres seminuas nas pinturas de fantasia heroica."
+0446|19|Miranda sorri. "Sim, meu filho se chama Max.
+0446|20|"Ele deve estar no Berçário Real.
+0446|21|"Ele está bem aqui! Diz oi para o Avatar, Max."*
+0446|22|"Oi. Sou menino engraçado!"*
+0446|23|"Ele é bem precoce.
+0446|24|"Onde será que ele está...
+0446|25|"É claramente filho do pai dele. Talvez o tenhas conhecido? Raymundo, o diretor do Teatro Real. Acreditamos que Max será um grande artista quando crescer."
+0446|26|"Inwisloklem e eu redigimos um projeto que proíbe qualquer despejo de resíduos no Lago Lock, perto de Cove. O lago está muito poluído."
+0446|28|"Gostaria de falar contigo sobre o novo projeto de lei. Por favor, vem à Câmara do Conselho no horário normal, e conversaremos."
+0446|29|"Vais viajar para Cove?"
+0446|30|"Que boa notícia! Talvez possas nos fazer um grande favor. Precisamos que este projeto seja entregue a Lord Heather, em Cove. Ele precisa ler e aprovar com sua assinatura. Sei que tens coisas muito mais importantes a fazer que levar recados, mas agradeceríamos muito. Podes fazer isso?"
+0446|31|"Maravilha! Aqui está o projeto. Por favor, traz de volta quando estiver assinado. E agradecemos."
+0446|32|"Tuas mãos estão cheias demais para pegar o projeto!"
+0446|33|"Ah. Tudo bem. Sabemos que estás muito ocupado. Acharemos outro jeito de entregar o projeto. Obrigada mesmo assim."
+0446|34|"Não vais viajar para Cove? Bem, tudo bem, então. Deixa para lá."
+0446|35|"Lord Heather assinou o projeto?"
+0446|36|"Excelente! Deixa-me ver."
+0446|37|"Parece estar em ordem! Agradecemos, Avatar!"
+0446|38|"Espera, onde está? Não está contigo. Espero que não o tenhas perdido. Precisas encontrá-lo. É um documento importante!"
+0446|39|"Espera! Onde está? Não está contigo. Espero que não o tenhas perdido. Precisas encontrá-lo. É um documento importante!"
+0446|40|"Mas o projeto não foi assinado! Por favor, providencia isso o quanto antes, se puderes."
+0446|41|"Ah. Bem, da próxima vez que fores a Cove, talvez encontres tempo para vê-lo."
+0446|42|"Espero te ver de novo em breve, Avatar."*
+0447|1|adeus
+0447|2|ofício
+0447|3|nome
+0447|4|Uma gárgula alada te olha com interesse e óbvia inteligência.
+0447|5|"Dar-te as boas-vindas a Britain, Avatar!"
+0447|6|"Saudar-te de novo, Avatar!" Inwisloklem sorri.
+0447|7|"Ser chamado de Inwisloklem."
+0447|9|"Significar `intérprete' na tua língua."
+0447|10|"Ser, de fato, intérprete na minha terra natal. Estar agora no Grande Conselho, para servir nosso nobilíssimo soberano, Lord British. Ter a honra de ser uma das duas gárgulas do Conselho."
+0447|11|Grande Conselho
+0447|12|gárgulas
+0447|13|"Ser uma das gárgulas sobreviventes, e preservar nossa herança é o trabalho da minha vida. Contar que nossa raça emigrou para Britannia há muitos, muitos anos. Ter se instalado na ilha conhecida como Terfin."
+0447|15|sobreviventes
+0447|16|"Terem morrido tantos do meu povo há duzentos anos, na Guerra do Falso Profeta. Ser a guerra que terminaste, trazendo a paz entre nossas raças."
+0447|17|"Ser um lugar solitário. Ser desolado. Não ser o que os humanos chamam de `aconchegante'. Desejar criar um novo modo de vida para as gárgulas em Britannia e eliminar o ódio e a incompreensão que os humanos têm da nossa raça. Saber que a ignorância gera intolerância. Ser um dos que estão corrigindo isso."
+0447|18|dos que
+0447|19|modo de vida
+0447|20|"Desejar um mundo onde humanos e gárgulas possam viver juntos em paz, como iguais na sociedade britaniana."
+0447|21|"Chamar-se Irmandade."
+0447|22|Irmandade
+0447|23|"Dedicar-se a promover a boa vontade e a confiança nestas terras. Estar pensando em me juntar ao grupo em breve!"
+0447|24|"Criar as leis destas terras. Informar que minha colega, Miranda, pode te contar mais do que estamos fazendo agora. Ser lamentável que a maior parte do Conselho esteja fora."
+0447|25|fora
+0447|27|"Informar que Miranda é uma mulher inteligente, muito preocupada com o bem-estar de todos os cidadãos de Britannia. Ser uma das conselheiras de maior confiança de Lord British."
+0447|28|"Estar de férias no momento. Só Miranda e eu estarmos presentes para aprovar esta nova lei."
+0447|29|lei
+0447|30|"Pedir que perguntes a Miranda, pois ela sabe mais do que eu."
+0447|31|"Despedir-me."*
+0448|2|Nell não quer falar contigo.*
+0448|3|Vês uma jovem criada, que te olha admirada. "Teu rosto é familiar. Quem és?"
+0448|4|"Ah. Olá. Eu sou Nell."
+0448|5|"Foi o que pensei! Já vi teu retrato. E ouvi dizer que virias nos visitar! Eu sou Nell."
+0448|6|"Olá,
+0448|8|adeus
+0448|9|ofício
+0448|10|nome
+0448|11|"Eu te disse que meu nome é Nell."
+0448|12|"Sou camareira. Cuido de manter o castelo arrumado. Só uma criada, na verdade."
+0448|13|criada
+0448|14|castelo
+0448|15|"É muito grande. Me deixa bem ocupada. Não imaginas quanta poeira junta."
+0448|16|"Acho que sempre serei criada. Meus pais são criados. Meu irmão é criado. Meu noivo é criado. Meu filho provavelmente será criado."
+0448|17|filho
+0448|18|noivo
+0448|19|irmão
+0448|20|pais
+0448|21|"Eles também trabalham no castelo. Boots é minha mãe. Bennie é meu pai. Estão aqui há anos. Nasci neste castelo e brinquei no berçário."
+0448|22|"Talvez o encontres. Também é criado no castelo. Charles. Tirando não ser tão esperto quanto eu, ele é legal. Para um asno trapalhão, claro!" Ela ri.
+0448|23|"É Carrocio, aquele homem querido do teatro de fantoches. Ele escreve as mais lindas poesias de amor. Vamos nos casar assim que Carrocio puder comprar uma aliança."
+0448|24|Nell parece preocupada. "Shhh! Não quero que ninguém saiba. Ainda não dá para ver, dá? Carrocio e eu vamos nos casar o quanto antes. Ele -é- o pai. Acho. Por outro lado, pode ser... não, provavelmente não ele. Ou será que...? Hmmm. Seria interessante! Espera! O que estou dizendo? O pai é certamente Carrocio! Por favor, não contes a ninguém. Seria constrangedor. Certo?"
+0448|25|"Sei que posso confiar em ti,
+0448|26|"Mas arruinarias minha reputação! Por favor, uma jovem criada precisa de toda a autoestima possível, sem esse peso!" Nell te dá as costas.*
+0448|27|"Adeus,
+0449|1|adeus
+0449|2|ofício
+0449|3|nome
+0449|6|Estás com sorte
+0449|7|Vês um jovem camponês com uma bandeja de taças de vinho.
+0449|8|"Olá, Avatar."
+0449|9|"Eu sou Charles."
+0449|10|"Sou criado no castelo de Lord British. Sou valete, entre outras coisas. Agora estou servindo vinho."
+0449|11|vinho
+0449|12|criado
+0449|13|"Minha família trabalha para Lord British há muitos anos. Meu pai, Bennie, já teve o posto que tenho agora. Ele é o chefe dos criados. Suponho que um dia serei chefe dos criados. Talvez então minha amada me ame."
+0449|14|amada
+0449|15|família
+0449|16|"Vais encontrá-los. Minha mãe cozinha na cozinha. Minha irmã puritana é a camareira."
+0449|17|Charles suspira. Está claramente apaixonado. "É Jeanette. Ela trabalha no Javali Azul. Mas receio não estar à 'altura' dela. Acho que está de olho em outro. Não sei o que fazer."
+0449|18|"Ela não me ama, eu sei. Prefere casar com um homem rico. Não tenho chance."
+0449|19|Contas a Charles o que Jeanette disse.
+0449|20|"É mesmo? Queres dizer que tenho uma chance?" Charles fica tão animado que quase derruba a bandeja. "Ah, obrigado, Avatar, por esta notícia cheia de esperança! Preciso correr e mandar flores ou algum presente! Preciso declarar meu amor!" Ele se afasta de ti, claramente nas nuvens.*
+0449|21|"Ela está noiva do dono do carrossel. É difícil me acostumar. Sempre fui superprotetor com minha irmãzinha. Aposto que ela nunca foi beijada! Nem por Carrocio! Principalmente porque cuidei dela esse tempo todo. Eu acabaria com quem encostasse um dedo nela! Além disso, Nell sempre foi casta e puritana. Nunca deixaria um homem beijá-la."
+0449|22|filho
+0449|23|Lembras do que Nell te contou sobre seu 'estado'. Mencionas isso a Charles?
+0449|24|Contas a Charles o que Nell revelou em segredo.
+0449|25|Charles arregala os olhos, chocado. "Ora, aquela sem-vergonha! Minha irmã! Não passa de uma vagabunda! E Carrocio que me espere!"
+0449|26|Charles te dá as costas. Há fúria assassina nos olhos dele.*
+0449|27|Tua consciência fica em paz, sabendo que resististe à tentação de fazer fofoca.
+0449|28|"Gostarias de um pouco de vinho?"
+0449|29|"É por conta da casa." Charles entrega taças de vinho a ti e aos teus amigos.
+0449|30|"Opa. Estás carregando coisas demais. Pede de novo quando não estiveres com as mãos cheias!"
+0449|31|"Fica para outra vez, então."
+0449|32|Charles acena com a cabeça para ti e volta aos afazeres.*

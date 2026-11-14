@@ -1,0 +1,154 @@
+\CFRASES DO EXULT
+
+\C"Ingles meu ovo"
+\L- Vinoni
+
+\C"Podem lancar sem mim."
+\L- Tristan
+
+\C"He. Nova lei da fisica: atores nao
+\Csao suportes."
+\L- Dancer
+
+\C"O codigo agora esta menos 'duvidoso'"
+\L- Colourless
+
+\C"Tudo isso esta me levando ao Java!"
+\L- Jeff
+
+\C"Faz tempo que nao toco no original.
+\CO Exult e muito melhor"
+\L- Tristan
+
+\C"Os poucos travamentos so deixaram
+\Ctudo mais autentico!"
+\L- Jeff
+
+\C"Puta M!*@!"
+\L- Jeff
+\C(na Horizons Tavern
+\Cdepois de ver uma imagem
+\Cdo Exult com 2xSaI)
+
+\C"Mexendo na Forge (mas o Amor quebrou)"
+\L- Jeff
+
+\C"Paladino se reproduz sem parar"
+\L- Dominik
+\C(no Jackchaos)
+
+\C"Uau. Bum!
+\CTravou bonito e direitinho aqui."
+\L- Colourless
+
+\C"Exult - navegador de mapas do Ultima7
+\Cpara X-windows."
+\L- Topo do exult.cc
+\L(versao alfa)
+
+\C"Ainda bem que o mundo nao e uma rosquinha,
+\Csenao o Homer Simpson ja tinha comido."
+\L- Max
+
+\C"Nao e culpa nossa, os arquivos de dados
+\Cestao nos dizendo o que fazer!"
+\L- Dancer,
+\C(explicando tudo com clareza)
+
+\C"Se vamos empilhar criancas,
+\Cque seja numa pilha de verdade!"
+\L- Max
+
+\C"Sei o que e uma pilha.
+\CMas o que e uma `crianca`?"
+\L- Tony
+
+\C"Uma pessoa jovem..."
+\L- Willem Jan
+
+\C"Caramba, devemos ser populares o bastante
+\Cpara ganhar uma eleicao nos EUA."
+\L- Dancer
+
+\C"So se lancarmos em cartao perfurado."
+\L- Jeff
+
+\C"Alias, nao empilho mais criancas,
+\Cagora eu ponho todas numa fila."
+\L- Max no ##exult
+
+\C"Ih, o Iolo ficou bravo comigo
+\Cporque mudei uma arvore de lugar."
+\L- Willem Jan
+
+\C"Voces arrasam !!!"
+\L- Chimera no ##exult
+
+\C"E, arrasamos mesmo :-)"
+\L- Willem Jan no ##exult
+
+\C"Tem alguem ai? Exultbot?"
+\C"Ah, bom, acho que estou no fuso errado"
+\L - Jeff no ##exult
+
+\C"Se esperarmos mais,
+\Ceu posso ficar mais dificil"
+\L - Colourless,
+\L sobre dar a volta no mundo
+
+\C"Falando de algo bom,
+\Ctentem morrer no SI.
+\CAgora funciona bem melhor."
+\L - Jeff no Jackchaos
+
+\C"Opa, talvez a gente ganhe dinheiro
+\Cvendendo excursoes a Britannia"
+\L - Jeff,
+\L respondendo a um spam
+
+\C"Usar uma funcao que falta para
+\C contornar um bug? Esperto."
+\L - Amy
+
+\C"Hmm, 'tropecar' descreve bem
+\Cmeu jeito de programar o Exult.
+\CTalvez eu devesse escrever um livro
+\Cde engenharia de software sobre isso :-)"
+\L - Jeff
+
+\C"Existem dois tipos de pessoas.
+\CDesenvolvedores do Exult e o resto"
+\L - Colourless
+
+\C"Com certeza ha bugs a serem
+\Cachados no List Field."
+\L - Jeff
+
+\C"Eu amo o freedman"
+\L - Fingolfin no ##exult
+
+\Cusecode = -1; // Vamos tentar assim.
+\L - actorio.cc:89 cvs 1.1
+\L   (jsf 13-mai-00)
+
+\C"um comentario que inspira confianca :-)"
+\L - Wumpus no ##exult
+
+\C"O pessoal vai adorar isso"
+\L - Dominus no 1o de abril
+\L   de 2002
+
+\C"e odiar a gente"
+\L - Colourless no 1o de abril
+\L   de 2002
+
+\C"Estou nas frases do Exult!
+\CComo posso nao ter
+\Cterminado o Black Gate?"
+\L - Amy
+
+\C"Mudar toda a identidade
+\Cpessoal complica essa historia
+\Cde creditos"
+\L - Colourless depois de
+\L virar outra Pessoa

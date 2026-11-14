@@ -1,0 +1,22 @@
+0854|1|"Quantas porções desejas vender?"
+0854|2|"Ah, minha nossa. Precisamos mesmo da carne. Bem, talvez da próxima vez."
+0854|3|"Não podes me vender o que não tens! Ora, francamente...!"
+0854|4|"Excelente! Aceito a troca,
+0854|5|. Aqui está teu ouro."
+0854|6|"Ah, querido. Não consegues carregar tanto ouro! Talvez possas voltar depois de largar alguma coisa."
+092F|1|@Dizer olá!@
+092F|2|@Saudar-te!@
+092F|3|@Desejar um bom dia!@
+092F|4|@Perguntar como estás?@
+092F|6|@Sugerir que proves o vinho.@
+092F|7|@Oferecer comida fresca.@
+092F|8|@Recomendar o carneiro.@
+092F|9|@Recomendar a cerveja.@
+092F|10|@Buscar a Unidade.@
+092F|11|@Confiar em Teu Irmão.@
+092F|12|@Dizer que o Mérito Precede a Recompensa.@
+092F|13|@Juntar-se à Irmandade!@
+092F|14|@Ser muito Bom!@
+092F|15|@Ser saboroso!@
+092F|16|@Ser delicioso!@
+092F|17|@Chamar o serviço!@

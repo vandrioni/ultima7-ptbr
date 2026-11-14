@@ -1,0 +1,207 @@
+\CCREDITOS DO EXULT
+
+\CTraducao do Exult por Vinoni
+
+
+
+\CA EQUIPE DE PROGRAMACAO
+
+
+\CJeff S. "DrCode" Freedman
+\CO homem que comecou tudo: do usecode
+\Cao navegador de mapas ao usecode a animacao
+\Cao usecode ao ExultStudio ao usecode.
+\CEle e o lider ! (Ja falamos do usecode?)
+
+
+\CDancer Vesperman
+\CMusica, sons, configuracao XML, usecode...
+\Co que mais se poderia pedir ?
+
+
+\CWillem Jan Palenstijn
+\CPortes para sistemas obscuros (Windows) e
+\Cmenos obscuros (BeOS), cheats, autoconf,
+\Cexultbot e muito mais !
+
+
+\CTristan "Nadir" Tarrant
+\CIntroducao, final, menus, autoconf/automake,
+\Cplugin do GIMP, pacotes FLEX, config do CVS,
+\Cdefensor do Software Livre, policia do Forum
+
+
+\CMax "Fingolfin" Horn
+\CPorte para MacOS, tratamento de erros,
+\Cpolicia do padrao C++, a pagina web
+
+
+\CLuke "Coder Infidel" Dunstan
+\CCacador de informacoes perdidas nos dados
+\Cdo U7, animacoes de armas, partes do combate.
+
+
+\CAlexis Ryan, o "Colourless"
+\CMestre do XMIDI, finais, removedor de telhados,
+\Cintro do SI, flags de NPC, identidade do Avatar,
+\Cbonecos do BG, "Grandes Commits(tm)"
+
+
+\CPatrick "SharpTooth/Darke" Burke
+\CDescompilador/desmontador/docs do usecode
+
+
+\CMarzo "Geometrodynamic" Sette Torres Junior
+\CIndispensavel
+\CGrandes 'mods' como SIfixes e BG Keyring
+\CMuitas correcoes de bugs
+
+
+\CTravis "Kirben" Howell
+\C Compilacao com MinGW
+\C versoes diarias para Windows
+
+
+\CDominik "Dominus" Reichardt
+\CDocumentacao e FAQ
+\Cversoes de teste para OS X
+
+
+\CAurelien "Artaxerxes" Marchand
+\CPorte para Zaurus e ferramentas do Exult Studio
+
+
+\CPhillip T. George
+\CPorte para PocketPC, SDL2, iOS
+
+
+\CMalignant Manor
+\CCacador e corretor de bugs
+
+
+\CChristoph "Jameson" Reichenbach
+\CPorte para Alpha
+
+
+\CRuediger Hanke
+\CPorte para MorphOS/AmigaOS
+
+
+\CDerek Liauw Kie Fa
+\CFiltro 2xSaI
+\CFiltro SuperEagle
+\CFiltro Super2xSaI
+
+
+\CAndrea Mazzoleni
+\CFiltro Scale2x sem borrao
+
+
+\CChristian Ohm
+\CMenu de opcoes de jogo, mouse rapido,
+\Csuporte ao botao do meio do mouse
+
+
+\CMark Siewert
+\CExult Studio para Windows
+
+
+\CSimon "Mungo" Quinn
+\CMelhorias de audio
+
+
+\CEric Wasylishen
+\CSincronia labial na introducao do BG.
+
+
+
+\COUTROS COLABORADORES
+
+
+\COlivier Marcoux
+
+\CGary Thompson
+
+\CMatthias Ho
+
+\CMichael A. Cornelius
+
+\CTroy Forrest
+
+\CByun DongHo
+
+\CMaxim Shatskih
+
+\CJakob Schonberg
+
+\CWouter Dijkslag
+
+\CMark Winterrowd
+
+\CAlex Botero-Lowry
+
+\CPaul Hebble
+
+\CRobert Bihlmeyer
+
+
+
+\CARTISTAS
+
+
+\CAdam Delman
+
+\CPhilip Gottschalk
+
+\COblivious
+
+\CJoseph Applegate
+
+\CWishStone Dragon
+
+\CSam Matthews
+
+\CBerty Zhang
+
+\CCrysta the Elf
+
+
+
+\CAGRADECIMENTOS
+
+
+\P0
+\CSourceForge e VA Linux
+\CPor facilitar a programacao em conjunto.
+
+\CJackchaos
+\CPor hospedar o primeiro forum do Exult
+
+\CTravis "Kirben" Howell
+\CPelas versoes diarias para Windows
+
+\CSam Lantinga
+\CAutor do SDL, por facilitar os portes
+
+\CMatt Kimmich
+\CPor nos deixar usar suas faixas
+\CMIDI
+
+\CJoseph Morris
+\CPelos pacotes de efeitos sonoros digitais
+
+\Ce...
+
+
+\CORIGIN Systems Inc,
+\CRichard Garriot,
+\CWarren Spector
+\Ce as equipes do Ultima VII e Serpent Isle por
+\Cterem feito esses otimos jogos
+
+
+
+\CTRADUCAO PARA O PORTUGUES
+
+
+\CVinoni

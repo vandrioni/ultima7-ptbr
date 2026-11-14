@@ -1,0 +1,430 @@
+0426|1|adeus
+0426|2|ofício
+0426|3|nome
+0426|4|Vês um comerciante de ar alegre, com voz e modos entusiasmados.
+0426|5|"Ora, o que posso fazer por ti,
+0426|6|?", pergunta Greg.
+0426|7|"Ora, meu nome é Greg. É bom te ver."
+0426|8|"Ora, cuido da Loja de Provisões aqui em Britain. Uma segunda casa para os intrépidos."
+0426|9|comprar
+0426|11|Loja de Provisões
+0426|12|"Ora, tens cara de quem conhece bem a aventura. Seja escalando uma montanha, navegando o oceano, cruzando um deserto, explorando uma masmorra ou dormindo sob as estrelas, tenho exatamente o que podes precisar."
+0426|13|precisar
+0426|14|"Mudei minha loja para cá como um serviço a Lord British, que só compra de mim para equipar todas as suas expedições. É verdade!"
+0426|16|mudei
+0426|17|"Eu tinha minha loja em Paws. Mas ninguém em Paws tem dinheiro para comprar quase nada."
+0426|18|"O que todo aventureiro precisa é de boa sorte! Há algo nesta loja, nos itens comprados aqui, algo em mim e na minha loja que é simplesmente muito sortudo. Posso te dar um exemplo do que quero dizer."
+0426|19|exemplo
+0426|20|sortudo
+0426|21|"Um lutador chamado Gorn comprou uma pá de mim certa vez, e me disse que ela salvou sua vida."
+0426|22|salvou sua vida
+0426|24|"Talvez conheças Gorn. Ele fala com um sotaque bem peculiar!"
+0426|25|"Gorn queria cavar um tesouro enterrado em algum lugar, quando ouviu barulhos atrás de si. Ao se virar, viu horrorizado uma multidão de esqueletos mortos-vivos correndo em sua direção! Na pressa de desenterrar o tesouro, ele havia soltado o cinturão e deixado a espada no chão. A única coisa em suas mãos era a pá. Ele logo começou a brandi-la e acabou reduzindo todos os esqueletos a pedacinhos! Agora ele a chama de sua 'pá da sorte'!"
+0426|26|"Esta é a loja de provisões favorita de Lord British. Ele mesmo me disse. Todo tipo de aventureiro famoso passa por estas portas. Ora, ainda na semana passada recebemos o próprio Avatar nesta minha loja!"
+0426|27|"Ora, agora que falei nisso, ele estava vestido bem parecido contigo. Sim, estava."
+0426|28|vestido de Avatar
+0426|29|"Ora, parece que lembro que esse Avatar também usava um medalhão da Irmandade como o teu. Hmmmm. E quase me roubou até as calças. Vou ter de ficar de olho em ti, vou sim."
+0426|30|roubou tudo?
+0426|31|outro Avatar?
+0426|32|"Bem, ele disse que era o Avatar. Mas não é tão raro encontrar um doido ou um tolo que diz ser o Avatar!" Ele olha para ti e, por um instante, parece um pouco sem graça.
+0426|33|"Ele estava vestido como o Avatar, parecido com o que estás usando agora. No começo pensei que fosse Jesse, o ator que faz o Avatar na peça daquele diretor... Como é mesmo o nome dele?~~"Ah, bem. Não era ele."
+0426|34|"Seria de pensar que alguém parecido com o Avatar fosse digno de confiança. Mas não. Hoje em dia nunca se sabe o que esperar!"
+0426|35|"Meus clientes são todos gente que sai por aí praticando feitos perigosos de bravura e ousadia. Mas a maioria volta sempre para comprar mais provisões. Com tudo de perigoso que meus clientes fazem, é um milagre eu não ter perdido todos e falido!"
+0426|36|"Sinto terrivelmente, mas a Loja de Provisões está fechada no momento. Volta ao meio-dia, quando estará aberta de novo."
+0426|37|"Como eu digo, temos tudo de que precisas para uma aventura esplêndida!"
+0426|38|"Bom dia para ti,
+0426|40|@Provisões aqui!@
+0426|41|@Entra, entra!@
+0426|42|@Sê bem-vindo!@
+0426|43|@Boas mercadorias aqui!@
+0427|1|Neno está ocupado tocando com Os Avatares e não pode falar agora.*
+0427|2|"Preciso ir à minha apresentação no Javali Azul! Os Avatares tocam hoje à noite!"*
+0427|3|adeus
+0427|4|ofício
+0427|5|nome
+0427|6|Vês um músico bonito e extravagante.
+0427|7|"Olá", diz Neno.
+0427|8|O músico acena com a cabeça. "Eu sou Neno."
+0427|9|"Estudo para ser o maior bardo que Britannia já conheceu. Provavelmente já -sou- o maior bardo que Britannia já conheceu." Notas que Neno não tem modéstia alguma.
+0427|10|estudo
+0427|11|bardo
+0427|12|"É uma grande honra ser bardo. Dás prazer a outras pessoas e ao mesmo tempo satisfazes um impulso criativo dentro de ti. É realmente mágico. Sei disso pela minha experiência tocando com Os Avatares."
+0427|13|Os Avatares
+0427|14|"O Salão de Música é um ótimo ambiente para estudar. Judith é uma professora maravilhosa, e as oportunidades aqui são da mais alta qualidade. Um dia viajarei pelo mundo, entretendo tanto o povo comum quanto os nobres."
+0427|15|entretendo
+0427|16|"Meu sonho é ser famoso em toda a terra. Vou percorrer o país todo ano, tocando nas maiores tavernas de cada cidade." Ele pisca para ti. "Certamente conquistarei as mulheres, não achas?"
+0427|17|"É um grupo musical com quem toco. Tocamos no Javali Azul toda noite. Por favor, vem nos ouvir." Neno se inclina para sussurrar: "Mas pretendo começar carreira solo muito em breve. Sou obviamente o membro mais talentoso do quarteto."
+0427|18|"Adeus! Fica de olho nos cartazes com as datas das nossas apresentações!"*
+0428|1|Judith está ocupada tocando com Os Avatares e não pode falar agora.*
+0428|2|"Preciso correr! Estou atrasada para minha apresentação com Os Avatares! Falo contigo depois!"*
+0428|3|adeus
+0428|4|ofício
+0428|5|nome
+0428|6|Vês uma mulher atraente de meia-idade, com música nos olhos.
+0428|7|"Olá!", diz Judith.
+0428|8|"Eu sou Judith. E já sei quem és!"
+0428|9|"Ensino música no Salão de Música. E também engordo um pouco a bolsa tocando com Os Avatares!"
+0428|10|Os Avatares
+0428|11|Salão de Música
+0428|12|música
+0428|13|"A música é minha vida. Sei que nunca serei uma barda famosa, mas tenho grande prazer em tocar e me apresentar. Também gosto de ensinar."
+0428|14|ensinar
+0428|15|"Lord British me nomeou professora de música há alguns anos. É um trabalho maravilhoso!"
+0428|16|"Somos um grupo musical. Tocamos no Javali Azul toda noite. Por favor, vem nos ouvir! Meu aluno, Neno, está no grupo. Esperamos percorrer o país no ano que vem, se conseguirmos juntar os fundos."
+0428|17|"Ensinar os outros cumpre o propósito da minha vida. E também me dá um tempo longe de casa."
+0428|18|casa
+0428|19|"Ah, não quero falar da minha casa. Meu marido e eu... bem, não somos exatamente... felizes."
+0428|20|marido
+0428|21|"Talvez o conheças. É Patterson, o Prefeito da cidade. É um homem inteligente e honesto, mas temos nossas diferenças.~~"Não sei por que estou te contando tudo isto!"
+0428|22|diferenças
+0428|23|"Bem, para começar, ele é membro daquele grupo, a Irmandade. Além disso, não passa muito tempo em casa. Não consigo acreditar que trabalhe tanto."
+0428|24|trabalhe
+0428|25|Irmandade
+0428|26|"Parece que tomaram conta das nossas vidas. Parece que tomaram conta do nosso país!"
+0428|27|"Ele vive dizendo que precisa trabalhar até tarde. Algumas noites chega em casa antes do amanhecer. Outras, passa a noite inteira fora.~~"Bem, não devo pensar nisso. Só fico triste. Preciso me concentrar na música."
+0428|28|Judith volta ao instrumento depois de sorrir e acenar.*
+0429|1|Candice ouve com atenção a reunião da Irmandade.*
+0429|2|"Viste Batlin? Ele não apareceu na reunião da Irmandade!"
+0429|3|"Oh! Não posso parar para falar contigo! Estou atrasada para uma reunião da Irmandade!"*
+0429|4|adeus
+0429|5|ofício
+0429|6|nome
+0429|7|É uma mulher animada, que parece bem mais jovem do que é.
+0429|8|"Ora! Tua reputação te precede! O Avatar em pessoa! A notícia de que estavas em Britain se espalhou!"
+0429|9|Candice parece culpada de alguma coisa. Ela te dá um pequeno aceno, mas nada diz. Olha para Patterson, esperando que ele fale.*
+0429|10|"Sim, Avatar?", diz Candice.
+0429|11|"Meu nome é Candice", diz ela, animada. "Devo dizer que é uma honra conhecer o Avatar!" Ela faz uma reverência.
+0429|12|"Sou a curadora do Museu Real.
+0429|13|"Fica à vontade para perguntar sobre qualquer exposição.
+0429|14|"Espero te ver lá quando o museu estiver aberto.
+0429|15|"Passo o resto do tempo trabalhando com a Irmandade."
+0429|16|Irmandade
+0429|17|exposições
+0429|18|Museu Real
+0429|19|"Está em Britain há muitos e muitos anos. Guarda artefatos históricos e obras de arte."
+0429|20|obras de arte
+0429|21|artefatos
+0429|22|"Acabamos de abrir uma seção especial que talvez te interesse: uma exposição de 'artefatos do Avatar'!"
+0429|23|artefatos do Avatar
+0429|24|"Vem ao museu quando estiver aberto!"
+0429|25|"Há relíquias dos primórdios de Britannia e até das Três Eras das Trevas, de quando Britannia se chamava Sosaria."
+0429|26|"Bem, certamente deves reconhecê-los. Dizem que são autênticos! Coisas como a Corneta de Prata e as oito pedras. Pelo que sei, as pedras eram usadas para teletransporte, e, se os magos não estivessem tão doentes da cabeça hoje em dia, poderiam lançar nelas um feitiço 'Recall' para se teletransportar a lugares específicos de Britannia. Creio que, lançando um feitiço 'Mark' em uma delas, é possível redefinir o destino! Mas suponho que nada disso funcione mais."
+0429|27|Iolo sussurra para ti: "Hã, Avatar, sabes que não aprovo o roubo. Mas, hã, creio que essas pedras podem nos ser úteis. Talvez devêssemos voltar mais tarde, quando o museu estiver fechado, se é que me entendes? Afinal, esses itens são tecnicamente teus!"
+0429|28|"Britannia se orgulha dos artistas que doam suas obras ao museu. Verás peças por todo o país dos artistas britanianos Watson, Richard Fox, Randi Frank, Glen Johnson e Denis Loubet."
+0429|29|"Nós nos reunimos toda noite no Salão. Precisas vir nos visitar!
+0429|30|"A esta altura já deves saber tudo a respeito! Espero te ver em uma reunião à noite!
+0429|31|"A Irmandade me deu um grande propósito na vida. Fiz novos amigos e até encontrei o amor!" Ela dá uma risadinha. "Opa! Revelei meu segredo! Não posso falar disso. Esquece que eu disse isso, por favor?"
+0429|32|segredo
+0429|33|propósito
+0429|34|"Quero alcançar um nível mais alto de aceitação na Irmandade. Quero ouvir a 'voz'. Esse é meu único e verdadeiro objetivo."
+0429|35|voz
+0429|36|"Não sabes? Quanto mais tempo se é membro da Irmandade, maiores as chances de ouvir a 'voz'. Dizem que é uma voz de homem que se ouve, talvez em sonhos, talvez quando se está concentrado em outra coisa. É uma voz que diz coisas, sugere coisas. Não sei bem. Ainda não a ouvi, então só repito o que ouvi de outros mais afortunados que eu."
+0429|37|"Que segredo? Eu -não- tenho segredo nenhum! Foi um deslize. Não posso mesmo falar disso com ninguém. Ora, se soubessem que o Prefeito e eu... quer dizer, hã, -posso- te... hã, pedir que esqueças o que eu disse?"~~Candice fica vermelha como um pimentão e te dá as costas.*
+0429|38|"Bom dia, Avatar."*
+042A|1|adeus
+042A|2|ofício
+042A|3|nome
+042A|4|câmbio
+042A|6|Vês uma mulher prestativa e de aparência eficiente.
+042A|7|"Como posso te ajudar?", pergunta Cynthia.
+042A|8|"Meu nome é Cynthia."
+042A|9|"Sou a caixa da Casa da Moeda. Também sou membro do Conselho Britaniano de Impostos."
+042A|10|Conselho de Impostos
+042A|11|Casa da Moeda
+042A|12|"Aqui na Casa da Moeda guardamos ouro, supervisionamos a produção de moedas e mantemos a conta exata de quanto dinheiro o reino tem para coisas como a agricultura, a construção de estradas, as fontes de água potável, a saúde dos cidadãos, a manutenção das propriedades dos nobres, a formação da guarda e o cumprimento dos decretos de Lord British."
+042A|13|guardas
+042A|14|propriedades
+042A|15|saúde
+042A|16|água
+042A|17|estradas
+042A|18|agricultura
+042A|19|dinheiro
+042A|20|"O Conselho Britaniano de Impostos cuida da contabilidade, da avaliação e da coleta dos impostos. Se fores ganhar algum dinheiro aqui em Britannia, precisarás levar este papel."
+042A|21|"Preenche-o e devolve aqui no fim do ano, quando voltares para pagar teus impostos."
+042A|22|"Estás carregando coisas demais. Volta quando estiveres menos sobrecarregado, e te darei o papel."
+042A|23|"Para manter o padrão da moeda constante, também funcionamos como casa de câmbio para quem tem ouro em quantidade.~~Fornecemos o valor equivalente em moeda corrente do reino e transformamos o ouro recebido em mais dinheiro. Assim, como podes ver, é um sistema muito eficiente."
+042A|24|sistema
+042A|25|"Como certamente sabes, a seca de sete anos, que felizmente acabou há alguns anos, deixou boa parte da agricultura do Reino em desordem. É por isso que a comida é tão cara. Mas, sem o apoio do Tesouro Real, os preços seriam ainda mais altos."
+042A|26|"O uso crescente de carroças fez muitas estradas de Britannia se deteriorarem depressa. Custa muito dinheiro construir estradas novas e manter todas consertadas."
+042A|27|"É da maior importância para o Reino garantir à população um suprimento de água limpa, e isso exige poços novos regularmente."
+042A|28|"Como a população de Britannia cresceu muito nos últimos duzentos anos, o mesmo aconteceu com o risco de doenças infecciosas, como a misteriosa deterioração da pele que aflige quem consome o veneno da serpente prateada. O número de curandeiros de que o Reino precisa aumentou muito."
+042A|29|"Os Lordes e Prefeitos locais têm residências mantidas sob os auspícios do Reino."
+042A|30|"O treinamento militar é feito em Serpent's Hold, onde são instruídos os guardas que protegem todas as vilas e cidades de Britannia. É custeado pelo Tesouro Real."
+042A|31|"Isso não vale só para o ouro, mas para todos os minerais. Supervisionamos a venda e o câmbio dos minérios preciosos extraídos pela Companhia Britaniana de Mineração. Mas não cuidamos da venda de gemas. Há um joalheiro na cidade que cuida disso."
+042A|32|"Tens algum ouro que gostarias de trocar?"
+042A|33|"Vejo que não tens pepitas nem barras de ouro. O ouro que tens já é moeda do reino. Não posso ajudar além disso."
+042A|34|"Podemos trocar tuas pepitas e barras de ouro por moeda corrente. Dou dez moedas de ouro por pepita e cem moedas de ouro por barra."
+042A|35|"Ah, minha nossa. Não consegues carregar tantas moedas de ouro. Volta quando tiveres mais espaço na mochila."
+042A|36|"E aqui estão
+042A|37| moedas de ouro para ti em troca,
+042A|38|. Agradeço pelo negócio."
+042A|39|"Muito bem. Talvez em outra ocasião."
+042A|40|"Por favor, vem à Casa da Moeda no horário normal, durante o dia."
+042A|41|"James é meu marido, e estou muito preocupada com ele. Sei que anda muito infeliz e não gosta do trabalho. Se falares com ele, por favor, diz que, embora a gente não tenha conversado muito ultimamente, ainda penso nele e ainda me importo com ele."
+042A|42|"Bom dia,
+042B|1|Patterson está concentrado na reunião da Irmandade e não quer falar.*
+042B|2|"Onde será que Batlin está? Não é do feitio dele perder uma reunião."
+042B|3|"Não posso parar para falar agora. Estou atrasado para a reunião da Irmandade!"*
+042B|4|adeus
+042B|5|ofício
+042B|6|nome
+042B|8|corpo
+042B|9|Vês um nobre de uns quarenta anos, com ar de político ou de comerciante bem vestido.
+042B|10|"Avatar! Acabei de ser avisado da tua presença em nossa bela cidade! Eu te aguardava!"
+042B|11|"Avatar! Hã, hum, como vais? Ah, conheces Candice, a curadora do Museu Real? Ela é um 'irmão' na Irmandade. Eu estava, hã, só acompanhando-a até em casa!"
+042B|12|"Hmmm. E tua esposa sabe que estás acompanhando Candice até em casa?"
+042B|13|Perguntas se Judith sabe disso.
+042B|14|"Ora, ela não precisa saber! Não importa! Não é nada, de verdade!"~~O Prefeito sua em bicas. Ele te olha com olhos miúdos. Sabe que foi descoberto. Seu corpo desaba. Está mortificado e envergonhado.~~"Descobriste meu... nosso segredo. Por favor, não contes a Judith. Eu... vou acabar com isso. Eu juro. Candice, precisamos parar de nos encontrar. Eu... eu sinto muito."~~Decides deixar que Patterson e Candice resolvam o que aconteceu, e esperas que o Prefeito tenha aprendido algo sobre honestidade.*
+042B|15|"Como posso te ajudar?", pergunta Patterson.
+042B|16|"Eu sou Patterson. Tenho o nome do meu pai." Ele estende a mão, pega a tua e a aperta com firmeza. "É um grande prazer conhecer o Avatar!"
+042B|17|"Ora, sou o Prefeito da cidade! O Prefeito de Britain, no caso! Quero que saibas que minha eleição foi uma vitória esmagadora! Meu adversário nunca teve chance!~~ "Também sou Presidente do Conselho Britaniano de Impostos."
+042B|18|Conselho de Impostos
+042B|19|adversário
+042B|20|eleição
+042B|21|"Foi há dois anos. Recebi 84 por cento dos votos. Foi uma vitória impressionante, devo admitir.~~ "É claro, quando se tem um grupo como a Irmandade por trás..."
+042B|22|Irmandade
+042B|23|"Era um velho fazendeiro chamado Brownie. Não tinha muito dinheiro para uma campanha. Nem os camponeses o apoiaram."
+042B|24|camponeses
+042B|25|"Minha vida melhorou muito desde que entrei. Acho que minha honestidade é impecável, minha liderança é incontestável e meu amor pela minha esposa é irrepreensível.
+042B|26|"Devias considerar ir a uma das nossas reuniões à noite."
+042B|27|"Aposto que tua vida também melhorou!"
+042B|28|esposa
+042B|29|honestidade
+042B|30|"Eu disse isso? Certamente não foi o que quis dizer. Não existe mais sistema de classes em Britain, nem em todo o país, aliás! O que quis dizer é que o 'campesinato', isto é, as pessoas que não são de linhagem superior, que é o caso de Brownie, -elas- também não o apoiaram. Sabiam quem seria o melhor líder!"
+042B|31|superior
+042B|32|"Eu disse isso? Acho que não quis dizer do jeito que soou. O que quis dizer é que há pessoas de famílias mais bem situadas que outras. E Brownie não é uma delas! Mas não me entendas mal: continuo afirmando que o sistema de classes em Britannia foi abolido!"
+042B|34|"Ela disse o quê? Bem, ela está errada! E pensar que é um 'irmão'. Da Irmandade! Vou ter de falar com Batlin sobre ela."~~Notas que Patterson parece pouco à vontade.
+042B|35|"Sou obviamente a pessoa mais honesta de Britain! Talvez eu devesse me mudar para Moonglow! Rá!"
+042B|36|Judith desconfiada
+042B|37|"Ela se chama Judith. É a professora de música no Salão de Música. Talvez a tenhas conhecido. Temos um relacionamento maravilhoso."
+042B|38|"A terra precisa de alguma forma de gerar renda. Impostos são a única solução. Todo comerciante e todo fazendeiro paga impostos. Todo mundo que trabalha para viver paga."~~ "O Conselho Britaniano de Impostos tem seu escritório principal na Casa da Moeda Real."
+042B|39|"Ora, não sei do que ela está falando! Trabalho até tarde, só isso!"
+042B|40|Iolo sussurra para ti: "Este homem parece muito na defensiva, não achas? Digo que devemos observá-lo e ver aonde vai depois da reunião da Irmandade de hoje à noite."
+042B|41|Os olhos de Patterson se arregalam e, por um instante, ele parece muito nervoso. Mas logo recupera a compostura.~~ "Candice? Ora, é uma amiga! Um 'irmão' na Irmandade! Só isso!"
+042B|42|Contas o que Lord British disse sobre o assassinato em Britain há alguns anos. Patterson assente.~~"Lembro bem. Foi bem macabro. Havia um homem chamado Finster que concorria a um cargo público. Ele era bem franco em suas opiniões, e suponho que isso lhe tenha trazido problemas."
+042B|43|opiniões
+042B|44|"Ele tentava fazer muitas mudanças sociais. Queria mais poder para o Grande Conselho e o Conselho Britaniano de Impostos, e queria dissolver a Irmandade. Finster era um nobre ambicioso demais. Enfim, suas crenças devem ter lhe rendido alguns inimigos."
+042B|45|inimigos
+042B|46|"Como vou saber? Enfim, o corpo foi encontrado em um prédio abandonado que não existe mais. Era uma espécie de armazém, perto do castelo. Foi derrubado há alguns anos. O corpo estava mutilado de forma inacreditável. Era como se alguém tivesse amarrado o pobre homem em estacas e cortado todos os membros. Depois, Finster foi decapitado. Foi quase... qual é a palavra... ritual!~~"E é tudo de que me lembro. Ninguém foi preso pelo crime."
+042B|47|Patterson acena com a cabeça para ti.*
+042C|1|adeus
+042C|2|ofício
+042C|3|nome
+042C|4|Nell grávida
+042C|5|Charles zangado
+042C|6|Vês um cavalheiro extravagante. Ele é muito alegre e expansivo, e te cumprimenta com um sorriso e um aceno.
+042C|7|"Num piscar, sem demora,~"Eu saúdo o Senhor agora."
+042C|8|"Para saudar, neste dia,~"Minha Dama, é alegria."
+042C|9|"Desde a aurora, com o sol que vem,~"Até a lua ir, de manhã, embora,~"Ao teu chamado eu venho também,~"Carrocio, teu servo, a toda hora!"
+042C|10|"A cortina dos bonecos abro assim,~"E a história sai das minhas mãos;~"Por um ouro, vê o fim,~"Meninas e meninos, sãos.~"Para medir tua força de verdade,~"Forjada no fogo da virtude ardente,~"Toca o sino nesta hora, à vontade,~"Testa a força até doer de repente."
+042C|11|"E talvez impressiones teu amor!" Carrocio pisca para ti.
+042C|12|"Ou queres ser rei, quem sabe?~"Ali há uma espada na pedra fincada.~"Se conseguires tirá-la de lá,~ "O trono será tua próxima morada!"
+042C|13|teste de força
+042C|14|ver
+042C|15|teatro de fantoches
+042C|16|"Vi meu pai, quando criança, a labutar,~"Um real teatro de fantoches a encantar.~"O tempo soprou, meu pai se foi,~"A criança cresceu, o arrependimento dói,~"Engrenagens e rodas movem agora os bonecos, sem ninguém,~"E assim mantenho sua canção de feira, sozinho, também."
+042C|17|engrenagens e rodas
+042C|18|arrependimento
+042C|19|"Sinto dizer, é o que há:~"Por hoje encerrei por cá.~"Vem à feira testar teu vigor~"quando eu abrir, seja como for."
+042C|20|"Pega o martelo nas mãos e golpeia o chão com fervor,~"Se teus braços tiverem força, ouvirás do sino o clamor.~"Se depois do golpe nada ouvires, tua força está fraquejando.~"Mas, vencendo o teste, ganharás um dragão de pelúcia, te digo brincando."
+042C|21|"Temo o fim do ofício de família, em que o show vem do coração,~"Mas os ossos envelhecem, a máquina não, e peças trocar não dá, não.~"Sigo como posso, com uma máquina no papel do meu pai,~"Controlo as marionetes, sem ser visto, tentando dar-lhes alma que não vai."
+042C|22|"Os rostos diante de mim, instantes fugazes de alegria, do mendigo vira-lata ao morador do trono,~"Cada um sabe o seu lugar, e me fizeram buscar quem seria a minha: mulher para partilhar a vida, deste coração que espera em abandono."
+042C|23|mulher
+042C|24|morador do trono
+042C|25|mendigo vira-lata
+042C|26|"Um mendigo chamado Snaz vem ao meu show assistir, ~"Roubar e vender minhas piadas, inimigo a me ferir."
+042C|27|"Tua ignorância me deixa aflito,~"Decerto ouviste do sábio Lord British, é o que repito."
+042C|28|"O despertar do idílio do meu coração,~"Jaz sob mim, pois ainda a vejo, então,~"Nenhum bardo poderia descrever nem contar,~"A ternura da minha Nell, a me encantar."
+042C|30|"Dizem que o amor é anjo em fogo,~"Em asas de seda de pura redenção,~"Meu coração de boneco, bigorna em repouso,~"Ao perverso arrepio de sua atenção.~"Por meu anjo Nell fui ungido,~"A covardia caiu sob a lâmina da Paixão,~"Como seu amado fui escolhido,~"Quem sabe o destino nos dê um casamento, então."
+042C|31|casamento
+042C|32|perverso arrepio
+042C|33|Carrocio parece perdido em uma lembrança. Depois de um instante, volta à realidade.~~"Não seria um cavalheiro se falasse mais disso, Perdoa a franqueza do meu coração aberto, por isso."~Ele parece um tanto sem graça e pigarreia alto várias vezes.
+042C|34|"Minhas moedas são flechas correndo a pagar,~"Até o dia em que o joalheiro o anel venderá,~"Pois meu coração não é só madeira a talhar,~"E ela cuida da cama do rei, como está."
+042C|35|Carrocio te lança um olhar chocado e cai de joelhos diante de ti. "Eu te imploro,
+042C|36|, ~"Guarda tua língua,~"Minha Nell nunca fez mal a ninguém,~"Seria um grave dano à reputação dela,~"Pelos lábios da cidade o segredo a espalhar,~"Daria fim definitivo ao meu ofício,~"E mataria nossa esperança de uma vida feliz." Ele te olha nos olhos, suplicante. "Em ti devo pôr minha esperança e confiança,~"Por inteiro, sem exceção.~"Nunca mais fales dos frutos da minha paixão, ~"Não contes a alma nenhuma, não!"
+042C|37|Ele te olha, aguardando algum sinal. Vais guardar o segredo dele?
+042C|38|"Caminhas com honra,~"Sei que não vais contar,~"Das manchas na dignidade não me importa a sombra,~"Só com Nell vou me preocupar."
+042C|39|"Reconsidera, eu insisto contigo, tens a pele fina demais,~"Se soubesse, o irmão de Nell me mataria,~"E não quero Nell viúva antes de poder ser noiva, jamais."
+042C|40|"Agradeço tua honestidade sobre tua falta de cuidado,~"Mas por que te puseste no centro do nosso assunto, então?~"Por Nell, não poderia fazer mal ao irmão dela,~"Vou convencê-lo das minhas intenções,~"Amo Nell e nenhuma outra, não.~"Agora me deixa, pois preciso usar este tempo para estar preparado."
+042C|41|"Sinto dizer, é o que há:~"Por hoje encerrei por cá.~"Vem à feira ao raiar do dia,~"quando os bonecos acordam, com alegria."
+042C|42|"Vê o orgulho tolo e o amor, a brutalidade e o pecado, o mundinho de bonecos de Carrocio,~"O bastante para suspirar, chorar ou sorrir,~"Quem quiser ver, é hora de atender ao meu chamado,~"Pois o teatro de fantoches vai agora começar a se abrir!"*
+042C|43|"Talvez encontres, no ouvido da piedade, uma voz de amigo gentil,~"Eu te desejo o bem, mas volta, se quiseres ver a peça dos fantoches ou testar de novo tua força viril."
+042C|44|@Vem ver os fantoches!@
+042C|45|@Consegues tocar o sino?@
+042C|46|@O próximo show já vai começar!@
+042C|47|@Mede tua força!@
+042D|1|Figg está concentrado demais na reunião da Irmandade para notar tuas tentativas de conversa.*
+042D|2|"Viste Batlin? Onde ele está? Ele precisa conduzir nossa reunião!"
+042D|3|"Minha nossa! São nove horas! Com licença, preciso ir à reunião da Irmandade de hoje."*
+042D|4|adeus
+042D|5|ofício
+042D|6|nome
+042D|8|Irmandade
+042D|9|Vês um homem cujo rosto enrugado é uma caricatura de mau humor.
+042D|10|"Desejas falar comigo,
+042D|11|?", pergunta Figg.
+042D|12|"Eu sou Figg."
+042D|13|"Sou o zelador dos Pomares Reais aqui em Britain."
+042D|14|Pomares Reais
+042D|15|zelador
+042D|16|"Minhas responsabilidades incluem cuidar das árvores, vigiar os colhedores na época da colheita e proteger o Pomar Real dos ladrões."
+042D|17|ladrões
+042D|18|colhedores
+042D|19|árvores
+042D|20|"Macieiras exigem cuidado constante. Preciso garantir que todas tenham água suficiente, mas não demais. Preciso mantê-las bem podadas e vigiar para que a colheita não seja infestada por insetos ou vermes. Também tenho de recolher todas as maçãs caídas, o que por si só já é um trabalho."
+042D|21|"A maioria é de agricultores migrantes de Paws. Como já foram agricultores, acham que entendem mais do pomar do que eu! É claro que isso é absurdo. E os colhedores não obedecem muito bem às ordens."
+042D|22|"Eles nos roubariam até o último galho, se eu deixasse! Eu devia receber uma medalha do próprio Lord British, pelo jeito como arrisco a vida protegendo este pomar. Ora, acabei de pegar mais um ladrão. Ele se chamava Weston."
+042D|23|"Aqui crescem as melhores maçãs de toda Britannia. Eu te deixaria provar uma, mas seria contra a lei, pois obviamente não és de origem nobre."
+042D|24|"Agora ele mora na prisão, graças a mim! Eu soube o que ele pretendia desde o momento em que o vi! Tinha cara de ladrão de maçãs calejado, então mandei a guarda da cidade prendê-lo."
+042D|25|ladrão de maçãs
+042D|26|prisão
+042D|27|"Sim, Weston agora mora na nossa prisão local. Se não acreditas em mim, podes ir lá e ver com teus próprios olhos!"
+042D|28|"Ah, ele veio com uma história triste. Mas quem observa o comportamento humano com a minha astúcia sabe perceber a verdadeira intenção das pessoas, que muitas vezes é o contrário do que dizem!"
+042D|29|observa
+042D|30|história triste
+042D|31|"Não me lembro exatamente. Algo sobre a esposa e a família miseráveis morrendo de fome em Paws, ou alguma bobagem assim."
+042D|32|"Sim, considero-me um juiz de caráter mais do que razoável. E sabes como cheguei a isso?"
+042D|33|"Ah, como és esperto!"
+042D|34|"Então eu te digo! Sou membro da Irmandade!"
+042D|35|filosofia
+042D|36|"Sou membro da Irmandade, sim. Mas seria crime eu dar maçãs do Pomar Real à Irmandade, e uma violação do meu dever sagrado. Embora vender maçãs também seja uma violação, eu só queria fazer um favor a esse tal Weston. E suponho que estas acusações sejam meu agradecimento? Hunf!"
+042D|37|Ele se aproxima de ti e fala mais baixo. "Afinal, tu também és membro da Irmandade. Não sou teu irmão? Não devias confiar em mim?" Ele te dá uma piscadela torta.
+042D|38|"Estás vendo? Sou teu irmão!" Ele te entrega uma maçã.
+042D|39|"Eu te daria uma maçã para mostrar minha sinceridade, mas parece que estás carregado demais."
+042D|40|"Mas chega dessas acusações desesperadas de um criminoso conhecido."
+042D|41|comprar
+042D|42|"Também posso te fazer um favor. Gostarias de comprar uma destas lindas maçãs por uma ninharia de cinco moedas de ouro?"
+042D|43|Figg pega uma maçã de um cesto próximo. Depois de lustrá-la um pouco na camisa, entrega a ti.
+042D|44|"Não podes levar tua maçã! Estás carregando coisas demais!"
+042D|45|"Não tens ouro nem para comprar uma maçã! Desperdiçaste o tempo do Zelador do Pomar Real do Rei. Fora, camponês! Fora, antes que eu chame a guarda!"
+042D|46|"Muito bem. Mas estás deixando passar uma oportunidade que poucos recebem. Aliás, hã, eu agradeceria se não mencionasses nossa conversinha a ninguém. Combinado?"
+042D|47|"Ah, eu sabia que eras dos bons."
+042D|48|"Não! Bem, tudo certo, então."*
+042D|49|"Vejo que deves seguir teu caminho."*
+042E|1|adeus
+042E|2|ofício
+042E|3|nome
+042E|4|Cynthia disse
+042E|5|Vês um estalajadeiro de cara azeda, que te olha como se todos os problemas dele fossem culpa tua.
+042E|6|"O que tenho de fazer por ti agora,
+042E|7|?", pergunta James.
+042E|8|"Meu nome é James."
+042E|9|"Sou o proprietário da estalagem."
+042E|10|estalagem
+042E|11|proprietário
+042E|12|"É só outro jeito de dizer que sou o recepcionista. O que podes achar um trabalho fácil, mas não é, posso garantir."
+042E|13|não é fácil
+042E|14|recepcionista
+042E|15|"Este lugar se chama Estalagem do Viajante. Tem uma longa e sólida história em Britain. Se teus avós já vieram à cidade, provavelmente ficaram aqui."
+042E|16|"É claro, ser recepcionista não é tudo o que faço. Passo o dia inteiro ouvindo as pessoas falarem de seus problemas, como se eu devesse resolvê-los!"
+042E|17|resolver
+042E|18|ouvindo
+042E|19|"Exato,
+042E|20|. Então, se tens um problema, faz-me a cortesia de não me fazer ouvir tudo a respeito. Agora, o que é mesmo que eu estava dizendo?"
+042E|21|"Talvez resolver os problemas dos outros seja fácil para outros estalajadeiros, mas, além de ser ruim nisso, também tenho meus próprios problemas."
+042E|22|problemas
+042E|23|"Não gosto do meu trabalho! Nunca quis ser estalajadeiro, só quis manter o lugar depois que meu pai morreu. Agora que sou casado com Cynthia, estou mais preso do que nunca!"
+042E|25|estalajadeiro
+042E|26|"Em vez de estalajadeiro, sempre quis, em segredo, ser pirata! Quando não estivesse singrando os mares, moraria em Buccaneer's Den."
+042E|28|pirata
+042E|29|"Pelo que sei, lá há uma excelente Casa de Jogos e banhos opulentos. Pelo menos foi o que ouvi de Gordon, o homem que vende peixe com batatas."
+042E|30|"Não me entendas mal,
+042E|31|. Amo Cynthia de todo o coração. Mas às vezes sinto que sou jovem demais para ser casado. Além disso, sei que não posso ser um bom marido para ela."
+042E|32|bom marido
+042E|33|"Sabes com certeza que quase ninguém desabafa com piratas. Se eu fosse pirata, também poderia trocar este pé ruim por uma perna de pau!"
+042E|34|"Como posso fazer Cynthia feliz com a miséria que um estalajadeiro ganha, quando ela passa o dia contando todo aquele dinheiro na Casa da Moeda? Sei que não posso."
+042E|35|Casa da Moeda
+042E|36|feliz
+042E|37|"Conheço a natureza do coração, meu bom amigo. Exposta a somas tão grandes de dinheiro, ela vai começar a cobiçá-lo. Como não posso dar isso a ela, vai me deixar e entregar o coração a um homem rico. Talvez um comerciante ou um nobre. Só de pensar, meu sangue ferve."
+042E|38|"Quando se é estalajadeiro, é preciso correr o dia inteiro. Se alguém quer algo, és tu quem precisa providenciar!"
+042E|39|quarto
+042E|40|correr
+042E|41|"Corro tanto que fiquei com um pé ruim."
+042E|42|"Já sinto que ela está preocupada com nosso casamento. Sei que há algo errado entre nós."
+042E|43|"Ah, suponho que agora queiras um quarto! Pronto, é exatamente isso que quero dizer! São dez moedas de ouro por pessoa, por noite. Queres um quarto, não queres?"
+042E|44|"Estás carregando coisas demais para pegar a chave do quarto!"
+042E|45|"Aqui está a chave do teu quarto. Só vale até saíres da estalagem."
+042E|46|"Não tens ouro suficiente para um quarto aqui. Agora suponho que vais me contar como chegaste a tal estado lamentável. Pois não vou te ouvir!"
+042E|47|James enxuga a testa. "Ufa! Foi por pouco!"
+042E|48|"Por favor,
+042E|49|. Deixa-me um tempo para mim! No momento não estou cuidando da estalagem e quero continuar assim. Vem tratar da estalagem no horário comercial."
+042E|50|Repetes o que Cynthia te disse sobre ele. Um sorriso surge em seu rosto. "Ah, quem quer ser pirata, afinal? Eu ia odiar!" Dito isso, ele volta a limpar o balcão, mas notas que o sorriso continua ali.
+042E|51|"Ah, vais voltar querendo mais alguma coisa de mim! Eu sei que vais!"*
+042F|1|adeus
+042F|2|ofício
+042F|3|nome
+042F|5|Esta jovem e adorável taverneira é sensual e doce.
+042F|6|"Olá de novo!", diz a animada Jeanette.
+042F|7|"Jeanette, ao teu dispor!"
+042F|8|"Trabalho para Lucy no Javali Azul. Sirvo comida e bebida.
+042F|9|"Se quiseres alguma coisa, é só dizer! E, hã, dou um desconto se comprares de mim!"
+042F|10|"Ora, Sir Dupre! Que bom te ver de novo!"*
+042F|11|"Olá, milady! Pensei em provar de novo as boas bebidas do Javali Azul!"*
+042F|12|"Quando quiseres, milorde! Quando quiseres!"*
+042F|13|comprar
+042F|14|bebida
+042F|15|comida
+042F|16|"Trabalho de dia e à noite. Vem à taverna nessa hora, e conversamos mais!"
+042F|17|"Lucy cozinha bem. Recomendo tudo. Principalmente Folha-de-Prata."
+042F|18|Folha-de-Prata
+042F|19|"Prato maravilhoso. Prova!"
+042F|20|"Tens cara de quem precisa de uma boa bebida!"
+042F|21|"Ele falou de mim, foi? Pois que pense de novo! Não consigo me dar com a classe alta. Esses ricos burgueses são desagradáveis e egoístas. Além disso, estou apaixonada por outro."
+042F|22|outro
+042F|23|classe alta
+042F|24|"São todos iguais. Trabalham em castelos, têm pilhas de ouro e podem ter a mulher que quiserem! Já um humilde comerciante é o homem perfeito."
+042F|25|"É Willy, o Padeiro! Mas ele ainda não sabe!", diz ela, dando uma risadinha.
+042F|26|"Um momento, Jeanette! Entendeste tudo errado! Charles é um -criado-! És uma ignorante! Charles não é 'classe alta'! É tão da classe trabalhadora quanto tu! Willy é que é o comerciante rico! Se queres saber, Willy é que é desagradável e egoísta. Charles é um sonho!"
+042F|27|Explicas a Jeanette que Charles é um criado.
+042F|28|Jeanette pensa no que foi dito. "Tens razão! Não acredito que fui tão cega! Ah, Charles! Posso mesmo pensar em Charles! E ele é... tão bonito!" Jeanette solta um gritinho de alegria. "Vou flertar com ele de verdade na próxima vez que vier à taverna!"
+042F|29|"Adeus!"*
+0430|1|Vês uma mulher atraente de armadura, carregando um pequeno arsenal.
+0430|2|"Como posso te ajudar?", pergunta Amanda.
+0430|3|Contém tua mão!
+0430|4|adeus
+0430|5|ofício
+0430|6|nome
+0430|7|"Meu nome é Amanda."
+0430|8|"Minha meia-irmã e eu não temos ofício no momento. Viajamos em busca de paz interior, agora que nossa missão foi abortada."
+0430|9|paz interior
+0430|10|"Minha meia-irmã e eu não temos ofício além de servir à nossa missão."
+0430|11|missão
+0430|12|meia-irmã
+0430|13|seriam
+0430|14|serão
+0430|15|"Minha meia-irmã é Eiko. Ela, como eu, é uma guerreira treinada por Karenna nas artes do combate. Estudamos juntas, longa e duramente, para dominar as habilidades que
+0430|16| necessárias para nossa vingança."
+0430|17|"Nós duas nem nos conhecíamos antes da morte do nosso pai. Mas nos unimos como irmãs nas rigorosas disciplinas que aprendemos com nossa treinadora, Karenna de Minoc."*
+0430|18|"Sim. Dedicamos a vida à vingança por tanto tempo que nos sentimos à deriva, sem rumo. Precisamos encontrar um novo motivo para viver.~~"Pensamos em entrar para a Irmandade, pois eles orientam almas perdidas. Mas precisamos pensar mais. Ainda não temos certeza."
+0430|19|"Estamos na trilha do assassino do nosso pai."
+0430|20|assassino
+0430|21|"Nosso pai foi morto de modo muito violento por um ciclope cruel e terrível. Foi empalado em uma lança. Levou várias horas para morrer."~~Ela ergue o olhar, com os olhos brilhando. "Já viste alguém morrer de um ferimento na barriga,
+0430|22|? A agonia é inimaginável."
+0430|23|empalado
+0430|24|ciclope
+0430|25|"Rastreamos essa criatura há anos, desde que terminamos o treinamento. Nós a seguimos de uma ponta a outra de Britannia. Às vezes estava só um passo à nossa frente. Mas agora sabemos que estamos mais perto do que nunca."
+0430|26|"Quando o encontrarmos, não haverá escapatória. Queremos vingança e vamos tê-la!"*
+0430|27|"Nosso pai lutou bravamente pela vida. Não morreu fácil. Teve morte de herói. Embora possamos morrer na tentativa, pretendemos dar ao assassino uma morte digna de um verdadeiro vilão."
+0430|28|Eiko sorri com maldade.*
+0430|29|Explicas a Amanda o que descobriste. Kalideth enlouqueceu ao lutar com Iskander, e a origem dos problemas com a magia e com a mente dos magos, aquilo que de fato matou Kalideth, foi destruída.~~"Tu me roubaste minha vingança de direito! Como ousas!"
+0430|30|Eiko suspira, e seus ombros caem. "Vamos, irmã. Com a morte prematura do nosso pai agora resolvida, finalmente podemos deixar isso para trás. Agora podemos dedicar a vida a nós mesmas, em vez de ficarmos presas ao passado. É o melhor, confia em mim."*
+0430|31|Amanda balança a cabeça, atordoada e confusa. "Talvez tenhas razão, Eiko. Preciso pensar."*
+0430|32|Amanda se vira e soca a parede, depois desaba nela com um soluço. Depois de um momento, ela se endireita, mas não se vira para ti.~~"Não temas que eu continue minha vingança contra o ciclope. Não cheguei ao ponto de matar uma criatura por agir em legítima defesa.~"Mas preciso de um tempo para mim agora. Por favor, vai. Preciso pensar."
+0430|33|"Boa viagem para ti,
+0431|1|adeus
+0431|2|ofício
+0431|3|nome
+0431|4|Vês um lutador de olhos intensos e temperamento sério.
+0431|5|"Sim, Avatar?", pergunta Denby.
+0431|6|"Eu sou Denby."
+0431|7|"Sou treinador. Especializo-me em uma forma de combate que depende da inteligência e da capacidade física para ativar pequenos efeitos mágicos. Mas não sou mago. Sou lutador."
+0431|8|treinar
+0431|9|lutador
+0431|10|efeitos mágicos
+0431|11|"Por exemplo, ensino uma combinação de exercícios físicos e mentais que aumenta a inteligência. Isso, por sua vez, dá vantagem a quem deseja praticar magia."
+0431|12|"Porém, deves saber que a magia não está funcionando em Britannia ultimamente. É um fenômeno moribundo. Ninguém entende por quê. Ainda assim, meu treino deve aumentar as chances de lançar feitiços de quem usa magia, além da habilidade de luta."
+0431|13|"Embora seja lutador, dediquei a vida à paz. Já houve luta demais no mundo. Que a história cuide das qualidades hostis que existem no homem. Acredito em usar minhas habilidades como dissuasão."
+0431|14|"Meu preço pelo treino é de 75 moedas de ouro. Tua bolsa aprova?"
+0431|15|Denby faz uma mesura. "Lamento que meu preço seja alto demais para ti. Talvez em outra ocasião percebas o valor dos meus serviços."
+0431|16|"Por favor, volta durante o dia, se quiseres treinar."
+0431|17|Denby junta as palmas das mãos e faz uma mesura.*

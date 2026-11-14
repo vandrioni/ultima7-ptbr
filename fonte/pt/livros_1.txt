@@ -1,0 +1,284 @@
+0282|1|Este @não é um @livro válido
+0282|2|~~ ~~GUIA DE MORGAN PARA ROMANCES INACABADOS~~  ~~por Morgan*
+0282|3|~~     Um discurso esclarecedor sobre o enigma dos tomos em branco.
+0282|4|~Começando com os mistérios até então não resolvidos do vazio...*Página 2*Página 3*Página 4*Página 5*Página 6*Página 7
+0282|5|~~ ~~ "COMO A MORTE AFETA AQUELES QUE TRABALHAM COM ELA COM REGULARIDADE"*
+0282|6|Dia 1: O sujeito (Tiery) parece bastante amigável e disposto a aceitar minha companhia.~
+0282|7|Dia 2: O sujeito exibe um senso de humor estranho, muito mórbido.~
+0282|8|Dia 3:  Sem contato com o sujeito.~
+0282|9|Dia 4: O sujeito faz referências contínuas a conversas recentes com os ocupantes do cemitério.~
+0282|10|Dia 5: ...
+0282|11|MEU CADERNO por Alagner~~
+0282|12|Estes são os meus apontamentos a respeito da organização conhecida como A Irmandade.
+0282|13|Embora A Irmandade pretenda ser um grupo de otimistas com uma filosofia chamada 'Tríade da Força Interior', há muitas falácias que podem ser percebidas por um exame cuidadoso dos 'valores' do grupo.
+0282|14|O primeiro 'valor' é Busca a Unidade. Isso implica que todos devemos trabalhar juntos em harmonia e rumo a um objetivo na vida. Contudo, um exame cuidadoso desse preceito revela que os membros da Irmandade se consideram um grupo de elite, e um grupo preconceituoso, aliás. Eles tendem a acreditar que, se alguém não está a favor deles, então está de fato contra eles! E se alguém está contra eles, que a sorte acompanhe essa pessoa, pois ela pode muito bem ter um fim trágico!
+0282|15|O segundo 'valor' é Confia em Teu Irmão. Isso implica que cada membro confia implicitamente nos outros membros da Irmandade, e que cada um fará favores ou atos pelo outro sem questionar. Por outro lado, isso pode significar que um membro deve fazer o que o outro diz, INDEPENDENTEMENTE das implicações do ato. Em outras palavras, 'faz o que eu digo e não questiones!' parece ser o subtexto oculto desse preceito.
+0282|16|O terceiro 'valor' é O Mérito Precede a Recompensa. Se alguém faz boas ações pela Irmandade, então será recompensado. O outro lado da moeda, é claro, é que se alguém NÃO faz boas ações pela Irmandade, então receberá a sua JUSTA recompensa! Na Irmandade, uma 'recompensa' pode ser tanto 'boa' quanto 'má'!
+0282|17|A Irmandade vem enganando as massas de Britannia há vinte anos. Eles estão ficando cada vez mais fortes. Após um estudo cuidadoso, cheguei à conclusão de que o grupo está servindo a alguma entidade superior e malévola, referida pelo círculo interno da organização como 'O Guardião'. Mais informações precisam ser obtidas sobre O Guardião, mas tenho certeza de que ele é muito perigoso.
+0282|18|A Irmandade parece estar organizada em três graus distintos de membros. O Grau Um consiste nas massas gerais de inocentes ingênuos que se juntaram pensando que suas vidinhas patéticas serão ajudadas de alguma forma. O Grau Dois consiste nos vários líderes de filiais que compõem o círculo interno de líderes da Irmandade.
+0282|19|Há também um Grau Três -- aqueles líderes da Irmandade que ocupam posições administrativas dentro do grupo: homens como Batlin, e o misterioso casal Elizabeth e Abraham, que viajam pelo país distribuindo os fundos da Irmandade. (Pouco se sabe sobre esses dois -- diz-se que são gêmeos -- irmão e irmã.) Acredito que os poucos membros do Grau Três estão em comunicação direta com O Guardião e creio que servirão como seus tenentes caso O Guardião venha a conquistar o poder na terra.
+0282|20|O Guardião já promete ser uma ameaça poderosa. A magia em Britannia piorou muito nos últimos anos. Acredito que O Guardião tenha feito algo para causar esse mal. Poucas pessoas notaram que o problema de Britannia com os Portais Lunares -- o fato de estarem tão instáveis -- ocorreu mais ou menos na mesma época. Conclui-se que O Guardião é muito provavelmente o responsável por essa grave praga.
+0282|21|O Guardião também possui algum tipo de poder que lhe permite falar e 'encantar' inocentes ingênuos para que se juntem de bom grado à Irmandade e se tornem membros do Grau Um. Esses cordeiros infelizes muito provavelmente se tornarão escravos do Guardião caso ele chegue ao poder.
+0282|22|Depois que eu tiver obtido provas suficientes de minhas teorias a respeito da Irmandade, apresentarei este caderno ao próprio Lord British e livrarei Britannia desses fascistas mentirosos e muito perigosos.
+0282|23|OBSERVAÇÕES SOBRE A PEDRA-NEGRA, por Rudyom, o Mago~~
+0282|24|A misteriosa substância conhecida como Pedra-Negra é completamente indestrutível. Somente por meios mágicos ela pode ser moldada e esculpida.
+0282|25|A Pedra-Negra pode ser encontrada em pequenas quantidades debaixo da terra, às vezes perto de veios de minério de ferro ou chumbo.
+0282|26|A Pedra-Negra pode ser escavada por meios convencionais, mas derretê-la em uma substância maleável é impossível, exceto por magia.
+0282|27|Descobri que uma combinação de energia elétrica e energia magnética tem um efeito profundo sobre a substância. Juntas, essas propriedades fazem com que a Pedra-Negra se torne permeável, isto é, pode-se atravessar a substância com a mão como se fosse água!
+0282|28|Estudos adicionais revelam que a Pedra-Negra pode funcionar como um dispositivo de teletransporte se magia, energia elétrica, energia magnética e o alinhamento correto dos corpos celestes agirem juntos sobre a substância. Esta teoria ainda precisa ser testada.
+0282|29|O transmutador de Pedra-Negra que criei a partir de uma velha varinha não funciona. Ele deveria disparar cargas elétricas e magnéticas na Pedra-Negra, mas tudo o que faz é fazer a substância explodir! (Devo ter cuidado para não deixar o transmutador cair em mãos erradas. Apontá-lo para uma grande quantidade de Pedra-Negra pode produzir uma explosão devastadora!)
+0282|30|Devo parar por hoje. As dores de cabeça que têm me atormentado pioraram. Estou esquecendo cada vez mais coisas. Muito em breve, receio, esquecerei como lançar feitiços simples. Acredito que algo possa estar afetando o éter mágico. Mas não posso ter certeza...
+0282|31|~~ ~~ UM ESTRANHO NUMA TERRA ESTRANHA~~ ~~por Robert Heinlein~~Primeira Edição*
+0282|32|As lutas de um indivíduo de outro planeta que encontra dificuldade em se assimilar à sua nova sociedade e cultura.
+0282|33|~~ ~~CALHAMBEQUE MÁGICO~~ ~~por Ian Fleming*
+0282|34|Esta maravilhosa história infantil sobre um carro que podia voar vem agradando a jovens e adultos por muitas gerações.
+0282|35|~~ ~~O MÁGICO DE OZ ~~ ~~por Frank L. Baum*
+0282|36|O conto de uma garotinha, Dorothy, que, com seu cão, Totó, viaja através de redemoinhos e magia para uma terra fantasiosa chamada Oz. A busca de Dorothy por ideais nessa terra lhe rende três novos amigos. O primeiro, um espantalho sem cérebro, cuja sabedoria suprema lhe ensina o princípio da Verdade. O segundo, um homem de lata sem coração, cuja devoção imorredoura lhe mostra o princípio do Amor. Finalmente, Dorothy encontra um leão covarde, que, enfrentando todos os perigos para salvá-la, demonstra o princípio da Coragem.
+0282|37|~~ ~~ A AVENTURA DE ARREPIAR OS CABELOS DE HUBERT ~~ ~~por Bill Peet*
+0282|38|Hubert, o Leão, era altivo e vaidoso, E da elegante juba, muito orgulhoso. ~Mas vaidade assim não é nada exemplar, E Hubert, o Leão, logo ia tropeçar. ~Um dia, ao afiar suas garras na pedra, Sofreu um choque horrível que a alma requebra.
+0282|39|~Uma faísca ardente voou pelo ar, Caiu na cabeça e fez a juba queimar. ~Com um rugido surpreso, correu como um raio, Pela selva até o Riacho Zamboozi, sem desmaio. ~Saltou num grande tchibum! num banho de espuma, E emergiu só com tocos, sem crina nenhuma. ~A princípio olhou fixo, de boca aberta, Para a nuvem de fumaça ao sul, encoberta.
+0282|40|Então apalpou atrás das orelhas com a pata E percebeu o pior dos temores que o mata. ~'Estou arruinado', gritou, 'oh, o que vou fazer! Prefiro a morte ou num zoológico viver! ~E se alguém me vir, oh, que grande vergonha, É melhor achar um esconderijo onde me ponha!'
+0282|41|~~REGISTROS DA ALTA CORTE DE YEW~~ ~~ ~~
+0282|42|... Gancho -- Sabe-se que Gancho é um assassino extremamente perigoso, um pirata que deixou seu próprio bando de patifes para se tornar um assassino de aluguel para quem quer que pague o seu preço. Acredita-se que ele esteja ligado a pelo menos quatorze assassinatos em Britannia. Todas as vítimas foram mutiladas com um objeto afiado que se acredita ser obra de uma mão de gancho.
+0282|43|     Não se sabe onde Gancho reside, mas muitos acreditam que ele tem um esconderijo secreto em Buccaneer's Den. Seu avistamento mais recente confirmou que ele está viajando com um gárgula guerreiro chamado Forskis.~~
+0282|44|... Kellin... é procurado em vários municípios por roubo. Ele usa muitos vulgos, incluindo Tervis, Kreg e Hodge. Foi visto pela última vez perto da floresta de Yew e acredita-se que tenha se escondido.~~
+0282|45|... Sullivan... é procurado em vários municípios por fraude, roubo e outros pequenos crimes. Sabe-se que ele é membro da Irmandade, embora A Irmandade tenha negado qualquer conhecimento de tal membro. Em muitos relatos dos crimes do homem, as vítimas declararam que ele afirmava ser o Avatar.
+0282|46|Morfin de Paws, Livro-Razão de Vendas de Veneno*
+0282|47|~~ ~~...Julho, 0359:~Venda - 3 frascos - 300~Venda - 5 frascos - 480~ Agosto, 0359:~Venda - 12 frascos - 1100~Outubro, 0359:~Venda - 9 frascos - 880~Dezembro, 0359:~Venda - 10 frascos - 1000~Venda - 5 frascos - 500~ Fevereiro, 0360:~Venda - 6 frascos - 590~Venda - 4 frascos - 400~Venda - 5 frascos - 500~Abril, 0360:~Venda - 6 frascos - 620~Setembro, 0360~ Venda - 5 frascos - 500~Venda - 5 frascos - 480~Novembro, 0360:~ Venda - 10 frascos - 990~Janeiro, 0361:~Venda - 12 frascos - 1200...
+0282|48|~~ ~~ULTIMA: AS AVENTURAS DO AVATAR ~~ ~~por Rusel DeMaria e Caroline Spector*
+0282|49|Nas páginas deste tomo estão os detalhes das muitas façanhas aventureiras do Avatar, começando logo após a destruição de Exodus. Os detalhes neste livro são incrivelmente precisos, e as descrições devem se mostrar surpreendentemente vívidas.
+0282|50|~~ ~~ ~~ ~~ TUDO O QUE UM AVATAR DEVE SABER SOBRE SEXO:*
+0282|52|~~ ~~ENCICLOPÉDIA BRITANNIA ~~ ~~Volume I. A - E.*
+0282|53|Mais um volume de uma longa série de livros detalhando cada localização geográfica e personagem histórico conhecidos. Esta obra abrange desde Aakara, o primeiro prefeito de Trinsic, até Exodus, a vil cria de Mondain e Minax.
+0282|54|~~ ~~ENCICLOPÉDIA BRITANNIA ~~ ~~Volume II. F - L.*
+0282|55|Eis mais um volume de uma longa série de livros detalhando cada localização geográfica e personagem histórico conhecidos. Esta obra abrange desde Faalga, o antigo sábio dos répteis, até o Lycaeum, a renomada biblioteca que agora faz parte de Moonglow.
+0282|56|~~ ~~ENCICLOPÉDIA BRITANNIA~~ ~~Volume III. M - P.*
+0282|57|Eis mais um volume de uma longa série de livros detalhando cada localização geográfica e personagem histórico conhecidos. Este tomo abrange desde Kanos, uma torre histórica na antiga Yew, até Pusmoran, o criador do raramente usado ponto de vista em quarta pessoa.
+0282|58|~~ ~~ENCICLOPÉDIA BRITANNIA~~ ~~Volume IV. Q - U.*
+0282|59|Eis mais um volume de uma longa série de livros detalhando cada localização geográfica e personagem histórico conhecidos. Este livro abrange desde Quaaxetlornicom, a fera mitológica da neve do Norte, até Utopia, a manifestação proposta do consagrado conceito de uma sociedade perfeita.
+0282|60|~~ ~~ENCICLOPÉDIA BRITANNIA~~ ~~Volume V. V - Z.*
+0282|61|Eis mais um volume de uma longa série de livros detalhando cada localização geográfica e personagem histórico conhecidos. Este tomo abrange desde Vargaz, contador de histórias contemporâneo e compilador de parábolas lendárias, até Zyand, uma ilha pré-histórica.
+0282|62|~~ ~~A CHAVE PARA O PORTAL NEGRO.*
+0282|63|~~ ~~ ~~As páginas encadernadas neste livro contêm informações de pistas bem documentadas das fontes inestimáveis da Origin Systems.
+0282|64|~~ ~~PEÇAS REUNIDAS ~~ ~~por Raymundo.*
+0282|65|Abrigadas dentro desta antologia de obras teatrais estão grandes peças como "Três em uma Braguilha", "As Provações do Avatar", "O Plagiador", "Pista", "Polegares para Baixo" e várias outras peças premiadas. Para conveniência na produção, vários figurinos sugeridos e técnicas de maquiagem estão listados no final.
+0282|66|~~ ~~SEM TEMPO PARA DANÇAR~~ ~~por B.A. Morler.*
+0282|67|O maravilhoso retrato da vida atarefada de dois estudiosos diligentes, presos entre as exigências de um capataz autoritário e a pressão do tempo.
+0282|68|~~ ~~O SILÊNCIO DA CASTIDADE ~~por I.M. Munk.~~
+0282|69|O tratado sobre os monges da Irmandade da Rosa, incluindo como eles se comparam aos seus estereótipos.*
+0282|70|...Um equívoco comum é que os monges ainda se apegam à noção ultrapassada de que "o silêncio é de ouro". Embora este fosse, talvez, um preceito que eles apoiavam até 0103, os monges da renomada Abadia da Empatia não fazem mais questão de permanecer mudos...*
+0282|71|...Não há dúvida de que os monges amam o vinho. Não apenas existem mais histórias de monges centradas na criação do vinho, mas qualquer visita à Abadia revelará o quanto de todo o edifício é dedicado à elaboração da deliciosa mistura...
+0282|72|~~ ~~ASSASSINATO POR MONGBAT~~ ~~por J. Dial.*
+0282|73|Esta obra extraordinária retrata um suspense fascinante, mas sangrento demais. Capítulo após capítulo descreve maneiras inovadoras e impressionantes de estripar pessoas e animais.
+0282|74|~~ ~~GOLFINHO NAS DUNAS~~ ~~por Pietre Hueman.*
+0282|75|Contido nas páginas deste livro está o que parece ser uma alegoria para as relações familiares humanas. A obra é obviamente ficção, mas os subtons sugerem um extenso estudo por parte de Hueman. Na metade da obra, o ponto de vista muda, permitindo ao leitor ver múltiplos lados de cada questão.
+0282|76|~~ ~~MANDÍBULAS~~ ~~por Peter Munchley.*
+0282|77|Guardado entre as capas deste livro está um romance de ação e aventura sobre uma criatura marinha devoradora de homens que aterroriza uma pequena cidade costeira por vários meses.
+0282|78|~~ ~~O LIVRO DA IRMANDADE~~ ~~por Batlin de Britain.*
+0282|79|Bom dia para ti, gentil amigo e viajante! Não importa a hora do dia em que estejas lendo isto - não importa a hora do relógio - digo-te bom dia porque este exato momento traz para ti a chegada da alvorada. A alvorada, como todos sabem, é o momento em que vem a iluminação. A alvorada marca o fim da longa noite escura. É o momento que marca um novo começo. É minha humilde esperança que estas palavras possam ser para ti um alvorecer, ou pelo menos, uma espécie de despertar...
+0282|80|~~ ~~LORD BRITISH~~A biografia do governante de longa data de Britannia~~ ~~ por K.Bennos*
+0282|81|     ...Embora muitos se lembrem de que Lord British já foi apenas um de oito monarcas (na época em que as terras eram conhecidas como Sosaria), poucos sabem que ele nem sequer é nativo de nossa adorável Britannia. Sua origem é de outro mundo, do qual ele entrou no nosso por meio de um portal lunar vermelho (De fato, é através desse mesmo tipo de portal que o lendário Avatar supostamente entra em Britannia.) Como governante de um dos oito reinos, ele foi fundamental na escolha de um campeão para enfrentar Mondain, Minax e Exodus.~
+0282|82|     Quando a terrível máquina, Exodus, foi derrotada, foi atrás de Lord British que todo o povo de Sosaria se uniu. A terra unificada passou a ser conhecida como Britannia, com Lord British como o único monarca. Embora jamais se possa dizer que ele governa com mão tirânica. Seu reinado sempre foi de Verdade, Amor e Coragem, apoiado por sua crença suprema nas oito virtudes.~
+0282|83|     Foi Lord British quem teve a visão de convocar uma busca pelo Avatar (que também calhou de ser o campeão dos dias de Sosaria), e quem deu prosperidade e felicidade ao povo.~
+0282|84|     Então veio o seu misterioso desaparecimento, quando o Estranho que se tornou o Avatar foi chamado por seus companheiros para ajudar na busca pelo monarca perdido. Nota como Lord Blackthorn, afetado pelos Senhores das Sombras, rapidamente transformou as belas terras de Britannia em um lugar de terror. Mas o Avatar encontrou nosso nobre Lorde, e Britannia foi restaurada ao seu antigo estado pacífico.~
+0282|85|Então vieram os gárgulas, e nosso honrado soberano solicitou atenciosamente o retorno do Avatar...
+0282|86|~~ ~~UM GÁRGULA COMO EU~~ ~~por Darok.*
+0282|87|     Dentro desta obra encontra-se um romance fascinante sobre um humano que se passa por gárgula para ver como é a vida sob o ponto de vista gárgula. A história é uma mistura notável de fatos históricos e divertidos de encontros com muitos gárgulas.~
+0282|88|     Uma ênfase particular da obra é a importância da estrutura familiar dos gárgulas. Como não há evidências de que os gárgulas tenham gênero, é curioso quão próxima é a relação que os gárgulas "pais" mantêm com seus filhos (presumivelmente) adotivos.~
+0282|89|As atitudes parecem semelhantes à forma como os gárgulas alados, mais inteligentes, tratam os sem asas. Há um ar de condescendência, mas os sentimentos de cuidado ainda existem, como se os sem asas fossem crianças a serem protegidas e vigiadas pelos alados.
+0282|90|~~ ~~SER OU NÃO SER~~ ~~por Wislem.*
+0282|91|Ser as palavras que compõem a cartilha completa da língua gárgula, projetada para educar a jovem mente gárgula, tanto alada quanto sem asas.
+0282|92|~~ ~~LIVRO DA PROFECIA~~ ~~por Naxatilor, o Vidente*
+0282|93|     Uma antiga profecia fala dos últimos dias. Quando o fim do nosso mundo chegará. Três sinais precederão o fim. Três vezes um ser de grande mal virá à nossa terra, e por isso se saberá que o fim está próximo.~
+0282|94|     Este maligno é de outra raça, que o considera um grande profeta. Contudo, este falso profeta não segue os princípios de Controle, Paixão e Diligência.~
+0282|95|     Um dia o falso profeta virá e profanará nosso santuário mais sagrado. E o falso profeta roubará nosso artefato mais sagrado, o Códice da Sabedoria Suprema.~
+0282|96|     Este será o primeiro sinal do fim.~
+0282|97|     Então, está escrito, o falso profeta descerá às profundezas das entranhas da terra. E o falso profeta fará o mundo subterrâneo desmoronar. Isso fará com que grandes terremotos despedacem o nosso mundo, e haverá um tempo de praga e fome.~
+0282|98|     Este será o segundo sinal do fim.~
+0282|99|     Uma última vez o profeta virá. Desta vez, o falso profeta virá com um bando de guerreiros. E eles destruirão tudo o que resta da raça gárgula.~
+0282|100|Há apenas uma maneira de evitar esta profecia: É pelo sacrifício do falso profeta.
+0282|101|~~ ~~O LIVRO DOS MANTRAS ESQUECIDOS.*
+0282|102|akk~hor~kra~maow~detra~sa~nok~spank~a~mi~ah~xiop~yof~ow~ta~goo~ si~yam~vil~wez~forat~asg~sem~tex~as~hiy~eyac~hodis~ni~ baw~fes~upa~yuit~swer~xes~led~zep~bok~mar~sak~ces~blah~swu...
+0282|103|~~ ~~COMANDANTE ATINGIDO~~ ~~por Gilberto.*
+0282|104|Este tomo é a história fantasiosa de um homem que, junto com vários camaradas, ganha acesso a um veículo voador -- muito parecido com uma carroça -- e usa suas habilidades para lutar contra terroristas e monarcas despóticos que empregam mercenários usando suas próprias carroças voadoras.
+0282|105|~~ ~~E O FOGO-FÁTUO LEVOU~~ ~~por Margareta Mitchellino.*
+0282|106|Este romance, supostamente escrito por uma jovem cigana, retrata os dias dourados de Britannia. Repleta de pequenas anedotas que Mitchellino afirma virem de seu povo, a obra é bastante divertida.
+0282|107|~~ ~~O TREINO DE KARENNA~~ ~~por Karenna.*
+0282|108|Encontrado dentro deste volume de encadernação simples está um manual de treinamento de combate e exercícios. A obra fornece ilustrações simples, porém completas, demonstrando uma variedade de passos que não só incapacitarão um oponente, mas também ajudarão na boa circulação cardiovascular.
+0282|109|~~ ~~O TREINO DE GRAVIDEZ DE KARENNA~~ ~~por Karenna.*
+0282|110|Aqui estão muitas palavras de sabedoria para uso no âmbito do combate e exercício para mulheres grávidas. Os desenhos incluídos ilustram perfeitamente, em detalhes explícitos, como essas formas diferem dos estilos mais convencionais e como a gravidez realmente afeta as habilidades de luta.
+0282|111|~~ ~~O TREINO DE CORPO INTEIRO DE KARENNA~~ ~~por Karenna.*
+0282|112|Encontradas nas páginas deste manual de treinamento de combate e exercícios estão palavras que expandem a edição original. Infelizmente, esta obra recebeu muito menos atenção do que as outras duas de Karenna.
+0282|113|~~ ~~OS CINCO ESTÁGIOS DO CUIDADO COM O GRAMADO~~ ~~por A.P. Berk.*
+0282|114|Este é o retrato brilhante e espirituoso das travessuras bem-humoradas de dois jovens garotos durante um verão muito quente em Britannia. Do cortejo à prática de esgrima, a dupla nunca parece conseguir evitar problemas. Embora os garotos cresçam até o final da história, eles não parecem perder todo o seu instinto juvenil.
+0282|115|~~ ~~E ENTÃO SURGIU KAREN... ~~ ~~por B. MacDae*
+0282|116|Nas páginas deste tomo estão palavras que relatam a história de como a vida de um homem foi mudada por uma mulher, tanto durante o relacionamento quanto depois. O conto é agridoce, mas ambos sobrevivem para se tornarem pessoas mais felizes e com melhores perspectivas de vida.
+0282|117|~~ ~~AS COMPLEXIDADES INTRÍNSECAS DE INVESTIGAR UMA NOVA ESPÉCIE DE FLORA NA TERRA DE BRITANNIA~~ ~~por Perrin*
+0282|118|Este periódico científico descreve, com exemplos, o processo pelo qual se estuda a vida vegetal. O livro é dividido em múltiplas seções, uma para o leigo, uma para o amador e uma para o estudioso erudito, e inclui um aviso sobre as dificuldades de coletar espécimes dos pântanos venenosos.
+0282|119|~~ ~~MUNDO EM ANEL ~~ ~~por Larry Niven*
+0282|120|Aqui jazem as palavras que contam as aventuras a serem vividas no espaço entre Britannia e os céus. A obra, embora ficcional, propõe que existem muitas terras desconhecidas que ficam entre Britannia e outros sóis.
+0282|121|~~ ~~GUIA DE REFERÊNCIA DO BOTICÁRIO~~ ~~por Fetoau*
+0282|122|É expectativa do autor que estejas lendo isto para te familiarizares com os efeitos de várias poções com base em sua cor. A primeira parte desta obra discutirá tais aspectos, com as páginas restantes cobrindo os materiais e passos necessários para fazer tais criações alquímicas.*
+0282|123|     Definições:~~Poção preta: Beber isto tornará o indivíduo invisível por vários minutos.~Poção azul: Esta mistura colocará quem a beber em um sono profundo.~Poção laranja: Esta poção despertará um indivíduo que foi colocado para dormir magicamente.~Poção roxa: Esta preparação fornecerá proteção mágica por vários minutos de luta intensa.~Poção branca: Esta poção fornecerá um pouco de iluminação, muito parecida com a de uma vela, por alguns minutos.~ Poção amarela: Esta mistura poderosa dará auxílio curativo às feridas de quem a beber.~~AVISO: Poção verde: Esta poção é uma toxina perigosa e envenenará quem a beber, possivelmente matando o indivíduo.~ Poção vermelha: Esta bebida fabulosa curará a maioria dos venenos, incluindo aqueles adquiridos das lesmas nos pântanos e o contraído ao beber uma poção VERDE.*
+0282|124|Esta próxima seção detalha como se pode recriar da melhor forma essas preparações extraordinárias...
+0282|125|~~ ~~A MAGIA E A ARTE DA MANUTENÇÃO DE CAVALOS E CARROÇAS*
+0282|126|     Este longo tomo contém joias maravilhosas de sabedoria a respeito de todos os aspectos da vida. As palavras exaltam o valor dos prazeres básicos e comuns e denunciam a relevância que os bens materiais têm para a felicidade. A filosofia é simples o bastante para ser facilmente compreendida, mas completa o suficiente para ser bastante abrangente.~
+0282|127|A principal ironia do título é evidente para qualquer um que já tenha cuidado de um cavalo, pois, como qualquer cavalariço ou dono de cavalo pode atestar, cavalos não precisam de comida nem de descanso.
+0282|128|~~ ~~O LIVRO DE ARTE PERFORMÁTICA DE JESSE~~ ~~por Jesse.*
+0282|129|     Esta antologia está repleta de muitos roteiros de arte performática. O autor, um ator britanniano controverso e excêntrico, sustenta que muitos aspectos tanto da atuação quanto da arte performática são bastante semelhantes.~
+0282|130|...Considera o ator. Ele usa diálogos, expressões faciais e movimentos para transmitir suas falas. Suas ações, chamadas de PERFORMANCE, combinadas com o roteiro do dramaturgo, expressam uma emoção ou uma mensagem. O artista performático usa exatamente as mesmas técnicas. A única exceção possível é que ele é tanto o escritor QUANTO o intérprete. De fato, a prática de muitas facetas da arte performática pode aprimorar a habilidade de um ator...
+0282|131|~~ ~~A ARTE DA ESCRITA~~ ~~por Perrin*
+0282|132|Nestas páginas encontra-se um tratado sobre o valor da alfabetização e das habilidades adequadas de escrita. Os primeiros capítulos discutem brevemente os vários elementos da boa literatura. O texto subsequente analisa as qualidades dos elementos para determinar -por que- eles são essenciais para uma literatura de qualidade. O ensaio termina com uma descrição do processo pelo qual um escritor promissor pode aplicar o que aprendeu para construir uma prosa melhor.
+0282|133|~~ ~~ESSA CERVEJA PRECISA DE COLARINHO! ~~ ~~por Yongi*
+0282|134|Aqui encontram-se muitas receitas para as mais deliciosas bebidas alcoólicas. As páginas não só estão repletas de descrições dos vários processos pelos quais se produzem essas bebidas, mas também de um grande número de sugestões de métodos de servir. Além disso, o índice no final referencia cada bebida por tipo -e- cor.
+0282|135|~~ ~~O GUIA DO PROVISIONADOR PARA EQUIPAMENTOS ÚTEIS~~ ~~por Dell*
+0282|136|     Enquanto a maioria dos fornecedores fala maravilhas sobre a eficácia de uma boa espada ou de uma armadura feita sob medida, sinto pessoalmente que um equipamento de exploração adequado é muito mais necessário.~
+0282|137|     Considera isto, caro leitor. Embora possas vir a encontrar um urso selvagem em tuas viagens, ou, ainda menos provável, um troll, sem dúvida precisarás de equipamentos muito mais mundanos.~
+0282|138|Estarás possivelmente fora das muralhas da cidade quando a escuridão chegar? Então compra uma tocha. E como carregarás tuas provisões? Uma mochila se mostrará necessária. E que tal um recipiente para o teu refresco? Compra um jarro ou balde. Quanto a...
+0282|139|~~ ~~OS RUDIMENTOS DA ARMARIA~~ ~~por Legh*
+0282|140|Este livro sobre heráldica não apenas descreve várias casas para facilitar o reconhecimento, mas também demonstra elementos usados em sua concepção. Assim, este livro também permitirá ao leitor formalizar um símbolo heráldico próprio.
+0282|141|~~ ~~A BIOPARAFÍSICA DAS ARTES DA CURA~~ ~~por Lady Leigh*
+0282|142|     Dentro deste exame bastante profundo e complexo da cura estão as ideias consideradas -o- texto definitivo sobre curar feridas, curar venenos e ressuscitar os mortos recentes. Nele podem ser encontrados remédios sugeridos para qualquer doença conhecida em Britannia, incluindo a temida Doença de Zoradin, que causa perda de visão seguida de extrema sensibilidade ao ruído.~
+0282|143|Além disso, o livro lista alguns dos efeitos colaterais da cura e do tratamento, como aumento de apetite, inquietação intensa e leves crises de tontura. Embora não seja bom como introdução à cura para iniciantes, o tomo é perfeito para o curandeiro experiente.
+0282|144|~~ ~~DE QUE COR É A TUA LÂMINA? ~~ ~~por Menion*
+0282|145|O primeiro passo para forjar uma espada com eficácia é encher um cadinho com metal. Em seguida, com o fole, o fogo deve ser tornado extremamente quente. Quando a chama não continuar mais a crescer em seu brilho, coloca o cadinho no fogo para derreter o metal.~
+0282|146|     Depois, despeja o metal derretido no molde da lâmina e deixa esfriar. Cuidado! O cadinho está a uma temperatura extremamente alta. Levanta a lâmina resfriada do molde. Aquece novamente o fogo e coloca a lâmina lá dentro. Mas tem cuidado para não deixá-la perder a forma. Apenas deixa-a lá tempo suficiente para que a lâmina se torne maleável.~
+0282|147|     Quando estiver pronta, termina de moldá-la na bigorna com o martelo. Quando tiveres formado uma lâmina no formato desejado, usa o barril de têmpera para resfriar o metal. Ele endurecerá rapidamente, portanto certifica-te de que a lâmina esteja tão afiada quanto desejas que ela seja.~
+0282|148|Tudo o que te resta fazer agora é colocar o pomo sobre a espiga. Dá um certo trabalho fazer uma espada fina e resistente, mas a arma pronta vale muito a pena!
+0282|149|~~ ~~O MANUAL DO FERREIRO~~ ~~por Christopher*
+0282|150|Neste livro podem ser encontrados os detalhes da metalurgia fina. Os capítulos são divididos em seções relacionadas ao tipo específico de forja. Armeiros só precisam ler os capítulos sobre armaduras, forjadores de armas só precisam ler os capítulos sobre forja de armas, e os ferreiros ficam com os capítulos restantes, que discutem desde ferraduras até portões de ferro.
+0282|151|~~ ~~TREZE MESES EM UM ANO~~ ~~por Euralyn*
+0282|152|Este épico detalha uma guerra longa e feroz entre espadas e feitiços em uma terra fictícia chamada Corellethra. A história gira em torno de uma família de feiticeiros. Em uma tentativa de usurpar o poder de seu pai, o irmão mais novo trama um plano maligno de parricídio e deve ser detido por um grupo externo de mercenários.
+0282|153|~~ ~~O DIA EM QUE NÃO FUNCIONOU~~ ~~por R. Allen G.*
+0282|154|Esta coleção de ensaios detalha as dificuldades de supervisionar um grupo de desajustados bem-intencionados em um ambiente mecânico -- especialmente quando o supervisor também é um desajustado!
+0282|155|~~ ~~NINGUÉM SAI~~ ~~por R. Allen G.
+0282|156|~~ ~~A continuação de O DIA EM QUE NÃO FUNCIONOU.*
+0282|157|Este breve tomo oferece uma visão sobre por que novas engenhocas mecânicas nem sempre funcionam no prazo acordado entre o mecânico e o supervisor, apesar de quão construídas possam parecer. Além disso, a obra discute como lidar com a apresentação das reclamações aos funileiros que trabalharam nelas, e como persuadi-los a terminar o trabalho independentemente de quão cansados estejam e de quão tarde da noite seja.
+0282|158|~~ ~~UM GUIA COMPLETO DE MINERAIS, PEDRAS PRECIOSAS E SEMIPRECIOSAS DE BRITANNIA~~ ~~por B. Ledbetter*
+0282|159|     Aqui podem ser encontradas as descrições de uma pletora de rochas e gemas.~
+0282|160|     ...Pode-se encontrar chumbo em uma variedade de veios. Embora seja um minério comum, o chumbo é usado com tanta frequência em itens como ferraduras que é um metal valioso de se obter.~
+0282|161|     ...O ouro é bastante raro. Embora geralmente sem função prática, o ouro manteve seu valor por sua própria raridade. A forma refinada é tão cheia de brilho que muitos o dão aos seus amantes como provas de afeto. É um boato bem conhecido que quem ama o suficiente para dar ouro ama o suficiente para permanecer fiel.~
+0282|162|...A pedra-negra é uma substância estranha, descoberta apenas recentemente. Embora pareça haver pouco interesse nela, e ainda menos utilidade para ela, um pequeno punhado de experimentadores notou que ela tem um efeito profundo sobre a magia (embora esses mesmos pesquisadores se recusem a comentar sobre o que, exatamente, o material faz)...
+0282|163|~~ ~~ÁRVORES, E MUITO MAIS! ~~ ~~por Ben*
+0282|164|     Anteriormente intitulado: MINHA VIDA COMO LENHADOR, este volume clássico agradou aos leitores há mais de dois séculos. Grande parte dele lê-se como um diário, com comentários bem-humorados adicionados pelo autor entre grupos de registros.~
+0282|165|     Dia sete: Hoje recebi mais um pedido de toras.~~
+0282|166|     Dia onze: Estou espantado com a frequência com que as pessoas estão solicitando meus serviços. Não há mais dúvida alguma quanto aos boatos sobre o rápido crescimento nas áreas urbanas de Britannia.~~
+0282|167|     Dia dezesseis: Encontrei uma nova espécie de árvore. Tem folhas de aparência prateada que brilham e crescem bastante. O tamanho indica que as árvores vivem muito tempo, mas crescem lentamente.~~
+0282|168|     Dia vinte e oito: Tive um pedido estranho por algumas dessas novas árvores "Folha-de-Prata".~~
+0282|169|     Dia quarenta: O número de pedidos por Folha-de-Prata quase igualou o de árvores "comuns". Imagino para que possam querê-las.~~
+0282|170|Imagino por que todos ficaram tão loucos por essas árvores especiais. Duvido que mesmo alguém tão insano quanto Chuckles, o bobo de Lord British, fizesse isso passar por algum tipo de metal precioso, embora, se alguém o fizesse, todos sabemos que seria o homem que tem tanto peso junto a Lord British (o peso de garrafas de vinho, isto é).
+0282|171|~~ ~~LÂMINAS ENSANGUENTADAS E BELDADES VOLUPTUOSAS~~ ~~A.G. Fishmor*
+0282|172|Este ilustre tomo retrata a vida do pirata romântico, Roguerre, enquanto ele navega pelo Mar do Nordeste. À medida que viaja de porto em porto, suas aventuras tornam-se cada vez mais perigosas e igualmente lucrativas. O clímax do romance encontra Roguerre nas garras de um governante insular despótico, de quem ele deve escapar -e- salvar a bela princesa nativa.
+0282|173|~~ ~~A GUERRA DE CENTO E ONZE ANOS, TRÊS MESES E SETE DIAS~~ ~~ por Perrin*
+0282|174|Dentro desta obra de ficção está escrito o renomado tratado histórico que descreve uma intensa e sangrenta guerra civil na terra de Britannia. A parábola foi concebida para deixar claras as vantagens que o povo de Britannia tem ao permanecer unido sob o governo de Lord British.
+0282|175|~~ ~~LUA NEGRA, DIA VERMELHO~~ ~~por Euralyn*
+0282|176|Este romance se passa na Corellethra de TREZE MESES EM UM ANO. A história descreve uma luta épica do homem contra a natureza enquanto corpos celestes em movimento causam mudanças violentas na terra. No final, apenas as poderosas habilidades sobrenaturais de uma família de feiticeiros podem impedir a destruição global.
+0282|177|~~ ~~DOIS NO REBANHO~~ ~~por Morian*
+0282|178|Aqui jaz uma fábula de traição na bela cidade de Britain. Uma desprezível guilda de ladrões que busca poder político no governo envia dois de seus melhores membros para se infiltrarem no castelo Real. O verdadeiro conflito surge quando dois dos guardas Reais começam a discutir tão violentamente entre si que deixam passar peças importantes de evidência que levam aos dois ladrões.
+0282|179|~~ ~~A FLORESTA DE YEW~~ ~~por Taylor*
+0282|180|     Embora outrora tenha sido a grande e próspera cidade da Justiça, Yew foi engolida pela Floresta Profunda. Contudo, não se diga que essa reviravolta nos acontecimentos não foi pela vontade do povo.~
+0282|181|     À medida que as cidades cresciam por toda a terra, muitos acharam difícil continuar existências pacíficas como simples fazendeiros e pastores. Mais e mais tornou-se necessário aprender ofícios envolvendo a troca de bens e serviços, e houve consideravelmente menos casos de autossuficiência. Embora a maioria dos britannianos achasse isso agradável, havia aqueles que queriam um retorno ao lado menos mecânico da vida.~
+0282|182|     E essas mesmas pessoas, muitas das quais vieram de Yew, começaram a povoar a Floresta Profunda. Embora não vá demorar muito até que as cidades e vilas em crescimento os alcancem, por enquanto, muitos conseguem se perder entre as árvores, os cervos e os Emps.~
+0282|183|     Curiosamente, pouquíssimas pessoas realmente encontraram essas criaturas semelhantes a símios. Pouco se sabe sobre eles; parecem evitar o contato humano. No entanto, observações revelaram que são definitivamente herbívoros, nunca comendo carne. Os Emps constroem casas com a madeira de árvores mortas e erguem abrigos no alto dos galhos das árvores Folha-de-Prata.~
+0282|184|É claro que os Emps não são as únicas criaturas que...
+0282|185|~~ ~~ESTE VELHO NAVIO~~ ~~por Owen de Minoc*
+0282|186|Este tomo contém muito mais do que apenas os fundamentos para a construção de navios e outras embarcações à vela diversas; ele tem tudo o que qualquer construtor naval poderia precisar. O texto é voltado para amadores (que é o que a maioria de vós sois em comparação), mas guarda joias de sabedoria até mesmo para o construtor naval quase habilidoso. A última parte deste belo manual é dedicada ao reparo de navios danificados e faz uma distinção entre trabalhar nos próprios navios e naqueles construídos por outros.
+0282|187|~~ ~~AS CRÔNICAS DO TRINCHADOR~~ ~~por Morfin*
+0282|188|Aqui, finalmente em um único volume, estão os detalhes das habilidades necessárias para o abate e corte de carnes. A obra discute vários estilos contemporâneos, incluindo o do próprio autor. Fica avisado, nobre leitor, que Morfin entra em um nível gráfico de detalhes que embrulharia o estômago de todos, exceto dos mais fortes cortadores de carne.
+0282|189|~~ ~~FERTILIZANTE DE HERÓI~~ ~~por Werdron*
+0282|190|Um manual do guerreiro, retratando vários estilos de luta esotéricos. Cada passo é acompanhado por um pequeno trecho de ficção, permitindo ao leitor uma melhor visualização do estilo detalhado.
+0282|191|~~ ~~O QUE RESTARIA SENÃO AS CINZAS~~ ~~por N. Flaims*
+0282|192|Aqui estão os muitos ensaios cobrindo um estudo aprofundado das consequências de uma erupção vulcânica. A obra foi extensivamente pesquisada e está repleta de depoimentos de muitos sobreviventes. A história mais interessante é contada por Fendora, uma jovem de Minoc, que afirma ter presenciado uma erupção vulcânica perto de cada uma das cinco cidades em que viveu.
+0282|193|~~ ~~O VERÃO DA MINHA SATISFAÇÃO~~ ~~por Plexes*
+0282|194|A história dentro deste romance relata o conto do Bom Rei Kettle, que governa uma grande terra sem quaisquer problemas.
+0282|195|~~ ~~VEM AÍ A CHUVA~~ ~~por Perrin*
+0282|196|Nas páginas deste livro estão descrições dos vários efeitos do clima de primavera sobre as plantas e animais em Britannia, explicando que Britannia parece ver um aumento na quantidade de chuvas a cada ano.
+0282|197|~~ ~~CHUVA BRANCA~~ ~~por Perrin*
+0282|198|Este tomo detalhado está repleto de descrições dos vários efeitos que o clima de inverno tem sobre as plantas e animais em Britannia.
+0282|199|~~ ~~CONDUTA DE MILORDE~~ ~~por Aleina*
+0282|200|Aqui encontra-se uma descrição do comportamento adequado para cortesãos e indivíduos cortejados. O livro revela muitas técnicas diferentes para a sedução tanto polida quanto indelicada.
+0282|201|~~ ~~ATÉ A MORTE!~~ ~~por Zaksam*
+0282|202|Este livro é um manual aprofundado dos estilos de luta predominantes em Britannia. O autor distingue entre estilos contemporâneos e históricos, e comenta sobre o valor de cada um.
+0282|203|~~ ~~A LÂMINA DO BARONATO DO GRIFO~~ ~~por Pebrogdy*
+0282|204|Este romance é sobre a luta de um cavaleiro contra as doutrinas de sua sociedade para conquistar o amor de uma donzela plebeia.
+0282|205|~~ ~~O NÚMERO VENCEDOR~~ ~~por A.P. Berk*
+0282|206|Aqui está a continuação de OS CINCO ESTÁGIOS DO CUIDADO COM O GRAMADO. Este romance, que foca nos mesmos dois homens, passa-se dez anos após a obra anterior.
+0282|207|~~ ~~O AROMA DO VALOR~~ ~~por Wetterson*
+0282|208|Aqui pode ser encontrada a palavra definitiva sobre a cavalaria e os deveres para com o suserano de um cavaleiro.
+0282|209|~~ ~~COMO ERA O OESTE~~ ~~por Yuclydia*
+0282|210|Este tomo de história acompanha a geografia de Britannia desde os primeiros séculos até os tempos mais recentes. Os mapas incluídos fornecem um nível de detalhe nunca antes visto em uma obra desta natureza. Além disso, o breve capítulo sobre as outrora importantes virtudes revela sua origem nos preceitos mais amplos da Verdade, do Amor e da Coragem.
+0282|211|~~ ~~TUA MENSAGEM FOI RECEBIDA! ~~ ~~por For-Lem. Traduzido por Jillian*
+0282|212|     Dentro deste diário é revelado o mau tratamento dado à raça gárgula desde a devolução do Códice há dois séculos.~~
+0282|213|     Ter notado que os humanos permanecem desconfortáveis conosco. Eles nos deram nossa própria ilha para povoar, mas será esse presente projetado para nos manter segregados?~
+0282|214|     Ter imaginado por que tão poucos gárgulas deixam Terfin. Não ter mais dúvidas, tendo vivido em Vesper. Ver o ódio por nossa raça. Ver, SENTIR, a repulsa. Não entender, pois foram os humanos que destruíram a NOSSA terra, não os gárgulas.~
+0282|215|     Buscar comunicação. Buscar amizade. Buscar confiança. Especular que nenhuma virá. Perguntar aos humanos: "Por quê?" Ver o terror e a aversão e saber que nenhuma resposta será dada.~
+0282|216|     Esperar por um futuro de harmonia, mas perceber que, com a segregação, não pode haver nenhum. Esperar pela educação de ambas as raças, para nossos filhos e para nós mesmos.*
+0282|217|Esperar, e viver...
+0282|218|~~ ~~ENCONTROS OBSCENOS~~ ~~por Madden*
+0282|219|Nas páginas desta antologia há muitas histórias repletas de prosa sugestiva.
+0282|220|~~ ~~O CAVALEIRO E O LADRÃO~~ ~~por Hobbs*
+0282|221|Este romance descreve a vida de um guerreiro heroico que sofre de delírios de uma vida alternativa como ladino e batedor de carteiras.
+0282|222|~~ ~~O TRIO~~ ~~por  Leepeartson*
+0282|223|Compilado a partir da música de três mestres bardos, este volume completo contém uma coleção de canções para uma variedade de instrumentos de corda e percussão.
+0282|224|~~ ~~O COMPÊNDIO NEGRO ~~ ~~Escrito por Mondain, com anotações da feiticeira Minax e fórmulas mágicas da cria infernal Exodus.*
+0282|225|Estender a vida de alguém é um procedimento complicado, levando anos para ser concluído. Contudo, há um efeito colateral adicional: a invulnerabilidade. Dividi esta obra em capítulos baseados em cada ritual individual. É muito importante que estes passos sejam realizados na ordem apresentada.*
+0282|226|Primeiro, deves obter cinco pedras de pó de rubis esmagados. Isso deve ser misturado completamente com o limo de um lodo, o suficiente para transformar os rubis em uma pasta grossa. Depois de teres criado a pasta, coloca-a em um jarro de marfim e põe o recipiente inteiro em um balde de azeite de oliva por três anos.*
+0282|227|O próximo passo é obter 10 bebês recém-nascidos, nenhum com mais de seis dias de vida. Com uma faca cortada do osso de uma harpia, deves remover todo o sangue de cada recém-nascido. Para ser mantido fresco, o sangue deve ser armazenado em um frasco de ônix, embora a mistura do sangue de cada bebê seja perfeitamente permitida.*
+0282|228|Agora deverás procurar...
+0282|229|~~ ~~SEM JEITO DE SALTAR~~ ~~por Desmonth*
+0282|230|Aqui jaz a compilação que discute vários elementos encontrados em histórias de aventura. Além de uma avaliação de seu valor literário, um ensaio demonstra como aplicar tais elementos em outros estilos.
+0282|231|~~ ~~ROUBANDO O VENTO~~ ~~por Brianna*
+0282|232|Técnicas de construção de pipas que nunca viste antes, desde a simples pipa-caixa até a alucinante borboleta entrecruzada. Cada pipa é apresentada em várias formas, do início ao fim. No final do ensaio há uma listagem de variáveis de vento e estilos de voo.
+0282|233|~~ ~~A FLORA DE BROMMER~~ ~~por Brommer*
+0282|234|     Este grande tomo descreve a maioria das plantas comuns nativas de Britannia.~~
+0282|235|  ...A planta Greer é especialmente fascinante, pois passa a maior parte de sua vida encolhida com suas folhas enroladas em uma bola apertada. Contudo, de tempos em tempos, as folhas se desenrolam, irradiando a partir do caule...~~
+0282|236|...O Ceifador é único por ser tanto planta quanto animal. Assemelhando-se a uma grande árvore, o Ceifador é capaz tanto de autoanimação quanto de autolocomoção. Sabe-se que os Ceifadores atacam aqueles que causam danos ao seu lar (isto é, às florestas), mas raramente se revelam de outra forma...
+0282|237|~~ ~~A FAUNA DE BROMMER~~ ~~por Brommer*
+0282|238|     Entre as capas deste livro podem ser encontrados detalhes sobre os animais mais predominantes que habitam as terras de Britannia.~~
+0282|239|  ...Os cervos são bastante predominantes nas áreas florestais de Britannia. São criaturas tímidas, geralmente evitando a presença do homem, que eles sabem que os caça. No topo de sua cabeça fica um par de galhadas...~~
+0282|240|...A raposa é um animal pequeno, semelhante a um cão ou lobo. É onívora e está mais do que disposta a fugir com a galinha de um fazendeiro quando se cansa de outros alimentos...
+0282|241|~~ ~~A BRITANNIA DE BROMMER~~ ~~por Brommer*
+0282|242|Entre as capas deste atlas há uma descrição detalhada de todo o continente de Britannia e das ilhas próximas.*
+0282|243|Entre as capas deste atlas há uma descrição detalhada de todo o continente de Britannia e das ilhas próximas.
+0282|244|~~ ~~PARA CIMA É PARA FORA~~ ~~por Goodefellow*
+0282|245|Aqui são discutidas as teorias mais atuais sobre gravidade e massa. Após anos de estudo e pesquisa, o autor finalmente colocou os frutos de seu trabalho nas páginas deste tomo, que inclui sua discussão sobre maçãs caindo.
+0282|246|~~ ~TECELAGEM~~ ~~por Carlyn*
+0282|247|     Este é um livro de referência completo para uma variedade de padrões. Estão incluídos padrões para roupas, cobertores, colchas e lençóis. A introdução inclui até uma seção sobre como tecer o próprio pano.~
+0282|248|...pega o fardo de lã e estica-o na roca para fazer o fio. Feito isso, puxa o fio pelo tear e começa a tecer. Em pouco tempo terás um belo pedaço de pano com o qual poderás fazer uma variedade de coisas úteis. Para variar, usa fios de cores diferentes no tear para criar padrões interessantes.
+0282|249|~~ ~~SEGUE AS ESTRELAS~~ ~~por Laurnen*
+0282|250|Este é um guia de navegação, com a maioria das páginas ilustrando várias constelações e corpos celestes. As seções finais contêm mapas úteis para qualquer imediato ou capitão de navio.
+0282|251|~~ ~~COMO CONQUISTAR O MUNDO EM TRÊS PASSOS FÁCEIS~~ ~~por Maximillian, o Incrivelmente Malvado*
+0282|252|Aqui encontram-se os delírios de um clérigo megalomaníaco transtornado, descrevendo seus planos para a dominação de Britannia.
+0282|253|...e depois que eu tiver adquirido o feitiço Vas Corp, não haverá ninguém para me desafiar, pois todos temerão que eu lance o feitiço. Até mesmo o altivo Lord Brit, em pessoa, me oferecerá sua reverência...
+0282|254|~~ ~~TREN I, II, III, IV . . . XVII*
+0282|255|Esta autobiografia, escrita pelo mago obtuso, revela a vida de Tren em todas as suas encarnações enquanto ele se esforçava continuamente para possuir seres mais poderosos.
+0282|256|~~ ~~SIR KILROY~~ ~~Anônimo*
+0282|257|Este romance detalha a ascensão de um reluzente cavaleiro branco, levado à loucura pelas mulheres em sua vida.
+0282|258|~~ ~~MEU CÁLICE TRANSBORDA~~ ~~por Marseine*
+0282|259|Este ilustre volume contém muitas instruções detalhadas para vinicultores neófitos. O livro inclui até dicas sobre a seleção de uvas de qualidade e técnicas adequadas de rotulagem. O tomo lista vários monges da Irmandade da Rosa como fontes.
+0282|260|~~ ~~PLANTIO DE PRIMAVERA, COLHEITA DE OUTONO*
+0282|261|Guardada nestas páginas está a explicação detalhada da agricultura, incluindo o muito incompreendido processo de cobertura morta do solo. A seção do meio é um guia ilustrado para muitos implementos de jardinagem.
+0282|262|~~ ~~ATIRA NA LUA~~ ~~por Oswauld*
+0282|263|Aqui pode ser encontrado o guia para a cultura druídica. Detalhes sobre rituais, feitiços e a estrutura organizacional preenchem o número bastante grande de páginas que compõem esta bela fonte de conhecimento.
+0282|264|~~ ~~POSTO AVANÇADO~~ ~~por Gasreth*
+0282|265|     Entre as capas deste volume há uma leitura inestimável para todos os soldados. Este manual detalha as táticas e estratégias da guerra de cerco, do ponto de vista do atacante -e- do defensor.~
+0282|266|...e lembra-te, a melhor linha de defesa ativa de um soldado é o canhão. Depois que teus camaradas já tiverem carregado o canhão, simplesmente mira o canhão no teu alvo e dispara!
+0282|267|~~ ~~NAVIOS TERRESTRES~~ ~~por Equinestra*
+0282|268|Este extenso tomo não apenas descreve as muitas feras de montaria em Britannia, mas também discute estilos e técnicas de cavalgar. Além disso, aborda as razões para a popularidade das carroças, explicando por que tão poucas pessoas escolhem continuar andando a cavalo. O capítulo final cobre os tapetes voadores e como eles acabarão substituindo todos os meios de viagem não mágicos.
+0282|269|~~ ~~NAVIOS TERRESTRES DE GUERRA~~ ~~por Equinestra*
+0282|270|Um guia ilustrado de justa e armaduras para montarias. Esta obra baseia-se nos conceitos apresentados no livro anterior, NAVIOS TERRESTRES.
+0282|271|...uma tática preferida de veteranos como Hillard, o Poderoso, era posicionar-se no centro, no topo de suas carroças, e disparar projéteis contra seus inimigos que não conseguiam subir no veículo.
+0282|272|~~ ~~POR QUE BONS MAGOS GOSTAM DE MAGIA NEGRA~~ ~~por Magus*
+0282|273|Apesar do título bastante frívolo, este tomo completo explica o valor de aplicar a magia para o benefício da sociedade, em oposição ao ganho pessoal e egoísta. Os conceitos aqui apresentados combinam muito bem com aqueles exemplificados pelas virtudes.
+0282|274|~~ ~~QUANDO COMEÇA A AVENTURA~~ ~~por Sabra*
+0282|275|Aqui pode ser encontrado um romance que relata as viagens de um guerreiro novato, lutando para ganhar habilidade e respeito em um mundo traiçoeiro. À medida que o guerreiro ganha experiência em lidar com a oposição, ele começa a notar quão bem a terra é equilibrada em ideologia: para cada mal, parece haver um bem, e vice-versa.
+0282|276|~~ ~~NO QUE UM TOLO ACREDITA~~ ~~por P. Nolan*
+0282|277|Nas páginas deste livro está a história de um bardo, uma loira e uma garrafa -- a combinação perfeita para um conto clássico da guerra dos sexos.
+0282|278|~~ ~~A HISTÓRIA COMPLETA DO ALAÚDE~~ ~~por Devonaillion, com prefácio do Mestre Bardo, Iolo*
+0282|279|     Aqui estão as palavras escritas pelo próprio ilustre mestre tocador de alaúde. A volumosa obra começa com uma descrição do processo de construção e conduz cuidadosamente à teoria musical. Compartilho de todo o coração e de bom grado o meu título com este jovem e muito talentoso virtuoso, e recomendo que sigas bem suas palavras de sabedoria~
+0282|280|          -- Iolo Arbalest
+0282|281|~~ ~~AVES DE BRITANNIA~~ ~~por Irmão Wayne*
+0282|282|Encadernado aqui está o guia abrangente das espécies aviárias, bela e coloridamente ilustrado por muitos artistas diferentes.
+0282|283|...Surpreendente para muitos é que o Pharcelot de Asas Prateadas não é a ave mais predominante em Britannia, embora seja possivelmente a mais visível. Muito mais comum é o Graúna de Ponta Preta, mas sua predileção por áreas escuras e frias o torna consideravelmente menos visível.
+0282|284|~~ ~~EU NÃO SOU UM DRAGÃO~~ ~~por Thomson*
+0282|285|Nestas páginas há um conto obsceno sobre Belnarth, senhor fictício de Serpent's Hold. Este volume é a primeira parte de uma grande trilogia envolvendo as façanhas bem-humoradas do lorde e de seus companheiros cavaleiros.

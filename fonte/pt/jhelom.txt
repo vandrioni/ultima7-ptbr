@@ -1,0 +1,527 @@
+0404|1|"Sinto muito, não me junto a ladrões."
+0404|2|"Está bem, suponho que tenhas aprendido a lição. Vou voltar ao grupo."
+0404|3|adeus
+0404|4|ofício
+0404|5|nome
+0404|6|sair do grupo
+0404|7|Irmandade
+0404|9|Vês o rosto familiar do teu bom amigo Dupre. Embora um pouco mais velho, ele ainda parece cheio de seu habitual bom humor descontraído.
+0404|10|"Como posso te ajudar,
+0404|11|?", pergunta Sir Dupre.
+0404|12|"Ora, não me reconheces? Sou eu, Lord British!", ele ri. "Não reconheces teu amigo Dupre quando o vês,
+0404|14|"Não sejas tão modesto, Sir Dupre. Devias contar ao Avatar que foste sagrado cavaleiro desde a última vez que se encontraram."*
+0404|15|Sir Dupre parece bastante encabulado. "Bem, sim, eu já ia chegar a essa parte."
+0404|16|"Não vejo nossos velhos amigos há algum tempo. No momento, estou conduzindo um estudo sobre todos os vários estabelecimentos de bebida de Britannia. Por ora estou mais ou menos na metade. Mas não é nada que me impeça de partir em aventuras contigo,
+0404|18|entrar no grupo
+0404|20|amigos
+0404|21|"Meu ofício no momento é tentar manter a ti e aos teus amigos longe de encrencas o máximo possível!" Ele pisca e te dá um sorriso bem-humorado.
+0404|22|"Nossos velhos amigos - Iolo e Shamino."
+0404|25|"Seria tanto uma honra quanto um prazer me juntar a ti em tuas aventuras mais uma vez."
+0404|26|"Hmm. Cheio demais para o meu gosto. Volta se diminuíres teu grupo em um ou dois membros."
+0404|27|"Queres que eu espere aqui ou realmente queres que eu vá embora para casa?"
+0404|28|ir para casa
+0404|29|esperar aqui
+0404|30|"Muito bem. Aguardarei teu retorno."*
+0404|31|"Deixarei tua companhia se esse é mesmo teu desejo. Se um dia precisares de mim novamente, basta pedir." Ele se vira, visivelmente desapontado.*
+0404|32|"É parecido com os velhos tempos de Britannia, nos dias da tua última visita, só que mais sanguinário. O esporte local em Jhelom são os duelos."
+0404|33|duelos
+0404|34|velhos tempos
+0404|35|"Essas pessoas ainda acreditam que qualquer problema pode ser resolvido batendo em alguma coisa ou esfaqueando alguém. Elas me lembram um tempo mais primitivo, porém menos complicado. Talvez seja por isso que as pessoas vivem aqui - para fugir de seus problemas modernos."
+0404|36|"Agora mesmo a cidade está em polvorosa por causa de três lutadores locais, que desafiaram outro homem para um duelo. O nome do desafiado é Sprellic."
+0404|38|lutadores
+0404|39|"Talvez agora que vários dos arruaceiros locais de Jhelom foram devidamente derrotados, as coisas naquela cidade se acalmem. Embora eu duvide que dure muito."
+0404|40|"Talvez, já que mostraste à cidade que desentendimentos podem ser resolvidos sem derramamento de sangue, as coisas se acalmem por um tempo em Jhelom. Mas duvido."
+0404|41|"Sinto um pouco de pena por nunca termos intercedido em favor daquele estalajadeiro, Sprellic. Ele precisava da nossa ajuda, desesperadamente." Os olhos de Dupre parecem um pouco tristes.
+0404|42|"Duvido que ele tenha segurado uma espada na vida. Quando aposto, costumo apostar no azarão, mas nem eu sou tão imprudente com meu dinheiro a ponto de apostar nele. O homem não é lutador, é o estalajadeiro!"
+0404|43|estalajadeiro
+0404|44|imprudente
+0404|45|"Salvaste a vida daquele pobre homenzinho, Sprellic. Ele certamente se meteu em uma bela encrenca." Dupre não consegue conter um sorriso. "Ainda assim, tudo acaba bem quando termina bem."
+0404|46|"Para esse tal de Sprellic, imprudente seria um elogio! Ele parece nunca ter entrado numa briga em toda a vida. Não sei por que provocaria alguém para um duelo. É um mistério."
+0404|47|mal-entendido
+0404|48|Tu contas a Dupre o que Sprellic te disse. "Hmmm. Suponho que julguei o homem com dureza demais. Acho que tu, digo, nós deveríamos fazer algo a respeito disso!"
+0404|49|"Não conheço os detalhes da história dele, mas podes perguntar a ele mesmo. Ele voltou para casa há cerca de uma hora e não saiu mais. Deve estar tendo muita dificuldade para encontrar alguma coisa."
+0404|50|"O pobre homem está escondido em casa e não quer sair."
+0404|51|"Terrível o que aconteceu com nosso pobre amigo Iolo. Devemos tentar levar o corpo dele a um curandeiro enquanto ainda há tempo de revivê-lo. Sinto tanta falta dele."
+0404|53|, há um velho estranho te seguindo, e ele tem uma vaga semelhança com Iolo! É muito esquisito."*
+0404|54|"A bebida deve ter turvado tua visão, Sir Dupre."*
+0404|55|"Então é melhor te juntares a mim para uma mais tarde. Assim terás a chance de me alcançar."
+0404|56|"Devíamos encontrar aquele patife do Iolo e trazê-lo conosco também."
+0404|57|"Dois homens e uma mulher. Os nomes deles são Timmons, Vokes e Syria. Respectivamente."
+0404|58|"Um triste destino se abateu sobre nosso nobre camarada Shamino. Sentiremos muito a falta dele. Devemos tentar levar seus restos mortais a um curandeiro. Talvez ele ainda possa ser revivido."
+0404|59|Sir Dupre bufa: "Pelo que ouvi dizer, Shamino já tinha praticamente sossegado e se aposentado da vida de aventuras."*
+0404|60|"Ainda tenho algumas boas farras pela frente, muito obrigado."*
+0404|61|"Então é bom ver mais um membro do nosso velho círculo de farras outra vez!"
+0404|62|"Vamos encontrar Shamino e fazer disto um verdadeiro reencontro!"
+0404|63|Sir Dupre encara o medalhão da Irmandade em teu pescoço por um longo momento. "Só podes estar brincando", ele bufa.
+0404|64|"Ainda não consigo acreditar que entraste para a Irmandade. Se querias provar que farias qualquer coisa, por mais ridícula que fosse, para cumprir tua missão, então conseguiste."
+0404|65|"Spark, o pobre e bravo rapaz, não está mais entre nós. Devemos nos esforçar para levar o corpo dele a um curandeiro para que possa ser revivido."
+0404|66|Dupre aponta o polegar para Spark. "Ele vai se juntar a nós também?" Ele murmura para ti: "Estás tentando me fazer sentir velho,
+0404|67|"Falarei contigo mais tarde, então."*
+0477|1|adeus
+0477|2|ofício
+0477|3|nome
+0477|4|Embora não pareça hostil, o homem te cumprimenta em postura de combate.
+0477|5|"Do que precisas?", pergunta De Snel.
+0477|7|duelistas
+0477|8|bandeira de honra
+0477|9|"Sou chamado de Mestre De Snel."
+0477|10|"Dirijo a famosa escola de combate aqui em Jhelom, a Biblioteca das Cicatrizes. Também treino lutadores pessoalmente de tempos em tempos, se mostrarem potencial."
+0477|11|potencial
+0477|12|Biblioteca
+0477|14|"Ensino um estilo de luta de minha própria invenção. Ele permite alcançar domínio completo sobre o oponente. Eu poderia arranjar uma pequena demonstração para ti..."
+0477|15|demonstração
+0477|16|"Esta cidade é devotada à arte do combate. Não à mera disciplina militar servil, mas ao puro confronto violento. É um lugar segundo o meu próprio coração."
+0477|17|"Uma escola de elite de lutadores com uma longa e orgulhosa história. Muitos grandes lutadores treinaram entre suas paredes. O grupo tem até seu próprio armamento especial."
+0477|18|armamento
+0477|19|lutadores
+0477|20|"Não estou com vontade de discutir negócios no momento. Em outra ocasião, talvez."
+0477|21|"Treino meus alunos para serem lutadores ferozes e implacáveis!"
+0477|22|Ele desembainha a própria espada e a mostra a ti. A espada tem um elaborado padrão serpentino gravado. "Podes reconhecer uma arma da Biblioteca das Cicatrizes pela gravação. É o sinal da serpente. Golpeando rápida, silenciosa e mortal, assim como nós!"
+0477|23|adaga
+0477|24|Mostras a adaga encontrada na cena dos assassinatos em Minoc. A gravação serpentina combina exatamente com as marcas da Biblioteca das Cicatrizes. De Snel olha para ela e depois de volta para ti. Ele não consegue esconder a surpresa.~"Onde conseguiste essa adaga?"
+0477|25|local do crime
+0477|26|encontrei
+0477|27|De Snel te encara, obviamente ciente de que estás mentindo.
+0477|28|Olhas De Snel nos olhos e dizes que a encontraste na cena dos assassinatos em Minoc. Ele te lança um olhar curioso.
+0477|29|"Essa adaga foi roubada da Biblioteca das Cicatrizes semanas atrás. Não sei de mais nada sobre ela."
+0477|30|"Por sinal, já tiveste uma demonstração da minha técnica de treinamento?"
+0477|31|"Então talvez devas ter outra."
+0477|32|"Então talvez devas experimentar uma."
+0477|33|"Muito bem. Vamos começar!"*
+0477|34|"Devo pedir desculpas pela descortesia, mas meus talentos inigualáveis exigem que eu te cobre 40 moedas de ouro por uma demonstração de treinamento. Aceitas?"
+0477|35|"Muito bem, então!" A carranca dele indica seu desagrado. "Se não gostas disso, talvez a Biblioteca das Cicatrizes não seja o lugar para ti."
+0477|36|"Como provavelmente viste, alguns de nossos membros tiveram uma disputa com um encrenqueiro local por causa da nossa bandeira de honra. Nós, da Biblioteca das Cicatrizes, temos uma dedicação feroz à nossa instituição. Não sei exatamente o que aconteceu com esse insolente, mas soube que agora está morto. Não estou tentando sugerir que a Biblioteca das Cicatrizes tenha tido algo a ver com isso, é claro. Apenas que seria prudente não cruzar o nosso caminho."
+0477|37|"Ouvi dizer que mataste vários de nossos membros como campeão de um duelo em defesa do ladrão da nossa bandeira de honra." Os olhos dele se estreitam enquanto te encara intensamente. "Extraordinário! Sou um homem que não valoriza nada acima da aplicação da habilidade. Saúdo-te pela tua vitória. Talvez gostasses de te juntar ao nosso grupo?"
+0477|38|"Teus companheiros e tu pareceis em boa forma para uma sessão de prática informal. Considera isso uma demonstração do meu estilo de luta."
+0477|39|"Como meu estilo de luta é o estilo superior, só tenho interesse em treinar os melhores. Talvez teus companheiros e tu sejais qualificados. Podemos descobrir, isto é, se fores corajoso o bastante."
+0477|40|"Felizmente para Sprellic, nossa bandeira de honra foi devolvida. Se não tivesse sido, não teríamos escolha a não ser recuperar nossa honra com o sangue dele."
+0477|41|"Não podes sair andando tão facilmente sem uma demonstração! Terás uma de qualquer jeito!"*
+0477|42|"Que tua estadia em Jhelom seja memorável", De Snel ri enquanto se vira e vai embora.*
+0478|1|adeus
+0478|2|ofício
+0478|3|nome
+0478|4|Elizabeth e Abraham
+0478|6|Vês um homem que exala os modos exteriores de um administrador astuto, em contraste com sua aparência jovem.
+0478|7|Joseph acena com a cabeça respeitosamente para ti. "Como posso te ajudar?"
+0478|8|"Meu nome é Joseph."
+0478|9|"Atualmente, sou o prefeito de Jhelom."
+0478|11|prefeito
+0478|12|"Posso parecer um pouco jovem para o cargo, mas numa cidade como esta sou chamado para ajudar a manter a ordem com tanta frequência quanto para administrar. Uso minha espada e minha pena na mesma medida."
+0478|13|"Esta cidade é um lugar duro. Um ótimo lugar para homens e mulheres de luta viverem. Talvez tenhas visto nosso esporte local?"
+0478|14|esporte
+0478|15|"Ora, são os duelos! Ao meio-dia, todos os dias, a praça da cidade se torna um campo de batalha."
+0478|16|campo de batalha
+0478|17|duelos
+0478|18|"Bem, parece pior do que é. Na verdade, é apenas uma forma de treino e exercício. Os lutadores praticam com alvos e coisas assim. É lá que posso ser encontrado, mantendo minhas próprias habilidades afiadas."
+0478|19|"Estou exagerando. Muitos dos lutadores da cidade se reúnem para treinar com os bonecos de treino e praticar vários métodos de combate. Há algumas disputas inofensivas às vezes. Algumas ficam um pouco brutas de tempos em tempos. Algumas pessoas fazem apostas nisso e tiram lucro."
+0478|20|fazem apostas
+0478|21|treinar
+0478|22|"Ahn... É claro que a maioria dos duelos é apenas até o primeiro sangue, não até a morte. É uma prática que ajuda a conter os patifes e velhacos de passagem."
+0478|23|"Fala com Daphne ou Ophelia no Beliche e Banquinho, nossa taberna e estalagem local."
+0478|24|Irmandade
+0478|25|"É por isso que muitos dos duelos são travados! Alguns dizem que a Irmandade é um monte de asneiras, outros dizem que é a única verdade. Outros dizem que é tolice. É claro que, como Prefeito, permaneço neutro em tais assuntos."
+0478|26|tolice
+0478|27|verdade
+0478|28|"Elizabeth e Abraham?" Joseph coça a cabeça. "Ah, sim! Eram os membros da Irmandade que acabaram de passar por aqui! Estavam tentando abrir uma filial em Jhelom. Ainda não decidi o que dizer a eles. Provavelmente faremos uma reunião na cidade para decidir se deve haver uma filial aqui. O casal disse que voltaria a Britain por alguns dias."
+0478|29|"Elizabeth e Abraham?" Joseph coça a cabeça. "Ah, sim! Eram os membros da Irmandade que estiveram aqui - ora, deve ter sido na semana passada ou algo assim. Não os vi desde então."
+0478|30|"De Snel, o líder da Biblioteca das Cicatrizes, exige que seus membros lutem em muitos duelos. Numa semana lutam por uma causa e, na semana seguinte, pelo lado oposto."
+0478|31|Biblioteca
+0478|33|Joseph parece um pouco sem graça. "Não tive intenção de te insultar como membro da Irmandade,
+0478|35|"Se queres mesmo saber minha opinião", diz ele em confidência, em voz baixa, "concordo com os que dizem que a Irmandade é um monte de tolice."
+0478|36|"De Snel diz que só deseja o melhor para sua escola. Se seus lutadores são derrotados, ele os expulsa e recruta o vencedor para entrar na Biblioteca das Cicatrizes."
+0478|37|"Ela atrai lutadores de toda Britannia que querem aprender com De Snel. São um bando indisciplinado. Farias melhor em ficar longe deles."
+0478|38|"Sim, ouvi falar dos acontecimentos envolvendo esse tal de Sprellic e os duelos contra a Biblioteca das Cicatrizes, mas, francamente, minha política oficial tem sido não me envolver nesse tipo de disputa pessoal."
+0478|39|disputa pessoal
+0478|40|envolver-se
+0478|41|"De Snel e eu temos um acordo. Ele cuida do lado dele da rua e eu cuido do meu. Já é difícil o bastante manter a ordem nesta cidade sem pôr isso em risco. Se eu intervier, De Snel vai me desafiar para um duelo e, se eu for morto, o controle dele sobre nossa cidade será absoluto."
+0478|42|acordo
+0478|43|desafiar
+0478|44|"Como Prefeito e pacificador, tenho de escolher minhas brigas com muito cuidado. Não há simpatia alguma entre mim e os membros da Biblioteca das Cicatrizes, mas eles podem alegar legitimamente que foram lesados. Sou obrigado a permanecer imparcial neste assunto. Pelo que vejo, Sprellic atraiu isso para si mesmo quando pegou a bandeira de honra. Se desejas impedir o duelo, só precisas convencê-lo a devolvê-la."
+0478|45|"Acredita em mim, não estamos na companhia um do outro com tanta frequência por sermos amigos. Fazemos isso para vigiar um ao outro de perto. Mantém teus amigos por perto, mas teus inimigos mais perto ainda. Palavras para se viver em Jhelom."
+0478|46|"Quando digo que De Snel me desafiaria para um duelo, não quero insinuar que seria de modo algum uma disputa justa ou honrada - seria mais como uma adaga nas costas vinda de um dos capangas dele enquanto eu caminhava por um beco escuro qualquer. Que fosse um duelo é apenas a história que ele contaria para tornar meu assassinato de algum modo honrado."
+0478|47|"Aproveita tua estadia em minha cidade. Mas, se não tens estômago para brigas, não devias ficar muito tempo."*
+0479|1|adeus
+0479|2|ofício
+0479|3|nome
+0479|5|bandeira falsa
+0479|6|Vês um velho soldado marcado por cicatrizes de batalha.
+0479|7|"Saudações!", diz Kliftin. "Meteste-te em alguma confusão ultimamente?"
+0479|8|"Sou Kliftin."
+0479|9|"No meu tempo, fui um soldado bom pra diabo. Agora sou o mestre do Arsenal aqui em Jhelom."
+0479|10|comprar
+0479|12|Arsenal
+0479|13|soldado
+0479|14|"Vendo armaduras e armas aqui. Tenho algo para atender a todas as tuas necessidades. Desejas ver armaduras ou armas?"
+0479|15|armas
+0479|16|armaduras
+0479|17|"Minha loja está fechada para negócios no momento, mas volta outra hora,
+0479|19|"Certamente não queres ouvir velhas histórias de guerra?! Já vi minha cota de morte e destruição. Deixa estar."
+0479|20|"Vendo e coleciono armas de todos os tipos. Os negócios vão sempre excelentes, embora meus melhores clientes vivam morrendo em duelos!"
+0479|21|duelos
+0479|22|"Jhelom é um lugar duro. Se não gostas de problemas, consigo pensar em muitos lugares melhores para estares do que aqui."
+0479|23|"Todos os dias, ao meio-dia, na Praça da Cidade, as pessoas vêm acertar suas diferenças. Lutam até o primeiro sangue ou até a morte. É uma loucura! Como aquele tal de Sprellic, por exemplo."
+0479|24|"Sprellic, nosso pacato estalajadeiro, roubou a bandeira de honra da parede da Biblioteca das Cicatrizes e se recusou a devolvê-la. Agora precisa enfrentar três dos nossos melhores lutadores locais num duelo até a morte."
+0479|25|lutadores
+0479|26|Contas a história de Sprellic ao velho, que escuta atentamente. "Para mim, isso parece obra de Sullivan, o Trapaceiro. Ele é um ladrão e vigarista lendário que nunca foi pego uma única vez! Aliás, poucos acreditam que ele realmente exista. Não conseguirás dissuadir os duelistas com uma história dessas."
+0479|27|dissuadir
+0479|28|"É nobre da tua parte ajudar aquele pobre Sprellic em sua hora de necessidade."
+0479|29|"Podes perguntar sobre o caso todo na taberna se quiseres saber mais a respeito."
+0479|30|"A única coisa que pode dissuadi-los de querer matar o pobre Sprellic é devolver a bandeira de honra! Ela deve ter sido levada por Sullivan, mas os duelistas não sabem disso! Se tivéssemos uma réplica da bandeira de honra, poderíamos entregá-la no lugar!"
+0479|31|réplica
+0479|32|"No meu tempo, eu levava bastante jeito para costurar ferimentos... Hmmm, talvez eu possa fazer uma réplica da bandeira de honra. O engano só precisa funcionar pelo tempo suficiente para que cancelem formalmente o duelo."
+0479|33|costurar
+0479|34|engano
+0479|35|"Costurei tantos dos meus camaradas depois de todas as batalhas em que lutei. Agora que estou aposentado, costurar virou uma espécie de passatempo meu." Ele olha para ti um pouco sem graça. "Não há nada de errado nisso!"
+0479|36|"Mesmo que percebam que não é a verdadeira bandeira de honra deles, jamais admitiriam. Fazer isso os faria parecer tolos. Prefeririam simplesmente desafiar qualquer um que dissesse que não é a bandeira de honra deles para mais um duelo! Mas vamos lidar com um duelo de cada vez aqui."
+0479|37|bandeira de honra
+0479|38|"Queres que eu faça uma bandeira de honra que possa ser entregue à Biblioteca das Cicatrizes para que os duelos sejam impedidos?"
+0479|39|"Então não deixes de vir buscá-la comigo antes de ires para a Área de Duelos. É a área do lado de fora da minha loja, ao lado da Biblioteca das Cicatrizes. É melhor eu pôr mãos à obra se quiser terminá-la a tempo! Por favor, volta à minha loja em algumas horas."*
+0479|40|"Então não deixes de vir buscá-la comigo antes que Sprellic vá para a Área de Duelos. É melhor eu pôr mãos à obra se quiser terminá-la a tempo. Por favor, volta à minha loja em algumas horas."*
+0479|41|"Desejas lidar com a Biblioteca das Cicatrizes pessoalmente? Muito bem, então, mas fica avisado - o único tipo de honra em que eles acreditam é a vitória."
+0479|42|"Como podes ter a chave para salvar a vida de Sprellic em tuas mãos e não fazer nada enquanto ele enfrenta a morte certa?!"
+0479|43|"Não me perturbes! A bandeira não está pronta! Vem à minha loja mais tarde."
+0479|44|"Aqui está a imitação que fiz da bandeira de honra da Biblioteca das Cicatrizes."
+0479|45|"A hora dos duelos deve estar se aproximando. Boa sorte para Sprellic, e para ti também!"
+0479|46|"Precisas largar alguma coisa se quiseres carregar a bandeira!"
+0479|47|"Bom dia."*
+0479|48|@Belas armas e armaduras à venda!@
+0479|49|@Olha só para este belo arsenal!@
+0479|50|@Tenho as armas mais ferozes!@
+0479|51|@Tenho as armaduras mais resistentes!@
+047A|1|adeus
+047A|2|ofício
+047A|3|nome
+047A|4|Uma bela mulher te dá um sorriso amigável e depois desvia timidamente os olhos de ti.
+047A|5|"Dou-te as boas-vindas mais uma vez,
+047A|6|", diz Ophelia.
+047A|9|ganhos
+047A|10|Sprellic morto
+047A|11|"Meu nome é Ophelia,
+047A|13|"Sou atendente de taberna. Faço a maior parte do trabalho no Beliche e Banquinho aqui em Jhelom."
+047A|15|Beliche e Banquinho
+047A|16|trabalho
+047A|17|"Desde que Sprellic, o dono, foi desafiado para aqueles duelos pelos três alunos da Biblioteca das Cicatrizes, ele tem estado ocupado se preparando. Tenho cuidado do lugar sozinha... embora Daphne esteja me ajudando, suponho."
+047A|19|Biblioteca
+047A|20|"Sinceramente, não consigo imaginar por que te interessarias por ela." Ela solta uma risada rouca.*
+047A|21|"Eu ouvi isso, Ophelia. És uma megera rancorosa!"*
+047A|22|"Ora, ora, Daphne. Calma, calma! Não queremos assustar os fregueses com um mau gênio além de uma cara feia!"*
+047A|23|"Bruxa!"*
+047A|24|"Dizem que, de fato, muitas coisas estranhas acontecem neste bar. Ultimamente, além de ser uma estalagem e taberna, onde podes comprar boa comida e bebida, tornou-se uma casa de apostas."
+047A|25|apostas
+047A|26|quarto
+047A|27|comida
+047A|28|estranhas
+047A|29|"É um lugar bem duro para se trabalhar, mas", ela sussurra para ti em confidência, "devo confessar que me sinto atraída pelo tipo de homem que vive aqui."
+047A|30|"Certamente já ouviste falar da nossa famosa escola para lutadores a esta altura! Que tipo de viajante do mundo és tu? Não responde. Foi uma pergunta retórica", ela funga.
+047A|31|"Terás de falar com Daphne sobre isso. Não esperarias que eu tivesse de entrar na cozinha, não é?" Ophelia ri.
+047A|32|"Por nada mais que 5 moedas de ouro podes conseguir um belo quarto. Desejas passar a noite?"
+047A|33|"Aqui está tua chave. Fica avisado: só funcionará neste estabelecimento, e apenas uma vez."
+047A|34|"Desculpa,
+047A|35|, precisas perder algum peso, digo, alguns fardos, antes que eu possa te dar a chave do quarto."
+047A|36|"Sinto muito mesmo,
+047A|37|, mas os quartos custam mais ouro do que tens."
+047A|38|"Nossos quartos não são bons o bastante, suponho", diz ela, franzindo a testa.
+047A|39|"No momento não estou no trabalho, então, por favor, não te dirijas a mim como se eu estivesse."
+047A|40|"Ninguém conhece o velho Sprellic melhor do que eu. Embora não pareça, ele bem pode ser o mestre de luta mais mortal de toda Britannia."
+047A|41|mestre
+047A|42|"Depois que derrotar os lutadores da Biblioteca das Cicatrizes, ele talvez abra a própria escola ensinando seu estilo único de luta."
+047A|43|escola
+047A|44|"Será uma grande escola de combate. Homens e mulheres de luta já estão vindo a Jhelom para se tornarem alunos de Sprellic. Todos anseiam por saber o segredo que posso te contar agora mesmo."
+047A|45|segredo
+047A|46|Ophelia faz sinal para que te aproximes. Ela sussurra para ti: "Sprellic é na verdade o Avatar que retornou para nós depois de todos estes anos." Ela assente solenemente.
+047A|47|Ophelia faz sinal para que te aproximes. Ela sussurra para ti: "Sprellic pode invocar o Avatar para vir e ser seu campeão." Ela assente solenemente.
+047A|48|"Caso não tenhas notado, esta é uma cidade dura. Vemos todo tipo de figura estranha neste lugar." Ela te examina de cima a baixo com cuidado.
+047A|49|"Desculpa, todas as apostas estão canceladas, devido ao... ahn, infeliz falecimento de uma ou mais das partes envolvidas."
+047A|50|"Estou aceitando apostas nos duelos de Sprellic. Gostarias de fazer uma aposta?"
+047A|51|"Quanto gostarias de apostar que Sprellic derrotará todos os três desafiantes?"
+047A|52|"Talvez não leves tuas convicções realmente a sério. Quem sabe Daphne aceite teu tipo de aposta."
+047A|53|"Apostarias
+047A|54| moedas de ouro que Sprellic vencerá?"
+047A|55|"Muito bem. Quanto gostarias de apostar?"
+047A|56|"Muito bem. Deixa-me dar-te fichas pelo teu ouro. Cada uma vale 10 moedas de ouro. Se Sprellic vencer, podes vir receber de mim o dobro dessa quantia em ouro.~~"Se ele perder,
+047A|57|, tuas fichas não valerão nada, é claro."
+047A|58|"Logo te verei novamente,
+047A|59|." Notas que ela está segurando um risinho. "Quando voltares para receber teus ganhos." Por um momento parece que ela não consegue olhar nos teus olhos.
+047A|60|"Deves voltar mais tarde, quando tiveres espaço suficiente na mochila para estas fichas."
+047A|61|"Não tens a quantia de ouro que queres apostar! Estás tentando me passar para trás?"
+047A|62|"Então, se quiseres apostar contra Sprellic, podes procurar Daphne, mas te aviso que estarás jogando teu dinheiro fora!"
+047A|63|"Vejo que voltaste para receber teus ganhos." Ela dá de ombros e te paga.
+047A|64|"Não consegues carregar tanto ouro! Volta mais tarde quando puderes levar todos os teus ganhos de uma só vez!"
+047A|65|"Já recebeste teus ganhos!"
+047A|66|"Quem? Ah, é um rapaz local que aparece aqui e fica suspirando por mim de vez em quando. Não te preocupes com ele. Eu não me preocupo."
+047A|67|"Ora, que jeito é esse de falar daquele que em breve será teu noivo! Finalmente poderei fazer com que te mudes da minha casa! Cada momento dividindo minha vida contigo tem sido intolerável!"*
+047A|68|"Não cries muitas esperanças ainda, minha cara Daphne! Impus uma condição para o nosso casamento e o pobre Cosmo jamais conseguirá cumpri-la!"
+047A|69|"Nunca se sabe! A ideia de te ver no vestido de noiva com teu noivo Cosmo ao lado é simplesmente deliciosa! Talvez ele seja o homem que finalmente te ensinará a ser uma dama!"
+047A|70|"Hunf! Se apostaste contra ele, então suponho que ficarás rico! Eu apostaria que foste tu quem o matou também!"
+047A|71|Ela se afasta de ti com um esgar de desprezo.*
+047A|72|"Vem nos visitar novamente,
+047B|1|adeus
+047B|2|ofício
+047B|3|nome
+047B|4|ganhos
+047B|5|Vês uma atendente de taberna mal-humorada e visivelmente sobrecarregada. Ela te dá um grunhido automático de cumprimento.
+047B|6|"Ainda estás aqui?", pergunta ela a Dupre.
+047B|7|"Ainda não terminei de fazer minha avaliação do teu fino estabelecimento de bebidas!"*
+047B|8|"O quê? Estás trabalhando para os guias de viagem de Britannia de Brommer?"*
+047B|9|"Não, minha cara. Esta pesquisa é estritamente para a minha própria digestão!"*
+047B|10|"Bom dia para ti,
+047B|11|. Descansa e tira o peso das pernas."
+047B|12|"Sou Daphne."
+047B|13|"Essa é fácil. Sou a burra de carga residente do Beliche e Banquinho. Enquanto nossa princesa residente flerta com os clientes, eu faço toda a comida, limpeza e atendimento."
+047B|14|quarto
+047B|15|Beliche e Banquinho
+047B|16|comprar
+047B|17|princesa
+047B|18|burra de carga
+047B|19|"Desculpa,
+047B|20|, não vendo comida nem bebida neste horário."
+047B|21|"Desde que o dono, Sprellic, se meteu em encrenca com a Biblioteca das Cicatrizes, não há mais ninguém para cuidar do lugar. Ohh, minhas costas doídas!"
+047B|22|Biblioteca
+047B|24|"Hunf! Essa seria Ophelia."
+047B|26|"Terás de perguntar a Ophelia sobre isso. Meu domínio é a cozinha!"
+047B|27|"Ophelia isto! Ophelia aquilo! É só o que ouço o maldito dia inteiro! Se tudo o que queres é falar dela, fala com outra pessoa!"
+047B|28|"Não me odeies só porque sou bonita, Daphne."*
+047B|29|"Não é por isso que te odeio, Ophelia!"*
+047B|30|"Ah, sim, agora me lembro. Tu me odeias porque sou bonita, e tu não és!"*
+047B|31|"Muito obrigada,
+047B|32|, por puxares meu assunto favorito."*
+047B|33|"O Beliche e Banquinho é onde os lutadores e arruaceiros vêm beber em Jhelom. Não é um trabalho fácil manter um bando desses feliz com toda a bebedeira, duelos e apostas."
+047B|34|apostas
+047B|35|"O tolo foi pego roubando a bandeira de honra da parede da Biblioteca das Cicatrizes! Agora os três alunos que o desafiaram vão matá-lo no campo de duelos. É uma tragédia."
+047B|36|"É o clube de luta em Jhelom que forma talvez os lutadores mais duros de toda Britannia. Sprellic nunca lutou antes em toda a vida."
+047B|37|"Sinto muito. Todas as apostas estão encerradas, já que o assunto foi resolvido."
+047B|38|"Na verdade, estou aceitando apostas nos próximos duelos. Desejas apostar que Sprellic perderá para qualquer um dos outros três duelistas?"
+047B|39|"Quanto gostarias de apostar?"
+047B|40|"Talvez não leves tuas convicções realmente a sério. Quem sabe a princesa aceite teu tipo de aposta."
+047B|41|"Apostarias
+047B|42| moedas de ouro que Sprellic perderá?"
+047B|43|"Muito bem. Quanto gostarias de apostar?"
+047B|44|"Muito bem. Deixa-me dar-te fichas pelo teu ouro. Cada uma vale 10 moedas de ouro. Se Sprellic perder, podes vir receber de mim o dobro dessa quantia em ouro.~~"Se ele vencer,
+047B|45|, tuas fichas não valerão nada, é claro."
+047B|46|"Podes vir falar comigo após os duelos e trocar esta ficha pelos teus ganhos, se tiveres vencido."
+047B|47|"Oh! Deves voltar mais tarde, quando tiveres espaço suficiente na mochila para estas fichas."
+047B|48|"Não tens a quantia de ouro que queres apostar! Estás tentando me passar para trás?"
+047B|49|"Então, se quiseres apostar a favor de Sprellic, podes procurar Ophelia, mas te aviso que estarás jogando teu dinheiro fora!"
+047B|50|"Aqui estão teus ganhos,
+047B|51|. Mas tenho motivos para acreditar que foste tu quem matou o pobre Sprellic! Se é assim que ganhas teu dinheiro, devias ter vergonha!"
+047B|52|"Não consegues carregar todo esse ouro. Deves voltar quando eu puder te entregar a quantia certa de ouro!"
+047B|53|"Diverte-te."*
+047C|1|tenho bandeira falsa
+047C|2|estás salvo agora
+047C|3|adeus
+047C|4|ofício
+047C|5|nome
+047C|6|Vês um homem magricela e de aparência tímida que te olha com medo.
+047C|7|"Oh, céus!", ele grita. "Desta vez é mesmo o Avatar! Por favor, não me machuques, Avatar!"
+047C|8|desta vez
+047C|9|"Saudações novamente,
+047C|10|", diz Sprellic.
+047C|11|campeão
+047C|12|"Meu nome é Sprellic."
+047C|13|"Sou o proprietário do Beliche e Banquinho aqui em Jhelom."
+047C|15|Beliche e Banquinho
+047C|16|"É a estalagem local onde todos os lutadores da Biblioteca das Cicatrizes vêm beber. Eles destruiriam o lugar toda noite se não fosse por Ophelia e Daphne."
+047C|17|"Mas isso não importa, pois em breve estarei morto."
+047C|18|morto?
+047C|21|Biblioteca
+047C|22|"Esta é uma cidade de lutadores que passam o tempo enfrentando uns aos outros em duelos sangrentos. Não é lugar para mim. Eu nunca deveria ter saído de Minoc!"
+047C|23|"É o clube de lutadores dirigido pelo Mestre De Snel! Segundo lar dos lutadores mais ferozes e implacáveis de toda Britannia."
+047C|24|"Ophelia é uma das minhas atendentes. Ela é deslumbrante. Se Daphne não consegue conter nossos clientes quando ficam desordeiros, Ophelia simplesmente os encanta."
+047C|25|"Daphne é uma das minhas atendentes. Ela é, ahn, bastante corpulenta. Se Ophelia não consegue encantar nossos clientes quando ficam desordeiros, Daphne os derruba no chão na luta livre."
+047C|26|"É uma longa história. Provavelmente estarei morto antes de conseguir terminá-la."
+047C|27|história
+047C|28|"Meu relato é estranho. Pode te perturbar e intrigar. Tens certeza de que gostarias de ouvi-lo?"
+047C|29|"Bem, então espero ter sido de alguma ajuda para ti. Adeus para sempre,
+047C|31|"Tudo começou na noite anterior. Eu tinha dado a noite de folga a Ophelia e Daphne. Um estranho viera à minha estalagem... Um estranho muito esquisito.
+047C|32|"Ele... ele dizia ser o -Avatar-!
+047C|33|"...E eu acreditei nele, o que te mostra o quão ingênuo eu sou!"
+047C|34|estranho
+047C|35|"Sua excentricidade parecia ser superada apenas por sua riqueza. Ele reservou os dois quartos da estalagem para poder experimentar cada cama e decidir por si mesmo qual era a mais confortável. Quanto à comida, era voraz.
+047C|36|"Sem ofensa, mas ele também era membro da Irmandade!"
+047C|37|"Ele também era membro da Irmandade!"
+047C|38|comida
+047C|39|excentricidade
+047C|40|"Receio que esse estranho não fosse quem dizia ser de jeito nenhum. Fui vítima de um grande e terrível engano perpetrado contra mim."
+047C|41|"Esse estranho pediu um de cada tipo de comida e bebida do cardápio. Assim, se quisesse qualquer coisa, estaria bem ali para comer. Fiquei cozinhando por horas. Mas aí piorou. Ele foi para a cama."
+047C|42|cama
+047C|43|cozinhando
+047C|44|"É claro que a maior parte da comida que ele deixou ficou intocada! Tive de doá-la quando começou a estragar!"
+047C|45|"Depois que foi para a cama, ele reclamou que estava com muito frio. Trouxe-lhe mais e mais cobertores, mas não foi suficiente. Por fim, ele estava com todos os cobertores da estalagem. E ainda sentia frio!"
+047C|46|frio
+047C|47|"Em desespero, corri pela rua. Era alta madrugada. Todas as lojas estavam fechadas. A única coisa que consegui encontrar foi uma espécie de velha tapeçaria pendurada num muro. Então eu a tirei de lá."
+047C|48|tapeçaria
+047C|49|noite
+047C|50|"Na verdade, agora que me lembro de estar lá fora no ar da noite, fazia uma noite bastante agradável. Ai de mim, eu estava alheio a quase tudo, exceto à perspectiva de ganhar uma boa soma a serviço do estranho. Pobre de mim!"
+047C|51|"A coisa seguinte de que me lembro é que havia uma mulher furiosa correndo atrás de mim. Por algum motivo, ela queria me matar! Consegui escapar dela, voltar para a estalagem e cobrir o estranho com a tapeçaria. Finalmente ele adormeceu."
+047C|52|adormeceu
+047C|53|mulher furiosa
+047C|54|"Na verdade, eu já tinha visto essa mulher furiosa antes. Ela entrava em meu estabelecimento ocasionalmente. Infelizmente, esse foi o nosso primeiro contato formal."
+047C|55|"Eu também adormeci, só que dormi até tarde. Quando acordei, o hóspede tinha sumido. Não pagara a conta e levara todos os cobertores, até a tapeçaria. Antes que eu pudesse sair à procura dele, recebi um visitante."
+047C|56|visitante
+047C|57|sumido
+047C|58|"Como eu disse, fui passado para trás por um profissional. Um Mestre do Crime, sem dúvida - e um que ainda está à solta!"
+047C|59|"Era a mulher que havia me perseguido na noite anterior. O nome dela era Syria. Ela disse que eu tinha roubado a bandeira de honra da parede da Biblioteca das Cicatrizes. Também me desafiou para um duelo até a morte, a menos que eu a devolvesse. E ela é muito maior do que eu! Quando tentei explicar que não podia devolvê-la, ela me bateu. Doeu. Muito!"
+047C|60|duelo
+047C|61|bateu
+047C|62|"Direi isto sobre a Dama Syria: ela fica muito bela quando está furiosa... Ao menos, as visões dela que rodopiaram pela minha cabeça depois que ela me bateu eram muito belas. Tragicamente, eu acordei."
+047C|63|"Mais tarde naquele dia, topei com um homem chamado Vokes. Ele é lutador na Biblioteca das Cicatrizes. Pediu-me que devolvesse a bandeira de honra e, quando tentei lhe dizer que não podia, ele me bateu. Depois me desafiou para um duelo até a morte, a ser travado logo após o meu duelo com Syria.
+047C|64|"Depois que Vokes foi embora, encontrei um homem chamado Timmons. Ele me pediu que devolvesse a bandeira de honra à Biblioteca das Cicatrizes. Disse-lhe que não podia e ele também me desafiou para um duelo até a morte. Eu disse que estava ocupado, mas ele marcou o desafio para logo depois do meu duelo com Vokes.
+047C|65|"Timmons, Vokes e Syria são os três lutadores mais duros de Jhelom. Eu não teria esperança de sobreviver contra um deles, muito menos contra os três. O hóspede misterioso e a bandeira de honra não estão em parte alguma. Neste exato momento, minhas atendentes estão aceitando apostas sobre a forma da minha morte!"
+047C|66|morte
+047C|70|"Timmons chegou a Jhelom há pouco tempo. Não posso te dizer mais nada sobre ele."
+047C|71|"Ele é um guerreiro destemido, que preza qualquer oportunidade de combate. Cuidado com ele."
+047C|72|"Ela não é tão má quanto pode parecer. Sem dúvida aquela mulher tem um gênio forte. Mas tenho certeza de que é muito simpática depois que se tem a chance de conhecê-la. Não fossem estas tristes circunstâncias, poderíamos ter tido a chance de nos conhecer melhor."
+047C|73|"Minha única esperança de sobrevivência é encontrar um campeão que possa enfrentar os lutadores mais ferozes de Jhelom."
+047C|74|"Serias meu campeão, Avatar?"
+047C|75|Sprellic cai de joelhos diante de ti em gratidão. "Avatar, salvaste minha vida! Não consigo te agradecer o bastante!"
+047C|76|"Ah, bem. Eu não tinha escolha a não ser pedir."
+047C|77|Contas a Sprellic que a situação foi resolvida e como tudo foi feito.
+047C|78|Sprellic praticamente beija teus pés.
+047C|79|"Como poderei te agradecer? És a pessoa mais nobre que já conheci! Estarei para sempre em dívida contigo! Eu te agradeço!"
+047C|80|Dizes a Sprellic que Kliftin te fez uma bandeira falsa.
+047C|81|"Que engenhoso! Por favor! Entrega-a a Syria assim que puderes! E agradeço-te pelo trabalho de me ajudar!"
+047C|82|"Bom dia para ti, Avatar."
+047D|1|Vês um homem de luta. A voz dele ribomba como um trovão ao te cumprimentar. "Salve,
+047D|3|"Então, mais uma vez, estou ao teu dispor", berra Vokes.
+047D|4|"Se queres devolver a bandeira de honra da Biblioteca das Cicatrizes, então o correto é que seja entregue de volta a Syria, que a estava guardando quando foi roubada. Por favor, faz isso."*
+047D|5|"Então desejas lutar pelo covarde Sprellic! Nesse caso, não tenho escolha a não ser acabar contigo eu mesmo!"*
+047D|6|"Então desejas lutar pelo covarde Sprellic! Encontra-nos na área de duelos ao próximo meio-dia!"
+047D|7|adeus
+047D|8|ofício
+047D|9|nome
+047D|10|"Meu nome é Vokes,
+047D|11|. Grande como uma montanha, forte como um touro, feroz como... bem, mais feroz do que qualquer coisa contra a qual já tenhas lutado!"
+047D|12|"Ofício! Não tenho o hábito de arar campos nem de vender verduras,
+047D|13|! Ganho meu ouro com este braço de espada", diz ele enquanto flexiona um bíceps poderoso. "No momento estou em Jhelom continuando meus estudos em minha arte com De Snel, e quando eu terminar meu preço vai subir!"
+047D|15|"Nasci aqui! Não é magnífico?! Ora, a qualquer hora de qualquer dia podes entrar num duelo com qualquer um sem motivo algum! Isso é o que chamo de benefícios da civilização!"
+047D|16|duelo
+047D|17|"Uma responsabilidade, sim, até mesmo uma necessidade. O preço de ser honrado é ter de defender a própria honra. Não há como saber onde ou quando a próxima mancha na honra pode aparecer. Como esse tolo do Sprellic, por exemplo. O exemplo perfeito!"*
+047D|18|"Vou fazer uma mancha na honra dele, isso é certo. Uma bem vermelha de sangue!"*
+047D|20|"O maldito idiota não fazia ideia de que, quando pegou nossa bandeira de honra, seria visto fazendo isso. Por isso, nunca levou em conta o fato de que teria de lutar um duelo pela nossa honra manchada. Mas agora que a cidade inteira está falando do incidente, não há como deixarmos de nos defender. Especialmente porque ele se recusou a devolver o que tirou de nós."*
+047D|21|"Não fosse ele um canalha, veria a tolice de seus atos. Agora cabe a nós mostrar-lhe!"*
+047D|22|bandeira de honra
+047D|23|mal-entendido
+047D|24|"Se ele não nos tivesse devolvido a bandeira de honra, teríamos de matá-lo tão certo quanto estou de pé aqui."
+047D|25|"Há uma tradição antiga e amplamente conhecida a respeito da bandeira de honra da Biblioteca das Cicatrizes. Diz-se que tirar a bandeira da parede é um sinal de que a pessoa que a pegou pode vencer qualquer um que estude na escola numa luta. Também é um modo grosseiramente insultuoso de dizer que julgas inferior o método de combate que uma escola ensina, o que a Biblioteca das Cicatrizes certamente não é!"
+047D|26|Biblioteca
+047D|27|"Ouvi essa besteira de que tudo não passa de um mal-entendido. A única coisa mal entendida é o quão mal Sprellic vai ficar quando acabarmos com ele!"
+047D|28|"A Biblioteca das Cicatrizes ensina o estilo supremo de luta! Um que te permite obter vantagem contra teus oponentes e derrotá-los completamente através do subterfúgio brilhantemente concebido pelo Mestre De Snel!"
+047D|30|"Ele é um gênio. Talvez a maior mente militar que já viveu. Foi ele mesmo quem nos disse!"
+047D|31|"Se eu não for morto e tu não fores morto, talvez possamos erguer um copo juntos algum dia!"*
+047E|1|adeus
+047E|2|ofício
+047E|3|nome
+047E|4|devolver bandeira
+047E|5|"Vejo que aquele covarde do Sprellic te deu a bandeira para que nos seja devolvida. É melhor entregá-la."
+047E|6|Ela pega o estandarte de ti.
+047E|7|"Este assunto está encerrado. Mas diz àquele verme do Sprellic, da minha parte, que é bom ele manter as mãos longe da propriedade alheia no futuro."*
+047E|8|"Chegou ao nosso conhecimento que recebeste nossa bandeira de honra. Ao que parece, Sprellic a deu a ti para que nos devolvesses. Se desejas ficar com ela, então nossa briga agora é contigo."*
+047E|9|"Podes lutar por Sprellic, mas eu luto pela honra!"*
+047E|10|Diante de ti está uma guerreira escultural com olhos que irradiam familiaridade com o perigo.
+047E|11|"Parece que nos encontramos de novo", diz Syria.
+047E|12|"Sou Syria, uma guerreira do sul."
+047E|13|"Atualmente estou descansando da minha última viagem como mercenária. Estou estudando em Jhelom com o treinador de combate De Snel na Biblioteca das Cicatrizes."
+047E|14|Biblioteca
+047E|17|"Esta é uma cidade de lutadores e duelos. Se não gostas dela como é, então vai embora. Duelos são travados aqui por muitas razões. Tenho minhas próprias razões para lutá-los."
+047E|18|duelos
+047E|19|"Não há dúvida de que Sprellic foi quem pegou a bandeira de honra da nossa escola. Se ele não deseja lutar os duelos, só precisa devolvê-la."
+047E|20|devolver
+047E|22|"Uma pena não termos podido ensinar uma lição àquele tolinho. Ainda assim, recuperamos nossa honra e isso basta. Por enquanto."
+047E|23|"Já que Sprellic não fez isso, prova que é sincero no grave insulto que nos fez."*
+047E|24|"E eu o insultarei gravemente - atravessando o coração dele!"*
+047E|25|"Eu estava de guarda quando Sprellic pegou a bandeira de honra do nosso clube. Vi quando ele a pegou, mas o perdi nas sombras da noite. Meu castigo foram dez chibatadas por deixar o ladrão escapar. Pretendo fazê-lo pagar por isso."
+047E|26|"Uma pena não termos podido ensinar uma lição àquele tolinho. Talvez tenhamos ensinado mesmo assim. Para o bem dele, é bom que a tenha aprendido direito."
+047E|27|"A Biblioteca das Cicatrizes é a maior guilda de lutadores de Britannia."*
+047E|28|"Apoiado! Apoiado!"*
+047E|29|"O Mestre De Snel ensina um estilo de luta pura que te leva além de todas as disciplinas anteriores que possas ter aprendido. Ele é um grande homem."
+047E|30|"Soube que aquele covarde do Sprellic te deu a bandeira para que nos seja devolvida. É melhor entregá-la."
+047E|31|"Este assunto está encerrado. Mas diz àquele verme do Sprellic, da minha parte, que é bom ele manter as mãos longe da propriedade alheia no futuro."
+047E|32|"Chegou ao nosso conhecimento que recebeste nossa bandeira de honra. Ao que parece, Sprellic a deu a ti para que nos devolvesses. Se desejas ficar com ela, então nossa briga agora é contigo."
+047E|33|"Encontra-nos na área de duelos ao próximo meio-dia!"*
+047E|34|"Prepara-te para morrer!"*
+047E|35|"Não apreciamos pessoas que interferem em nossos assuntos particulares. Estaremos de olho em ti."*
+047F|1|Vês um jovem muito sério. Ele se porta como um cavalheiro instruído e educado.
+047F|2|"Desejas falar comigo?", pergunta Timmons.
+047F|3|"Vejo que tens a bandeira de honra. Como pouco mais que um terceiro interessado neste caso, peço-te que devolvas a bandeira a Syria. Por favor, faz isso."*
+047F|4|"Bem,
+047F|5|, preciso provar meu valor a De Snel. Se fores tu a sofrer, pedirei desculpas, mas não recuarei!"
+047F|6|"Prepara-te para morrer!"*
+047F|7|, preciso provar meu valor a De Snel. Se fores tu a sofrer, que assim seja! Encontra-nos na área de duelos ao próximo meio-dia!"*
+047F|8|adeus
+047F|9|ofício
+047F|10|nome
+047F|11|"Timmons é o meu nome,
+047F|13|"No momento não tenho ofício. Deixei tudo isso para trás em New Magincia. Vim a Jhelom estudar sob o comando do Mestre De Snel na Biblioteca das Cicatrizes."
+047F|14|Biblioteca
+047F|16|"Receio não poder te ajudar. Sei pouco sobre esta cidade, exceto pelos duelos. Eu mesmo acabei de chegar aqui. Talvez devas perguntar a outra pessoa."
+047F|17|duelos
+047F|18|"Ouvi falar desse homem, Sprellic, que afirma ser um lutador maior do que qualquer um na Biblioteca das Cicatrizes e de como roubou a bandeira de honra da parede deles. Então procurei esse homem e eu mesmo o desafiei para um duelo."
+047F|19|"Infelizmente, os duelos com Sprellic foram cancelados antes que eu tivesse a oportunidade de impressionar o Mestre De Snel."
+047F|20|"Um marinheiro num navio no porto de New Magincia me falou pela primeira vez da Biblioteca das Cicatrizes, de como era a maior guilda de combate de Britannia e de como seu treinador, o Mestre De Snel, havia criado o estilo de luta perfeito. Gastei imediatamente cada moeda que tinha para vir para cá. Mas De Snel agora se recusa a me aceitar como aluno. Sei que, se eu puder derrotar um lutador que afirma ser melhor do que qualquer um na guilda e ajudar a restaurar a honra dela no processo, De Snel finalmente terá de me aceitar."
+047F|21|"O Mestre De Snel, o treinador da Biblioteca das Cicatrizes, recusou minha entrada até que eu tenha provado meu valor em combate. A única maneira de provar o próprio valor em combate na cidade de Jhelom é duelando. Mas minha mãe me criou para ser um perfeito cavalheiro. Até agora não consegui ofender ninguém o suficiente para que me desafiassem para um duelo. Hmmm. Talvez eu simplesmente não sirva para ser membro da Biblioteca das Cicatrizes."
+047F|22|"Foi um prazer falar contigo,
+0871|1|vinho
+0871|2|cerveja
+0871|3|Folha-de-Prata
+0871|4|presunto
+0871|5|peixe
+0871|6|hidromel
+0871|7|carne-seca
+0871|8|nada
+0871|9| a garrafa
+0871|10| o prato
+0871|11| a fatia
+0871|12| cada
+0871|13| por dez porções
+0871|14|"O que gostarias?"
+0871|15|"Muito bem."
+0871|16|"Não tenho mais. Por algum motivo, ninguém está nos enviando Folha-de-Prata, então não posso preparar uma refeição com ela."
+0871|18| Está bom assim?"
+0871|19|Quantos
+0871|20|conjuntos
+0871|21|gostarias?
+0871|23|"Feito!"
+0871|24|"Mas,
+0871|25|, não consegues carregar tudo isso!"
+0871|26|"Sinto muito,
+0871|27|, não tens ouro suficiente para isso."
+0871|28|"Gostarias de mais alguma coisa?"
+0878|1|"Não tens experiência prática suficiente para estudar combate comigo neste momento!", ele zomba.
+0878|2|Reúnes teu ouro e o contas, descobrindo que tens
+0878|3| moedas de ouro no total.
+0878|4|"Hmmm... parece que estás sem a quantia necessária de ouro. Quando teus cofres estiverem mais cheios, talvez eu possa te ajudar." Ele dá um sorriso presunçoso.
+0878|5|"Já estás próximo de mim em habilidade! Atingiste o ápice do teu próprio potencial. Não há mais nada que eu possa fazer por ti."
+0878|6|Pagas
+0878|7| moedas de ouro, e a sessão de treinamento começa.
+0878|8|você
+0878|9|A sessão, que consiste em várias técnicas envolvendo prestidigitação e fintas de ataque, leva um tempo relativamente curto.~ De Snel se endireita de repente e embainha a lâmina. "É tudo por ora. Se desejas mais treinamento, com toda a certeza poderias te beneficiar da minha experiência." Ele olha
+0878|10| de cima a baixo com insolência. "Pareces ser um aluno apto. Podes retornar mais tarde e avançar em teu treinamento."
+08A9|1|alabarda
+08A9|2|espada
+08A9|3|maça estrela
+08A9|4|maça
+08A9|5|adaga
+08A9|6|adaga de aparar
+08A9|7|clava
+08A9|8|nada
+08A9|9|cada
+08A9|10|"O que gostarias de comprar?"
+08A9|11|"Certo."
+08A9|13| Isso é aceitável?"
+08A9|14|"Quantas dúzias queres?"
+08A9|15|"Feito!"
+08A9|16|"Não consegues carregar tudo isso!"
+08A9|17|"Não tens ouro suficiente para isso!"
+08A9|18|"Gostarias de mais alguma coisa?"
+08AA|1|gorjal
+08AA|2|armadura de escamas
+08AA|3|elmo com crista
+08AA|4|nada
+08AA|5|cada
+08AA|6|"O que gostarias de comprar?"
+08AA|7|"Certo."
+08AA|9| Isso é aceitável?"
+08AA|10|"Feito!"
+08AA|11|"Não consegues carregar tudo isso!"
+08AA|12|"Não tens ouro suficiente para isso!"
+08AA|13|"Gostarias de mais alguma coisa?"

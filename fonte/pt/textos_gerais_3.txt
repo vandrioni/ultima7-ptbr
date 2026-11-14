@@ -1,0 +1,591 @@
+0714|1|@O coração deve ser colocado no corpo.@
+0714|2|@De acordo com o tomo, um 'coração' será necessário para realizar este ritual.@
+0714|3|"Eu lhe darei o meu!"
+0714|4|Assistes com horror atônito enquanto Bollux abre o próprio peito com os dedos.
+0714|5|Ele arranca uma pedra em forma de coração e, num último gesto frenético, deixa a pedra cair sobre o peito de Adjhar enquanto tomba morto no chão.
+0714|6|@Vas Flam Uus...@
+0714|7|@Kal Por...@
+0714|8|@In Mani...@
+0714|9|@In Grav...@
+0714|10|@In Ylem...@
+0800|1|"Não é hora de dormir! Fica esperto!"
+0800|2| lança um olhar severo. "Não é hora de dormir! Fica esperto!"
+0809|1|@Oh, para!@
+0809|2|@Upa!@
+0809|3|@O título desta carroça deve ser comprado primeiro.@
+0809|4|@Devemos primeiro comprar o título desta carroça.@
+080E|1|Creio que a ponte está bloqueada.
+0813|1|@Não, obrigado.@
+0813|2|@Mais!@
+0813|3|@Preciso de mais!@
+0813|4|@Ainda estou com fome.@
+0813|5|@Posso comer mais um pouco?@
+0813|6|@Hum, alho!@
+0813|7|@Ah sim, muito melhor.@
+0813|8|@Isso caiu muito bem!@
+0813|9|@Arroto@
+0813|10|@Ahh, muito saboroso.@
+0813|11|@Arroto@
+0813|12|@Logo ficarei roliço.@
+0815|1|@Com licença, a porta já está aberta. 
+0815|2|Não é um tanto fútil trancá-la agora?@
+0815|3|@Com licença, a porta parece trancada magicamente. 
+0815|4|Não é um tanto difícil destrancá-la com uma chave?@
+0818|1|@A porta parece bloqueada.@
+0819|1|Trancado
+081A|1|Trancado Magicamente
+0831|1|@Uma das pranchas de embarque parece bloqueada. Ela precisa ser arriada para navegar.@
+083D|1|@Que pena...@
+083D|2|@Triplo! No dois!@
+083D|3|@Roda cheia!@
+083D|4|@Triplo! No três!@
+083D|5|@Triplo! No um!@
+083D|6|@Soma de 4!@
+083D|7|@Soma de 5!@
+083D|8|@Sete!@
+083D|9|@Grande oito!@
+0845|1|da gema
+0845|2|da lâmina
+0845|3|"Teu poder não precisa ser restaurado, mestre." O demônio parece um pouco contrariado.
+0845|4|A energia flui 
+0845|5| para dentro de ti, restaurando tuas reservas mágicas. "Está feito, mestre."
+0845|6|"Temo que algo esteja errado, mestre." O demônio parece quase preocupado.
+084E|1|"Estas perguntas são todas hipotéticas. Não deixes que te confundam ou te perturbem.~~"Pergunta Um: Estás te sentindo deprimido neste exato momento. É mais provável que seja porque -~A: Decepcionaste um amigo, ou~B: Um amigo te decepcionou?"
+084E|2|B: Um amigo me decepcionou
+084E|3|A: Decepcionei um amigo
+084E|4|"Percebo pela tua resposta que és uma pessoa que leva tuas responsabilidades para com os outros muito a sério, e talvez tendas a cobrar demais de ti mesmo para agradar aos outros." Batlin sorri e assente.
+084E|5|"Percebo pela tua resposta que és uma pessoa que tende a confiar nas pessoas e muitas vezes está disposta a dar outra oportunidade a elas - mesmo após ampla demonstração de que não a merecem." Batlin sorri e assente.
+084E|6|"Pergunta Dois: Estás num banquete oferecido por uma autoridade local de altíssimo escalão. Acreditas que a comida que ele mandou servir não passa de lavagem, e notas que os outros convidados certamente pensam o mesmo. Quando teu anfitrião pergunta se gostas da comida, tu~A: dizes a verdade, ou~B: mentes para ele?"
+084E|7|B: Minto para ele
+084E|8|A: Digo a verdade
+084E|9|"Tua resposta mostra que és uma pessoa francamente honesta, que às vezes pode dizer coisas que as pessoas não gostam de ouvir, mas tuas intenções são nobres." Batlin faz um gesto amplo com a mão.
+084E|10|"Tua resposta mostra que és uma pessoa profundamente preocupada com os sentimentos alheios, alguém para quem as boas maneiras e a cortesia são da mais alta importância." Batlin faz um gesto amplo com a mão.
+084E|11|"Pergunta Três: Pegaste o último quarto disponível numa estalagem. Ao entrar, descobres que está imundo. É alta madrugada, não há ninguém para limpá-lo e não há outro lugar onde ficar. Tu~A: limpas o quarto tu mesmo, ao menos um pouco, antes de repousar nele, ou~B: apenas vais dormir, deixando o quarto como o encontraste?"
+084E|12|B: Deixo o quarto como está
+084E|13|A: Limpo o quarto eu mesmo
+084E|14|"Revelaste que és uma pessoa que instintivamente acredita ser responsável por tudo o que dá errado e que cabe a ti consertar o mundo inteiro." Batlin suspira.
+084E|15|"Revelaste que és uma pessoa que tende a aceitar seu destino de forma complacente sempre que a vida parece injusta. Assumes naturalmente que a vida será cruel como uma proteção para quando ela de fato for." Batlin suspira.
+084E|16|"Pergunta Quatro: Numa reunião festiva, contas uma anedota engraçada, e a contas muito bem, gerando grande diversão. Contaste essa história cômica porque~A: gostaste da reação que recebeste da tua plateia, ou~B: porque querias agradar aos teus amigos?"
+084E|17|B: Quis agradar aos amigos
+084E|18|A: Gostei da reação
+084E|19|"Tua resposta mostra que és uma pessoa que instintivamente vê os amigos como ferramentas a serem usadas para tua própria satisfação." Batlin franze levemente a testa.
+084E|20|"Tua resposta mostra que és uma pessoa que instintivamente se sente indigna de ter amigos. Precisas comprar continuamente a atenção deles divertindo-os." Batlin franze levemente a testa.
+084E|21|"Pergunta Cinco: Se te tornasses uma pessoa de ócio, alguém que acumulou uma fortuna fantástica de riquezas, seria mais provável que fosse porque~A: descobriste um método infalível de roubar o dinheiro dos outros, ou~B: descobriste um método infalível de duplicar ilicitamente a moeda do reino?"
+084E|22|B: Dupliquei a moeda
+084E|23|A: Roubei o dinheiro
+084E|24|"Com a Pergunta Cinco aprendemos que és uma pessoa que instintivamente acredita ser incapaz de alcançar o sucesso, alguém que sente que só pode lucrar através da exploração dos outros." Batlin balança a cabeça lentamente.
+084E|25|"Com a Pergunta Cinco aprendemos que és uma pessoa que instintivamente acredita ser incapaz de alcançar o sucesso, no máximo apresentando apenas a ilusão do sucesso." Batlin balança a cabeça lentamente.
+084E|26|"Pergunta Seis: Enquanto viajas, encontras um homem sentindo dores terríveis. Seu braço foi gravemente ferido. Um curandeiro que o atende te diz que o braço do homem terá de ser removido e que precisará da tua ajuda para fazê-lo. O homem diz que se recuperará do ferimento e te pede para não deixares o curandeiro amputar seu braço. Tu~A: segues as palavras do curandeiro, ou~B: respeitas os desejos do homem ferido?"
+084E|27|B: Respeito o homem
+084E|28|A: Sigo o curandeiro
+084E|29|"Pela tua resposta, és uma pessoa que acredita na misericórdia mesmo quando não é algo fácil, e uma pessoa que tenta ter a coragem de suas convicções." Batlin te lança um olhar perspicaz.
+084E|30|"Pela tua resposta, és uma pessoa que acredita profundamente no valor da vida humana e que tem um forte senso de fé nas possibilidades que a vida continuamente nos oferece." Batlin te lança um olhar perspicaz.
+084E|31|"Pergunta Sete: Acabaste de matar um cão pequeno atirando uma pedra nele. É mais provável que tenhas feito isso porque~A: o cão ia te atacar, ou~B: o cão ia atacar outra pessoa?"
+084E|32|B: Ia atacar outra pessoa
+084E|33|A: Ia me atacar
+084E|34|"Esta pergunta nos diz que és uma pessoa excessivamente defensiva. Precisas parar de presumir que o mundo ao teu redor existe apenas para te causar possíveis males." Batlin acaricia o queixo, pensativo.
+084E|35|"Esta pergunta nos diz que és uma pessoa excessivamente agressiva. Precisas parar de tentar resolver todos os teus problemas através da violência." Batlin acaricia o queixo, pensativo.
+084E|36|"Pergunta Oito: Estás num barco com tua pessoa prometida e tua mãe. O barco vira. Nas águas agitadas, só podes salvar a ti mesmo e a mais uma pessoa. Quem salvas do afogamento,~A: tua pessoa prometida, ou~B: tua mãe?"
+084E|37|B: Minha mãe
+084E|38|A: Minha pessoa prometida
+084E|39|"Embora arriscar a vida para salvar a vida da tua pessoa prometida seja admirável, não posso deixar de me perguntar que hostilidade reprimida tens contra tua mãe, já que simplesmente a deixarias se afogar." Batlin dá de ombros.
+084E|40|"Embora arriscar a vida para salvar a vida da tua mãe seja admirável, não posso deixar de me perguntar se não terias dificuldade de convivência com o sexo oposto, já que simplesmente deixarias tua pessoa prometida se afogar." Batlin dá de ombros.
+084E|41|"És uma pessoa de caráter forte, Avatar, mas atormentada por profundos problemas pessoais que te impedem de alcançar teu verdadeiro potencial de grandeza. Em suma, és precisamente o tipo de pessoa para o qual a Irmandade foi criada.
+084E|42|"Dou-te as boas-vindas ao nosso rebanho. Sabe que o caminho da Tríade não é fácil, mas suas recompensas são abundantes. Eu irei, é claro, dispensar o habitual período sabático de estudos exigido antes de alguém alcançar a filiação. Afinal, tu és o Avatar.
+084E|43|"Contudo, como prescreve um de nossos preceitos, O Mérito Precede a Recompensa. Deves embarcar em uma ou duas tarefas para a Irmandade antes que possas ser devidamente iniciado e receber teu medalhão."
+0865|1|sopa
+0865|2|*
+0865|3|erupção
+0865|4|atoleiro
+0865|5|burocracia
+0865|6|burocracias
+0865|7|trator
+0865|8|Socialismo
+0865|9|Capitalismo
+0865|10|martelo
+0865|11|foice
+0865|12|imperialismo
+0865|13|virabrequim
+0865|14|carburador
+0865|15|Gump
+0865|16|nuvem lenticular
+0865|17|relógio
+0865|18|chalupa
+0865|19|barcaça
+0865|20|s
+0866|1|gaiola de rebatida
+0866|2|*
+0866|3|mastro
+0866|4|dígito
+0866|5|unha
+0866|6|epífita
+0866|7|bajulador
+0866|8|demagogo
+0866|9|profeta
+0866|10|lucro
+0866|11|pus
+0866|12|húmus
+0866|13|Gnomo de Jardim
+0866|14|crise pessoal
+0866|15|crises pessoais
+0866|16|sagacidade
+0866|17|batisfério
+0866|18|aroma de gelatina
+0866|19|bola de origami
+0866|20|hóstia
+0866|21|armagedom
+0866|22|parcela balão
+0866|23|s
+0867|1|constipado
+0867|2|fractal
+0867|3|disfuncional
+0867|4|disléxico
+0867|5|diurético
+0867|6|glandular
+0867|7|hormonal
+0867|8|obtuso
+0867|9|obeso
+0867|10|partidário
+0867|11|bilateral
+0867|12|simétrico
+0867|13|frontal
+0867|14|supérfluo
+0867|15|supersaturado
+0867|16|molar
+0867|17|de baixa pressão
+0867|18|diagnóstico
+0867|19|ácido
+0867|20|empírico
+0867|21|básico
+0867|22|suicida
+0867|23|reconfortante
+0867|24|passivo
+0867|25|hedonista
+0867|26|pagão
+0867|27|filantrópico
+0867|28|operístico
+0867|29|encenado
+0867|30|afetado
+0867|31|grotesco
+0867|32|orgásmico
+0867|33|orgânico
+0867|34|pedante
+0867|35|imperialista
+0867|36|Gumpiano
+0867|37|codependente
+0868|1|lactar
+0868|2|lactou
+0868|3|lactando
+0868|4|rastejar
+0868|5|rastejou
+0868|6|rastejando
+0868|7|fermentar
+0868|8|*
+0868|9|digerir
+0868|10|reclamar
+0868|11|gumpear
+0868|12|gargalhar
+0868|13|vadiar
+0868|14|solicitar
+0868|15|representar
+0868|16|conjugar
+0868|17|afundar
+0868|18|afundou
+0868|19|colher
+0868|20|fofocar
+0868|21|falsificar
+0868|22|falsificou
+0868|23|processar
+0868|24|processou
+0868|25|processando
+0868|26|girar
+0868|27|girou
+0868|28|girando
+0868|29|esticar
+0868|30|desflorar
+0868|31|am
+0868|32|em
+0869|1|intercalar
+0869|2|intercalou
+0869|3|intercalando
+0869|4|chamuscar
+0869|5|*
+0869|6|coaxar
+0869|7|cochilar
+0869|8|cochilou
+0869|9|cochilando
+0869|10|conectar
+0869|11|conjurar
+0869|12|conjurou
+0869|13|conjurando
+0869|14|militar
+0869|15|protestar
+0869|16|vomitar
+0869|17|habitar
+0869|18|censurar
+0869|19|demitir
+0869|20|demitiu
+0869|21|demitindo
+0869|22|irradiar
+0869|23|irradiou
+0869|24|irradiando
+0869|25|martinizar
+0869|26|martinizou
+0869|27|martinizando
+0869|28|am
+0869|29|em
+086A|1|entre os lençóis
+086A|2|com um melão
+086A|3|com toda a certeza
+086A|4|acima da tua casa
+086A|5|debaixo da terra
+086A|6|com muita consternação
+086A|7|de modo Gump
+086A|8|fiscalmente
+086A|9|similarmente
+086A|10|por todo o universo
+086B|1|sem o meu conhecimento
+086B|2|sem a devida documentação
+086B|3|através das eras
+086B|4|contra todas as probabilidades
+086B|5|com a tua mãe
+086B|6|de maneira indireta
+086B|7|implicitamente
+086B|8|explicitamente
+086B|9|ansiosamente
+086C|1|tatu
+086C|2|*
+086C|3|polvo
+086C|4|polvos
+086C|5|ungulado
+086C|6|cacatua
+086C|7|furão
+086C|8|doninha
+086C|9|bassalope
+086C|10|ornitorrinco
+086C|11|ornitorrincos
+086C|12|maruim
+086C|13|alpaca
+086C|14|vaca-lunar
+086C|15|alce-trovão
+086C|16|lhama
+086C|17|iguana
+086C|18|réptil
+086C|19|anfíbio
+086C|20|mamífero
+086C|21|invertebrado
+086C|22|s
+086D|1|dicotiledônea
+086D|2|*
+086D|3|conífera
+086D|4|lesma
+086D|5|preguiça
+086D|6|homem-toupeira
+086D|7|homens-toupeira
+086D|8|homem-vagem
+086D|9|homens-vagem
+086D|10|canadense
+086D|11|dominicano
+086D|12|basco
+086D|13|cigano
+086D|14|ciganos
+086D|15|sérvio
+086D|16|croata
+086D|17|mongol
+086D|18|eslavo
+086D|19|hindu
+086D|20|cristão
+086D|21|cientista cristão
+086D|22|cefalópode
+086D|23|crítico de rock
+086D|24|s
+086E|1|garanhão
+086E|2|fofuxo
+086E|3|mano
+086E|4|camarada
+086E|5|branquelão
+086E|6|quatro-olhos
+086E|7|pateta
+086E|8|prepúcio
+086E|9|idiota
+086E|10|bobalhão
+086E|11|bafo-de-esmegma
+086E|12|Camarada
+086E|13|docinho
+086E|14|sabichão
+086E|15|leitão
+086E|16|espertinho
+086E|17|Spankamiah
+086F|1|Eu te mostro 
+086F|3| se me mostrares o teu.
+086F|4|Todos os meus 
+086F|5| são 
+086F|6|.
+086F|7|Para de 
+086F|8| meu 
+086F|9|, por favor.
+086F|10|Viste meu 
+086F|11|? Está 
+086F|12|Não há 
+086F|13| para ti hoje, pequeno 
+086F|14|, apenas a morte.
+086F|15|Já estou tendo 
+086F|16|?
+086F|17|Onde está meu advogado? Preciso de 
+086F|18| imediatamente.
+086F|19|Salvaste meu 
+086F|20| de 
+086F|21|, 
+086F|22|. Como poderei te retribuir?
+086F|23|^
+086F|24|, meu reino por 
+086F|25|!
+086F|26|Francamente, meu bem, estou pouco me lixando para 
+086F|27|Como 
+086F|28| são minhas testemunhas, nunca mais ficarei 
+086F|29| de novo.
+086F|30|Oh céus, 
+086F|31|, acho que não estamos mais no Kansas.
+086F|32|Posso pegar emprestado teu 
+086F|33|? O meu parece estar 
+086F|34|Meu 
+086F|35|Conhecereis o 
+086F|36| e o 
+086F|37| vos tornará 
+086F|38|Não 
+086F|39| para 
+086F|40|Honra teu pai e teu 
+086F|41|Não cobiçarás do teu próximo o 
+086F|42|Nem tomador de empréstimo nem 
+086F|43| sejas.
+086F|44|Nunca 
+086F|45| um presente 
+086F|46| no 
+086F|47|Um tolo e seu 
+086F|48| logo são 
+086F|49|Trabalhadores do mundo, 
+086F|50|! Não tendes nada a perder a não ser vossos 
+086F|51|Ich bin ein 
+086F|52|er.
+086F|53|Malditos 
+086F|54|! ^
+086F|55| velocidade à frente!
+086F|56|Não perguntes o que teu 
+086F|57| pode fazer por ti, mas o que podes fazer por teu 
+086F|58|! 
+086F|59|! Teu maldito 
+086F|60|Deixa-me apenas lembrar-te que os 
+086F|61| de 
+086F|62| podem ser mais 
+086F|63| do que parecem.
+086F|64|Destrói teu 
+086F|65| e 
+086F|66| a vida antes que seja tarde demais, 
+086F|67|Minha cabeça parece 
+086F|68| com 
+086F|69| apontado para ela.
+086F|70|Lindo, 
+086F|71|, farei meu 
+086F|72| chamar teu 
+086F|73|Não, obrigado, estou cuidando da minha ingestão de 
+086F|74|.
+086F|75|Ode a 
+086F|76|. 
+086F|77|Ó como os 
+086F|78| em meio a 
+086F|79|Comparar-te-ei a 
+086F|80|? És muito mais 
+086F|81|Ser 
+086F|82| ou não ser. Eis a 
+086F|83|. Se é mais nobre no 
+086F|84| o 
+086F|85| ou...
+086F|86|Esta manhã vi um pequeno 
+086F|87|. Como as estações de 
+086F|88| vêm e vão.
+086F|89| A morte cai sobre todos nós.
+086F|90|Enfurece-te, enfurece-te contra o 
+086F|91| do 
+086F|92|Amor no girar de 
+086F|93|. O pequeno 
+086F|94|. Os 
+086F|95| sussurram suas musas 
+086F|96|. Oh, o girar de 
+087C|1|A criatura símia caminha lenta e cautelosamente até ti. Ele, ou ela, fareja por um momento e depois aponta para o mel que carregas.
+087C|2|Vai embora!
+087C|3|Queres mel?
+087C|4|"Mel será dado por ti a mim?"
+087C|5|"Tu és agradecido."
+087C|6|O Emp parece muito desapontado."
+087C|7|"'Adeus' é dito a ti."*
+087C|8|E vai.*
+0890|1|adeus
+0890|2|sacrificou
+0890|3|Não sei
+0890|4|ofício
+0890|5|nome
+0890|6|e agora
+0890|7|Ele se ajoelha sobre o corpo e inspeciona o outro golem. Enquanto seus dedos traçam o buraco aberto no peito de Bollux, uma expressão de compreensão preenche seu semblante.~"O-o coração dele sumiu!"~ Ele olha para o próprio peito. "Ele se sacrificou dando-me o seu coração... o tolo!" Suas palavras são insultuosas, mas seu tom é afetuoso.
+0890|8|"Preciso ajudá-lo, assim como ele me ajudou! Tu me ajudarás?"
+0890|9|"Muito bem", diz ele, visivelmente aliviado. "Agradeço-te desde já."
+0890|10|tolo
+0890|11|"Então terei de fazer isso sozinho", diz ele com raiva. "Não é mais do que um amigo faria por outro... não mais do que Bollux fez por mim!"
+0890|12|Ele olha para ti com cuidado. Suas feições pétreas não fazem nada para esconder a suspeita em seu rosto, ou em sua voz.~"É bastante óbvio para mim que não passas de um viajante perdido e certamente não és o Avatar com quem te confundi."*
+0890|13|Relatas rapidamente os detalhes da morte de Bollux quando ele arrancou o objeto do peito e o colocou no do outro golem.~"Ele se sacrificou dando-me o seu coração... o tolo!" Suas palavras são insultuosas, mas seu tom é afetuoso.
+0890|14|"Muito bem", diz ele, notavelmente aliviado. "Agradeço-te desde já."
+0890|15|"Sou o golem chamado Adjhar, ao teu dispor."
+0890|16|"Sou um dos guardiões dos Santuários dos Princípios. Era exatamente isso que Bollux e eu estávamos fazendo quando a parede caiu e me esmagou."
+0890|17|parede
+0890|18|Santuários
+0890|19|Bollux
+0890|20|"Certamente já ouviste falar dos Santuários dos Três Princípios: Verdade, Amor e Coragem! Nós, golens, fomos fabricados para proteger os Santuários, pois somente um Avatar - 'o' Avatar - pode utilizar o formidável poder que eles podem conceder."
+0890|21|"Não me lembro do incidente com clareza. Contudo, relatarei o que consigo recordar. Bollux e eu estávamos de guarda na Sala dos Santuários dos Princípios quando detectamos uma invasão no castelo. Não me lembro de mais nada além de perceber um grande calor, e então parte da parede desabando sobre mim, esmagando minhas pernas. Suponho que Bollux tenha tido mais sorte. Foi ele quem me carregou até aqui?"
+0890|22|"Então é imperativo que encontremos uma maneira de trazê-lo de volta! No mínimo, devo-lhe minha gratidão."
+0890|23|"Estranho", diz ele, intrigado. "Não sei então como explicar minha chegada aqui.~Seja como for, 'preciso' encontrar uma maneira de devolver a vida a ele!"
+0890|24|"Já não o conheceste? Ele é meu irmão mais velho e meu amigo."
+0890|25|mais velho
+0890|26|"O Mestre Astelleron - na verdade o chamávamos de nosso pai - criou-o antes de mim. E infundiu uma personalidade em Bollux primeiro."
+0890|27|"Tens o livro intitulado 'A Pedra de Castambre'?"
+0890|28|Seus olhos revelam sua esperança. Quando ele pega o livro de ti, quase parece que está sorrindo."
+0890|29|"Preciso ver o livro para usá-lo. Talvez o tenhas deixado cair em algum lugar." Ele olha diretamente para ti. "É vital que eu tenha esse tomo. Eu te imploro, recupera-o para mim!"
+0890|30|"Por favor, vai e recupera-o então. Acredito que ele contenha informações que podem ajudar meu companheiro."
+0890|31|"O pobre Bollux não sabia da Pedra de Castambre. Seu sacrifício foi, talvez, desnecessário. Por acaso te deparaste com a obra de MacCuth, "A Pedra de Castambre?"
+0890|32|"Tu o tens contigo?"
+0890|33|"Então recomendo que procures por ele nos aposentos do meu mestre. As páginas contêm palavras que podem ajudar meu companheiro."
+0890|34|"Não posso oferecer nada mais pela tua ajuda além do meu mais profundo agradecimento. Por favor, viaja em paz."*
+0891|1|"É como eu suspeitava. Bollux achou que precisava sacrificar o próprio coração para me devolver a vida."~Se acreditasses ser possível, terias certeza de que acabaste de ver uma gota d'água cair do olho direito do golem.~"O pobre tolo deu a vida dele pela minha. Só posso esperar que eu tivesse feito o mesmo.~"Fazer isso agora, contudo, não ajudaria em nada, pois assim que eu partisse Bollux simplesmente repetiria seu ato." Ouves um suspiro vindo do golem.
+0891|2|Não quero ser irreverente, mas se o assunto não envolvesse morte, seria uma cena engraçada: os dois golens subindo e descendo enquanto cada um passava o 'coração' para o outro...@
+0891|3|"Contudo", sorri Adjhar, "não é necessário, pois se Bollux soubesse o que está coberto por esta mancha, poderia ter te dito que um novo coração pode ser cortado da Árvore da Vida. Olha aqui", diz ele, apontando para uma linha no tomo borrada com lama seca. "Eu me lembro disto de antes. Podes pegar a mesmíssima picareta com que coletaste o sangue e obter um 'coração' para Bollux. É claro que, depois de colocares o coração sobre o corpo de Bollux, deverás realizar novamente o mesmo ritual de sangue."
+0892|1|Adjhar parece ter retomado a postura de um golem guardião mais tradicional - firme e imóvel. Contudo, é impossível não notar o brilho de inteligência em seus olhos.
+0892|2|adeus
+0892|3|ofício
+0892|4|nome
+0892|5|"Como já deves saber a esta altura, meu criador escolheu me chamar de Adjhar."
+0892|6|"Fui criado para ser um dos muitos protetores dos Santuários dos Três Princípios. Contudo", ele faz uma pausa, "meu dever também incluía ser o guardião do Talismã do Amor."
+0892|7|Talismã
+0892|8|"Queres o Talismã do Amor?"
+0892|9|"Fui colocado aqui para proteger os Santuários e impedir que qualquer um adquirisse o Talismã. Qualquer um exceto o Avatar que demonstrasse conhecimento e compreensão do Amor. O Talismã é teu, Avatar."~Ele leva a mão de pedra ao coração e abre um painel na frente do peito. Alcançando o interior com a outra mão, retira um belo talismã amarelo.
+0892|10|Ele coloca o Talismã na palma da tua mão. ~"Fizeste por merecer isto e as honras e poderes a ele associados. És verdadeiramente um Avatar."
+0892|11|"Sinto muito, mas precisas estar menos sobrecarregado para receber esta que é uma das três maiores bênçãos de todas."
+0892|12|"És verdadeiramente digno de tal artefato. Mas se não desejas utilizar os Santuários, devo respeitar teus desejos."
+0892|13|"Despeço-me de ti."*
+0892|14|"Guarda bem a sabedoria do Santuário do Amor, Avatar."*
+0893|1|Adjhar parece ter retomado a postura de um golem guardião mais tradicional - firme e distante. Contudo, é impossível não notar o brilho de inteligência em seus olhos.
+0893|2|adeus
+0893|3|ofício
+0893|4|nome
+0893|5|"Eu sou e sempre serei aquele chamado Adjhar."
+0893|6|"Agora que dominaste o Princípio do Amor, não tenho mais uma função."
+0893|7|"Adeus, Avatar. Como sempre, agradeço-te pela tua bondade em ajudar dois irmãos necessitados. Não esqueças as lições ensinadas pelos Santuários."*
+0894|1|"Eu 'preciso' devolver a vida a ele. Ele 'terá' um coração novo!" A determinação é bem evidente por seu olhar e postura enérgicos.
+0894|2|A estátua de pedra permanece de cabeça baixa. Apesar de suas feições de granito, um ar abatido é aparente em seu rosto. Surpreendentemente, ela se vira para falar contigo.
+0894|3|@Ora, pelas estrelas, creio que é uma criatura!@
+0894|4|Lentamente, como se com grande esforço, ela ergue a cabeça.
+0894|5|"O que tu... queres?", pergunta lentamente.
+0894|6|"Ajudar ele?", pergunta com cuidado, apontando para a estátua caída ao seu lado.
+0894|7|ajudar
+0894|8|Criatura?
+0894|9|"De que maneira posso te ajudar?"
+0894|10|adeus
+0894|11|ofício
+0894|12|nome
+0894|13|Ele inclina a cabeça e olha para ti com ar curioso.~ "Peço desculpas. Já não te disse que meu mestre me chamou de Bollux?"
+0894|14|"Meu mestre me deu o nome de Bollux.
+0894|15|mestre
+0894|16|"Sou um guardião dos Santuários dos Princípios."
+0894|17|guardião
+0894|18|"Fomos... criados para proteger os Santuários dos Princípios. Somente o... Avatar deve usar seu poder. Adjhar e eu estávamos... vigiando... quando a parede caiu sobre Adjhar. E o barulho alto veio... Eu o carreguei até aqui para poder restaurá-lo, mas não... sei como."
+0894|19|"Somos chamados de golens de pedra... porque somos feitos de pedra e rocha."
+0894|20|feitos
+0894|21|pedra
+0894|22|Astelleron
+0894|23|"Astelleron nos fez. Ele é nosso mestre."
+0894|24|"Fomos... moldados... com a rocha da pedreira desta pequena ilha."
+0894|25|"Não sei nada sobre o processo, mas Astelleron me disse uma vez que usou algo chamado... magia para nos dar vida e... animação." O golem faz uma pausa, obviamente consciente de seu próximo pensamento.~"Ele não gostava de sua... solidão. Disse que se sentia... solitário."
+0894|26|solitário
+0894|27|magia
+0894|28|"Não sei o que... é, mas há muitos livros na casa dele. Talvez... haja algo lá sobre... magia."
+0894|29|livros
+0894|30|"Tenho um livro aqui que Adjhar disse que falava sobre... nossa... criação. Isto pode ajudar a trazer Adjhar de volta."
+0894|31|Ele te entrega um tomo muito antigo. É evidente que o livro foi muito usado, pois a capa de couro está se desgastando até revelar a madeira por baixo e as páginas estão bem orelhudas.~"Já coloquei pedras no chão", acrescenta ele, "exatamente como o... livro mandou."
+0894|32|Estás... carregando peso demais. Coloca algo no chão e poderei te dar isto."
+0894|33|"Há vários... outros livros espalhados pela casa. Não... sei sobre o que são. Adjhar os leu."
+0894|34|"Astelleron disse que era como... uma pessoa se sente quando não há ninguém por perto. Ele nos contou como se sentiu... feliz depois que nós... nascemos.~ Ele me chamou de... filho."
+0894|35|"Meu companheiro... Adjhar... Ele está morrendo. Precisas ajudar a consertá-lo. Por favor, eu te... imploro."
+0894|36|"Tenho um livro aqui que Adjhar disse que falava sobre... nossa... criação. Isto pode ajudar a trazê-lo de volta."
+0894|37|Ele te entrega um tomo muito antigo. É evidente que o livro foi muito usado, pois a capa de couro está se desgastando até revelar a madeira por baixo e as páginas estão bem orelhudas. "Já arrumei cinco... pedras para marcar um local para o... sangue."
+0894|38|sangue
+0894|39|Adjhar
+0894|40|"Ele é meu irmão... e meu amigo. Protegíamos os... Santuários juntos. Não podemos deixá-lo... ficar assim. Ajuda-me a... socorrê-lo."
+0894|41|"Eu não... entendi o livro, mas lembro de... sangue..."
+0894|42|"A... deus."*
+0895|1|Bollux olha para a frente, quase com olhar vazio. Apesar de suas feições e falta de movimento, é aparente por sua expressão que parte da magia de Castambre ainda reside nele.
+0895|2|"Bollux se vira e vê Adjhar de pé ali perto, bem vivo. Instantaneamente, a expressão de Bollux muda de forma perceptível.
+0895|3|Adjhar simplesmente sorri.~"Saudações, irmão."
+0895|4|adeus
+0895|5|ofício
+0895|6|nome
+0895|7|Ele inclina a cabeça e olha para ti com ar curioso.~ "Peço desculpas. Já não te disse que meu mestre me chamou de Bollux?"
+0895|8|"Meu mestre me deu o nome de Bollux.
+0895|9|"Estou aqui... para guardar o Santuário... do Amor."
+0895|10|"Passa... bem."*
+0896|1|O golem parece ter recuperado sua compostura sóbria. Contudo, a vida ainda é evidente em seus olhos semelhantes a gemas.
+0896|2|adeus
+0896|3|ofício
+0896|4|nome
+0896|5|Ele inclina a cabeça e olha para ti com ar curioso.~ "Peço desculpas. Já não te disse que meu mestre me chamou de Bollux?"
+0896|6|"Meu mestre me deu o nome de Bollux.
+0896|7|"Estou aqui para guardar...." Ele faz uma pausa, obviamente imerso em pensamentos. "Estou sem dever agora."
+0896|8|"A... deus."*
+08D5|1|É muita sorte que tenhas caído tão perto do nosso abrigo. Deves ter um protetor zelando por ti.@
+08D5|2|Foram Elizabeth e Abraham que te encontraram e te trouxeram até nós.
+08D5|3|"Graças aos céus estás conosco novamente! Estávamos todos muito preocupados com o teu estado.~~"Ficaste inconsciente por tanto tempo que pensamos que havias perdido a vida!~~
+08D5|4|*
+08D5|5|"Eles te trouxeram para cá a caminho de Britain."
+08D5|6|"Eles te trouxeram para cá a caminho de Minoc."
+08D5|7|"Eles te trouxeram até nós quando estavam a caminho daqui de Paws, mas já partiram para Jhelom."
+08D5|8|"Eles te trouxeram para cá a caminho de Jhelom."
+08D5|9|"Eles te trouxeram para cá a caminho de Vesper."
+08D5|10|"Eles te trouxeram para cá a caminho de Moonglow."
+08D5|11|"Eles te trouxeram para cá a caminho de Terfin."
+08D5|12|"Eles te trouxeram para cá a caminho do retiro de meditação da Irmandade perto de Serpent's Hold."
+08D5|13|"Eles te trouxeram para cá a caminho de Buccaneer's Den."
+08D5|14|"Eles te trouxeram para cá e depois retornaram para Buccaneer's Den."
+08D5|15|"É verdadeiramente misterioso como isso continua acontecendo contigo!"
+0903|1|"Oinc"
+0904|1|@Oinc@
+0927|1|Aposto que isso funcionaria muito melhor se colocasses algum líquido dentro...
+0927|2|Talvez um pouco de CERVEJA, por exemplo.
+0927|3|Ou quem sabe um pouco de VINHO>>>
+0927|4|último gole
+0927|5|coisa
+0927|6|cerveja forte
+0927|7|cerveja
+0927|8|vinho
+0927|9|sangue
+0927|10|água
+0927|11|Puxa, aposto que esse gole de 
+0927|12| estava muito bom....
+0927|13|humm... Aposto que isso certamente molharia o bico de alguém.
+0927|14|Por que não esperas até o jantar para beber esse gole de 
+0927|15|, 
+0927|16|.
+0928|1|Aposto que isso funcionaria muito melhor se colocasses algum líquido dentro...
+0928|2|Talvez um pouco de CERVEJA, por exemplo.
+0928|3|Ou quem sabe um pouco de VINHO>>>
+0928|4|último gole
+0928|5|coisa
+0928|6|cerveja forte
+0928|7|cerveja
+0928|8|vinho
+0928|9|sangue
+0928|10|água
+0928|11|Puxa, aposto que esse gole de 
+0928|12| estava muito bom....
+0928|13|humm... Aposto que isso certamente molharia o bico de alguém.
+0928|14|Por que não esperas até o jantar para beber esse gole de 
+0928|15|, 
+0928|16|.
+0929|1|tua mão e bateres em alguém com isso... Em outra pessoa, quero dizer.
+0929|2|Talvez tenhas mais sucesso se colocares isso em
+0942|1|Gasto

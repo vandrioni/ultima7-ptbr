@@ -1,0 +1,296 @@
+# Inscricoes em runas: funcao|posicao no codigo|linhas separadas por " / "
+# Cada placa precisa manter o numero de linhas do original. Sem acentos: as fontes nao tem.
+017B|3b|ESTA NAO / E UMA / PLACA / VALIDA
+017B|5e|bebe / no / lagarto / dourado
+017B|81|skara / brae / populacao / 47
+017B|bb|o / cao / honrado
+017B|d8|SALAO DA / IRMANDADE
+017B|115|EM BREVE: / DE RAYMUNDO: / AS PROVACOES / DO AVATAR
+017B|138|RESERVA / JA / TEU / LUGAR
+017B|155|museu / real
+017B|175|o / salao / de|musica
+017B|195|a / estalagem / do|viajante
+017B|1b2|arcos / de|iolo
+017B|1d2|o / javali / azul
+017B|1ef|roupas / de|gaye
+017B|20f|arsenal / estrela / do|norte
+017B|22f|o / remo / de|carvalho
+017B|249|padaria
+017B|263|joalheria
+017B|280|a / feira
+017B|29a|boticario
+017B|2b7|casa da / moeda|real
+017B|2d7|csil / a / curandeira
+017B|2f1|provisoes
+017B|30e|pomares / reais
+017B|32e|TESTE DE FORCA / -- / ES UM AVATAR
+017B|34e|teatro / de / fantoches
+017B|368|peixe|frito
+017B|39f|a / esmeralda
+017B|3b9|entra|e|sai
+017B|3d6|caminho dos / amantes
+017B|40a|os|banhos
+017B|42a|casa / de / jogos
+017B|44a|a / virgem / caida
+017B|461|budo
+017B|47e|RETIRO DE / MEDITACAO
+017B|498|VAI POR AQUI
+017B|4b2|liceu
+017B|4d2|o / cais / sagrado
+017B|4f2|o / patife / amigavel
+017B|512|o / lagarto / dourado
+017B|52c|curandeiro
+017B|549|provisoes / de|eldroth
+017B|569|casa / dos / itens
+017B|589|companhia / britaniana / mineradora
+017B|5a6|filial / de|minoc
+017B|5c0|treinador
+017B|5da|erudito
+017B|5f4|prefeitura
+017B|611|magias / de|wis-sur
+017B|62b|observatorio
+017B|65f|moonglow
+017B|6b3|abadia da / empatia
+017B|701|funerario
+017B|724|alto / tribunal / de / britannia
+017B|73e|prisao
+017B|75e|a / donzela / modesta
+017B|778|arsenal
+017B|792|ferreiro
+017B|7af|centro de / recreacao
+017B|7cf|salao / do / saber
+017B|7ef|ola / caro / avatar
+017B|80f|hoje|9-12 / ao|vivo / os|avatares
+017B|82f|por|que / perguntar / por|que?
+017B|84f|rua / da / honra
+017B|86c|caminho dos / paladinos
+017B|88f|A / AVENIDA / DA / IRMANDADE
+017B|8ac|caminho das / viuvas
+017B|8c9|corredor / de|harold
+017B|8e3|via|dos|tolos
+017B|91a|orla
+017B|937|avenida / do|calice
+017B|954|duas / enseadas
+017B|974|estrada / do|muro / oeste
+017B|994|estrada / do|muro / leste
+017B|9b4|estrada / do|muro / norte
+017B|9d4|estrada / do|muro / sul
+017B|900|estrada / whitsaber
+017B|9f1|via|dos / herois
+017B|a0e|iolo / sul
+017B|a45|o / cao|salgado
+017B|a62|ABRIGO DA / IRMANDADE
+017B|a7f|filial / de|vesper
+017B|a9f|a / rolha / xadrez
+017B|abc|guilda dos / artistas
+017B|adc|o|beliche / e / banquinho
+017B|aff|a / biblioteca / das / cicatrizes
+017B|b1c|roupas / de|carlyn
+017B|b3f|entre|estes / muros / jaz|mestre / richard
+017B|b59|via|castelo
+017B|b79|alameda / lord / british
+017B|b93|via|nobre
+017B|bb0|avenida / do|oeste
+017B|bca|rua|hazle
+017B|bea|praca / do|parque / norte
+017B|c0a|praca / do|parque / sul
+017B|c27|rua / do|mercado
+017B|c44|via / dourada
+017B|c61|avenida / central
+017B|c7e|rua / spike
+017B|c9b|avenida / avatar
+017B|cb8|rua / do|estabulo
+017B|cd8|avenida / do / leste
+017B|cf5|estrada / da|fazenda
+017B|d12|rua / da|pepita
+017B|d2f|enseada / fresca
+017B|d4f|avenida / do / norte
+017B|d6f|via / olho / dourado
+017B|d92|para / a / torre / negra
+017B|db2|CUIDADO / COM / DESABAMENTOS
+017B|dd5|PERIGO: / NAO / ENTRES / AQUI
+017B|df5|velho / numero / um
+017B|e18|nao / libertes / o / lich
+017B|e38|cuidado / monstros / aqui|dentro
+017B|e55|tumulos / dos|pobres
+017B|e78|\|manrik\| / uma|alma / de / alma
+017B|e9b|aqui|jaz / jules|sem / palavras / pela|perda
+017B|ebe|\|morgan\| / sua / morte|uma / tragedia
+017B|ee1|aqui|jaz / kethian / amigo|de / muitos
+017B|f04|\|wadley\| / sua|alma / mais|funda / que|o|corpo
+017B|f27|aqui|jaz / jenna / alma / gemea
+017B|f44|sem / saida
+017B|f64|para / skara / brae
+017B|f87|O / TRONO / DO / GUARDIAO
+017B|fa7|norte / para / britain
+017B|fc4|puxa / a|alavanca
+017B|fe4|volta / e / volta
+017B|1001|caminho / de|saida
+017B|1021|mantem / as|portas / abertas
+017B|103e|torre / de|selwyn
+017B|105e|segue / o / fogo
+02CB|35|ESTA E A / PLACA ZERO
+02CB|5b|aqui|jaz / john|doe / enterrado / onde / morreu
+02CB|7b|\|garth\| / perdao / por / teu|dedao
+02CB|9b|LADY M: / A JUVENTUDE / E DELA / PARA SEMPRE
+02CB|be||julius| / que|seu / espirito / descanse / sempre
+02CB|e1|aqui / jaz / argent / morreu / sargento
+02CB|104|\|darek\| / seus / dias / estavam / contados
+02CB|127|\|malc\| / suas / palavras / ficam / conosco
+02CB|14a|\|nina\| / que / seu / espirito / voe
+02CB|16a|\|bart\| / nunca / terminou / a|piada
+02CB|18a|\|ann\| / uma / flor / delicada
+02CB|1ad|\|dallas\| / afundou / junto / com|o / navio
+02CB|1cd|\|alan\| / ficava / otimo|de / rosa
+02CB|1f0|aqui / jaz / ken / morto|por / uma|pena
+02CB|210|\|jeff\|d\| / morreu|de / lapis / na|mao
+02CB|230|\|martin\| / as|notas / agudas / demais
+02CB|250|\|tony\|b\| / honrou / o|proprio / nome
+02CB|270|\|philip\| / magias / o / dominaram
+02CB|290|\|chuckles\| / riu / ate|o / fim
+02CB|2b0|\|art\|d\| / mordeu / o|traseiro / de|um|gump
+02CB|2d0|\|jim\|g\| / foi|uma / maravilha / para|todos
+02CB|2f0|\|will\| / foi|um / rebelde|e / fugitivo
+02CB|310||mr|mike| / caiu|cedo / em|luta / com|gumps
+02CB|333|\|paul\| / curioso / como|o / sono|o / despertou
+02CB|356|\|zack\| / exigiu / uma / morte / atomica
+02CB|379|\|phil\|s\| / vitima / de|um / destino / venenoso
+02CB|396|\|jeff\|w\| / perigo / radiacao
+02CB|3b6|\|tony\|z\| / boa / fonte / de|gumps
+02CB|3d6|\|bill\|b\| / pensamos / que|so / o|ferimos
+02CB|3f3|\|charles\|c\| / convidado / vitima
+02CB|410|\|danny\| / querido / despintado
+02CB|430|\|bob\| / ele|deixa / a|grama / mais|verde
+02CB|450|aqui|jaz / donna / ja|era / essa|dona
+02CB|470|\|karl\| / um|retrato / do / talento
+02CB|490|\|chris\|d\| / um / carater / explosivo
+02CB|4b0|\|glen\| / partiu / com|um / sorriso
+02CB|4d0|\|bruce\|l\| / teve|um / fim / fantastico
+02CB|4f0|\|loubet\| / seu / ultimo / suspiro
+02CB|510||micael|p| / ha|tempos / indo / embora
+02CB|530|\|jake\| / a|festa / ja / acabou
+02CB|550|\|gary\|w\| / homem|de / mil / faces
+02CB|570|\|a\|fera\| / foi|uma / vida / plena
+02CB|590|aqui|jaz / kirk|morreu / de|tanto / trabalhar
+02CB|5b0|\|targ\| / um / digno / oponente
+02CB|5d3|aqui|jaz / mystral / brilhou / como|um / cristal
+02CB|5f3|aqui|jaz / marc / e|por / que|nao
+02CB|613|\|nenad\| / o / criador / de|musica
+02CB|636|aqui|jaz / john / seu / trabalho / sem|fim
+02CB|656|\|bruce\|a\| / nos / o / matamos
+02CB|679|\|eric\| / nao|sabia / o|jogo / estava / carregado
+02CB|699|\|raymond\| / o|mundo / nao / basta
+02CB|6b9|\|beth\| / morta / por / garriot
+02CB|6d9|\|jack\| / comido / por / dingos
+02CB|6f9|\|michelle\| / enforcada / por|matar / o|amante
+02CB|71c|\|scott\|h\| / foi / hoje / vai / amanha
+02CB|73f|\|brian\| / engolido / pelo / grande / monstro
+02CB|75f|\|sherry\|c\| / gerenciou / ate / o|fim
+02CB|77f|\|karen\| / qualidade / era / prioridade
+02CB|79f|\|j\|shelton / aqui|jazo / mas|ainda / vagueio
+02CB|7bf|\|marco\| / subnutrido / sob|a|mira / subterra
+02CB|7df|\|lynn\| / tinha|a / graca|de / um|cisne
+02CB|81f|\|j\|crippen\| / para|dizzy / e|tc / cocopuff
+02CB|83c||tim| / a|lapide / anonima
+02CB|85c||nathan| / explodido / por|grogs / com|fogo
+02CB|87c|\|james\|n\| / ultimas / palavras / bebi|o|que
+02CB|89c|aqui|jaz / ben / totalmente / testado
+02CB|8bc|\|scott\| / enterrou / um|machado / na|cabeca
+02CB|8fc|\|mike\|h\| / tudo / digno|de / impressao
+02CB|91c|\|robin\| / trouxe / sol / a|todos
+02CB|93f|\|andrew\| / \|m\| / nunca / entendeu / nada
+02CB|95f|\|wayne\|s\| / a|comida / estava / otima
+02CB|97c|\|craig\|c\| / foi / entregue
+02CB|99c|\|jeff\|f\| / serviu|mas / nunca / comeu
+02CB|9bc|\|w\|hagy / alimento / para|a / mente
+02CB|9dc|\|m\| / \|stevens\| / trouxe / presentes
+02CB|9ff|\|michelle\| / \|g\| / trouxe / o / jantar
+02CB|a1f|\|brian\|s\| / a|comida / era / ele
+02CB|a42|\|jackie\| / d\| / com|d / de / delicia
+02CB|a65|\|b\|adams\| / torceu / um / recorde / perfeito
+02CB|a88|\|hal\| / um|bom / sujeito / agora / aqui|embaixo
+02CB|aab|\|rover\| / melhor / amigo / sempre|e / sempre
+02CB|ace|\|felcore\| / amor / antigo / nunca / morre
+02CB|af1|aqui|esta / tony / morse / morto / claro
+02CB|b14|aqui|esta / larry / salamon / \| / nojento
+02CB|b34|darren / mcdonald / ou|seja / faltran
+02CB|b57|\|kevin\|b\| / morreu / longe / dos / chiltons
+02CB|b7a|\|beth / e / michael\| / comida / de|verme
+02CB|b97|\|a\|h\| / morreu / com|honra
+02CB|bb7|\|john\|t\| / se / foi / embora
+02CB|bd7|\|rey\| /  / instalado / aqui
+02CB|bfa||rhoode| / nunca / morreu / homem / tao|digno
+02CB|c1d|\|jasner\| / a|cada / momento / faz / falta
+02CB|c40|\|wampol\| / aqui / mentiu / agora|aqui / jaz
+02CB|c63|\|destra\| / ferida / pelo / desprezo / do|amante
+02CB|c83|\|mendar\| / enterrado / com|as / botas
+02CB|ca6|\|greghim\| / a|velhice / nunca / pareceu / tao|boa
+02CB|cc9|\|sarnan\| / nao|fazia / falta / mas|agora / faz
+02CB|cec|\|erlemar\| / maior / encantador / de|sua / epoca
+02CB|d0f|\|galler\| / veio\| / viu\| / foi / vencido
+02CB|d32|\|elgeleth\| / rainha|um / dia / comida|de / vermes
+02CB|d52|\|pantor\| / o|canto / nunca / para
+02CB|d75|aqui|jaz / amado / pai / e / mestre
+0334|1b7|evento / importante / a|ser / registrado / aqui
+0334|1d9|tumba|de / kronos / esquecido / mas|nao / perdoado
+0334|1f2|teatro / real
+0334|227|TESTE / DE / FORCA
+0334|240|RETIRO DE / MEDITACAO
+0334|259|SANTUARIO / DO CODICE
+0334|278|martela / aqui / para / entrar
+0334|297|escolhe|o / item|com / cuidado / para|seguir
+0334|2c5|anel|de / ouro|da / verdade / te|encara
+0334|2e4|nao / agarres / os / fios
+0334|306|a / casa / da|moeda / nao|te / detera
+0334|319|VAI POR AQUI
+0334|335|NAO / VAS / POR AQUI
+0334|354|NAO ENTRES / NA / PORTA / DE MADEIRA
+0334|376|NAO / ENTRES / NA PORTA / COM / JANELA
+0334|398|ENTRA / NA / PORTA / DE / ACO
+0334|3b7|NAO / ENTRES / NA PORTA / VERDE
+0334|3d9|APENAS / UMA / DESTAS / PLACAS / E VERDADE
+0334|3f8|PELO MENOS / DUAS PLACAS / SAO / FALSAS
+0334|411|FILIAL / NACIONAL
+0334|42d|ES / UM / AVATAR
+0334|44c|RESERVA / JA / TEU / LUGAR
+0334|46e|OS OSSOS DE / ZOG: / O MAIS VELHO / FOSSIL / BRITANIANO
+0334|48d|BOTAS DO / PANTANO / USADAS / PELO AVATAR
+0334|4ac|CRAVO / DE MANITTZI / USADO PARA / COMPOR
+0334|4c8|\|ANIA / DA / PRIMAVERA\|
+0334|4e7|\|marney\| / a|mais|bela / flor|de / skara|brae
+0334|503|estalagem / do / viajante
+0334|51f|o / javali / azul
+0334|538|museu / real
+0334|554|o / salao / de|musica
+0334|56d|a / prefeitura
+0334|586|casa da / moeda
+0334|5a8|O / TRONO / DAS / MUITAS / MUDANCAS
+0334|5c7|O / TRONO / DA / VIRTUDE
+0334|5e3|MOSQUETE / DE LORD / BRITISH
+0334|602|AS / PEDRAS / DA / VIRTUDE
+0334|624|CORNETA / DE PRATA / USADA / PELAS / GARGULAS
+0334|643|PARA INVOCAR / AS / SERPENTES / DE PRATA
+0334|665|O ANKH /  / SIMBOLO / DAS / VIRTUDES
+0334|697|O / AVATAR
+0334|6b3|O / CUBO / VORTEX
+0334|6d5|AS / RUNAS / DAS / OITO / VIRTUDES
+0334|6f7|o / jogo / de / ponte|do / cavaleiro
+0334|710|NAO / ENTRES
+0334|732|toca / a|corneta / para / chamar / a|balsa
+0334|801|A / SALA / DO / TRONO / DE LORD / BRITISH
+0334|823|VE SE / TU ES / O PROXIMO / LORD DE / BRITANNIA
+0334|845|em / amorosa / memoria / da / mama
+0334|861|CUIDADO / COM O / DRAGAO
+0334|883|pelo / amor / de / minha / marney
+0334|8a5|\|j\|r\|r\|t\| / um|grande / homem / um|grande / escritor
+0334|8c1|A / LENTE / BRITANIANA
+0334|8dd|A / LENTE / GARGULA
+0334|915|o / teste / do / amor
+0334|934|o / teste / da / coragem
+0334|953|o|norte / e / o / caminho
+0334|96f|verdade / e / verdade
+0334|98e|apenas / aparencias / sao / enganosas
+0334|9a7|muito / bem
+0334|9c6|as / chaves / da / verdade
+0334|9e5|nao|confies / sempre / no|caminho / obvio
+0334|a04|tu / nao / queres / ver|isto

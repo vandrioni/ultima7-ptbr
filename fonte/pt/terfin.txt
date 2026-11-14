@@ -1,0 +1,508 @@
+04B4|1|adeus
+04B4|2|ofício
+04B4|3|nome
+04B4|5|Portais Lunares
+04B4|6|Vês uma gárgula idosa, curvada e alquebrada, mas de porte majestoso. Ele sorri gentilmente.
+04B4|7|"Ser bom te ver de novo, velho amigo. Precisar de Draxinusom outra vez tão cedo?"
+04B4|8|"Ter passado muitos anos. Ser teu velho conhecido,
+04B4|10|"Perguntar sobre Ofício? Não poder dizer que realmente tenha um neste momento. Notar como os jovens já não buscam mais minha orientação. Olhar mais para Teregus ou, com mais frequência, para os da Irmandade."
+04B4|11|Irmandade
+04B4|14|"Ser bastante confortável para nossas necessidades. Ser, contudo, lamentável que tenham achado necessário nos isolar dos humanos. Ter gerado ressentimento e tensão em nossas gerações mais jovens. Não lembrar dos velhos tempos, meu amigo -- dos dias em que tínhamos de trabalhar juntos para sobreviver." Ele sorri, revivendo velhas lembranças, e depois balança a cabeça.~~"Ter tido de abrir mão de muita coisa quando nos mudamos."
+04B4|15|abrir mão
+04B4|16|"Ter sido muitos dos meus pertences favoritos. Dar trabalho demais mudar tanta coisa." Ele suspira.
+04B4|17|~"Lamentar especialmente vender meu Anel Etéreo."
+04B4|18|Anel Etéreo
+04B4|19|vender
+04B4|20|"Ah. Ser, de fato, um belo tesouro. Ter sido muito útil. Uma pena ter sido, realmente, precisar vendê-lo. Ter sido um dos meus favoritos."
+04B4|21|"Ter vendido a maioria dos meus tesouros quando fomos... ah... convidados, por assim dizer, a nos mudar para a ilha. Ter acontecido tudo bem depressa, entendes. Ter vendido a maioria ao Sultão de Spektran."
+04B4|22|Sultão
+04B4|23|"Ter parecido simpático o bastante, para um humano. Ser um tanto louco, ele é, mesmo para um humano. Dizer-te que ele vive em uma ilha logo a oeste de nós. Saber, ao menos, que meus bens mais preciosos estariam seguros em suas mãos."
+04B4|24|seguros
+04B4|25|Ele assente com a cabeça. "Haver rumores de que tem um dos cofres mais bem guardados de toda Britannia. Ser supostamente encantado. Não saber detalhes."
+04B4|26|"Ser uma bela jovem gárgula. Ter sido criado por Teregus, guardião dos altares. Ter deixado a cidade por causa da tensão entre os adoradores dos altares e a Irmandade. Ter ficado furioso e desconfiado com a Irmandade. Ter notícias dele?"
+04B4|27|"Ser excelente! Ter visto ele? Saber como está passando? Estar bem?"
+04B4|28|bem
+04B4|29|nada bem
+04B4|30|assassinado
+04B4|31|"Ah. Ser uma pena. Dizer-te que Teregus queria saber como ele estava."
+04B4|32|"Ser muito bom. Saber que Teregus ficará satisfeito em saber disso também!"
+04B4|33|"Ser uma notícia terrível! Ter sido uma gárgula tão boa. Saber que Teregus ficará de coração partido. Não desejar que ele sofra, mas levar-lhe a notícia imediatamente. Ser melhor ouvir isso de ti."
+04B4|34|"Meu próprio Orbe das Luas explodiu recentemente! Não poder mais viajar pelos Portais Lunares. Ser estranho!"
+04B4|35|"Ser uma pena. Levar a Teregus a notícia sobre seu jovem. Estar me perguntando por que não tínhamos notícias de Inamo recentemente."
+04B4|36|"Ser realmente uma bela jovem gárgula. Ser também uma das mais sensatas. Ter achado por bem seguir os velhos costumes, os caminhos dos altares. Ver que alguns dos mais jovens ainda o admiram, mas a maioria parece ter sido seduzida pelo encanto da Irmandade."
+04B4|37|"Dizer-te que seu pupilo, Inamo, está em Trinsic neste momento."
+04B4|38|"Não saber o que pensar deles e de seus preceitos. Não parecerem perigosos, mas não estarem seguindo os velhos costumes, os caminhos da Paixão, da Diligência e do Controle. Fingir devoção aos santuários aqui em Terfin, claro, especialmente ao do Controle, mas ainda não confiar neles. Esperar para ver. Ter líderes enérgicos que defendem doutrinas de submissão." Ele dá de ombros.~~"Ser genuinamente inspirados, talvez, e talvez não."
+04B4|39|líderes
+04B4|40|"Informar-te que a Irmandade é dirigida por dois irmãos alados. Chamarem-se Runeb e Quan."
+04B4|43|"Significar, em tua língua, 'Névoa Vermelha'. Ter recebido esse nome porque é só o que ele deixa de um adversário em batalha. Antes de sua conversão pela Irmandade, ter sido conhecido como uma gárgula particularmente cruel e perigosa."
+04B4|44|"Estar morto -- partido -- agora."
+04B4|45|"Ah, ser alguém interessante. Ter uma personalidade forte e poderosa, vir de uma das famílias com maior direito a reivindicar linhagem nobre em nossa sociedade. Ter sido sempre muito interesseiro, buscando apenas ganhar posição e riqueza para si. Ter certamente mudado de tom desde que entrou para a Irmandade. Ter minhas dúvidas, porém, se seus objetivos também mudaram."
+04B4|46|"Despedir-me, velho amigo. Não hesitar em voltar se houver algo mais que eu possa fazer por ti. Ser solitário aqui agora para uma velha gárgula dedicada aos costumes antigos..."*
+04B5|1|adeus
+04B5|2|ofício
+04B5|3|nome
+04B5|4|A gárgula tem uma expressão agradável no rosto.
+04B5|5|"Estar satisfeito com teu retorno, humano", diz Inforlem.
+04B5|6|"Ser conhecido como Inforlem."
+04B5|8|"Significar 'aquele que fortalece'."
+04B5|9|"Treinar outros em Terfin para serem fortes e poderosos. Vender algumas armas também."
+04B5|10|comprar
+04B5|12|outros
+04B5|13|treinar
+04B5|14|conflitos
+04B5|15|"Vender durante o horário da loja. Pedir que voltes a mim nesse horário, por favor."
+04B5|16|"Ser um guerreiro ou mago melhor?"
+04B5|17|mago
+04B5|18|guerreiro
+04B5|19|"Treinar durante o horário de treino. Pedir que voltes a mim nesse horário, por favor."
+04B5|20|"Cobrar 50 moedas de ouro por cada sessão de treino. Estar bem assim?"
+04B5|21|"Pedir desculpas, mas devo cobrar essa quantia!"
+04B5|22|"Cobrar 50 moedas de ouro por cada sessão de treino. Ser aceitável?"
+04B5|23|"Saber dos conflitos entre os altares e a Irmandade, mas não ter informações. Sugerir que procures Quan, o líder da Irmandade aqui, e perguntes a ele."
+04B5|24|"Ver que há problemas aqui, mas desconhecer as causas e soluções."
+04B5|25|"Dizer-te que Forbrak sabe muito sobre Terfin e seus moradores e", diz ele, "sobre seus conflitos."
+04B5|27|"Ser o taverneiro."
+04B5|28|"Esperar ver-te novamente, humano."*
+04B6|1|adeus
+04B6|2|ofício
+04B6|3|nome
+04B6|4|És recebido por uma gárgula amigável.
+04B6|5|"Ver que estás passando bem, humano", diz Inmanilem.
+04B6|6|"Chamar-me Inmanilem, humano. Desejar informações sobre Terfin?"
+04B6|8|informações
+04B6|9|"Ser a palavra gárgula para 'aquele que cura'."
+04B6|10|"Ser o curandeiro."
+04B6|11|curar
+04B6|12|conflitos
+04B6|13|"Sentir muito, mas estar ocupado com outras coisas agora. Pedir que voltes quando eu tiver tempo para te curar."
+04B6|14|Curar
+04B6|15|"Dizer-te para procurar Draxinusom, humano, ou Forbrak. Terem muitas informações sobre Terfin."
+04B6|19|"Ser o taverneiro. Ser muito forte de corpo e de mente."
+04B6|20|"Ser a cidade das gárgulas. Ser uma das duas cidades onde vivem muitas gárgulas. Gostar daqui", acrescenta ele, sorrindo.
+04B6|21|uma?
+04B6|22|"Dizer-te que a outra se chama Vesper. Ficar no deserto no nordeste de Britannia. Ter também humanos vivendo lá, ao contrário daqui."
+04B6|23|"Ser nosso líder. Morar perto do Salão do Conhecimento."
+04B6|24|Salão
+04B6|25|"Ser onde ficam guardados os três altares da singularidade."
+04B6|26|altares
+04B6|27|"Ser Paixão, Controle e Diligência. Ser os valores que a maioria das gárgulas considera a chave da nossa existência."
+04B6|28|chave
+04B6|29|maioria das gárgulas
+04B6|30|Ele assente com ênfase. "Ser bastante semelhante ao conceito humano das virtudes."
+04B6|31|"Haver um rival agora -- a Irmandade. Não saber se é boa ou má, mas saber que não a sigo!"
+04B6|32|"Saber apenas de uma gárgula insatisfeita. Ter sido sempre problema, mas agora agir de modo hostil e agressivo. Chamar-se Silamo, o jardineiro.~~"Recomendar que fales com Silamo."
+04B6|33|"Desejar-te boa saúde, humano."*
+04B7|1|adeus
+04B7|2|ofício
+04B7|3|nome
+04B7|4|Vês uma gárgula alada no auge da forma física.~~"Salve, humano! Ser bem-vindo à casa dos altares. Poder ser útil a ti de alguma forma?"
+04B7|5|"Ter retornado! Ficar feliz em te ver de novo, humano", diz Teregus. "Ser bem-vindo à casa dos altares. Poder ser útil a ti?"
+04B7|6|prova
+04B7|8|"Chamar-me Teregus."
+04B7|9|"Cuidar dos altares do Controle, da Paixão e da Diligência. Ser uma posição de grande responsabilidade. Ser especialmente importante nestes tempos de problemas."
+04B7|10|altares
+04B7|11|problemas
+04B7|12|"Ter havido muitas desavenças na cidade ultimamente. Haver muita tensão entre os seguidores dos princípios dos altares e os seguidores da Irmandade. Ter ouvido rumores de ameaças aos altares."
+04B7|13|rumores
+04B7|14|Irmandade
+04B7|15|"Ficar feliz por Quan estar agora dirigindo nossa filial. Acreditar que ele esteja enganado, mas ser uma gárgula muito mais razoável com quem lidar agora que Runeb se foi."
+04B7|16|"Desconfiar dos ideais da Irmandade. Estarem ignorando os altares em sua busca pela unidade e perdendo o respeito pelos velhos costumes. Não ser mau. Dizer-te que nossa filial é dirigida por Quan e Runeb."
+04B7|19|"Lamentar que tenhamos perdido Runeb. Talvez ser para o melhor. Estar certamente radiante por termos evitado danos aos altares."
+04B7|20|"Ter ouvido que alguém na cidade planeja destruir as representações físicas dos altares. Não ser o mesmo, claro, que destruir de fato os princípios básicos do Controle, da Paixão e da Diligência, mas ainda assim ser ruim para nós. Descobrir para nós quem está planejando isso, se houver tempo, talvez. Voltar a mim com uma prova quando determinares o rumo a tomar. Ficar muito grato por tua ajuda."
+04B7|21|"Ter trazido algo para mim, alguma prova sobre os rumores?"
+04B7|22|"Ser maravilhoso! Ver isso, por favor."~~Tu lhe entregas o bilhete de Runeb que encontraste na loja de Sarpling.~~"Ah. Runeb. Ter suspeitado disso. Estar sempre buscando mais pelos meios mais violentos."~~Ele suspira.~~"Pedir que o confrontes com esta prova. Sugerir que nada menos que isso revelará a verdade. Estar preparado para tudo, por favor, humano, pois não saber como ele vai reagir."~~Ele balança a cabeça.~~"Não ter esperança de uma solução pacífica. Agradecer por tua ajuda."
+04B7|23|"Não ter encontrado nada ainda? Ah, bem. Voltar, por favor, quando encontrares algo incomum. Sugerir que confrontes o suspeito assim que tiveres uma pista. Desejar detê-lo antes que qualquer dano seja feito aos altares."
+04B7|24|"Ser triste termos perdido Quan para a Irmandade, humano. Ter sido uma boa gárgula quando jovem, mas ter caído em más companhias depois. Ter se concentrado sobretudo no autoengrandecimento e no hedonismo nos últimos anos. Ser uma pena."
+04B7|25|"Ter sido um caso triste. Ter desejado poder salvá-lo. Ter sido sempre incontrolável, mas ter piorado nos últimos anos. Ter parecido querer começar o maior número possível de brigas. Ter encontrado uma razão para usar sua força contra todos os mais fracos quando entrou para a Irmandade."
+04B7|26|Ele sorri com tristeza, mas com evidente orgulho.~
+04B7|27|"Ter sido uma bela jovem gárgula. O orgulho de todos nós. Desejar saber quem foi o responsável por seu fim desonroso."
+04B7|28|"Sentir muita falta dele. Tê-lo criado desde o ovo. Ter sido bastante aberto em suas discordâncias com a Irmandade. Ter achado mais seguro para ele partir."~~Ele suspira e depois ergue o olhar com esperança.~~"Ter notícias dele?"
+04B7|29|"Estar bem?"
+04B7|30|"Ser bom. Esperar ter notícias dele em breve."
+04B7|31|"Não estar bem? Ser terrível! Achar que há algo a fazer para ajudar?"
+04B7|32|tarde demais
+04B7|33|"Ah. Que pena. Estar esperando há muito por notícias dele."
+04B7|34|"Ser tarde demais? Querer dizer o quê com tarde demais? Contar-me o que aconteceu!"~~Ele parece muito abalado.
+04B7|35|assassinado
+04B7|36|"Ser assassinado?"~~Ele dá um passo para trás, atordoado com a notícia.~~"Ser assassinado? Ser inacreditável. Não ter inimigos de verdade!"~~Ele suspira profundamente.~~"Contar-me, por favor, exatamente o que aconteceu."~~Tu lhe relatas os detalhes da morte de Inamo. Ele suspira outra vez.~~"Ser um tamanho desperdício de uma vida gárgula. Ficar grato se mandares notícias caso descubras quem foi o responsável por querer a morte dele."~~Ele fica em silêncio por alguns instantes, acostumando-se à situação.~~"Pedir desculpas. Precisar de algum tempo para chorar a perda. Por favor, voltar mais tarde."~~Ele se vira.
+04B7|37|"Ser o zelador e líder do grupo dos altares dos três princípios. Desejar fazer uma doação?"
+04B7|38|"Excelente. Para qual altar desejas doar?"
+04B7|39|Diligência
+04B7|40|Paixão
+04B7|41|Controle
+04B7|42|"Ah. Doar da próxima vez, talvez."
+04B7|43|"Ser uma excelente escolha. Meditar no santuário por ti por uma doação de 5 moedas de ouro. Estar disposto a doar 5 moedas de ouro?"
+04B7|44|"Meditar por ti esta noite, humano. Desejar-te sorte em tuas jornadas."
+04B7|45|"Não ter 5 moedas de ouro? Voltar mais tarde quando tiveres o ouro. Meditar pelo teu sucesso em tuas jornadas."~~Ele sorri com bondade.
+04B7|46|"Ah. Ter entendido mal. Pedir desculpas. Avisar-me se mudares de ideia."~~Ele parece desapontado.
+04B7|47|"Dizer-te adeus por enquanto, humano. Voltar e ser bem-vindo."*
+04B8|1|A gárgula se vira para ti, franzindo a testa. Ele leva a mão enorme à boca e cruza os lábios com um dedo. A reunião da Irmandade está em andamento.*
+04B8|2|A gárgula, obviamente com pressa, te ignora.*
+04B8|3|adeus
+04B8|4|Irmandade
+04B8|5|ofício
+04B8|6|nome
+04B8|7|A gárgula te lança um olhar ameaçador. Julgando pelo tamanho dele, seria um inimigo formidável.
+04B8|8|"Perguntar do que precisas?", diz Runeb.
+04B8|9|destruir altares
+04B8|10|incriminar Quan
+04B8|11|"Ser Runeb."
+04B8|13|"Ser escrivão da Irmandade."
+04B8|14|"Significar 'aquele que está ocupado'", diz ele com sarcasmo.
+04B8|15|"Ter uma filial aqui. Reunir-nos no horário habitual toda noite."
+04B8|16|"Ter coisas mais importantes para fazer agora. Perguntar-me mais tarde, humano."
+04B8|17|"Lamentar que saibas disso. Precisar agora matar Sarpling." Ele abre um sorriso maldoso para ti.~~"Precisar agora matar-te!"*
+04B8|18|Ele espera que saias antes de voltar ao que estava fazendo.*
+04B9|1|A gárgula parece ocupada demais conduzindo a reunião da Irmandade para falar contigo agora.
+04B9|2|adeus
+04B9|3|Irmandade
+04B9|4|ofício
+04B9|5|nome
+04B9|6|Elizabeth e Abraham
+04B9|7|Vês uma gárgula alada. Notando tua presença, ele se vira e diz: "Ser bem-vindo, humano. Precisar de ajuda?"
+04B9|8|"Perguntar como posso ajudar, humano."
+04B9|9|"Ser aquele chamado Quan."
+04B9|11|"Não ter significado na língua gárgula. Ser um nome especial, específico para mim", ele sorri.
+04B9|12|"Chefiar a Irmandade em Terfin."
+04B9|14|voz
+04B9|15|"Ser a voz interior de orientação que vive em todas as criaturas. Tornar-se mais nítida e frequente com laços mais fortes com a Irmandade."
+04B9|16|"Ser a única cidade de gárgulas em Britannia. Haver menos gárgulas na terra do que durante tua última visita a Britannia, humano." Ele balança a cabeça.
+04B9|17|gárgulas
+04B9|18|menos
+04B9|19|"Ter sucumbido aos efeitos da doença e da fome que atingiram Britannia recentemente. Dizer-te que as gárgulas se reproduzem com menos frequência, e não tivemos tempo de compensar as perdas em nossa população.~~"Ter nova esperança, porém", ele sorri, "com a Irmandade."
+04B9|20|"Sugerir falar com Runeb, o escrivão da Irmandade, ou com Quaeven. Terem ofícios que exigem conhecer os outros em Terfin." Ele sorri, pedindo desculpas.~~"Estar ocupado demais para conhecer todos em Terfin."
+04B9|21|"Realizar reuniões às 9 da noite, em unidade com outras filiais, humano. Ser bem-vindo em nossas reuniões."
+04B9|22|"Ser uma bênção tanto para gárgulas quanto para humanos. Ter uma filosofia para ajudar todas as criaturas de todas as raças a alcançar seu mais alto nível de potencial."
+04B9|23|filosofia
+04B9|24|conflitos do altar
+04B9|25|"Acabar de perder os oficiais humanos da Irmandade que estavam aqui recolhendo fundos. Terem partido para o Retiro de Meditação perto de Serpent's Hold. Lamentar."
+04B9|26|"Não ter visto os oficiais humanos da Irmandade há muitos dias."
+04B9|27|Uma expressão quase exultante toma conta de seu semblante.~~"Ser muito semelhante ao altar da singularidade. Ter três princípios chamados Tríade da Força Interior. Aplicar os três princípios em uníssono para ser mais criativo e feliz.~~"Ver a semelhança? Ter controle, paixão e diligência unidos em um só -- singularidade. Ter a Tríade -- Busca a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa -- aplicada em uníssono!"
+04B9|28|"Não compreender", diz ele, intrigado.
+04B9|29|destruição do altar
+04B9|30|"Não saber nada disso! Não acreditar nisso! Não ser possível.~~"Saber que todos os membros estão contentes com suas vidas e são incapazes de tais atos, mesmo que os altares estejam ultrapassados.~~"Dizer para falares com os próprios membros para ver e crer."
+04B9|31|membros
+04B9|32|ultrapassados
+04B9|33|bilhete de Sarpling
+04B9|34|Runeb assassinar
+04B9|35|"Precisar da Tríade para a devida aplicação à gárgula -- ou pessoa -- individual!"
+04B9|36|"Falar com Runeb, Sarpling e Quaeven."
+04B9|40|"Ter sido o escrivão da Irmandade aqui."
+04B9|41|"Ser o escrivão da Irmandade aqui."
+04B9|42|"Vender magias e coisas assim em sua loja."
+04B9|43|"Estar encarregado do centro de ensino."
+04B9|44|"Ser impossível Runeb ser o responsável." Ele sorri com bondade. "Ser uma brincadeira."
+04B9|45|"Ser uma conspiração hedionda demais para Runeb." Ele franze a testa. "Ser algum tipo de piada de mau gosto."
+04B9|46|"Esperar que encontres a unidade."*
+04B9|47|O Cubo não vibrou uma única vez enquanto falavas com Quan. Percebes que ele é totalmente inocente quanto aos poderes perigosos acima dele.*
+04BA|1|adeus
+04BA|2|Irmandade
+04BA|3|ofício
+04BA|4|nome
+04BA|5|"Não ter tempo para falar agora. Conversar depois da reunião."*
+04BA|6|"Não ter tempo para falar agora. Apressar-me para a reunião da Irmandade."*
+04BA|7|A gárgula, com um sorriso satisfeito no rosto, te cumprimenta com um aperto de mão.
+04BA|8|"Expressar felicidade com teu retorno", diz Quaeven.
+04BA|9|"Ser conhecido como Quaeven, humano."
+04BA|11|"Significar 'aquele que encontra problemas'. Ser alguém observador.
+04BA|12|"Ser mestre do Centro de Recreação e do Centro de Ensino. Estar encarregado de muitas informações valiosas para a raça das gárgulas."
+04BA|13|Centro de Ensino
+04BA|14|Centro de Recreação
+04BA|15|"Ser um bom lugar para as gárgulas irem exercitar os músculos. Ter muitos recursos disponíveis, inclusive sacos estofados para socar e praticar habilidades de luta."
+04BA|16|"Ficar no mesmo prédio que o Centro de Recreação. Proporcionar um excelente ambiente para fortalecer a mente das gárgulas. Ter um grande acervo de livros e material educativo."
+04BA|17|"Ser membro também." Ele ergue o medalhão. Ter precisado da Irmandade para ficar feliz."
+04BA|18|precisado
+04BA|19|"Querer saber sobre a organização ou os preceitos?"
+04BA|20|organização
+04BA|21|preceitos
+04BA|22|"Ser um grupo de buscadores espirituais que se esforçam para alcançar os mais altos níveis do potencial gárgula. Compartilhar com todas as gárgulas e humanos."
+04BA|23|compartilhar
+04BA|24|"Compartilhar preceitos e bem-estar material."
+04BA|25|bem-estar material
+04BA|26|"Apoiar financeira e pessoalmente um abrigo para pobres em Paws. Organizar festas e festivais em Britannia para ajudar o ânimo. Ser um grupo muito necessário para todas as gárgulas e homens. Ter precisado da Irmandade eu mesmo!"
+04BA|27|"Aplicar uma ordem otimista de pensamento por meio da Tríade da Força Interior."
+04BA|28|Tríade
+04BA|29|"Ser os três conceitos de Busca a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa."
+04BA|30|"Ter tido uma vida ruim antes da Irmandade. Ter sofrido dor, sido ignorado e maltratado por muitos.~~"Estar feliz agora em minha nova vida e esperar ouvir a voz em breve." Seus olhos se arregalam de entusiasmo. "Levar felicidade à vida de outro em breve."
+04BA|31|outro
+04BA|32|voz
+04BA|33|"Ser uma boa voz que me ajudará a fazer escolhas e a ganhar em Buccaneer's Den."
+04BA|34|Ele continua, entusiasmado.~~"Estar trabalhando em meu primeiro convertido. Saber a alegria e o bem-estar que trarei. Sentir-me contente e feliz."
+04BA|35|convertido
+04BA|36|trabalhando
+04BA|37|"Precisar de um pouco mais de persuasão", ele olha para baixo, "mas estar quase pronto para entrar!"
+04BA|38|"Ser Betra, o vendedor de provisões. Sentir confiança de que ele entrará em breve."
+04BA|39|"Esperar pelo teu bem-estar e felicidade."*
+04BB|1|adeus
+04BB|2|ofício
+04BB|3|nome
+04BB|4|Vês uma gárgula de cara fechada.
+04BB|5|"Perguntar do que precisas, humano", diz Silamo.
+04BB|6|"Chamar-me 'Silamo'."
+04BB|7|condição sem asas
+04BB|9|"Saber meu nome se eu fosse alado." Ele fecha a cara para ti.
+04BB|10|"Ser o jardineiro", ele dá de ombros, "nada mais."~~Ele não parece interessado em falar contigo.
+04BB|11|Ele te encara por um momento.~~"Ter razão, humano.~~"Sentir que sou tratado como inferior pela ausência de asas. Ver Quaeven ser melhor tratado desde que entrou para a Irmandade. Ser devoto do altar da singularidade. Mas talvez mudar se a Irmandade não se importar com asas."
+04BB|13|tratado
+04BB|14|"Ser também sem asas, mas ser respeitado como se fosse alado."
+04BB|15|"Ver muitos outros incluírem-no em muitos eventos dos quais sou excluído. Saber que outros o incluem em muito mais conselhos de decisão também."
+04BB|16|outros
+04BB|17|"Gárgulas na Irmandade."
+04BB|18|"Voltar ao trabalho."*
+04BC|1|A gárgula está envolvida demais com a reunião da Irmandade para falar contigo neste momento.*
+04BC|2|"Não poder falar agora. Ver-me depois da reunião da Irmandade." Ele segue seu caminho.*
+04BC|3|adeus
+04BC|4|Irmandade
+04BC|5|ofício
+04BC|6|nome
+04BC|7|Vês uma gárgula muito angustiada.
+04BC|8|"Dar-te saudações, humano."
+04BC|9|conflitos do altar
+04BC|10|bilhete achado
+04BC|11|"Poder chamar-me de Sarpling."
+04BC|12|"Fornecer várias magias e itens em Terfin."
+04BC|14|comprar
+04BC|15|"Ser a cidade em que te encontras. Ser a cidade das gárgulas."
+04BC|16|gárgulas
+04BC|17|"Saber que Quan é o líder da Irmandade. Acreditar que ele dá boa orientação." Ele parece pensativo.~~"Ter falado com Draxinusom?"
+04BC|18|"Procurar Forbrak ou Quaeven, então. Saber que eles veem todos os cidadãos regularmente."
+04BC|19|"Procurar primeiro Draxinusom. Ser o líder da cidade. Conhecer muitos dos moradores."
+04BC|20|"Ser uma parte importante da minha vida. Apoiar totalmente a Irmandade."
+04BC|21|"Não saber nada sobre os altares. Perguntar-me o que queres dizer?"
+04BC|22|Uma expressão de surpresa, misturada com medo, toma conta do rosto dele.~~"Ser tudo decisão de Runeb! Ser tudo obra de Runeb! Não querer nada com a destruição dos altares nem com a conspiração de assassinato!"
+04BC|23|Conspiração!
+04BC|24|"Não saber ainda da conspiração?", ele lamenta.~~"Ter causado problemas desta vez, Sarpling", diz para si mesmo. "Ter trazido muita confusão!~~"Dizer-te que Runeb queria incriminar Quan pelos altares. Matar Quan se o plano falhasse e assumir o controle da Irmandade em Terfin. Ser o objetivo de Runeb.~~"Estar em grande perigo tu e eu!"*
+04BC|25|"Querer reagentes ou joias e poções?"
+04BC|26|joias e poções
+04BC|27|reagentes
+04BC|28|"Vender coisas a ti quando minha loja estiver aberta."
+04BC|29|"Dar-te adeus, humano."*
+04BD|1|adeus
+04BD|2|ofício
+04BD|3|nome
+04BD|4|"Saudar-te, humano", diz a gárgula a Dupre. "Perguntar como vai progredindo o estudo?"
+04BD|5|"Ora, está progredindo muito bem, amigo Forbrak."
+04BD|6|"-Que- estudo?"
+04BD|7|"Ora, hum, certamente já ouviste falar dos famosos guias compilados para Brommer!"
+04BD|8|"Sim, já ouvi. Mas que me passem no piche se existe algum detalhando estabelecimentos de bebida!"
+04BD|9|"Bem, sim, hum, é, ah, algo novo. Agora, que tal uma bebida!"
+04BD|10|"Novo? É tão novo quanto o meu traseiro...", resmunga Shamino.
+04BD|11|A gárgula atrás do balcão ergue uma caneca para ti.
+04BD|12|"Perguntar o que te traz a este belo estabelecimento?", pergunta Forbrak.
+04BD|13|"Ser Forbrak."
+04BD|15|"Significar 'braço forte' na língua das gárgulas."
+04BD|16|gárgulas
+04BD|17|Ele aponta o salão ao redor com a mão aberta.~~"Servir comida e bebida no Salão do Refresco."
+04BD|18|comprar
+04BD|19|"Pedir que por favor voltes quando minha loja estiver aberta."
+04BD|20|"Conhecer muitos dos moradores da cidade e alguns dos problemas."
+04BD|21|problemas
+04BD|22|moradores
+04BD|23|"Saber de apenas dois. Ver o conflito entre os santuários e a Irmandade, e saber das dificuldades dos sem asas."
+04BD|24|sem asas vs. alados
+04BD|25|altar vs. Irmandade
+04BD|26|"Acreditar que há divergências entre a velha filosofia e a nova. Não esperar violência, mas pedir que procures o treinador e o curandeiro. Saber que são observadores e podem ter visto algo. Sugerir também que fales com membros da Irmandade."
+04BD|27|treinador
+04BD|28|curandeiro
+04BD|29|membros
+04BD|30|"Recomendar que fales com o líder e com o escrivão deles."
+04BD|31|escrivão
+04BD|32|líder
+04BD|33|"Ver amigos sem asas descontentes com sua sorte. Perguntar-me o porquê, mas nunca perguntar. Falar com o curandeiro e o treinador. Esperar que tenham visto provas, se houver provas para serem vistas."
+04BD|34|"Conhecer muitas gárgulas. Querer saber sobre algumas delas?"
+04BD|35|"Ter certeza de que já conheces nosso líder. Perguntar-me se conheceste Teregus ou o chefe do centro de ensino.~~"Para ser mais prático, talvez precises do vendedor de provisões", ele assente.
+04BD|36|provisões
+04BD|38|centro de ensino
+04BD|39|"Falar-te sobre eles mais tarde, se quiseres."
+04BD|40|"Chamar-se Inforlem. Ser muito forte."
+04BD|41|"Chamar-se Inmanilem."
+04BD|42|"Ser muito amigável. Chamar-se Quan."
+04BD|43|"Ser extremamente violento." Ele balança a cabeça. "Chamar-se Runeb, que significa 'névoa vermelha'. Ser tudo o que ele deixa de um inimigo após o combate."
+04BD|44|"Estar morto agora, porém."
+04BD|45|"Ser um lugar maravilhoso para adquirir conhecimento e se exercitar. Ser administrado por uma gárgula chamada Quaeven. Ser muito instruído, esse Quaeven. Além disso, ser sem asas, como Silamo."
+04BD|47|"Chamar-se Betra. Ser um dos dois lojistas. Dizer que o outro é Sarpling."
+04BD|49|"Ser um sábio. Ser muito instruído, como Quaeven. Morar aqui há muito tempo."
+04BD|50|"Ser o jardineiro que mora a leste das montanhas."
+04BD|51|"Conhecê-lo pouco e nunca ter estado em sua loja, portanto não poder te dizer o que ele vende. Saber que o nome dele significa 'língua de cobra'."
+04BD|52|"Desejar-te o bem, humano."*
+04BE|1|adeus
+04BE|2|ofício
+04BE|3|nome
+04BE|4|A gárgula te dá as boas-vindas fazendo um gesto amplo com a mão aberta.
+04BE|5|"Dar-te as boas-vindas de novo, humano", diz Betra.
+04BE|7|"Chamar-me Betra. Ser novo em Terfin?"
+04BE|8|"Dizer-te para falar com Teregus, o sábio, ou com Forbrak, o taverneiro, para obter informações sobre a cidade. Ajudar com a localização dos prédios e com os moradores."
+04BE|9|"Dar-te as boas-vindas de volta a Terfin."
+04BE|12|"Ser a palavra para 'pequeno valor'."
+04BE|13|"Ser o vendedor de provisões."
+04BE|14|comprar
+04BE|15|"Ser a cidade reservada para nós, gárgulas que desejamos viver em nossa própria cultura."
+04BE|16|cultura
+04BE|17|reservada
+04BE|18|"Ter muitas coisas únicas à nossa raça -- além da nossa aparência -- que nos distinguem dos humanos. Ser diferentes, mas também iguais."
+04BE|19|"Ter sido colocados aqui pelos humanos. Ter permissão para sair e também para morar em outro lugar, mas saber que muitos humanos não gostam de nós."
+04BE|20|não gostam
+04BE|21|"Ser muito irônico. Dizer que a única cidade com número igual de humanos e gárgulas é aquela onde ocorre a maioria dos conflitos raciais." ~~Ele dá de ombros. "Ter sido imprudente, talvez, juntar tantas diferenças. Serem tempos tristes."
+04BE|22|"Vender para ti entre as 9 da manhã e as 6 da tarde. Lamentar, mas não vender nada antes ou depois desse horário."
+04BE|23|Ele sorri ao ouvir o nome.~~"Ser uma jovem gárgula simpática."
+04BE|24|entrar na Irmandade?
+04BE|25|"Entrar na Irmandade?" Ele balança a cabeça. "Ser uma organização que não é para mim. Estar muito feliz como sou, devoto aos altares. Acreditar que Quaeven foi enganado pelos outros na Irmandade. Não confiar neles, especialmente em Sarpling."
+04BE|26|altares
+04BE|28|enganado
+04BE|29|"Acreditar que há falsidade na Irmandade e esperar que não seja o que parece. Acreditar que as promessas de felicidade feitas quando Quaeven entrou se cumpriram por mérito do próprio Quaeven, não da Irmandade."
+04BE|30|"Confiar nele até onde eu conseguiria arremessá-lo, e certamente arremessá-lo o mais longe que eu pudesse."
+04BE|31|"Ter ouvido os rumores sobre destruir os altares. Estar chateado, mas não ter provas.~~"Saber que apenas duas gárgulas têm acesso fácil a tais armas. Ser uma dessas gárgulas e saber que Sarpling é a outra."
+04BE|32|"Desejar-te uma viagem segura, humano."*
+0853|1|polidor de chifres
+0853|2|lixa de unhas
+0853|3|coçador de asas
+0853|4|jarro
+0853|5|pote
+0853|6|balde
+0853|7|barril de pólvora
+0853|8|pá
+0853|9|saco
+0853|10|frascos de óleo
+0853|11|tocha
+0853|12|nada
+0853|13|cada
+0853|14|por aplicação
+0853|15|por dúzia
+0853|16|"Fazer qual compra?"
+0853|17|"Ser aceitável."
+0853|19|. Ser um preço aceitável?"
+0853|20|"Querer quantos conjuntos de doze?"
+0853|21|"Querer quantos?"
+0853|22|"Aceitar!"
+0853|23|"Não poder viajar com tanto peso!"
+0853|24|"Não ter o dinheiro para isso!"
+0853|25|"Fazer outra compra?"
+0889|1|vinho
+0889|2|cerveja
+0889|3|hidromel
+0889|4|leite
+0889|5|uvas
+0889|6|queijo
+0889|7|pão
+0889|8|presunto
+0889|9|linguado
+0889|10|carne-seca
+0889|11|nada
+0889|12|por uma garrafa
+0889|13|por um cacho
+0889|14|por cunha
+0889|15|por um pão
+0889|16|por uma fatia
+0889|17|por uma porção
+0889|18|por dez pedaços
+0889|19|"Desejar qual item?"
+0889|20|"Compreender."
+0889|22|Concordar com o preço?"
+0889|23|"Pedir quantos?"
+0889|24|"Estar feito!"
+0889|25|"Já carregar peso demais!"
+0889|26|"Estar sem ouro suficiente!"
+0889|27|"Pedir mais alguma coisa?"
+089A|1|"Ver que precisas de mais experiência para treinar neste momento."
+089A|2|Reúnes teu ouro e o contas, descobrindo que tens
+089A|3|moedas de ouro no total.
+089A|4|"Não ter ouro suficiente para treinar aqui."
+089A|5|Depois de fazer algumas perguntas, ele exclama: "Já ser tão instruído quanto eu. Pedir desculpas por minha incapacidade de aumentar teu conhecimento, mas não há nada que eu possa fazer."
+089A|6|Pagas
+089A|7|moedas de ouro, e a sessão de treino começa.
+089A|8|você começa
+089A|9|começa
+089A|10|A gárgula começa com intensos exercícios de memorização que por fim levam a conceitos de teoria mágica. No final,
+089A|11|a notar uma mudança nas capacidades mentais e na velocidade de reação do pensamento.
+089B|1|seus
+089B|2|seus
+089B|3|"Estar sem a experiência prática necessária para treinar neste momento."
+089B|4|Reúnes teu ouro e o contas, descobrindo que tens
+089B|5|moedas de ouro no total.
+089B|6|"Precisar de mais ouro do que tens. Precisar de 50 moedas de ouro."
+089B|7|Depois de examinar
+089B|8|músculos, ele diz: "Ser mais forte do que eu. Não precisar de mais treino em combate."
+089B|9|Pagas
+089B|10|moedas de ouro, e a sessão de treino começa.
+089B|11|você começa
+089B|12|começa
+089B|13|A gárgula começa com um intenso levantamento de peso que por fim leva ao treino de pontaria com machados de arremesso. No final,
+089B|14|a notar uma mudança no vigor físico e na coordenação entre olhos e mãos.
+089C|1|bumerangue
+089C|2|machado de duas mãos
+089C|3|machado de arremesso
+089C|4|nada
+089C|5|cada
+089C|6|"Comprar qual item?"
+089C|7|"Ser aceito."
+089C|9|Estar de acordo?"
+089C|10|"Estar combinado."
+089C|11|"Estar sem capacidade para carregar tanto!"
+089C|12|"Ter menos do que o ouro suficiente para isso."
+089C|13|"Querer mais alguma coisa?"
+089D|1|"Poder curar, curar veneno e ressuscitar. Ter interesse em um destes serviços?"
+089D|2|"Precisar de qual dos meus serviços?"
+089D|3|ressuscitar
+089D|4|curar veneno
+089D|5|curar
+089D|6|curar
+089D|7|curar do veneno
+089D|8|"Querer
+089D|9|quem?"
+089D|10|"Não ter necessidade da minha cura."
+089D|11|"Não ver ninguém que precise de ressurreição. Precisar ver o corpo para salvar o espírito. Deitar teu companheiro no chão para que eu possa devolvê-lo a este mundo."*
+089D|12|"Estar gravemente ferido. Tentar restaurá-lo a este mundo."
+089D|13|"Cobrar
+089D|14|moedas de ouro. Ainda querer meus serviços?"
+089D|15|"Ter curado os ferimentos."
+089D|16|"Parecer bastante saudável!"
+089D|17|"Já estar saudável!"
+089D|18|"Não precisar de cura!"
+089D|19|"Não poder salvá-lo. Dar a ele um enterro digno para ti."
+089D|20|"Respirar de novo. Estar vivo!"
+089D|21|"Não ter todo esse ouro! Talvez voltar com mais e comprar o serviço então."
+089D|22|"Desculpar. Procurar esse serviço em outro lugar, então."
+089D|23|"Estar aqui mais tarde se precisares de mim."
+08CE|1|A gárgula alada inicia seu sermão.
+08CE|2|Vês o escrivão gárgula tomando notas no canto.
+08CE|3|"Falar esta noite sobre por que a Irmandade é importante para vossas vidas. Saber que cada um de nós buscou a Irmandade para se sentir completo. Ter tido sonhos e anseios."*
+08CE|4|"Ser muita verdade."*
+08CE|5|"Saber que outros que não são membros desistiram de seus sonhos. Ver que sucumbem à mediocridade de suas vidas para encontrar estabilidade."*
+08CE|6|"Isto é mesmo entediante. Vamos comer alguma coisa -- estou com fome!"*
+08CE|7|"Ver que começam a produzir ideias irreais e a ficar desalinhados. Desviar-se do verdadeiro caminho para o que buscam. Perder o contato com a realidade." Ele suspira. "Encontrar o fracasso, não o sucesso, no que fazem."*
+08CE|8|"Ser muito triste."*
+08CE|9|"Saber", ele sorri, "que cada um dos membros presentes enfrentou tal despertar para o mundo real. Encontrar na ordem um caminho claro para alcançar o que buscamos!"~~Todos os membros presentes se levantam e gritam.*
+08CE|10|"É hora de partirmos,
+08E1|1|poção branca
+08E1|2|poção preta
+08E1|3|anel de garra de ouro
+08E1|4|brinco de ouro
+08E1|5|corrente de ouro
+08E1|6|ponteiras de chifre de ouro
+08E1|7|nada
+08E1|8|cada
+08E1|9|por par
+08E1|10|"Querer comprar qual item?"
+08E1|11|"Ser aceitável."
+08E1|13|. Ser um preço aceitável?"
+08E1|14|"Estar combinado!"
+08E1|15|"Não poder carregar tanto!" Ele balança a cabeça.
+08E1|16|"Não ter ouro suficiente para isso!"
+08E1|17|"Desejar outro item?"
+08E2|1|cinza sulfurosa
+08E2|2|ginseng
+08E2|3|alho
+08E2|4|musgo-sangue
+08E2|5|nada
+08E2|6|por uso
+08E2|7|por uso de feitiço
+08E2|8|"Ser aceitável."
+08E2|10|. Concordar com este preço?'
+08E2|11|"Querer comprar quantos?"
+08E2|12|"Estar combinado!"
+08E2|13|"Não poder carregar tanto!" Ele balança a cabeça.
+08E2|14|"Não ter ouro suficiente para isso!"
+08E2|15|"Desejar outro item?"
+091C|1|Vender
+091C|2|por
+091C|3|moedas de ouro

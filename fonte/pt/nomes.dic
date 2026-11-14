@@ -1,0 +1,804 @@
+carpet|tapete
+sidewalk|calçada
+lightning|relâmpago
+grass|grama
+cavefloor|chão de caverna
+arrow|flecha
+spring|nascente
+water|água
+fireball|bola de fogo
+sand|areia
+ether|éter
+void|vazio
+ford|vau
+rut|sulco
+planking|tábuas
+tile|ladrilho
+stone floor|piso de pedra
+swamp|pântano
+dirt|terra
+cobblestone|paralelepípedo
+sandy grass|grama arenosa
+muddy bank|margem lamacenta
+rocky grass|grama pedregosa
+ethereal void|vazio etéreo
+muck|lodo
+enchant missiles|encantar projéteis
+heal|curar
+light|luz
+destroy trap|destruir armadilha
+sleep|sono
+unlock magic|destrancar magia
+dispel field|dissipar campo
+seance|sessão espírita
+explosion|explosão
+reveal|revelar
+charm|encantar
+flamestrike|golpe de chamas
+delayed explosion|explosão retardada
+sandy ground|solo arenoso
+grassy mud|lama com grama
+mud|lama
+gangplank|prancha de embarque
+wall|parede
+oppressor|opressor
+mage|mago
+The Ferryman|O Barqueiro
+tile roof|telhado de telhas
+Moongate|Portal Lunar
+stand|suporte
+pocketwatch|relógio de bolso
+greer plant|planta greer
+rock outcropping|afloramento rochoso
+slate roof|telhado de ardósia
+beam of light|feixe de luz
+wood roof|telhado de madeira
+alchemist device|aparelho de alquimista
+cloth map|mapa de pano
+mountain|montanha
+tree|árvore
+Caddelite meteor|meteoro de Caddelite
+dead tree|árvore morta
+rug|tapete
+floor|piso
+fortress|fortaleza
+Knight's Bridge piece|peça da Ponte do Cavaleiro
+mast|mastro
+trap|armadilha
+debris|destroços
+small rock|pedrinha
+scorch mark|marca de queimadura
+broken door|porta quebrada
+dust|poeira
+chicken coop|galinheiro
+bridge|ponte
+broken wall|parede quebrada
+blue flag|bandeira azul
+broken roof|telhado quebrado
+Abbey door|porta da Abadia
+flying Gargoyle|gárgula voadora
+Papa|Papai
+Mama|Mamãe
+ethereal monster|monstro etéreo
+blinker|piscador
+red flag|bandeira vermelha
+platform|plataforma
+Sphere Generator|Gerador da Esfera
+Cube Generator|Gerador do Cubo
+Tetrahedron Generator|Gerador do Tetraedro
+paladin|paladino
+green flag|bandeira verde
+top|topo
+sails|velas
+grandfather clock|relógio de pêndulo
+delta|delta
+fortress gateway|portão da fortaleza
+keg|barrilete
+fighter|lutador
+loom|tear
+Go away!|Vai embora!
+iron bars|barras de ferro
+townsman|morador
+mysterious craft|nave misteriosa
+mirror|espelho
+door|porta
+portcullis|grade levadiça
+Gargoyle warrior|gárgula guerreira
+Egg|Ovo
+crossbeam|travessa
+musket|mosquete
+cavern|caverna
+ignite|incendiar
+curse|maldição
+painting|pintura
+desk|escrivaninha
+sundial|relógio de sol
+cloak|capa
+banner|estandarte
+swordstrike|golpe de espada
+slime attack|ataque de gosma
+The Passion Play Theatre|O Teatro da Paixão
+closed shutters|venezianas fechadas
+seat|assento
+tapestry|tapeçaria
+wedding ring|aliança
+ring of invisibility|anel da invisibilidade
+ring of protection|anel da proteção
+ring of regeneration|anel da regeneração
+ghost|fantasma
+cooking utensils|utensílios de cozinha
+cart|carroça
+pumpkin|abóbora
+metal wall|parede de metal
+blacksmith|ferreiro
+The Black Gate|O Portal Negro
+evergreen|pinheiro
+laboratory burner|bico de laboratório
+fallen tree|árvore caída
+trophy|troféu
+gargoyle futon|futon de gárgula
+stump|toco
+weeds|mato
+large rock|rocha grande
+sage|sábio
+peasant|camponês
+brambles|espinheiro
+reeds|juncos
+open shutters|venezianas abertas
+cattails|taboas
+tropical plant|planta tropical
+cypress tree|cipreste
+baobab tree|baobá
+kite|pipa
+Virtue Stone|Pedra da Virtude
+rock|rocha
+table|mesa
+bubbles|bolhas
+light source|fonte de luz
+lit light source|fonte de luz acesa
+dispel magic|dissipar magia
+/potion//s|/poção//s
+boulder|pedregulho
+greaves|grevas
+liche|lich
+sign|placa
+glass wall|parede de vidro
+Unicorn|Unicórnio
+/food item//s|/alimento//s
+fence|cerca
+cyclops|ciclope
+three headed hydra|hidra de três cabeças
+magic helm|elmo mágico
+waves|ondas
+stairs|escada
+eating utensils|talheres
+guard|guarda
+energy mist|névoa de energia
+body|corpo
+pirate|pirata
+ferry|balsa
+honeycomb|favo de mel
+ship's hold|porão do navio
+nightstand|criado-mudo
+paralyze|paralisar
+mining machine|máquina de mineração
+conveyer belt|correia transportadora
+The Black Gate Dais|O Estrado do Portal Negro
+garbage|lixo
+drawers|gavetas
+/magic bolt//s|/virote/ mágico/s mágicos
+giant bones|ossos gigantes
+crops|plantação
+poison|veneno
+bellows|fole
+cask|barril
+lit sconce|arandela acesa
+wagon floor|piso de carroção
+wagon wheel|roda de carroção
+window|janela
+chimney|chaminé
+fireplace|lareira
+telekinesis|telecinese
+hood|capuz
+wounded man|homem ferido
+beggar|mendigo
+noble|nobre
+shopkeeper|lojista
+gypsy|cigano
+wench|taverneira
+ranger|patrulheiro
+jester|bobo da corte
+entertainer|artista
+well|poço
+child|criança
+Gargoyle noble|gárgula nobre
+sling|funda
+Gargoyle worker|gárgula operária
+Smith the Horse|Smith, o Cavalo
+Frank the Fox|Frank, a Raposa
+Sherry the Mouse|Sherry, a Ratinha
+emp|emp
+sconce|arandela
+bars|grades
+highwayman|salteador
+statue|estátua
+acid slug|lesma ácida
+alligator|jacaré
+bat|morcego
+bee|abelha
+cat|gato
+dog|cachorro
+chicken|galinha
+corpser|devorador
+cow|vaca
+deer|cervo
+puppet show|teatro de fantoches
+dragon|dragão
+drake|dragonete
+Hook|Gancho
+corpse|cadáver
+stained glass window|vitral
+fish|peixe
+fox|raposa
+gazer|observador
+gremlin|gremlin
+headless|sem-cabeça
+closed drawbridge|ponte levadiça fechada
+insects|insetos
+glass counter tops|balcões de vidro
+Virtue Roulette Table|Mesa da Roleta da Virtude
+mouse|rato
+locked chest|baú trancado
+rat|ratazana
+reaper|ceifador
+sea serpent|serpente marinha
+lit lamp|lamparina acesa
+death bolt|raio mortal
+skeleton|esqueleto
+slime|gosma
+snake|cobra
+harpie|harpia
+troll|troll
+wisp|fogo-fátuo
+spent sconce|arandela gasta
+tentacles|tentáculos
+wolf|lobo
+chain coif|coifa de malha
+douse|apagar
+great helm|elmo grande
+crested helm|elmo com crista
+buckler|broquel
+broken columns|colunas quebradas
+curved heater|escudo curvo
+broken dish|prato quebrado
+magic sword|espada mágica
+Hoe of Destruction|Enxada da Destruição
+lightning whip|chicote de relâmpagos
+magic boomerang|bumerangue mágico
+fire sword|espada de fogo
+magic axe|machado mágico
+firedoom staff|cajado da ruína flamejante
+/burst arrow//s|/flecha/ explosiva/s explosivas
+hawk|falcão
+/magic arrow//s|/flecha/ mágica/s mágicas
+juggernaut hammer|martelo colossal
+/lucky arrow//s|/flecha/ da sorte/s da sorte
+Magebane|Flagelo dos Magos
+/love arrow//s|/flecha/ do amor/s do amor
+great dagger|grande adaga
+The Death Scythe|A Foice da Morte
+blowgun|zarabatana
+poison dagger|adaga envenenada
+/starburst//s|/explosão/ estelar/ões estelares
+glimmer|lampejo
+sword of defense|espada da defesa
+/Tseramed Arrow//s|/Flecha/ de Tseramed/s de Tseramed
+leather armour|armadura de couro
+scale armour|armadura de escamas
+chain armour|armadura de malha
+wooden shield|escudo de madeira
+plate armour|armadura de placas
+leather leggings|perneiras de couro
+chain leggings|perneiras de malha
+plate leggings|perneiras de placas
+pedestal|pedestal
+spiked shield|escudo com espigões
+leather gloves|luvas de couro
+gauntlets|manoplas
+ammunition|munição
+leather collar|gorjal de couro
+bed roll|saco de dormir
+kidney belt|cinturão
+shoes|sapatos
+gorget|gorjal
+boots|botas
+swamp boots|botas do pântano
+pitchfork|forcado
+club|clava
+main gauche|main gauche
+/spear//s|/lança//s
+/throwing axe//s|/machado/ de arremesso/s de arremesso
+/dagger//s|/adaga//s
+torch|tocha
+morning star|maça estrela
+bow|arco
+crossbow|besta
+sword|espada
+two-handed hammer|martelo de duas mãos
+two handed axe|machado de duas mãos
+two-handed sword|espada de duas mãos
+halberd|alabarda
+Glass Sword|Espada de Vidro
+boomerang|bumerangue
+magic bow|arco mágico
+path|caminho
+decorative sword|espada decorativa
+kite shield|escudo pipa
+lily pads|vitórias-régias
+surf|arrebentação
+cleaver|cutelo
+/kni/fe/ves|/faca//s
+bottle|garrafa
+The Time Lord|O Senhor do Tempo
+scythe|foice
+fern|samambaia
+rake|ancinho
+whip|chicote
+/hammer//s|/martelo//s
+pick|picareta
+shovel|pá
+hoe|enxada
+/lockpick//s|/gazua//s
+cup|taça
+lightning wand|varinha de relâmpagos
+fire wand|varinha de fogo
+standing stone|pedra erguida
+custom sword|espada sob medida
+/serpentine dagger//s|/adaga/ serpentina/s serpentinas
+serpentine sword|espada serpentina
+Caddellite Helmet|Elmo de Caddellite
+death vortex|vórtice da morte
+ring|anel
+/key//s|/chave//s
+book|livro
+/gold coin//s|/moeda/ de ouro/s de ouro
+/gold nugget//s|/pepita/ de ouro/s de ouro
+/gold bar//s|/barra/ de ouro/s de ouro
+triple crossbow|besta tripla
+sleeping powder|pó do sono
+venom|peçonha
+sextant|sextante
+spinning wheel|roda de fiar
+bale of wool|fardo de lã
+spindle of thread|fuso de linha
+topiary|topiária
+wine press|prensa de vinho
+curtain|cortina
+dough|massa
+mace|maça
+mongbat|mongbat
+fishing rod|vara de pescar
+magic shield|escudo mágico
+stove|fogão
+prow|proa
+magic armor|armadura mágica
+cobwebs|teias de aranha
+sword blank|espada em bruto
+cactus|cacto
+maple tree|bordo
+mushrooms|cogumelos
+shrubbery|arbustos
+plant|planta
+silverleaf tree|árvore de folha-de-prata
+desk item|objeto de escrivaninha
+sack of wheat|saco de trigo
+deck|convés
+jar|pote
+glass item|objeto de vidro
+trellis|treliça
+mechanism|mecanismo
+magic leggings|perneiras mágicas
+pillar|pilar
+blank type|tipo em branco
+harpsichord|cravo
+xylophone|xilofone
+lyre|lira
+lute|alaúde
+whistle|apito
+cave door|porta da caverna
+bed|cama
+podium|púlpito
+shears|tesoura de tosa
+lit torch|tocha acesa
+cannon|canhão
+cannon ball|bala de canhão
+powder keg|barril de pólvora
+rope ladder|escada de corda
+scorpion|escorpião
+The Black Sword|A Espada Negra
+Stocks|Tronco
+guillotine|guilhotina
+log saw|serra de toras
+mill stone|mó
+post|poste
+tombstone|lápide
+bird|pássaro
+plate|prato
+water trough|bebedouro
+/arrow//s|/flecha//s
+/bolt//s|/virote//s
+Fellowship Icon|Ícone da Irmandade
+Virtue Roulette Wheel|Roda da Roleta da Virtude
+lens|lente
+horse|cavalo
+Caddellite chunks|pedaços de Caddellite
+crystal ball|bola de cristal
+baby|bebê
+archery target|alvo de arco e flecha
+pants|calças
+firepit|fogueira
+stuffed toy|bicho de pelúcia
+strength tester|teste de força
+telescope|telescópio
+harp|harpa
+The Orrery Crystal|O Cristal do Planetário
+Soul Cage|Gaiola de Almas
+Well of Souls|Poço das Almas
+alchemist aparatus|aparato de alquimista
+music box|caixa de música
+stone harpie|harpia de pedra
+vial|frasco
+orrery paths|trajetórias do planetário
+caltrops|estrepes
+ethereal ring|anel etéreo
+gem|gema
+spellbook|grimório
+The Rat Race Game|O Jogo da Corrida de Ratos
+The Planet Britannia|O Planeta Britannia
+The Moon Trammel|A Lua Trammel
+small orrery|pequeno planetário
+energy field|campo de energia
+/smokebomb//s|/bomba/ de fumaça/s de fumaça
+orrery viewer|visor do planetário
+Rudyom's Wand|Varinha de Rudyom
+honey|mel
+ship rails|amurada do navio
+moongate|portal lunar
+gang plank|prancha de embarque
+flaming oil|óleo em chamas
+Orb of the Moons|Orbe das Luas
+The Vortex Cube|O Cubo do Vórtice
+lever|alavanca
+switch|interruptor
+sword in a stone|espada na pedra
+invisibility dust|pó da invisibilidade
+ship|navio
+Magician's Wand|Varinha do Mago
+mantle|cornija
+draft horse|cavalo de tração
+scroll|pergaminho
+sealed box|caixa lacrada
+unsealed box|caixa aberta
+chest|baú
+backpack|mochila
+bag|bolsa
+basket|cesto
+crate|caixote
+The Triples Game|O Jogo dos Trios
+bucket|balde
+rabbit|coelho
+Iron Maiden|Dama de Ferro
+The Rack|O Potro
+stone chips|lascas de pedra
+nest|ninho
+barrel|barril
+plaque|placa
+diaper|fralda
+artist's equipment|material de artista
+pitcher|jarra
+campfire|fogueira
+tree top|copa de árvore
+/bandage//s|/atadura//s
+gear|engrenagem
+baking hearth|forno de pão
+magic gauntlets|manoplas mágicas
+antique armor|armadura antiga
+easel|cavalete
+Avatar Costume|Fantasia de Avatar
+hourglass|ampulheta
+flying carpet|tapete voador
+/reagent//s|/reagente//s
+magic gorget|gorjal mágico
+cloth|pano
+crenellations|ameias
+greenhouse roof|telhado de estufa
+Rats Face Cage|Gaiola Rosto de Rato
+fire bolt|raio de fogo
+dragon breath|sopro de dragão
+bookshelf|estante
+casting frames|moldes de fundição
+fencing dummy|boneco de esgrima
+shaft|poço de mina
+kitchen items|itens de cozinha
+toddler|criancinha
+spider|aranha
+Thumbscrews|Anjinhos
+victim|vítima
+wall mount|suporte de parede
+drawbridge|ponte levadiça
+chair|cadeira
+Rune|Runa
+Fellowship member|membro da Irmandade
+wingless Gargoyle|gárgula sem asas
+Fellowship Staff|Cajado da Irmandade
+anchor|âncora
+test tubes|tubos de ensaio
+horn|chifre
+lamp post|poste de luz
+pool of water|poça d'água
+monolith|monólito
+fire field|campo de fogo
+altar|altar
+poison field|campo de veneno
+sleep field|campo do sono
+Statue|Estátua
+blood|sangue
+blackrock|pedra-negra
+chunks of lead|pedaços de chumbo
+chunks of iron ore|pedaços de minério de ferro
+betting marker|ficha de aposta
+small bush|arbusto pequeno
+piece of wood|pedaço de madeira
+millsaw|serra de moinho
+water wheel|roda d'água
+portcullis door|porta com grade
+Gargoyle jewelry|joias de gárgula
+pot|panela
+Guardian Statue|Estátua do Guardião
+/bee stinger//s|/ferrão/ de abelha/s de abelha
+winch|guincho
+amulet|amuleto
+barkeep|taverneiro
+The Moon Felucca|A Lua Felucca
+mushroom|cogumelo
+barge|barcaça
+Enclosed Prism|Prisma Encerrado
+sheep|ovelha
+wagon door|porta de carroção
+wagon|carroção
+wagon roof|teto de carroção
+Prism|Prisma
+stove top|chapa de fogão
+baby in a cradle|bebê no berço
+planet|planeta
+The Dark Core|O Núcleo Sombrio
+anvil|bigorna
+cradle|berço
+tongs|tenaz
+cauldron|caldeirão
+spent light source|fonte de luz gasta
+horseshoe|ferradura
+leather helm|elmo de couro
+prism|prisma
+rocking horse|cavalo de balanço
+Golem|Golem
+time barrier|barreira do tempo
+haystack|monte de feno
+"Step aside!"|"Afasta-te!"
+"Stand away!"|"Fica longe!"
+"Move on!"|"Circulando!"
+"Strive for unity!"|"Busca a unidade!"
+"Trust thy brother!"|"Confia em teu irmão!"
+"Worthiness precedes reward!"|"O mérito precede a recompensa!"
+"Heed thine inner voice!"|"Ouve tua voz interior!"
+"You are all individuals!"|"Sois todos indivíduos!"
+"Say it with me, brother!"|"Repete comigo, irmão!"
+"Art thou with us, brother?"|"Estás conosco, irmão?"
+"Let me shake thine hand!"|"Deixa-me apertar tua mão!"
+"Thou must believe!"|"Precisas acreditar!"
+"I am worthy!"|"Sou digno!"
+"I believe!"|"Eu acredito!"
+"Yes!"|"Sim!"
+"Yea, verily!"|"Sim, em verdade!"
+"Nice weather today."|"Belo tempo hoje."
+"Good day."|"Bom dia."
+"How art thou doing?"|"Como vais?"
+"Greetings."|"Saudações."
+"Stop!"|"Para!"
+"I would have words with thee."|"Quero trocar umas palavras contigo."
+"I wish to speak to thee."|"Desejo falar contigo."
+"Come here!"|"Vem cá!"
+"Surrender!"|"Rende-te!"
+"Resist not!"|"Não resistas!"
+"Can I help thee?"|"Posso ajudar?"
+"What wilt thou have?"|"O que vais querer?"
+"The vegetables are good."|"Os legumes estão bons."
+"Hast thou decided yet?"|"Já decidiste?"
+"Try the ale."|"Prova a cerveja."
+"More food!"|"Mais comida!"
+"Service!"|"Serviço!"
+"Barkeeper!"|"Taverneiro!"
+"Ale!"|"Cerveja!"
+"Yo ho, yo ho..."|"Iô-rô, iô-rô..."
+"Mmmm, tasty!"|"Hummm, gostoso!"
+"Burp!"|"Arroto!"
+"Mmmm..."|"Hummm..."
+"Who made this slop?"|"Quem fez esta lavagem?"
+"Ouch!"|"Ai!"
+"Ooof!"|"Uf!"
+"Argh!"|"Argh!"
+"Eeow!"|"Aiii!"
+"Thou wilt pay for that!"|"Vais pagar por isso!"
+"Thou wilt regret that!"|"Vais te arrepender disso!"
+"Unnhhh!"|"Unnhhh!"
+"To my side!"|"Ao meu lado!"
+"Cover me!"|"Dá-me cobertura!"
+"Defend me!"|"Defende-me!"
+"Protect me!"|"Protege-me!"
+"I shall protect thee!"|"Eu te protegerei!"
+"On my way!"|"Estou indo!"
+"Hold on!"|"Aguenta firme!"
+"Aiiieeee!"|"Aiiiii!"
+"Boom!"|"Bum!"
+"To Battle!"|"À Batalha!"
+"To Arms!"|"Às Armas!"
+"To the Death!"|"Até a Morte!"
+"Stop, thief!"|"Pega ladrão!"
+"Thieving scoundrel!"|"Ladrão canalha!"
+"Guards!  Guards!"|"Guardas!  Guardas!"
+"Blast!"|"Droga!"
+"Ouch - cut myself!"|"Ai, eu me cortei!"
+"These crops are tough!"|"Esta plantação é dura!"
+"Still no gold!"|"Nada de ouro ainda!"
+"Whew!"|"Ufa!"
+"Am I not worthy?"|"Não sou digno?"
+"Eureka!"|"Eureca!"
+"I am rich!"|"Estou rico!"
+"I must be worthy!"|"Devo ser digno!"
+"Mercy!"|"Piedade!"
+"Pity me!"|"Tem pena de mim!"
+"Spare me!"|"Poupa-me!"
+"Let me be!"|"Deixa-me em paz!"
+"I surrender!"|"Eu me rendo!"
+"I give up!"|"Desisto!"
+"Please, no more!"|"Por favor, chega!"
+"I will have my revenge!"|"Terei minha vingança!"
+"Thou wilt regret this day!"|"Vais lamentar este dia!"
+"Thou wilt pay for this!"|"Vais pagar por isto!"
+"We shall meet again!"|"Ainda nos encontraremos!"
+"Curse thine offspring!"|"Maldita seja tua prole!"
+"Damn thee!"|"Maldito sejas!"
+"Take this!"|"Toma isto!"
+"Vultures will pick thy bones!"|"Os abutres vão roer teus ossos!"
+"I shall have thine head!"|"Terei tua cabeça!"
+"Die, fool!"|"Morre, tolo!"
+"Thy blood will soil the land!"|"Teu sangue vai manchar a terra!"
+"Watch out!"|"Cuidado!"
+"Move!"|"Sai!"
+"Stand aside, I am practicing!"|"Sai da frente, estou praticando!"
+"Step aside so that I can practice!"|"Afasta-te para eu praticar!"
+"Thou art in my way!"|"Estás no meu caminho!"
+"Kindly step aside!"|"Afasta-te, por gentileza!"
+"Whew!  'Tis hot!";|"Ufa!  Que calor!"
+"Work...work...work..."|"Trabalho...trabalho...trabalho..."
+"We need rain..."|"Precisamos de chuva..."
+"Ah, 'tis better."|"Ah, assim é melhor."
+"Much better!"|"Muito melhor!"
+"'Tis better."|"Assim é melhor."
+"I can see again!"|"Posso ver de novo!"
+"This need not be on."|"Isto não precisa ficar aceso."
+"This needs replacing."|"Isto precisa ser trocado."
+"Help!"|"Socorro!"
+"Save me!"|"Salva-me!"
+"Call the guards!"|"Chamem os guardas!"
+"Alert the town guard!"|"Avisem a guarda da cidade!"
+"Do not touch that!"|"Não toques nisso!"
+"Stop that, or else!"|"Para com isso, ou verás!"
+"Leave that be!"|"Deixa isso aí!"
+"These should be closed."|"Isto devia estar fechado."
+"Too cold for these to be open!"|"Está frio demais para ficar aberto!"
+"Who left these open?"|"Quem deixou isto aberto?"
+"Ah, 'tis better!"|"Ah, assim é melhor!"
+"That will let some light in!"|"Isso vai deixar entrar luz!"
+"Too nice a day for these to be shut!"|"Dia bonito demais para ficar fechado!"
+"I could use a little food."|"Bem que eu comeria alguma coisa."
+"I am a bit hungry."|"Estou com um pouco de fome."
+"When do we eat?"|"Quando vamos comer?"
+"I am very hungry."|"Estou com muita fome."
+"I must eat now."|"Preciso comer agora."
+"I must have food."|"Preciso de comida."
+"I'm famished!"|"Estou faminto!"
+"I'm starving!"|"Estou morrendo de fome!"
+"I need food!"|"Preciso de comida!"
+"Catch me if thou canst!"|"Pega-me se puderes!"
+"Tag!  Thou art it!"|"Peguei!  Agora é contigo!"
+"Thou cannot catch me!"|"Não me pegas!"
+"Nyah nyah!  Thou art it!"|"Nhé nhé!  É contigo!"
+"Gargoyle boy!"|"Menino gárgula!"
+"Ghosts!"|"Fantasmas!"
+"Shades!"|"Sombras!"
+"Spectres!"|"Espectros!"
+"I hear something to the north!"|"Ouço algo ao norte!"
+"I hear something to the east!"|"Ouço algo a leste!"
+"I hear something to the south!"|"Ouço algo ao sul!"
+"I hear something to the west!"|"Ouço algo a oeste!"
+"Die!"|"Morre!"
+"Bastard!"|"Desgraçado!"
+"Murderer!"|"Assassino!"
+"Suffer my wrath!"|"Sofre minha ira!"
+"I will kill thee!"|"Vou te matar!"
+"For that thou shalt perish!"|"Por isso vais perecer!"
+"Mmmmm..."|"Hummm..."
+"I hate leftovers..."|"Odeio sobras..."
+"What was that noise?"|"Que barulho foi esse?"
+"Who goes there?"|"Quem vem lá?"
+"What art thou doing here?"|"O que fazes aqui?"
+"Away with thee!"|"Fora daqui!"
+"I am trying to sleep!"|"Estou tentando dormir!"
+"Begone, fool!"|"Some daqui, tolo!"
+a/black pearl//s|uma/pérola/ negra/s negras
+bloodmoss|musgo-sangue
+a/nightshade//s|uma/beladona//s
+a/mandrake root//s|uma/raiz/ de mandrágora/es de mandrágora
+a/garlic//s|um/alho//s
+ginseng|ginseng
+spider silk|seda de aranha
+sulfurous ash|cinza sulfurosa
+Ankh|Ankh
+Fellowship Medallion|Medalhão da Irmandade
+locket|relicário
+bread|pão
+rolls|pãezinhos
+fruitcake|bolo de frutas
+cake|bolo
+pie|torta
+pastry|doce
+sausage|linguiça
+mutton|carneiro
+beef|carne de boi
+fowl|ave
+ham|presunto
+trout|truta
+flounder|linguado
+meat|carne
+dried meat|carne-seca
+apple|maçã
+bananas|bananas
+carrots|cenouras
+grapes|uvas
+leeks|alhos-porós
+ribs|costelas
+egg|ovo
+butter|manteiga
+cheese|queijo
+green cheese|queijo verde
+potatoes|batatas
+fish and chips|peixe com batatas
+silverleaf meal|refeição de folha-de-prata
+gold sextant|sextante de ouro
+gavel|martelo de juiz
+quill|pena
+inkwell|tinteiro
+quill holder|porta-penas
+book mark|marcador de livro
+letter opener|abridor de cartas
+document|documento
+sealing wax|lacre
+seal|selo
+blotter|mata-borrão
+parrot|papagaio
+abacus|ábaco
+clacker|matraca
+bell|sino
+yourself|ti mesmo
+Boom!|Bum!
+"I have a bad feeling..."|"Tenho um mau pressentimento..."
+Circle|Círculo
+First|Primeiro
+Second|Segundo
+Third|Terceiro
+Fourth|Quarto
+Fifth|Quinto
+Sixth|Sexto
+Seventh|Sétimo
+Eighth|Oitavo

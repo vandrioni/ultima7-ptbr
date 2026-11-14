@@ -1,0 +1,151 @@
+# These messages are used in the Exult engine, and follow the
+# game-specific ones.
+0x500:Põe essa cadeira de volta!
+0x501:Ladrão!!
+0x502:Seu patife!!
+0x503:Não tem graça!
+0x504:Quem mexeu na minha cadeira??
+0x505:Parece que estás bem servido.
+0x506:Tudo bem por aqui?
+0x507:Pronto para a sobremesa?
+0x508:Bom proveito!
+0x509:Especialidade da casa!
+0x50a:Avatar! Por favor, contém-te!
+0x50b:Notaste que esta cama está ocupada?
+0x50c:Quem dorme nesta cama talvez não queira companhia agora.
+0x50d:Não vais te livrar de mim tão fácil!
+0x50e:Ah, aí estás!
+0x50f:Achei-te!
+# Intro messages
+0x510:com a ajuda de
+0x511:a equipe do Exult
+0x512:Movido pelo Exult
+# Ending Messages
+0x513:O FIM DE ULTIMA VII
+0x514:O FIM DA BRITANNIA QUE CONHECES...
+0x515:Não. Não podes fazer isso! Não deves!
+0x516:Maldito sejas, Avatar! Maldito!
+0x517:O Portal Negro foi destruído.
+0x518:O Guardião foi detido.
+# End1
+0x519:Avatar! Achas que venceste?
+0x51A:Pensa de novo! Não podes
+0x51B:sair de Britannia, mas eu sou livre
+0x51C:para entrar em outros mundos!
+0x51D:Talvez tua insignificante Terra seja
+0x51E:meu PRÓXIMO alvo!
+0x51F:
+0x520:
+# End2
+0x521:Nos meses seguintes à batalha
+0x522:decisiva no Portal Negro, Britannia
+0x523:segue o longo caminho para se
+0x524:recuperar de seus muitos males.
+0x525:
+0x526:Quando voltaste a Britain,
+0x527:Lord British decretou que
+0x528:a Irmandade fosse proibida
+0x529:e todas as filiais foram
+0x52A:logo destruídas.
+0x52B:
+# End3
+0x52C:A frustração de estares preso
+0x52D:em Britannia é um pouco
+0x52E:aliviada pela satisfação de teres
+0x52F:resolvido os terríveis assassinatos
+0x530:cometidos pela Irmandade e até vingado
+0x531:a morte do pai de Spark.
+0x532:
+0x533:
+0x534:
+# End4
+0x535:E embora estejas, por ora,
+0x536:sem poder fazer nada quanto
+0x537:à ameaça final do Guardião,
+0x538:outro pensamento te incomoda...
+0x539:o que foi feito de Batlin, o canalha
+0x53A:que escapou?
+0x53B:
+0x53C:
+# End5
+0x53D:Essa é outra história...
+0x53E:uma que te levará
+0x53F:a um lugar chamado
+0x540:a Serpent Isle...
+0x541:
+#Congratulations
+0x542:Parabéns!
+0x543:Terminaste Ultima VII em
+0x544: e |apenas |exatamente | ano| anos| mês| meses| dia| dias| hora| horas|tempo negativo!
+0x545:Por favor, escreve a Lord British,
+0x546:@RichardGarriott no Twitter,
+0x547:contando a ele sobre o teu
+0x548:feito!
+0x549:
+0x54A:
+#SI intro
+0x54B:Lord British's Castle
+0x54C:Dick British's Castle
+0x54D:Eighteen months after the destruction
+0x54E:of the Black Gate and the
+0x54F:dismantling of The Fellowship
+0x550:My liege
+0x551:Yo, homes
+0x552:All we found among Batlin's
+0x553:belongings was this enchanted scroll...
+0x554:and a map showing the way to
+0x555:a place called the Serpent Isle.
+0x556:Indeed.
+0x557:Put it on the table.
+0x558:Iree. Slap it down there!
+0x559:Stand Back!
+0x55A:Jump Back!
+0x55B:Batlin! In the event that the
+0x55C:Avatar destroys the Black Gate
+0x55D:you shall follow the unwitting
+0x55E:human Gwenno to the Serpent Isle
+0x55F:There I shall outline my plan
+0x560:to destroy Britannia!
+0x561:Batlin! Know that my face is most
+0x562:muppet like!
+0x563:You must go to the Serpent Isle
+0x564:to learn the secret of Acne Medication
+0x565:Soon I and my horde of muppets will
+0x566:destroy Britannia!
+0x567:'Tis my worst fear!
+0x568:I must send the Avatar through
+0x569:the pillars to the Serpent Isle!
+#SI end
+0x56A:There, we are done.
+0x56B:Balance is restored
+0x56C:Serpent Isle, Britannia, your Earth,
+0x56D:the entire universe, all are saved.
+0x56E:Worry not about your friend Dupre.
+0x56F:He is one with us, and content.
+0x570:Goodbye, Avatar.
+0x571:We thank you.
+0x572:Well well well, Avatar. You
+0x573:have managed to thwart me once again.
+0x574:By restoring balance where
+0x575:once chaos reigned, you have
+0x576:saved your accursed world.
+0x577:But now here you are, poised
+0x578:at the edge of Eternity.
+0x579:Where would you go?
+0x57A:Back to Britannia?
+0x57B:To Earth?
+0x57C:Perhaps you would join me in
+0x57D:another world alltogether?
+0x57E:We do have a score to settle!
+0x57F:You have restored balance to
+0x580:the Serpent Isle in
+0x581: & |only |exactly | year| years| month| months| day| days| hour| hours|negative time!
+0x582:Unfortunately the Guardian has kidnapped you!
+0x583:Please write Lord British,
+0x584:@RichardGarriott on Twitter,
+0x585:telling him of your fate!
+0x586:
+0x587:
+#mixer gump popup error message
+0x588: Falha ao tocar a faixa de teste MIDI
+0x589: Falha ao tocar a faixa de teste OGG

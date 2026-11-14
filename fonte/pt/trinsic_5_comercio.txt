@@ -1,0 +1,111 @@
+0412|2|Dell franze a testa para ti por distraí-lo durante a reunião da Irmandade.*
+0412|3|"Não tenho tempo para falar contigo! Preciso ir à reunião da Irmandade! Vem à minha loja amanhã!"*
+0412|4|adeus
+0412|5|assassinato
+0412|6|ofício
+0412|7|nome
+0412|8|Vês um lojista severo que talvez já tenha sido um lutador forte.
+0412|9|"Entraste na minha loja, então é bom comprares alguma coisa."
+0412|10|"Com quem estou falando?"
+0412|11|"Hunf. Meu nome é Dell."
+0412|12|"Ah, és mesmo? Não sabia que havia tantos de ti! Ora, ainda na semana passada passou por aqui um 'Avatar'! Ele me levou 20 moedas de ouro, ainda por cima! Um trapaceiro de primeira, aquele!"~~Dell te olha de cima a baixo. "Avatar, pois sim! Não gosto de Avatares. Mas deixa para lá. Eu me chamo Dell. O que queres?"
+0412|13|"Como posso te ajudar?", pergunta Dell.
+0412|14|"Meu nome é Dell. Já não disse isso?"
+0412|15|Dell parece aborrecido. "Vendo armas, armaduras e provisões quando não estou trabalhando para a Irmandade."
+0412|16|comprar
+0412|17|"Se não vais comprar nada, então tira a cara da minha frente!"
+0412|18|Irmandade
+0412|19|"Receio não saber nada além do que se diz na rua, então não me perguntes. Se não vais comprar nada, estás desperdiçando meu tempo. Vai embora."
+0412|20|Iolo sussurra para ti: "Sujeito agradável, não?"
+0412|21|filosofia
+0412|22|"Certamente,
+0412|23|. Que tipo de mercadoria desejas ver?"
+0412|24|provisões
+0412|25|armaduras
+0412|26|armas
+0412|27|nada
+0412|28|"Vem à minha loja no horário comercial."
+0412|29|"Hunf."
+0412|30|"Gasta mais dinheiro da próxima vez que vieres."*
+0412|31|@Compra alguma coisa!@
+0412|32|@Armaduras! Armas!@
+0412|33|@Botas do pântano? Sacos de dormir?@
+0412|34|@As melhores mercadorias!@
+0413|1|adeus
+0413|2|assassinato
+0413|3|ofício
+0413|4|nome
+0413|5|comprar
+0413|6|quarto
+0413|7|bebida
+0413|8|comida
+0413|9|Vês uma mulher belíssima e voluptuosa, de uns trinta anos.
+0413|10|"Olá de novo!", diz Apollonia, com os olhos brilhando.
+0413|11|passando a língua no lábio superior.
+0413|12|te medindo de cima a baixo.
+0413|13|"Meu nome é Apollonia", diz ela,
+0413|14|"Ora, eu cuido da Taverna e Estalagem do Cão Honrado", ronrona ela.
+0413|15|"Gostarias de um quarto? Ou de algo para comer ou beber? É só dizer, e tentarei te agradar com minhas delícias."
+0413|16|~~Percebes que ela está flertando contigo.
+0413|17|flerte
+0413|18|"Terei prazer em te servir no horário de funcionamento!"
+0413|19|Cão Honrado
+0413|20|"Não consigo pensar em lugar melhor em toda Trinsic para repousares a cabeça ou beliscares petiscos que satisfaçam teu apetite."
+0413|21|Apollonia fecha os olhos e balança a cabeça, como se tivesse mordido um limão bem azedo. "Uuh. Foi tão... medonho! Como alguém pôde fazer algo tão horrível? Estás procurando informações? Espero mesmo que encontres o responsável."
+0413|22|"Servimos a melhor carne, o melhor peixe e o melhor bolo. Nossa especialidade é uma refeição de Folha-de-Prata. Se quiseres comprar algo, é só dizer!"
+0413|23|Folha-de-Prata
+0413|24|"Posso te oferecer hidromel, vinho e cerveja."
+0413|25|"Nossos quartos são baratos. Só 6 moedas de ouro por pessoa, por noite. Queres um quarto?"
+0413|26|"Ah, querido. Estás carregando coisas demais para pegar a chave do quarto."
+0413|27|"Aqui está a chave do teu quarto. Só vale até saíres."
+0413|28|"Não tens ouro suficiente,
+0413|30|"Fica para outra noite, então."
+0413|31|"Hummm. Que delícia! É a iguaria mais maravilhosa que jamais comerás! Vale cada moeda de ouro gasta."
+0413|32|Apollonia enrubesce e pisca os longos cílios. "Oh,
+0413|33|! Aposto que dizes isso a todas as taverneiras!"
+0413|34|Apollonia te manda um beijo. "Volta sempre!"*
+0413|35|Apollonia acena para ti. "Volta sempre!"*
+0415|1|adeus
+0415|2|assassinato
+0415|3|ofício
+0415|4|nome
+0415|5|Joia da Coroa
+0415|6|Irmandade
+0415|7|Gancho
+0415|8|Vês um velho marinheiro curtido, que fede a tabaco.
+0415|9|"Sim, marujo?", pergunta Gargan, tossindo.
+0415|10|"Meu nome é Gargan."~Ele funga alto.
+0415|11|"Sou o construtor naval de Trinsic. Se quiseres saber de um navio ou de um sextante, é só dizer."
+0415|12|Gargan tosse.
+0415|14|navio
+0415|15|"Queres comprar um navio?", pergunta o velho, sorrindo. (Pelo visto, pouca gente compra navios hoje em dia.)~"Meus navios são resistentes e bem construídos. Podem não ser feitos por Owen, mas são belas embarcações! Mas primeiro precisas comprar uma escritura."
+0415|16|Gargan limpa o nariz escorrendo na manga.
+0415|17|escritura
+0415|19|"Bem, vais ter de vir à oficina quando estiver aberta."
+0415|20|"Vendo sextantes por 80 moedas de ouro. Queres um?"~Gargan pigarreia.
+0415|21|"Aqui está!"
+0415|22|"Teus braços estão cheios demais para carregar o sextante!"~Gargan espirra.
+0415|23|"Não tens ouro suficiente, marinheiro." ~Gargan espirra.
+0415|24|"Como quiseres."~Gargan espirra.
+0415|25|"Nunca ouviste falar de Owen? O melhor construtor naval destas terras. Ele mora em Minoc."~Gargan tosse.
+0415|26|"Bem, vais ter de vir à oficina quando estiver aberta."
+0415|27|"Eu já te vendi a escritura do 'Enguia Escamosa'! Era o único navio que eu tinha!"
+0415|28|Gargan tosse alto.
+0415|29|"A escritura que posso te vender é do navio 'Enguia Escamosa'. Sai por 600 moedas de ouro. Interessa?"
+0415|30|"Fechado, então!", responde o marinheiro. Ele te entrega a escritura e pega teu ouro.~Gargan espirra.
+0415|31|"Já estás carregando o bastante para afundar um galeão,
+0415|32|! Se deixares algo para trás, talvez consigas navegar, e terei muito prazer em te vender a escritura."~Gargan espirra.
+0415|33|"Sinto muito, marujo", diz Gargan. "Não tens ouro suficiente!"~Gargan espirra.
+0415|34|"Fica para outra vez, então", diz o marinheiro, dando de ombros, desapontado.~Gargan espirra.
+0415|35|"Ouvi falar. Coisa terrível. Mas não posso dizer que vi ou ouvi nada."~Gargan tosse, pigarreia alto e depois cospe.
+0415|36|"Eca!"
+0415|37|"Sim, esse navio passou a noite atracado." Ele consulta seu registro. "Zarpou para Britain ao nascer do sol. Não me lembro de ver ninguém embarcar ou desembarcar."~Gargan bufa e tosse algumas vezes.
+0415|38|"Marujo, sempre vi piratas e marinheiros com pernas de pau e ganchos. Quem viu um, viu todos." Mas o homem de repente franze a testa. "Hmm. Agora que falaste nisso, eu -vi- um homem com um gancho ontem à noite, depois do pôr do sol. Eu estava saindo da oficina e o vi lá fora. Havia uma gárgula sem asas com ele. Caminhavam para o leste."
+0415|39|Gargan espirra e depois tosse algumas vezes.
+0415|40|"Eu te disse! Era ele!"
+0415|41|"Estou velho demais para prestar atenção neles."~Gargan limpa o nariz escorrendo na manga.
+0415|42|"Que teu dia seja de bons ventos", começa a dizer o marinheiro, mas um acesso de tosse o interrompe.*
+088D|1|"Tudo bem contigo, homem?"*
+088D|2|Gargan tosse, chia e acende o cachimbo. Ao tragar, tem um acesso de tosse até finalmente recuperar o fôlego.
+088D|3|"Nunca estive melhor."*
+0415|13|sextante

@@ -1,0 +1,433 @@
+0470|3|adeus
+0470|4|ofício
+0470|5|nome
+0470|6|Vês um homem de aparência rude e expressão amarga no rosto.
+0470|7|D'Rel franze a testa para ti. "O que diabos tu queres?"
+0470|8|"Que te importa o nome de um miserável?"
+0470|9|importa
+0470|10|miserável
+0470|11|"Eles me puseram aqui para apodrecer, foi o que fizeram!"
+0470|12|apodrecer
+0470|13|eles
+0470|14|"O Conselho Fiscal de Britannia fez isso. Eles e os dois daqui - Sir Jeff e Goth."
+0470|17|Conselho Fiscal
+0470|18|"Disseram-me que eu ficaria aqui pelo resto da vida. E não tenho motivo para duvidar deles!"
+0470|19|"Aquele galo empertigado acha que está acima de todos em Britannia. Só porque preside o Alto Tribunal, acha que pode julgar todo e qualquer um."
+0470|20|"Aquele patife ladrão merece estar aqui mais do que eu! Não confies nele se tiveres escolha."
+0470|21|"Ladrões, o bando todo! Tentando tomar o ouro suado de uma pessoa. Talvez não precisassem tomar todo o nosso dinheiro se saíssem para ganhar o deles!"
+0470|22|"Tu te importas, é? Muito bem, então. Eu te digo meu nome se me disseres o teu, combinado?"
+0470|24|, é? Muito bem, trato é trato. Sou D'Rel."
+0470|25|"Bem que imaginei."
+0470|26|"Nenhum agora. Mas, até fazer daqui meu lar, eu era marinheiro, um... corsário, de Buccaneer's Den."
+0470|28|teu lar
+0470|29|"Bem, na verdade estou aqui por não pagar meus impostos. Afinal, eu... ganhei o dinheiro, por que deveria dá-lo ao Conselho Fiscal de Britannia?"
+0470|30|"Já ouviste falar de Buccaneer's Den, não ouviste? É a ilha bem a leste do continente. Lar do tipo de homens que andam com perna de pau, têm ganchos no lugar das mãos e carregam papagaios no ombro! Har! Har!"
+0470|31|Gancho
+0470|32|"É, conheço o Gancho. Estás procurando por ele, é? Ele é de Buccaneer's Den. Costuma viajar com uma gárgula chamada Forskis ou algo assim. Se o vires, dá a ele minhas... lembranças por mim." Ele aponta para o punho cerrado.
+0470|33|"Sim, tira tua cara da minha vista!"*
+0471|1|adeus
+0471|2|ofício
+0471|3|nome
+0471|4|Vês um cavalo. "O que mais esperavas ver?"
+0471|5|"O que foi agora,
+0471|6|?", pergunta Smith.
+0471|7|"Sim, eu tenho um nome."
+0471|8|"Patife! Quando te perguntam teu nome, deves responder com educação e exatidão! O Avatar acabou de te perguntar o -teu- nome."
+0471|9|"Meu nome? Podes me chamar do que quiseres, mas só vou responder por Smith."
+0471|11|-teu- nome
+0471|12|"Ofício? -Ofício-? Sou um cavalo, que tipo de ofício eu poderia ter?" Ele olha ao longe. "Já consigo até ver: Smith - Padeiro extraordinário.~~"Na verdade, fiquei muito bom em decoração de interiores. Vês como arrumei minha morada? Tu gostas, não gostas?"
+0471|13|"Ótimo. Então vou deixar que continues falando comigo! Qual preferes, minha sala de estar ou meu quarto?"
+0471|14|quarto
+0471|15|sala de estar
+0471|16|"Que engraçado, sinto o mesmo a teu respeito!"*
+0471|17|"Sempre tiveste mau gosto!"
+0471|18|ainda queres
+0471|19|queres
+0471|20|"É, foi assim que te mandei me chamar. Ah, já entendi! Tu
+0471|21|algo de mim, não é?
+0471|22|"Bem que imaginei. Sempre foste um egoísta. O que queres? Ora, vejamos... Dinheiro? Conselho? Felicidade? Não, normalmente queres uma pista de algum tipo, não é? Claro, podes ter ficado altruísta nos últimos 200 anos....~~"Já sei! Queres salvar Britannia!"
+0471|23|salvar Britannia
+0471|24|felicidade
+0471|25|uma pista
+0471|26|conselho
+0471|27|dinheiro
+0471|28|"Então estás falando comigo para quê?"*
+0471|29|"De um cavalo? Tá bom! Como se eu tivesse algum para te dar."
+0471|30|"Não fales com cavalos!"*
+0471|31|"Quem não quer?"
+0471|32|"Achas mesmo que vou acreditar nisso? Só estás nessa pelo dinheiro."
+0471|33|"Agora chegamos ao que interessa. Certo, vou te dar uma pista, mas o que eu ganho com isso? Deixa eu adivinhar. Dinheiro? Amor? Não, te conhecendo, provavelmente nada. Com sorte, vais embora e me deixas em paz."
+0471|34|não vais virar cola
+0471|35|nada
+0471|36|amor
+0471|37|"Isso eu já tenho!"*
+0471|38|"Claro! Como se isso tivesse serventia para mim!"*
+0471|39|"Foi mal, não curto essas coisas."*
+0471|40|"Ameaças, é? E como esperas que eu responda a isso? Com cortesia e de cascos abertos?~~ "Façamos o seguinte: tu vais embora e me deixas em paz, e eu te dou uma pista. Justo?"
+0471|41|"Agora estamos conversando! Feito. Vamos lá." Ele olha em volta para ter certeza de que mais ninguém está ouvindo. "As gárgulas", ele faz uma pausa, "não são más.~~"E Rasputin é um marciano malvado. Pronto, é isso! Agora chispa!"*
+0471|42|"Ótimo. Não vou falar contigo mesmo!"*
+0471|43|"Por mim, tudo bem. Eu já estava ficando cansado de ti mesmo."
+0471|44|"Ora, como ousas falar com o Avatar desse modo, Smith!"
+0471|45|"E quem és tu? Meu dono?"
+0471|46|"Ora, para falar a verdade..."
+0471|47|"Tá, tanto faz."
+0472|1|adeus
+0472|2|ofício
+0472|3|nome
+0472|4|jardim
+0472|5|A monja puxa o capuz para trás o suficiente para que vejas seu rosto.
+0472|6|"Saudações,
+0472|7|. Espero que teus dias sejam cheios de beleza."
+0472|8|"Podes chamar-me Aimi,
+0472|10|"Como monja, não tenho certeza de como responder à tua pergunta. Muitas vezes ajudo a fazer vinho. Contudo,
+0472|11|, em meu tempo livre gosto de pintar ou cuidar do meu jardim aqui na Abadia."
+0472|12|Abadia
+0472|13|pintar
+0472|15|"Passei pouco tempo com outras pessoas da região. Talvez queiras falar com Taylor, pois ele sabe muito mais sobre as pessoas, os animais e os lugares desta região do que eu."
+0472|17|"Ele é um irmão monge. Passa o tempo estudando as plantas, os animais e a geografia de Britannia."
+0472|18|"Sim", ela cora, "há muito admiro aqueles que conseguem se expressar visualmente. Infelizmente", diz ela, rindo, "não sou muito boa. Contudo, também coleciono arte. Aliás, tenho um Sterling original pendurado em meu quarto. Talvez possas vê-lo algum dia."
+0472|19|"Meu jardim? Cuido dele há anos. Acredito firmemente no valor da estética, por isso planto apenas flores. Às vezes posso vender algumas em buquês quando as pessoas querem, mas faço isso muito raramente."
+0472|20|comprar
+0472|21|estética
+0472|22|"Refere-se à prática ou ao estudo de todas as coisas belas."
+0472|23|"Desejas comprar um buquê?"
+0472|24|"Tens alguém a quem dar estas flores?"
+0472|25|Contas a ela sobre o falecimento da mãe de Reyna.~"Ah, sim. Eu soube da perda de Reyna. É um motivo nobre. Por favor, leva estas flores e entrega-as a ela."
+0472|26|"Ótimo. É sempre melhor ter alguém para receber flores. As flores custarão 10 moedas de ouro. Ainda as queres?"
+0472|27|"Acho que vais achá-las excepcionalmente belas."
+0472|28|"Parece que não tens espaço para minhas flores. Uma pena."
+0472|29|"Sinto muito,
+0472|30|. Não tens o ouro."
+0472|31|"Compreendo,
+0472|32|. Flores de graça são mesmo as melhores. E flores silvestres são bem gratuitas. Por ora,
+0472|33|, apenas promete-me que tirarás um tempo para apreciar meu jardim."
+0472|34|"Isso é mesmo uma pena,
+0472|35|. É sempre melhor ter alguém para receber flores."
+0472|36|"Talvez da próxima vez te interesses. Por ora,
+0472|37|"Receio não conhecer tal pessoa."
+0472|38|"Passa bem,
+0472|39|. Que o doce perfume da beleza jamais passe longe de ti."*
+0473|1|adeus
+0473|2|ofício
+0473|3|nome
+0473|4|A mulher que vês à tua frente tem uma expressão preocupada no rosto, como se seus pensamentos estivessem distantes.
+0473|5|"Salve,
+0473|6|. Posso ajudar-te?", pergunta Penni.
+0473|8|"Meu nome é Penni,
+0473|10|"Não tenho ocupação,
+0473|11|. Pelo menos não uma que eu chamaria de trabalho. Contudo, ensino técnicas de combate corpo a corpo.~~Ela pensa por um momento. "Suponho que uma forma melhor de responder à tua pergunta seria dizer 'Sim, tenho um ofício.' Sou treinadora. Mas", ela sorri, "eu gosto demais de treinar para chamar isso de trabalho."
+0473|12|treinar
+0473|13|gosto
+0473|15|"Amo a luta corpo a corpo desde que tive idade para empunhar minha primeira lança. Foi por isso que me mudei para Yew."
+0473|17|lança
+0473|18|"É minha arma de escolha. A lança combina o melhor do alcance e da força. É a arma de caça perfeita."
+0473|19|"Mudei-me para cá para caçar, é claro. A floresta é cheia de caça. Eu nem pensaria em morar em outro lugar!"
+0473|20|"Tens interesse em treinar? Meu preço é 35 moedas de ouro por cada sessão de treino."
+0473|21|"Talvez da próxima vez."
+0473|22|"Sinto muito,
+0473|23|, mas não estou treinando neste momento. Talvez, se voltares entre as 9 da manhã e as 6 da tarde, eu possa te ajudar."
+0473|24|"Sim", ela assente com a cabeça, sorrindo, "conheço Bradman. Vamos caçar juntos. É claro que ele raramente pega alguma coisa com aquele atirador de palitos de dente dele."
+0473|25|"Ressinto-me disso, minha amiga. Arcos e bestas podem ser empunhados com efeito mortal."
+0473|26|Ela sorri, assentindo para Iolo. "Talvez estejas certo, amigo arqueiro, mas prefiro desafios mais físicos."
+0473|27|"Embora eu o considere um amigo verdadeiro e um companheiro honrado, tenho minhas dúvidas quanto ao vigor físico dele."
+0473|28|"Addom é meu marido. Mas como...?" Ela parece confusa, mas de repente volta o olhar para ti. "Tu o viste?"
+0473|29|"Ele está bem de saúde?"
+0473|30|"Graças aos céus!", ela suspira de alívio.
+0473|31|"Eu sabia que ele não devia ter partido desta vez! Odeio quando ele parte!" Ela engole o choro.*
+0473|32|"Odeio tanto quando ele viaja para tão longe por tanto tempo. Só posso esperar que ele volte logo para os meus braços!" Ela olha ao longe, como se procurasse por Addom.
+0473|33|"Boa jornada,
+0474|1|adeus
+0474|2|ofício
+0474|3|nome
+0474|4|Apoiando um machado no ombro, um homem alto e de peito largo sorri e acena com a cabeça para ti.
+0474|5|"Olá,
+0474|6|. Bom dia, hein?"
+0474|7|"Podes me chamar de Ben,
+0474|8|. Moro aqui na floresta de Yew."
+0474|9|floresta
+0474|11|"Sou lenhador,
+0474|12|. É o que fiz a vida toda. Aliás,
+0474|13|, é o que meu pai fazia. E o pai dele antes dele. E assim por diante. Fazemos isso há mais de dez gerações."
+0474|14|Folha-de-Prata
+0474|15|"Já foi uma cidade grande, mas agora não passa de um punhado de cabanas espalhadas pela mata."
+0474|16|"Receio,
+0474|17|, que não conheço ninguém nesta região. Mas", acrescenta com orgulho, "sei quem toca a serraria em Minoc. Também sei que monges moram na abadia, ao lado do alto tribunal."
+0474|18|alto tribunal
+0474|19|serraria
+0474|20|"O serrador de lá se chama William."
+0474|21|"Fica no prédio logo a nordeste da Irmandade. Sei que mantêm prisioneiros lá."
+0474|22|"Ora, sim,
+0474|23|, eu corto árvores de Folha-de-Prata. Elas só crescem em uma área, então tenho de viajar uma boa distância quando preciso da madeira delas. Por que perguntas,
+0474|24|?~~"Ah, entendi", ele abre um sorriso, "queres um pouco para ti, hein?"
+0474|25|"Sinto muito,
+0474|26|, não sei como prepará-la. Talvez devas tentar uma taberna."
+0474|27|"Tens outro motivo para perguntar?"
+0474|29|"Está bem,
+0474|30|", ele dá de ombros.
+0474|31|uma área
+0474|32|"Elas povoam principalmente a parte leste da Grande Floresta, lá do outro lado."
+0474|33|"O que diabos são Emps?"~~Depois que explicas rapidamente a situação das árvores de Folha-de-Prata, ele exclama: "Ah, puxa, isso é horrível. Eu não sabia que alguém - digo - outra criatura usava as árvores de Folha-de-Prata. O que posso fazer a respeito?"
+0474|34|assinar contrato
+0474|35|"Ora, é claro que vou assinar. Chega de árvores de Folha-de-Prata para mim."
+0474|36|Ele pega o contrato de tuas mãos e o assina.
+0474|37|Ele se vira para Trellek. "Por favor, pede desculpas ao teu povo por mim. Nunca tive a intenção de destruir vossos lares. Amigos, hein?"~~ Trellek sorri e assente.
+0474|38|"E, por favor, pede desculpas aos Emps por mim,
+0474|39|. Nunca tive a intenção de destruir os lares deles."
+0474|40|"Bem, eu assinaria, mas parece que o perdeste. Se o encontrares de novo, ficarei mais do que feliz em ajudar a ti e aos Emps."
+0474|41|"Tchau,
+0474|42|. Boas viagens, hein."*
+0475|1|adeus
+0475|2|ofício
+0475|3|nome
+0475|4|O homem de olhos miúdos olha para ti com escárnio.
+0475|5|"O que queres agora?", cospe Goth.
+0475|6|comprar chaves
+0475|7|"Goth. Não que seja da tua conta!"
+0475|8|"O que parece que eu faço?", diz ele, erguendo um molho de chaves. "Jardinagem?"
+0475|9|jardinagem
+0475|10|chaves
+0475|11|"O quê? És tonto?" Ele balança a cabeça. "Bem, pelo menos estás na área certa para jardinagem."
+0475|12|área
+0475|13|"A Abadia da Empatia, imbecil!"
+0475|14|Abadia da Empatia
+0475|15|"Para falar a verdade, sei bastante sobre as pessoas que vivem aqui. E talvez eu até te conte. Quanto isso vale para ti em ouro?"
+0475|20|nada
+0475|21|"Por mim, tudo bem!"
+0475|22|Ele te fuzila com o olhar. "Terás de fazer melhor que isso, tolo!"
+0475|23|"Vou te contar o que sei: Sir Jeff está no comando do Alto Tribunal. Ele é um desgraçado bem ruim, então eu ficaria longe dele. Os monges aqui perto fazem um vinho excelente, e Aimi aquece o... coração de um homem. E, faças o que fizeres, não percas tempo falando com o coveiro - ele é pancada da cabeça."
+0475|24|"Não tens ouro suficiente, sapo."
+0475|25|"Estas? São para as celas dos prisioneiros, patife sem miolos!"
+0475|26|prisioneiros
+0475|27|"Eu te conto por 5 moedas de ouro. Interessado?"
+0475|28|"Um deles se chama D'Rel. É um pirata, de Buccaneer's Den."
+0475|29|outro prisioneiro
+0475|30|"Não tens dinheiro suficiente, cabeça-dura."
+0475|31|"Pão-duro!"*
+0475|32|"Outro, é? Tens mais 5 moedas de ouro para mim?"
+0475|33|"O outro é um troll. Ele não fala muito, mas é o primeiro prisioneiro troll que já vi."
+0475|34|"Não podes me enganar, imbecil descerebrado. Não tens ouro suficiente!"
+0475|35|"Certo, lesma!"*
+0475|36|"Queres estas, é?", pergunta ele, erguendo as chaves. "Vai te custar... 20 moedas de ouro. Ainda as queres?"
+0475|37|"Feito!"
+0475|38|Ele sorri com crueldade. "Receio que não tenhas ouro suficiente."
+0475|39|"Certo. Apodrece, por mim tanto faz!*
+0475|40|"Pois sim, patife. Some daqui!"*
+0476|1|adeus
+0476|2|ofício
+0476|3|nome
+0476|4|Quando te aproximas, a mulher ergue as sobrancelhas para indicar que notou tua presença e está interessada no que vais dizer.
+0476|5|"E como posso ajudar-te,
+0476|6|?", pergunta Carlyn.
+0476|7|"Sou Carlyn." Ela abre um largo sorriso.
+0476|8|"Sou a alfaiate de Moonglow."
+0476|9|"Também cuido do balcão para Phearcy à noite."
+0476|10|comprar refeição
+0476|13|alfaiate
+0476|14|"Preferes comida ou bebida,
+0476|16|bebida
+0476|17|comida
+0476|18|aqui
+0476|19|no Patife Amigável
+0476|20|"Ele é o dono e taberneiro. Toda noite, às 9, ele vai às reuniões da Irmandade, então sirvo refeições para ele
+0476|22|Irmandade
+0476|23|"É uma cidade muito agradável,
+0476|24|. Há tantos tipos diferentes de pessoas aqui. Gostaria de conhecer mais delas.~~"Se tiveres alguma pergunta sobre elas, recomendo muito que fales com Phearcy."
+0476|25|"Sei pouco sobre o grupo. Toda noite, às 9, eles têm uma reunião ou algo assim com todos os membros. E, se bem me lembro, o líder dessa filial faz um discurso - um sermão, creio que é assim que se chama.~~"Há outro membro na cidade, se tiveres perguntas sobre a Irmandade."
+0476|26|líder
+0476|27|outro
+0476|28|"Creio que o nome dele é Tolemac. É fazendeiro, pelo que ouvi dizer. Phearcy saberia mais do que eu. Ou poderias perguntar à escrivã deles."
+0476|29|escrivã
+0476|30|"É uma mulher, disso eu sei, mas não sei o nome dela."
+0476|31|"O nome dele é Rankin. Não creio que esteja aqui há muito tempo."
+0476|32|"Sim, adoro costurar roupas. Terias interesse em ver ou comprar algumas das minhas criações?"
+0476|33|O choque toma conta do rosto dela.~~"Ora essa", ela bufa.
+0476|34|"Sim,
+0476|35|. É meu ofício e minha paixão. Adoro costurar roupas. Se viesses à minha loja quando estivesse aberta, eu poderia te mostrar muitas coisas requintadas."
+0476|36|"Passa bem,
+0856|1|você se
+0856|2|"Não posso cobrar o preço cheio de um mestre como tu."
+0856|3|Depois de um pouco de tiro ao alvo, ele diz: "Lamento dizer isto, mas precisas de mais prática antes que eu possa te treinar. Talvez mais tarde estejas em melhor condição de receber minha instrução."
+0856|4|Reúnes teu ouro e o contas, e vês que tens
+0856|5|moedas de ouro no total.
+0856|6|"Não tens o ouro para treinar."
+0856|7|Depois de alguns tiros ao alvo, ele exclama: "Já és tão proficiente quanto eu! Não posso fazer nada para melhorar tua coordenação entre mão e olho!"
+0856|8|Pagas
+0856|9|moedas de ouro, e a sessão de treino começa.
+0856|10|Você
+0856|11|-se
+0856|12|e Bradman passam algum tempo praticando tiro ao alvo com o arco. Logo, em
+0856|13|nota
+0856|14|um aumento significativo na coordenação entre mão e olho.
+085C|1|capuz
+085C|2|vestido
+085C|3|calças
+085C|4|túnica
+085C|5|manto pesado
+085C|6|nada
+085C|7|cada
+085C|8|o par
+085C|9|"Que peça gostarias de comprar?"
+085C|10|"Certo!"
+085C|12|Estás disposto a pagar meu preço?"
+085C|13|"Excelente escolha!"
+085C|14|"Precisas guardar um dos teus outros itens antes de poderes levar esta bela peça de roupa."
+085C|15|"Não tens ouro suficiente para meus finos trajes. Talvez num futuro próximo."
+085C|16|"Há mais alguma coisa que gostarias de ver?"
+085D|1|presunto
+085D|2|bolo
+085D|3|Folha-de-Prata
+085D|4|truta
+085D|5|rações de carneiro
+085D|6|nada
+085D|7|a fatia
+085D|8|o pedaço
+085D|9|a porção
+085D|10|por dez porções
+085D|11|"O que gostarias de comprar?"
+085D|12|"Muito bem,
+085D|14|"Phearcy disse que não podemos mais vender Folha-de-Prata porque não temos mais e não conseguimos adquirir a refeição novamente. Sinto muitíssimo. Talvez te interesses por outra coisa."
+085D|16|Aceitas meu preço?"
+085D|17|Quantos
+085D|18|conjuntos
+085D|19|queres?
+085D|21|"Combinado."
+085D|22|"Não consegues carregar tudo isso!"
+085D|23|"Não tens ouro suficiente para isso!"
+085D|24|"Gostarias de mais alguma coisa?"
+085E|1|cerveja
+085E|2|vinho
+085E|3|nada
+085E|4|a garrafa
+085E|5|"O que gostarias de comprar?"
+085E|6|"Muito bem,
+085E|9|Aceitas meu preço?"
+085E|10|"Combinado."
+085E|11|"Não consegues carregar tudo isso!"
+085E|12|"Não tens ouro suficiente para isso!"
+085E|13|"Gostarias de mais alguma coisa?"
+08C3|1|"Em que círculo desejas estudar?"
+08C3|2|Oitavo
+08C3|3|Sétimo
+08C3|4|Sexto
+08C3|5|Quinto
+08C3|6|Quarto
+08C3|7|Terceiro
+08C3|8|Segundo
+08C3|9|Primeiro
+08C3|10|nenhum
+08C3|11|Localizar
+08C3|12|Grande Acender
+08C3|13|Detectar Armadilha
+08C3|14|Curar Veneno
+08C3|15|nada
+08C3|16|Olho de Mago
+08C3|17|Proteção
+08C3|18|Encantar
+08C3|19|Destruir Armadilha
+08C3|20|Veneno
+08C3|21|Espiar
+08C3|22|Paralisar
+08C3|23|Enxame
+08C3|24|Destrancar Magia
+08C3|25|Sessão Espírita
+08C3|26|Retorno
+08C3|27|Marca
+08C3|28|Sono em Massa
+08C3|29|Invisibilidade
+08C3|30|Explosão
+08C3|31|Dissipar Campo
+08C3|32|Tremor
+08C3|33|Campo de Veneno
+08C3|34|Tempestade Mágica
+08C3|35|Anel de Fogo
+08C3|36|Névoa de Energia
+08C3|37|Campo de Energia
+08C3|38|Explosão Retardada
+08C3|39|Raio Mortal
+08C3|40|Golpe de Espada
+08C3|41|Invocar
+08C3|42|Morte em Massa
+08C3|43|Vórtice da Morte
+08C3|44|"Que feitiço queres comprar?"
+08C3|45|"Certo."
+08C3|46|"O feitiço
+08C3|47|custará
+08C3|48|moedas de ouro."
+08C3|49|"Feito!"
+08C3|50|"Não tens um grimório."
+08C3|51|"Não tens ouro suficiente para isso!"
+08C3|52|"Já tens esse feitiço!"
+08C3|53|"Queres outro feitiço?"
+08C4|1|Beladona
+08C4|2|Raiz de Mandrágora
+08C4|3|Seda de Aranha
+08C4|4|Musgo-Sangue
+08C4|5|Alho
+08C4|6|nada
+08C4|7|"O que gostarias de comprar?"
+08C4|8|"Certo."
+08C4|10|Belezinha?"
+08C4|11|"Quantos gostarias de levar?"
+08C4|12|"Feito!"
+08C4|13|"Não tens como carregar tudo isso!"
+08C4|14|"Não tens ouro suficiente para isso!"
+08C4|15|"Gostarias de mais alguma coisa?"
+08C8|1|"Sinto muito, mas forçaste demais teus músculos. Se puderes voltar outra hora, terei todo o prazer em te treinar."
+08C8|2|Reúnes teu ouro e o contas, e vês que tens
+08C8|3|moedas de ouro no total.
+08C8|4|"Lamento, mas parece que não tens a quantia certa de ouro para treinar aqui. Talvez em outra ocasião, quando tuas bolsas estiverem mais cheias..."
+08C8|5|Ela parece espantada.~~"Já és mais forte do que eu! Sinto muito, mas não posso te ajudar a progredir mais."
+08C8|6|Pagas
+08C8|7|moedas de ouro, e a sessão de treino começa.
+08C8|8|Você
+08C8|9|você se
+08C8|10|-se
+08C8|11|e Penni se exercitam e treinam combate por algum tempo. Depois de alongar,
+08C8|12|sente
+08C8|13|um pouco mais forte e um tanto mais hábil em combate.
+08D2|1|"Desejas minha ajuda?"
+08D2|2|"Qual é tua necessidade?"
+08D2|3|ressuscitar
+08D2|4|curar veneno
+08D2|5|curar
+08D2|6|curado
+08D2|7|curado do veneno
+08D2|8|"Quem precisa ser
+08D2|10|"Nenhum de vós parece precisar da minha ajuda."~~Ela parece satisfeita.
+08D2|11|"Sinto muito, mas não me apresentaste ninguém que precise da minha assistência. Se há alguém que realmente precisa das minhas habilidades, preciso olhar mais de perto."
+08D2|12|"Devo cobrar-te
+08D2|13|moedas de ouro. Este preço te agrada?"
+08D2|14|"Sinto muito,
+08D2|15|, mas não tens ouro suficiente. Talvez eu possa te ajudar da próxima vez."
+08D2|16|"Então não posso te ajudar,
+08D2|17|. Sinto muitíssimo, mas meus preços são fixos."
+08D2|18|"Fico feliz com isso,
+08D2|19|. Fico feliz em ajudar os necessitados, mas ficaria muito mais feliz se nunca houvesse necessidade!"
+08DF|1|A criatura símia caminha lenta e cautelosamente até ti. Ele, ou ela, fareja por um momento e depois aponta para o mel que estás carregando.
+08DF|2|Vai embora!
+08DF|3|Queres mel?
+08DF|4|"Mel será dado por ti a mim?"
+08DF|5|"És agradecido."
+08DF|6|"'Adeus' é dito a ti."*
+08DF|7|E vai.*
+08E0|1|A criatura símia caminha lenta e cautelosamente até ti. Ele, ou ela, fareja por um momento e depois aponta para o mel que estás carregando.
+08E0|2|Vai embora!
+08E0|3|Queres mel?
+08E0|4|"Mel será dado por ti a mim?"
+08E0|5|"És agradecido."
+08E0|6|"'Adeus' é dito a ti."*
+08E0|7|E vai.*
+08ED|1|A criatura símia caminha lenta e cautelosamente até ti. Ele, ou ela, fareja por um momento e depois aponta para o mel que estás carregando.
+08ED|2|Vai embora!
+08ED|3|Queres mel?
+08ED|4|"Mel será dado por ti a mim?"
+08ED|5|"És agradecido."
+08ED|6|"'Adeus' é dito a ti."*
+08ED|7|E vai.*
+08EE|1|A criatura símia caminha lenta e cautelosamente até ti. Ele, ou ela, fareja por um momento e depois aponta para o mel que estás carregando.
+08EE|2|Vai embora!
+08EE|3|Queres mel?
+08EE|4|"Mel será dado por ti a mim?"
+08EE|5|"És agradecido."
+08EE|6|"'Adeus' é dito a ti."*
+08EE|7|E vai.*

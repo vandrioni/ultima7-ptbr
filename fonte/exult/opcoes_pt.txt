@@ -1,0 +1,172 @@
+# Telas de opcoes do Exult 1.12.1 (menu do jogo e OPCOES da tela inicial).
+# endereco (RVA no Exult.exe) | ingles | portugues [| B] ; "\n" = quebra de linha.
+# B = botao: o tamanho do texto fica gravado no codigo junto da referencia (mov qword [rsp+x], tamanho)
+# e o u7exe.mjs ajusta esse numero. Sem A com acento em maiusculas: as fontes dessas telas nao tem.
+# O u7exe.mjs grava cada texto numa secao nova do Exult_pt.exe e aponta para ela todas as referencias
+# ao texto original (LEA no codigo e ponteiros nas tabelas de escolhas). Linha com portugues igual
+# ao ingles nao muda nada.
+# Valores de configuracao em minusculas (yes, no, never, left, single...) NAO entram: o Exult os grava no exult.cfg.
+
+# Menu do jogo (Esc)
+489910|Load/Save Game|Abrir/Salvar|B
+48991f|Video Options|Vídeo|B
+48992d|Audio Options|Audio|B
+48993b|Game Engine|Jogabilidade|B
+489947|Game Display|Exibição|B
+489954|Game Input|Controles|B
+48995f|Quit|Sair|B
+489661|Do you really want to quit?|Quer mesmo sair?
+489891|Do you really want to quit?|Quer mesmo sair?
+48a521|Do you really want to quit?|Quer mesmo sair?
+
+# Video
+48b847|Full Screen:|Tela cheia:
+48b854|Display Mode:|Modo de tela:
+48b862|Window Size:|Tam. janela:
+48b86f|HighDPI:|Alto DPI:
+48b878|Scaler:|Filtro:
+48b880|Scaling:|Escala:
+48b889|Game Area:|Area do jogo:
+48b894|Fill Quality:|Qualidade:
+48b8a2|Fill Mode:|Preencher:
+48b8ad|AR Correction:|Corrigir prop.:
+48b8bc|Same settings for window|Mesmas opções p/ janela
+48b8d5|and fullscreen:|e tela cheia:
+48b94a|Custom|Próprio
+48b96c|APPLY|APLICAR|B
+48b972|CANCEL|VOLTAR|B
+48b979|HELP|AJUDA|B
+48b97e|No|Não
+48b981|Yes|Sim
+48b9a0|Disabled|Desligado
+48b9a9|Enabled|Ligado
+48b9d0|Fill|Preencher
+48b9d5|Fit|Ajustar
+48b9d9|Centre|Centralizar
+48b9f8|Point|Pixelado
+48b9fe|Bilinear|Suave
+48b740|Scaled size less than 320x200.\nExult may be unusable.\nApply anyway?|Tamanho menor que 320x200.\nO Exult pode ficar inutilizável.\nAplicar mesmo assim?
+48b788|After toggling HighDPI you will need to restart Exult!\nApply anyway?|Depois de mudar o Alto DPI, reinicie o Exult!\nAplicar mesmo assim?
+48b7de|Settings applied.\nKeep?|Opções aplicadas.\nManter?
+
+# Audio
+488e06|Audio:|Audio:
+488e0d|sample rate|frequência
+488e19|speaker type|saída
+488e26|Music:|Música:
+488e2d|looping|repetir
+488e35|digital music|digital
+488e43|midi driver|driver MIDI
+488e4f|SFX:|Efeitos:
+488e54|pack|pacote
+488e59|Speech:|Fala:
+488fdc|Default|Padrão
+488ff3|Custom|Próprio
+489002|Advanced settings for\n|Opções avançadas do\n
+489019| midi driver.| driver MIDI.
+489027|Never|Nunca
+48902d|Limited|Limitado
+48903a|Endless|Sem fim
+489080|Subtitles only|Só legendas
+48908f|Voice only|Só voz
+48909a|Voice + Subtitles|Voz + legendas
+4890cd|Stereo|Estéreo
+489188|SETTINGS|AJUSTES|B
+489198|VOLUME MIXER|VOLUME|B
+4891a5|HELP|AJUDA|B
+4891aa|CANCEL|VOLTAR|B
+4891b1|APPLY|APLICAR|B
+
+# Jogabilidade
+489397|Take automatic notes:|Notas automáticas:
+4893ad|Gumps pause game:|Janelas pausam jogo:
+4893bf|Alternative drag and drop:|Arrastar alternativo:
+4893da|Speed:|Velocidade:
+4893e1|Combat Show Hits:|Mostrar acertos:
+4893f3|Combat paused with Space:|Espaço pausa combate:
+48940d|Combat Charmed Difficulty:|Dific. enfeitiçado:
+489428|Combat Difficulty:|Dificuldade:
+48943b|Cheats:|Trapaças:
+4894a4|HELP|AJUDA|B
+48949d|CANCEL|VOLTAR|B
+4894a9|Easiest (-3)|Mínima (-3)
+4894b6|Easier (-2)|Fácil (-2)
+4894c2|Easier (-1)|Fácil (-1)
+4894d5|Harder (+1)|Difícil (+1)
+4894e1|Harder (+2)|Difícil (+2)
+4894ed|Hardest (+3)|Máxima (+3)
+489538|Hard|Difícil
+489550|No|Não
+489553|Yes|Sim
+4895d0|Disabled|Desligado
+4895d9|Enabled|Ligado
+
+# Exibicao
+489b42|Status Bars:|Barras de status:
+489b4f|Use ShortcutBar :|Barra de atalhos:
+489b61|Use outline color :|Cor de contorno:
+489b75|Hide missing items:|Ocultar faltantes:
+489b89|Text Background:|Fundo do texto:
+489b9a|Smooth scrolling:|Rolagem suave:
+489bac|Skip intro:|Pular introdução:
+489bb8|Skip scripted first scene:|Pular cena inicial:
+489bd3|Use extended SI intro:|Intro longa do SI:
+489bea|Paperdolls:|Bonecos:
+489c45|CANCEL|VOLTAR|B
+489c4c|HELP|AJUDA|B
+489c51|No|Não
+489ca8|Disabled|Desligado
+489cb1|Solid Gray|Cinza
+489cbc|Dark Purple|Roxo escuro
+489cc8|Bright Yellow|Amarelo vivo
+489cd6|Light Blue|Azul claro
+489ce1|Light Green|Verde claro
+489ced|Dark Red|Vinho
+489cf6|Purple|Roxo
+489cfd|Orange|Laranja
+489d04|Light Gray|Cinza claro
+489d0f|Green|Verde
+489d15|Yellow|Amarelo
+489d1c|Pale Blue|Azul pálido
+489d26|Dark Green|Verde musgo
+489d31|Red|Rubro
+489d35|Bright White|Branco vivo
+489d42|Dark Gray|Grafite
+489d4c|White|Branco
+489df0|Blue|Azul
+489df5|Black|Preto
+489e40|Transparent|Transparente
+489e4c|Yes|Sim
+489e68|Left|Esquerda
+489e6d|Middle|Meio
+489e74|Right|Direita
+
+# Controles
+48b4b4|Doubleclick closes Gumps:|Duplo clique fecha janelas:
+48b4ce|Right click closes Gumps:|Botão direito fecha janelas:
+48b4e8|Pathfind with Right Click:|Andar com botão direito:
+48b503|Scroll game view with mouse:|Rolar a tela com o mouse:
+48b520|Use Middle Mouse Button:|Usar botão do meio:
+48b539|Fullscreen Fast Mouse:|Mouse rápido (tela cheia):
+48b550|Item helper menu:|Menu de itens:
+48b562|D-Pad screen location:|Posição do D-Pad:
+48b579|Pathfind with Long Touch:|Andar com toque longo:
+48b5e2|None|Não
+48b5e7|Left|Esquerda
+48b5ec|Right|Direita
+48b5f5|CANCEL|VOLTAR|B
+48b5fc|HELP|AJUDA|B
+48b601|No|Não
+48b604|Single|Simples
+48b60b|Double|Duplo
+48b638|Yes|Sim
+
+# Mixer de volume
+48a031|Music:|Música:
+48a038| disabled| desligado
+48a042|MIDI Music:|Música MIDI:
+48a04e|OGG Music:|Música OGG:
+48a059|SFX:|Efeitos:
+48a05e|Speech:|Fala:
+48a102|CANCEL|VOLTAR|B
+48a109|HELP|AJUDA|B

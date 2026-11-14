@@ -1,0 +1,178 @@
+0909|1|milorde
+090A|1|Não
+090A|2|Sim
+092E|1|@Parece que vai chover...@
+092E|2|@Saudações.@
+092E|3|@Ai, minhas costas...@
+092E|4|@Ai, ai...@
+092E|6|@Prova o vinho.@
+092E|7|@O pão está fresco.@
+092E|8|@Prova o carneiro.@
+092E|9|@Recomendo a cerveja.@
+092E|10|@Busca a Unidade.@
+092E|11|@Confia em Teu Irmão.@
+092E|12|@O Mérito Precede a Recompensa.@
+092E|13|@Junta-te à Irmandade!@
+092E|14|@Hum! Que bom!@
+092E|15|@Delicioso!@
+092E|16|@Isto está bom!@
+092E|17|@Garçom! Garçom!@
+092E|18|@Ufa! Que calor!@
+092E|19|@Ai! Eu me cortei!@
+092E|20|@Trabalho...trabalho...trabalho...@
+092E|21|@Precisamos de chuva...@
+092E|22|@Peguei! Agora é contigo!@
+092E|23|@Não me pegas!@
+092E|24|@Nhé nhé! É contigo!@
+092E|25|@Pega-me se puderes!@
+0919|1|"A Irmandade é uma sociedade de buscadores espirituais que se esforçam para alcançar os mais altos níveis do potencial humano e compartilhar livremente essa filosofia com todos. A Irmandade foi fundada há vinte anos por Batlin, com a plena aprovação e o apoio de Lord British."
+0919|2|"A Irmandade é uma organização maravilhosa, aberta a todo o povo de Britannia. Aprendi muito estudando sua filosofia, e ela me ajudou a viver plenamente. Por meio da Irmandade consigo alcançar o que me proponho na vida, e sou uma pessoa melhor por ter me juntado a ela."
+0919|3|"A Irmandade é o grupo filosófico dedicado aos ensinamentos de um homem verdadeiramente grandioso chamado Batlin. Na ausência do Avatar, Batlin tornou-se uma espécie de pai espiritual para o povo de Britannia. Com seus discursos e escritos, ele mudou a vida de muita gente, inclusive a minha."
+0919|4|"A Irmandade é um grupo que vem ganhando muita popularidade entre o povo de Britannia nos últimos anos. Embora na superfície pareça apenas uma sociedade erudita que estuda sua própria filosofia, seus ensinamentos têm o poder de mudar para sempre a forma da sociedade britaniana. Suas cerimônias são experiências profundamente comoventes."
+0919|5|filosofia
+091A|1|"A Irmandade promove a filosofia da 'cognição sanguínea', uma forma de aplicar à vida uma ordem confiante de pensamento, por meio do que se chama Tríade da Força Interior. A Tríade é simplesmente um conjunto de três princípios básicos que, aplicados em união, permitem ser mais criativo, satisfeito e bem-sucedido na vida. São eles: Busca a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa. Busca a Unidade quer dizer, basicamente, que as pessoas devem cooperar e trabalhar juntas. Confia em Teu Irmão indica que somos todos iguais e não devemos odiar nem temer uns aos outros. O Mérito Precede a Recompensa sugere que cada um deve se esforçar para ser digno daquilo que deseja da vida."
+091A|2|"Desejas te juntar a nós?"
+091A|3|"Então deves ir imediatamente ver Batlin na sede da Irmandade, em Britain."
+091A|4|"Ah. Bem, talvez possas ser iluminado em outra ocasião."
+091A|5|"Oh! Só agora notei teu medalhão! Já sabes tudo isso! És um dos nossos! Perdoa-me por falar tanto no assunto!"
+0860|1|"Posso curar, tratar envenenamento e ressuscitar. Precisas de algum destes serviços?"
+0860|2|"De qual dos meus serviços precisas?"
+0860|3|ressuscitar
+0860|4|curar veneno
+0860|5|curar
+0860|6|curado
+0860|7|curado do veneno
+0860|8|"Quem desejas que seja
+0860|10|"Então estás saudável? É uma boa notícia. Se precisares dos meus serviços no futuro, não hesites em voltar."
+0860|11|"Peço desculpas,
+0860|12|, mas não vejo ninguém que precise de ressurreição. Preciso ver o corpo para salvar o espírito. Se estás carregando teu infeliz amigo, peço que o deites no chão para que eu possa devolvê-lo a este mundo."
+0860|13|"De fato, teu amigo partiu desta vida. Tentarei devolvê-lo a este mundo."
+0860|14|"Meu preço é de
+0860|15| moedas de ouro. Isso te satisfaz?"
+0860|16|"Não tens ouro algum. Sinto muito de verdade. Não posso ajudar até que possas pagar o valor devido." Chantu se curva respeitosamente.
+0860|17|"Então sinto muito de verdade. Preciso cobrar o que preciso cobrar. Não vivemos tempos prósperos."
+0860|18|"Bem, se decidires que precisas dos meus serviços, estarei sempre aqui."
+090E|1|Ninguém
+091D|1|"Os ferimentos foram curados."
+091D|2|"Pareces bastante saudável!"
+091D|4| já está saudável!"
+091E|1|"Os ferimentos foram curados."
+091E|2|"Essa pessoa não precisa de cura!"
+091F|1|"O fôlego retorna ao corpo. Teu companheiro está vivo!"
+091F|2|"Ai de mim, não consigo salvar teu amigo. Providenciarei um enterro digno. Deves seguir em frente e continuar tua própria vida."
+091B|2|saem
+091B|3|sai
+091B|4|por
+091B|5| moedas de ouro
+08F8|1|"Eu carrego isso."
+08F8|2|"Eu carrego uma parte."
+08F8|3|"Eu também carrego uma parte."
+0842|1|cerveja
+0842|2|vinho
+0842|3|bolo
+0842|4|Folha-de-Prata
+0842|5|linguado
+0842|6|hidromel
+0842|7|pão
+0842|8|carneiro
+0842|9|nada
+0842|10| a garrafa
+0842|11| a porção
+0842|12| a garrafa
+0842|13| o pão
+0842|14|"O que desejas?"
+0842|15|"Nada mesmo? Bem, tudo certo."
+0842|16|Ela pisca os longos cílios para ti e sorri.
+0842|17|"Não tenho nada disso para te vender,
+0842|18|, pois o lenhador não o fornece mais."
+0842|20| Esse preço está bom?"
+0842|21|"Quantos desejas?"
+0842|22|"É teu!"
+0842|23|"Não consegues carregar tudo isso,
+0842|25|"Hmmm. Não tens ouro suficiente!"
+0842|26|"Desejas mais alguma coisa?"
+0872|1|virotes
+0872|2|flechas
+0872|3|arco
+0872|4|funda
+0872|5|clava
+0872|6|espada de duas mãos
+0872|7|martelo de duas mãos
+0872|8|espada
+0872|9|maça
+0872|10|adaga
+0872|11|nada
+0872|12|cada
+0872|13| a dúzia
+0872|14|"O que queres comprar?"
+0872|15|"Certo."
+0872|17| Isso é aceitável?"
+0872|18|"Quantas dúzias queres?"
+0872|19|"Muito bem. Até que enfim estamos chegando a algum lugar!"
+0872|20|"Estás com as mãos cheias, idiota!"
+0872|21|"Tens muita cara de pau para tentar comprar na minha loja sem ter ouro suficiente!"
+0872|22|"Mais alguma coisa para hoje?"
+0873|1|armadura de couro
+0873|2|perneiras de malha
+0873|3|perneiras de couro
+0873|4|escudo de madeira
+0873|5|elmo de couro
+0873|6|nada
+0873|7|cada
+0873|8| o par
+0873|9|"O que queres comprar?"
+0873|10|"Certo."
+0873|12| Isso é aceitável?"
+0873|13|"Muito bem. Até que enfim estamos chegando a algum lugar!"
+0873|14|"Estás com as mãos cheias, idiota!"
+0873|15|"Tens muita cara de pau para tentar comprar na minha loja sem ter ouro suficiente!"
+0873|16|"Mais alguma coisa para hoje?"
+0874|1|saco de dormir
+0874|2|botas do pântano
+0874|3|balde
+0874|4|gazuas
+0874|5|mochila
+0874|6|tocha
+0874|7|nada
+0874|8|cada
+0874|9|um par de
+0874|10|algumas
+0874|11|"O que queres comprar?"
+0874|12|"Certo."
+0874|14| Isso é aceitável?"
+0874|15|"Quantos queres?"
+0874|16|"Muito bem. Até que enfim estamos chegando a algum lugar!"
+0874|17|"Estás com as mãos cheias, idiota!"
+0874|18|"Tens muita cara de pau para tentar comprar na minha loja sem ter ouro suficiente!"
+0874|19|"Mais alguma coisa para hoje?"
+0920|1|"Qual de vós deseja treinar?"
+08BD|1|você
+08BD|2|"Receio que ainda não tenhas experiência prática suficiente para treinar agora. Se puderes voltar mais tarde, terei muito prazer em oferecer meus serviços."
+08BD|3|Reúnes teu ouro e o contas. Tens
+08BD|4| no total.
+08BD|5|Markus se espreguiça, dá de ombros e diz: "Lamento que não tenhas ouro suficiente para pagar meu preço. Talvez mais tarde, quando tiveres feito fortuna saqueando estas terras..."
+08BD|6|Pagas
+08BD|7| moedas de ouro, e o treino começa.
+08BD|8|Markus pisca e parece sair do tédio. "Já és tão habilidoso quanto eu! Aqui não podes treinar mais."~~Markus devolve o ouro.
+08BD|9|"Muito bem", diz Markus, contendo um bocejo. "Vamos lá."~~Markus empunha a espada e encara
+08BD|10|. Ele dá a
+08BD|11| algumas dicas de postura e equilíbrio, e depois demonstra alguns golpes.
+08BD|12|Logo depois,
+08BD|13| e o treinador estão trocando golpes com as armas. Ele é claramente muito bom no que faz, e a experiência é valiosa para
+08BD|14|. Ao fim da sessão, sente-se um ganho na habilidade de combate.*
+08AB|1|Klog conduz os moradores da cidade em uma reunião da Irmandade.
+08AB|2|"Obrigado, membros da Irmandade de Trinsic, por comparecerem à nossa reunião desta noite.~~"Tenho certeza de que todos sentem profundamente os crimes cometidos em nossa cidade. Agora é hora de chorar por aqueles que perdemos. Sempre nos lembraremos de Christopher, nosso ferreiro, como um cidadão valioso e um querido amigo. Inamo era uma gárgula amável e trabalhadora. Como suas mortes nos mostram, Britannia precisa da Irmandade agora mais do que nunca.
+08AB|3|"A Irmandade foi criada para promover uma filosofia, um método de aplicar à vida uma ordem otimista de pensamento. Como seguir este método? Aplicando à vida a Tríade da Força Interior. A Tríade é composta de três princípios que, aplicados em união, podem acalmar a febre de uma sociedade que ensina a aceitar o fracasso, e banem do espírito os pensamentos e sentimentos ilusórios e destrutivos.
+08AB|4|"O primeiro princípio é Busca a Unidade. Isso significa que devemos rejeitar a discórdia, deixar de lado as diferenças e trabalhar juntos pelo bem de todos.
+08AB|5|"O segundo princípio é Confia em Teu Irmão. A confiança é essencial, pois o que se pode realizar quando vivemos divididos, vigiando uns aos outros o tempo todo?
+08AB|6|"O terceiro e último princípio é O Mérito Precede a Recompensa. Cada um deve se esforçar para ser digno das recompensas que busca, pois, se alguém não é digno da recompensa, por que acreditar que deva recebê-la?
+08AB|7|"Devemos espalhar a filosofia a todos que possam ouvi-la. Pois quem há de erguer de seu triste estado esta Britannia desunida, desconfiada e indigna, senão nós, da Irmandade?
+08AB|8|"E agora é hora de pedir a cada membro que dê seu testemunho em voz alta e conte como caminhar com a Irmandade mudou sua vida."*
+08AB|9|"A Irmandade me permitiu estender a mão e ajudar as pessoas, quando antes eu vivia ocupado demais."*
+08AB|10|"A Irmandade me deixou mais atento e minucioso no meu trabalho de guarda de Trinsic."*
+08AB|11|"A Irmandade fez de mim uma pessoa mais feliz e agradável."*
+08AB|12|"Obrigado por compartilhar, irmão!"*
+08AB|13|"Como membro da Irmandade, sinto que estou fazendo algum bem por Britannia."*
+08AB|14|Spark sussurra para ninguém em particular: "Esta é a pilha de esterco de cavalo mais chata em que já tive o prazer de chafurdar!"*
+08AB|15|Iolo dá um tapa na própria bochecha para não cochilar. ~~"Avatar, acho que já ouvimos o bastante."*
+08AB|16|Fica claro que a reunião ainda vai durar um bom tempo... Decides que tens assuntos mais importantes a tratar.*

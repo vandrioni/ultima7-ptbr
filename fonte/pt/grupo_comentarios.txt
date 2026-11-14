@@ -1,0 +1,44 @@
+0621|1|@Bem-vindo, Avatar.@
+0621|2|Talvez devas usar a bola de cristal.
+0621|3|Já chegamos?
+0621|4|Bem que eu tomaria um trago.
+0621|5|Estou velho demais para isto.
+0621|6|Ouvi alguma coisa!
+0621|7|Ah, não! Mais chuva, não!
+0621|8|Botas do pântano cairiam bem!
+0621|9|Quando podemos descansar?
+0621|10|Esta é a Masmorra Destard.
+0621|11|Esta é a Masmorra Despise.
+0621|12|Esta é a Masmorra Deceit.
+0621|13|Esta é a Caverna das Abelhas.
+0621|14|Esta é a Mina de Minoc.
+0621|15|Esta é a Mina de Vesper.
+0621|16|Isto parece interessante.
+0621|17|Este lugar dá arrepios.
+0621|18|Uau...!
+0621|19|Vamos cantar uma canção de marinheiro!
+0621|20|Vamos ganhar um pouco de ouro!
+0621|21|Avatar, estão encenando uma peça sobre ti!
+0621|22|Britain é mesmo grande!
+0621|23|Toma muito cuidado. Quem sabe o que espreita entre as árvores...
+0621|24|Treinaste teu gargish?
+0621|25|Aqui moram lutadores de verdade!
+0621|26|Tuas velhas relíquias estão aqui!
+0621|27|Esse pão tem um cheiro bom...
+0621|28|Essa comida tem um cheiro bom...
+0621|29|Essas frutas parecem boas...
+0621|30|Estou ficando com sono...
+0621|31|O Santuário da Compaixão!
+0621|32|O Santuário da Honestidade!
+0621|33|O Santuário da Justiça!
+0621|34|O Santuário da Espiritualidade!
+0621|35|O Santuário da Honra!
+0621|36|O Santuário do Valor!
+0621|37|O Santuário do Sacrifício!
+0621|38|O Santuário da Humildade!
+0621|39|Cuidado com os trolls de ponte.
+0621|40|Ah, lar, doce lar.
+0621|41|O barulho! Ai! Dói!
+0621|42|Deixaste a pequena esfera!
+0621|43|Deixaste o pequeno cubo!
+0621|44|Deixaste o pequeno tetraedro!

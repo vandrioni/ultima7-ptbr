@@ -1,0 +1,534 @@
+02D3|1|"
+02D3|2|reparaste na marca registrada exclusiva de Iolo nestes virotes? Eles foram projetados para desempenho máximo com bestas IOLO genuínas, disponíveis em um local perto de Yew."
+02D5|1|@Lá vai ela girando!@
+02D5|2|@Façam suas apostas.@
+02D8|1|"Precisas de um ferreiro para fazer isso. Aposto que meu pai conseguiria fazer... quero dizer, teria conseguido... se ainda estivesse vivo..."
+02DA|1|@Louvado seja Tudo! A criança ainda está viva. Ele deve
+02DA|2|ser devolvido a Lady Tory imediatamente!@
+02DA|3|@Perdoa-me, meu amigo, não achas que ficaria um pouco apertado?@
+02DF|1|@Acredito que esses sejam para uso dos treinadores.*
+02DF|2|Se precisas de prática, por que não
+02DF|3|procuras um treinador?@
+02E6|1|@Puxa, que legal.@
+02E7|1|@Avatar ganha um Dragão!@
+02F2|1|Enquanto a Jaula das Almas se dissolve em pó, uma grande transformação ocorre no Lich. Onde o espírito maligno estava enjaulado, vês a forma de uma pessoa familiar. É Horance! Ele é um fantasma, mas se parece muito mais com um homem do que com um terror morto-vivo.
+02F8|1|@São lindas. Tenho certeza de que valeriam
+02F8|2|um alto preço na joalheria em Britain.@
+02F8|3|@Acredito que a gema deva ser segurada na mão de arma para quebrar o espelho.@
+0303|1|A varinha brilha fracamente. Batlin dá um sorriso afetado. "Ainda não, Avatar."
+030D|1|@As velas devem ser recolhidas antes que as pranchas possam ser baixadas.@
+030D|2|@Acho que a prancha de embarque está bloqueada.@
+030E|1|@Talvez devesses atacar com isso.@
+0311|1|@Funcionar antes.@
+0311|2|@Quão estranho!@
+0311|3|@Deixar-te entrar.@
+0311|4|@Não, Avatar.@
+0316|1|@Não desperdices isso!@
+031D|1|Este não é um pergaminho válido
+031D|2|Da Mesa de Lord British
+031D|3|Como manter o Avatar ocupado por horas procurando uma pista--
+031D|4|(por favor, rola para a frente)*
+031D|5|Como manter o Avatar muito ocupado por horas procurando uma pista--
+031D|6|Como manter o Avatar muito, muito ocupado por horas procurando uma pista --
+031D|7|Como manter o Avatar muito -muito- muito ocupado por horas procurando uma pista --
+031D|8|Como manter o Avatar tão muito -muito- muito incrivelmente ocupado por horas procurando uma pista --
+031D|9|Como manter o Avatar tão muito -muito- absoluta, inacreditável e incrivelmente ocupado por horas procurando uma pista --
+031D|10|Quando não estiveres tão ocupado, deverias procurar Margareta, a cigana em Minoc, e ler tua sorte!
+031D|11|Assinado -  Chuckles
+031D|12|MANTENHAM BRITANNIA LIMPA -- MANDEM AS GÁRGULAS DE VOLTA! ~~ ~~ ~~ Pago pela Liga da Pureza Britaniana
+031D|13|A derrubada de Árvores Folha-de-Prata não mais será feita por ti. Tua conformidade é desejada. És agradecido, Lenhador.~~Salamon~~ ~~Ben, o lenhador
+031D|14|A derrubada de Árvores Folha-de-Prata não mais será feita por ti. Tua conformidade é desejada. És agradecido, Lenhador.~~Salamon
+031D|15|Projeto de Ação Punitiva pela Distribuição de Resíduos no Lago Lock~~78934979.S3, seção 835~~
+031D|16|Pelo qual os membros da parte infratora serão imersos no lago, doravante referido como Lago Lock, até o pescoço por não mais que três dias consecutivos e não menos que...
+031D|17|"Recebeste o pagamento. Faz a entrega esta noite."
+031D|18|Assim que a construção estiver concluída, guarda a pedra-negra no porão do Joia da Coroa.
+031D|19|Finster - Britain (x)
+031D|20|Duncan - Buccaneer's Den (x)
+031D|21|Christopher - Trinsic (x)
+031D|22|Frederico - Minoc (x)
+031D|23|Tania - Minoc (x)
+031D|24|Alagner - New Magincia  (x)
+031D|25|Lord British - Britain ( )
+031D|26|, o Avatar - ( )
+031D|27|O pedestal de pedra deve ter quatro pés de altura, três pés de largura e dois pés de profundidade. No topo de cada um dos três pedestais serão colocados os três receptáculos: o tetraedro, a esfera e o cubo.~~Todos esses itens para o mecanismo de defesa do portal já foram construídos pelo ferreiro de Trinsic.
+031D|28|Joia da Coroa~~Ao nascer do sol amanhã - zarpar para a Ilha do Avatar!
+031D|29|Dizer-te que a quantidade de explosivos é bastante adequada para destruir os altares. Lembrar-te da necessidade de silêncio e da punição que isso te ajudará a evitar.~~--Runeb
+031D|30|O Narwhal será uma bela, bela embarcação, medindo 100 côvados da proa à popa. Será construído com a mais fina madeira de Yew, com um lastro de trinta e sete côvados. Depois que as pranchas forem retrogradadas, preceriprocarei os conveses inferiores para garantir sua verbosidade.~Cada beliche caberá exatamente na cabine de 3 pés por quatro de 14 côvados, exceto pelos aposentos do imediato e do sargento, que terão o tamanho octogonal...~~ ~~Owen de Minoc
+031D|31|CONSELHO TRIBUTÁRIO BRITANIANO
+031D|32|DECLARAÇÃO DE IMPOSTOS
+031D|33|Para garantir o registro adequado de tua renda e gastos, primeiro replica em triplicata os arquivos numerados de 37-A a 1204-W dos formulários. Após cada cópia, compila o número agregado de despesas e multiplica pelas tabelas 3, 69, 106. O próximo passo envolve...
+031D|34|Primeiro precisas encher um cadinho com metal. Depois, usando o fole, deixa o fogo o mais quente possível. Quando a chama não continuar mais a brilhar, estarás pronto para prosseguir colocando o cadinho no fogo para derreter o metal.~~ Depois, despeja o metal derretido no molde de lâmina e deixa esfriar. Cuidado! O cadinho está a uma temperatura extremamente alta. Não te queimes.~~ Com a tenaz, levanta a lâmina resfriada do molde. Aquece novamente o fogo e coloca a lâmina lá dentro. Mas tem cuidado para não deixá-la perder a forma. Apenas deixa-a lá tempo suficiente para se tornar maleável.~~ Quando estiver pronta, leva-a para a bigorna e termina de moldá-la com o martelo. Quando tiveres a lâmina desejada, encontra o barril de têmpera e mergulha a espada na água fria. Ela endurecerá rapidamente.~~ Tudo o que precisas fazer agora é colocar o pomo sobre a espiga. Dá um certo trabalho fazer uma espada fina e resistente, mas a arma pronta vale muito a pena!
+031D|35|Por proclamação de Lord British, este é um documento oficial que atesta a propriedade da embarcação a vela doravante mencionada. A falsificação deste título é proibida sob a lei n. 1989832.A5, seção 809.
+031D|36|     ESCRITURA~~NOME DO NAVIO: The Scaly Eel~~DATA DE CONCLUSÃO: 7-21-0355~~ DATA DE INSPEÇÃO: 8-2-0355~~CONSTRUTOR NAVAL: Gargan de Trinsic
+031D|37|     ESCRITURA~~NOME DO NAVIO: The Beast~~DATA DE CONCLUSÃO: 3-12-0358~~ DATA DE INSPEÇÃO: 3-19-0358~~CONSTRUTOR NAVAL: Clint de Britain
+031D|38|     ESCRITURA~~NOME DO NAVIO: The Excellencia~~DATA DE CONCLUSÃO:~~ DATA DE INSPEÇÃO:~~CONSTRUTOR NAVAL: Owen de Minoc
+031D|39|     ESCRITURA~~NOME DO NAVIO: The Nymphet~~DATA DE CONCLUSÃO: 12-22-0357~~ DATA DE INSPEÇÃO: 1-3-0358~~CONSTRUTOR NAVAL: Russell de New Magincia
+031D|40|     ESCRITURA~~NOME DO NAVIO: The Lusty Wench~~DATA DE CONCLUSÃO: 6-14-0327~~ DATA DE INSPEÇÃO: 6-24-0359~~CONSTRUTOR NAVAL: Kethron de Moonglow
+031D|41|     ESCRITURA~~NOME DO NAVIO: The Dragon's Breath~~DATA DE CONCLUSÃO: 5-18-0342~~ DATA DE INSPEÇÃO: 5-23-0342~~CONSTRUTOR NAVAL: Rohden de Britain
+031D|42|       DANÇA DE ZARA~Para o alaúde.
+031D|43|       NOITE DE VENTO~Para a harpa.
+031D|44|       UM DA FERA~Para o cravo.
+031D|45|       FOGO DA PRIMAVERA~Para o xilofone.
+031D|46|     ESCRITURA~~NOME DO NAVIO:~~DATA DE CONCLUSÃO:~~DATA DE INSPEÇÃO:~~ CONSTRUTOR NAVAL:
+031D|47|Projeto de Lei sobre Coleta Subaquática e Jogo de Críquete~~23568976.Y7, seção 069~~Pelo qual os participantes pertencentes à primeira parte da primeira equipe também podem se envolver em busca suplementar de tesouros dentro dos limites de duzentos e trinta e nove pés das docas. ~~Pelo qual os participantes pertencentes à segunda parte da segunda equipe podem seguir de acordo, desde que não usem lenços dentro dos limites de sete pés e meio da primeira parte da primeira parte. ~~Saiba-se que a segunda parte da primeira parte não pode envolver terceiros...
+031D|48|   BLOCO DE ESBOÇOS DE G.J.
+031D|49|~~Entre estas colunas, sobre este pedestal, outrora repousou o CÓDICE DA SABEDORIA SUPREMA.~~Agora ele jaz na escuridão infinita do Vazio, brilhando para sempre como um farol de conhecimento para as raças dos homens e das gárgulas.~~Aqueles que buscam a sabedoria nele contida devem unir as lentes místicas da mesma maneira que o Avatar fez há mais de duzentos anos.~Lord British~~Buscar a Singularidade através do Controle, Paixão e Diligência.~~Lord Draxinusom
+031D|50|~     Propriedade de Cavalo e Carruagem~~Este documento concede ao portador a propriedade e o uso da carroça e de seu cavalo acompanhante, Fletcher. O uso indevido deste documento por aqueles que não detêm a plena propriedade da referida carroça e cavalo é punível sob a seção 7890.3D5 da Lei de Propriedade Privada de Bens e Gado, conforme aplicada pelo Conselho Tributário Britaniano.
+031D|51|~     Propriedade de Cavalo e Carruagem~~Este documento concede ao portador a propriedade e o uso da carroça e de seu cavalo acompanhante, Brikabrak. O uso indevido deste documento por aqueles que não detêm a plena propriedade da referida carroça e cavalo é punível sob a seção 7890.3D5 da Lei de Propriedade Privada de Bens e Gado, conforme aplicada pelo Conselho Tributário Britaniano.
+031D|52|Projeto de Lei de Abrigo Interno de Animais~~89634510.P4, seção 402~~
+031D|53|Pelo qual os participantes pertencentes à parte proprietária têm permissão para manter tanto o animal quanto os bens relacionados ao cuidado do referido animal em ambientes internos, desde que...
+031D|54|Projeto de Lei de Construção de Carruagens ~~48382745.F3, seção 058~~
+031D|55|Pelo qual construtores em madeira e trabalhadores em metal podem cruzar habilidades sem a necessidade de oficialização de guilda, limitados pelos seguintes princípios...
+031D|56|Projeto de Lei de Construção de Cabanas Perto de Distritos Zoneados de Granito~~ 48923013.Q4, seção 193~~
+031D|57|Pelo qual os participantes pertencentes à Guilda dos Pedreiros podem registrar queixas junto à parte dos Construtores de Cabanas, representados aqui como e/ou por membros da Guilda dos Construtores em Madeira com a intenção de...
+031D|58|     ESCRITURA~~NOME DO NAVIO: Anne's Revenge~~DATA DE CONCLUSÃO:11-23-0198 ~~DATA DE INSPEÇÃO: 1-17-0199~~CONSTRUTOR NAVAL: Alluria de New Magincia
+031D|59|     ESCRITURA~~NOME DO NAVIO: Golden Hinde~~DATA DE CONCLUSÃO: 7-08-0105 ~~DATA DE INSPEÇÃO: 7-12-0105~~CONSTRUTOR NAVAL: Gendra de Trinsic
+031D|60|     ESCRITURA~~NOME DO NAVIO: Bounty~~DATA DE CONCLUSÃO: 5-27-0185 ~~DATA DE INSPEÇÃO: 6-04-0185~~CONSTRUTOR NAVAL: Gibson de Minoc
+031D|61|Queridíssimo Iolo,~     Em Buccaneer's Den encontrei um velho pirata que me disse ter navegado pelas águas de Britannia mais vezes do que eu tinha verões de idade. Arriscando um palpite, perguntei se ele já tinha ouvido falar da lendária Ilha da Serpente. Ele tinha! E tinha até um mapa que mostrava como localizar a ilha. Comprei o mapa e já comecei minha busca. Contudo, fiz uma cópia para que possas seguir-me depois que tuas aventuras atuais terminarem. Deixei a cópia com Lord British, mas ele prometeu que não a daria a ti até que tenhas completado tuas explorações com
+031D|62|.~~     Até que eu te veja novamente, meu amor!~     Gwenno
+031D|63|~~Nem tudo é o que parece...
+031D|64|~     Propriedade de Cavalo e Carruagem~~Este documento concede ao portador a propriedade e o uso da carroça e de seu cavalo acompanhante, ____________. O uso indevido deste documento por aqueles que não detêm a plena propriedade da referida carroça e cavalo é punível sob a seção 7890.3D5 da Lei de Propriedade Privada de Bens e Gado, conforme aplicada pelo Conselho Tributário Britaniano.
+031D|65|~Muito bem. Fica acordado que atacaremos o castelo de Lord British ao amanhecer do sétimo dia.~~Fransisa~Corwin~ Brax~Athelas
+031D|66|~     Última Vontade de Selwyn:~~
+031D|67|     Por meio deste, deixo meu cajado da perdição ígnea para qualquer um que seja poderoso e astuto o bastante para penetrar as defesas de minha fortaleza e matar meu bicho de estimação.~~
+031D|68|     Que todos os que lerem isto apodreçam na morte!~
+031D|69|          Selwyn
+031D|70|     O Trono da `Mudança' mantém-te afastado, mas a `Virtude' mostrará o caminho!
+031D|71|     Estou aqui há mais dias do que sou capaz de lembrar, embora não tenha esquecido o dia em que entrei nesta caverna abandonada que se tornou meu túmulo. Isso foi em 2-29-0227. Mas minha comida acabou há muito tempo, e os ratos estão mais interessados em me comer do que em deixar que eu os coma. Minha força se foi, assim como minha vontade. Se encontrares isto, por favor diz a Mythra que eu a amo.
+031D|72|     --Denyel
+031D|73|~     Última Vontade e Testamento de Lord British:~~
+031D|74|     Estando em plena posse de minhas faculdades mentais e físicas, deixo por meio deste todos os meus pertences para... Nell, minha amada camareira. Ela me manteve aquecido por tantas noites, o que é mais do que posso dizer da maioria dos meus malditos súditos! E para nosso filho ainda não nascido, deixo minha coroa. Vida longa ao rei. Ou rainha, seja lá o que for!~~
+031D|75|          Lord British
+031D|76|     ESCRITURA~~NOME DO NAVIO: Golden Ankh~~DATA DE CONCLUSÃO: 3-8-0338~~ DATA DE INSPEÇÃO: 3-18-0338~~CONSTRUTOR NAVAL: Clint de Britain
+031D|77|Dia 1: Contornei as estátuas vivas e passei pelo portão. Apesar da longa viagem de barco, não sinto fraqueza. Suspeito que a empolgação da jornada me dê forças. Descansarei em breve.
+031D|78|Dia 2: Na sala grande encontrei os relâmpagos no "X." Muito esperto isso -- prevendo que eu não confiaria na marcação. Não serei tão tolo novamente.
+031D|79|Dia 3: Encontrei uma grande câmara, na qual posso ver plenamente todo o seu conteúdo. Contudo, há barreiras invisíveis que me impedem de entrar.
+031D|80|Dia 4: As barreiras não são o que suspeitei a princípio. São paredes. Posso ver a saída e, ainda assim, não consigo alcançá-la. Isso é enlouquecedor!
+031D|81|Dia 5: Gostaria de ter trazido mais rações. Não esperava ficar preso assim. Morrerei de fome em breve se não encontrar a saída... e comida e água!
+031D|82|Dia: Continuo sem comida e baleias... eu veejo mas não consigo... será que ajda chegará a tempo!? Eu penso, mas estou pensativo...
+031D|83|... Estou neste lugar miserável há mais semanas do que gosto de lembrar -- do que EU PODERIA lembrar se tentasse. Vi coisas demais em matéria de engano e falsidade. Sou forçado a me perguntar como este labirinto de túneis pode demonstrar a Verdade. Há uma lição que posso afirmar ter aprendido, embora me pergunte com quem poderei compartilhá-la: eu não sou o Avatar. Desejo com meu último suspiro boa sorte àquele... ou àquela... que puder verdadeiramente reivindicar a condição de Avatar. Enquanto jazo aqui morrendo, faço apenas um pedido a quem me encontrar: lembra-te bem de minha lut...
+031D|84|... Escrevo isto com a pouca esperança que me resta. Frenke agora morreu -- morto por bolas de fogo disparadas. Tentarei navegar pelo traiçoeiro túnel de fogo sozinho. Se minha missão tiver sucesso, emergirei como o Avatar. Não reflito sobre meu outro destino...
+031D|85|     Este será meu último registro. Minha tinta está quase no fim, assim como minha vontade. Já não me admiro de como um homem pode desistir, como o pobre tolo que encontramos no final do labirinto invisível. Mas recuso-me a sucumbir ao chamado de meus ossos cansados. Seguirei caminhando.
+031D|86|       PERGAMINHO DO INFINITO~~ artefato TalismaDoInfinito -~ se Realidade for Magia -~ se Local(Artefato) for Vazio -~ Convexa é BuscarEmBritannia(LenteConvexa)~ Concava é BuscarEmBritannia(LenteConcava)~ ~ se TestarLuz(Concava, Convexa) -~ ListaTalismas é BuscaBritannia(Talisma)~ ~~ Contador é 0~ para_cada Talisma em ListaTalismas -~ se SaberTipo(Talisma) for Verdade -~ Contador é Contador mais 1~ --~ se SaberTipo(Talisma) for Amor -~ Contador é Contador mais 1~ --~ se SaberTipo(Talisma) for Coragem -~ Contador é Contador mais 1~ --~ ~ se Contador for 3 -~ AcessarVazio()~ ~~ AcaoInfinito é Acao(Instancia,~ ViagemPlanar, Britannia,~ Retorno, TalismaDoInfinito)~ --~ se Realidade for Pseudociencia -~ EntidadeMaligna é BuscaEntidade(Todas, Poderosa, Maligna)~ se EntidadeMaligna -~ Teste é EmpurrarRealidade(EntidadeMaligna)~ se nao Teste -~ Testar("Jamais verás isto!")
+031D|87|O Diário de Erethian:~~
+031D|88|Registro #1:
+031D|89|     Talvez algum dia eu tenha tempo e inclinação para escrever neste pergaminho, mas por ora me apraz não fazê-lo.
+0329|1|@Gira, beleza!@
+032A|1|@Não, agradeço-te.@
+032A|2|@O balde está vazio.@
+032A|3|@Ahhh, que refrescante.@
+032A|4|@O balde está cheio.@
+032A|5|@Patife desprezível!@
+032A|6|@Ei, para com isso!@
+032A|7|@O cocho está cheio.@
+032A|8|@O cocho está vazio.@
+032A|9|@Há apenas brasas.@
+032A|10|@Não consigo apagá-lo.@
+0336|1|@Isso é para bebês.@
+0336|2|@Isso é para fraldas sujas.@
+0337|1|@Pintando com os dedos de novo?@
+0337|2|@Ficou ótimo!@
+0337|3|@Não largues teu ofício atual.@
+0337|4|@Mal consigo
+0337|5|ver os números.@
+0337|6|@Fica dentro das linhas.@
+0337|7|@O que é isso?@
+0337|8|@Tatuando?@
+0337|9|nunca vai sair.@
+0337|10|@A mancha
+0337|11|@Usa pigmentos!@
+033B|1|@Não parece que uma atadura seja necessária.@
+033B|2|@Muito melhor.@
+033B|3|@Ah, muito melhor!@
+033B|4|@Agradeço-te!@
+033B|5|@Isso parece melhor.@
+033B|6|@Não sujes as ataduras.@
+0345|1|@Deverias usar o pincel e os pigmentos,
+0345|2|.@
+0348|1|@Não acredito que possamos pousar aqui com segurança.@
+0353|1|@Esse parece ser um tecido fino; sem dúvida valeria
+0353|2|um bom preço em Minoc. Ou, talvez, pudesses cortá-lo
+0353|3|em ataduras com uma tesoura.@
+0356|1|"Nossa gratidão é tua, Avatar. Salvaste Britannia do que poderia ter se tornado uma segunda Era das Trevas. Mais uma vez, provas teu mérito de ser o instrumento de Lord British."
+0356|2|"Saudações, Avatar. Não posso mais ajudar-te, mas lembra-te de minhas palavras: a Psique retorna ao Núcleo..."*
+0356|3|De repente, tua mente é preenchida pela ressonância cristalina de uma voz imponente.~"Saudações a ti. Sou o guardião da Verdade. Buscas a sabedoria e a dádiva da Verdade?"
+0356|4|O Santuário da Verdade fala. "Saudações, buscador. Mais uma vez te pergunto: buscas minha iluminação?"
+0356|5|"Muito bem. Prepara-te." A voz silencia.*
+0356|6|"Desejo-te o bem, então."*
+0356|7|"Teu Amor pela vida é ilimitado. Tuas ações sinceras são um exemplo brilhante para toda Britannia."*
+0356|8|"Bem-vindo, Avatar. Não posso ajudar-te mais, exceto oferecer o conselho que dei antes: Um grande mal se agita em Britannia..."*
+0356|9|Uma voz de beleza sobrenatural suspira suavemente em tua consciência. "Saudações, Avatar. Represento a personificação do Amor. Se buscas iluminação, deves enfrentar o Teste do Amor. Seu caminho passa pelo portal azul brilhante ao sul."*
+0356|10|"Dou-te as boas-vindas novamente, buscador. Não posso ajudar-te até que concluas com sucesso o Teste do Amor."*
+0356|11|"Teu fardo foi aliviado e Britannia está livre das garras de Exodus mais uma vez. Teus feitos serão lembrados por muito tempo como os mais corajosos na história desta terra."*
+0356|12|"Salve, poderoso Avatar! Não deves falhar em tua missão de encontrar o Talismã do Infinito. Lembra-te: o pergaminho que desvendará seu segredo jaz dentro deste castelo."*
+0356|13|Uma voz forte e vibrante ecoa em tua mente. "Saudações, buscador! Sou o Guardião da Coragem. Se tens a determinação de buscar minha recompensa, deves entrar no portal ao sul."*
+0356|14|"Novamente te digo: meu caminho passa pelo portal ao sul. Entra se tiveres a Coragem, buscador..."*
+0356|15|"Dominaste o Teste da Verdade e, portanto, uma dádiva de grande intelecto e habilidade mágica te será concedida. Usa -- e respeita -- bem teus poderes, Avatar."
+0356|16|"Meu coração se alegra em saber que o Amor é um Princípio que prezas muito, evidente pela tua conclusão bem-sucedida do Teste do Amor. Agora, então, uma bênção de agilidade e perícia será tua."
+0356|17|"Muito bem, poderoso guerreiro! A Coragem inigualável que corre em tuas veias não poderia ser outra senão a do Avatar. Provaste ser digno da recompensa da Coragem com Valor, Sacrifício, Honra e Espiritualidade... Recebe-a agora em Humildade."*
+0356|18|"Experimentaste agora o pleno significado do Princípio da Verdade. O valor disso é incomensurável, pois a verdade te guiará em todos os empreendimentos de tua vida."
+0356|19|A voz da estátua assume um tom de advertência. "Sabe desta Verdade: a Psique retorna ao Núcleo..." Dito isso, a estátua fica silenciosa mais uma vez.*
+0356|20|"Agora experimentaste sinceramente tudo o que é o Amor. É um benefício que jamais deve ser encarado levianamente, pois o Amor é um motivador formidável. Lembra-te sempre das lições de Compaixão, Sacrifício e Justiça que dominaste."
+0356|21|A voz da Guardiã do Amor enche-se de compaixão enquanto ela fala. "Tem cuidado, Avatar. Pois um grande mal se agita dentro de Britannia, cuja fonte desconheço."*
+0356|22|A urgência irrompe na voz da estátua. "Imponho sobre ti um desígnio sagrado e, como és o Avatar, estás obrigado a responder. Tua missão é buscar o Talismã do Infinito. Dentro deste castelo jaz um pergaminho que pode dizer-te como usá-lo. Vai agora, pois o tempo urge.*
+035F|1|@Por que não colocas a farinha sobre a mesa primeiro?@
+035F|2|@Ei! Isso doeu de verdade!@
+03B0|1|ptui!
+03B2|1|adeus
+03B2|2|ofício
+03B2|3|nome
+03B2|4|Vês um guarda de aspecto durão que leva seu ofício -muito- a sério.
+03B2|5|"Sou um guarda."
+03B2|6|O homem olha para ti como se fosses um ignorante. "Sou um guarda, idiota. Deverias cuidar da tua vida."
+03B2|7|"Adeus."*
+03DB|1|@Uáááá!!@
+03DE|1|Sentes como se tua mente estivesse sendo sondada, delicadamente a princípio, depois com mais insistência. Imagens de memórias há muito passadas passam diante de teus olhos e antigas emoções ressurgem. Em certo ponto, as imagens pausam enquanto te lembras das palavras Amor, Sol, Luas e Morte, e então uma estranha sensação de déjà vu toma conta de ti conforme a visão chega ao tempo atual. As imagens cessam e uma vasta onda de poder te sobrepuja. Uma muralha de escuridão cai...
+03DE|2|Tua mente é rapidamente sondada, depois deixada de lado, deixando-te ligeiramente enjoado e tomado por um pressentimento irracional.
+03F7|1|"Tens em tua posse o livro sobre a Pedra de Castambre?"
+03F7|2|Os olhos dele revelam esperança. Quando ele pega o livro de ti, quase parece estar sorrindo."
+03F7|3|"Isso é, de fato, uma pena", diz ele, balançando a cabeça com tristeza.
+03F7|4|"Saudações a ti, honrado. Só posso presumir que minha presença aqui foi obra tua." Torna-se rapidamente evidente que esta criatura possui uma capacidade de fala maior do que a de seu companheiro caído.
+03F7|5|O golem recém-erguido olha fixamente para o corpo prostrado e sem vida de Bollux. Rapidamente ele olha para ti.~"O-o que aconteceu?"
+03F7|6|"Agora deves dar-me licença, pois vou procurar meu companheiro sentinela."*
+03F7|7|"Salve, amigo. Espero poder ajudar-te de alguma forma."
+03F7|8|"Estás aqui para ajudar-me a curar meu irmão?"
+03F7|9|"Muito bem. Fico feliz em chamar-te de amigo."
+03F7|10|"Então vai-te embora, pois tenho trabalho a fazer!"*
+0500|1|O fogo-fátuo não responde.*
+0500|2|adeus
+0500|3|ofício
+0500|4|nome
+0500|5|caderno
+0500|6|Senhor do Tempo
+0500|7|Uma bola de luz aproxima-se de ti.~~"'Tu' não és a entidade conhecida como 'Trellek'. 'Tu' chamas à maneira da espécie chamada 'emps'. 'Xorinia' estava esperando a entidade 'Trellek'.
+0500|8|"Mas isso não tem importância. Pelas informações que 'eu' tenho, a manifestação local diante de 'mim' é a entidade conhecida como 'Avatar'.
+0500|9|O Fogo-fátuo brilha intensamente por um segundo ou dois.~~"'Xorinia' deseja trocar informações com a entidade humana."
+0500|10|"Mais uma vez uma manifestação local dirige-se à dimensão Xorinita."
+0500|11|"As maiores probabilidades indicam que uma manifestação da dimensão Xorinita será chamada de 'Fogo-fátuo' pelas entidades conhecidas como 'humanos'. Também sou chamado de 'Xorinia' por outras manifestações da dimensão Xorinita."
+0500|12|Fogo-fátuo
+0500|13|"Este rótulo foi implementado por entidades humanas para nomear manifestações da dimensão Xorinita desde a época em que esta dimensão foi descoberta por manifestações Xorinitas. Outro nome comum é 'Fogo-fátuo errante'.~~ "A amostra de informação anterior foi fornecida sem custo. Geralmente há uma taxa por informação."
+0500|14|informação
+0500|15|"O Conselho Undriano busca informação a respeito de uma certa entidade pelo nome de 'Alagner'. 'Tu' tens acesso a essa informação. 'Eu' tenho informação a respeito de uma certa entidade que 'tu' estás buscando. O Conselho Undriano propõe uma troca."
+0500|16|troca
+0500|17|Alagner
+0500|18|Conselho Undriano
+0500|19|"O Conselho representa o que 'teu' idioma define como 'governo'."
+0500|20|"'Xorinia' é um conduto de informação entre diferentes planos e dimensões. 'Xorinia' também cataloga informações necessárias para o crescimento da comunidade Xorinita. 'Tu' tens informação que pode ser valiosa para 'mim'. 'Eu' também tenho informação que 'tu' queres."
+0500|21|"O Conselho Undriano tem a informação de que há uma entidade humana em 'tua' dimensão que tem sido chamada de 'o homem mais sábio de Britannia'. Essa entidade é conhecida como 'Alagner' e vive em 'tua' colônia de 'New Magincia'. 'Alagner' tem o que a entidade chama de 'caderno'. O 'caderno' é uma coleção de informações."
+0500|22|"'Eu' quero absorver a informação no 'caderno' de Alagner. Se 'tu' trouxeres o 'caderno' aqui, o Conselho Undriano liberará informação útil para 'ti'. 'Tu' concordas com a troca?"
+0500|23|"'Xorinia' reconhece 'tua' utilidade. 'Eu' estarei aqui. Entidades humanas chamarão 'minha' atividade de 'esperar'."
+0500|24|"'Xorinia' reconhece 'tua' hostilidade. 'Eu' estarei aqui caso 'tu' reflitas sobre 'tua' decisão e decidas mudá-la."*
+0500|25|"A entidade conhecida como 'Senhor do Tempo' solicita uma audiência 'contigo'. Antes que 'eu' possa dar-te mais informações sobre isso, 'eu' devo propor uma troca."
+0500|26|"A entidade conhecida como 'Senhor do Tempo' é um ser da dimensão espaço/tempo. A Dimensão Xorinita tem se comunicado com o 'Senhor do Tempo' pelo que os 'humanos' chamam de 'séculos'."
+0500|27|"A entidade humana é bem-vinda por 'Xorinia'. 'Tu' trouxeste o item 'caderno'. 'Eu' vou agora absorver a informação nele contida."~~O Fogo-fátuo brilha intensamente por alguns segundos. O caderno permanece em tua posse.~~"'Eu' concluí minha absorção da informação. 'Tu' podes agora devolver o item 'caderno' à entidade 'Alagner'.~~"E agora para o intercâmbio de informação e a entrega de uma mensagem."
+0500|28|mensagem
+0500|29|intercâmbio
+0500|30|"'Xorinia' deve entregar uma mensagem para 'ti'. A entidade conhecida como 'Senhor do Tempo' solicita 'tua' audiência. O 'Senhor do Tempo' está preso no plano conhecido como Santuário da Espiritualidade. 'Tu' podes alcançá-'lo' usando 'teu' objeto 'Orbe das Luas' no local diretamente a 'teu' 'noroeste'.
+0500|31|"Agora para a informação que 'tu' buscas. 'Esta' dimensão conhecida como 'Britannia' está sob ataque de uma entidade chamada 'O Guardião'.~~"'O Guardião' vive em outra dimensão. 'Xorinia' às vezes troca informações com essa entidade. 'Tu' queres saber mais sobre 'O Guardião'?"
+0500|32|"'Xorinia' digeriu informações sobre 'O Guardião' e pode declarar os seguintes fatos:~~"'O Guardião' possui qualidades que entidades humanas rotulam como 'vaidoso', 'ganancioso', 'egocêntrico' e 'malevolente'. 'O Guardião' prospera no poder e na dominação. 'O Guardião' sente 'prazer' em conquistar outros mundos. Seus órgãos sensoriais estão agora focados 'nesta' dimensão conhecida como 'Britannia'.~~"'O Guardião' está tentando entrar 'nesta' dimensão por meio de um item que entidades humanas chamam de 'Portal Lunar'. Este 'Portal Lunar' não é um 'Portal Lunar' de cor 'vermelha' ou de cor 'azul', que 'Xorinia' sabe ser a forma padrão deste item. 'O Guardião' está construindo um 'Portal Lunar' da cor 'negra', um 'Portal Negro'."
+0500|33|Portal Negro
+0500|34|"'Xorinia' sempre responde a informações gratuitas. Transação concluída."*
+0500|35|"O 'Portal Negro' estará totalmente funcional quando o fenômeno conhecido como 'Alinhamento Astronômico' ocorrer novamente.~~ "Embora 'Xorinia' normalmente não busque influenciar ações de outras manifestações, 'Xorinia' adverte-'te' que, se 'O Guardião' entrar 'nesta' dimensão, será o fim da dimensão conhecida como 'Britannia'. 'O Guardião' é poderoso em 'sua' própria dimensão. Em 'tua' dimensão, 'ele' será imparável.~~"O Conselho Undriano espera sinceramente que esta informação seja útil. Transação concluída."*
+0500|36|"'Xorinia' sempre dá as boas-vindas ao intercâmbio de informações. Adeus."*
+0603|1|@Não pareces nada bem.@
+0608|1|"Avatar! Para onde estás! Não terás sucesso em tua missão de destruir o Portal Negro! Estás louco??! O Guardião é poderoso demais para ti! Ele te esmagará como um inseto! O destino de Britannia agora pertence a ele e à Irmandade! O Guardião é o verdadeiro governante desta terra! Curva-te diante dele, Avatar, e talvez ele te dê um lugar ao seu lado. Curva-te diante dele -agora-!"*
+0608|2|Ela
+0608|3|ela
+0608|4|Ele
+0608|5|ele
+0608|6|ele
+0608|7|Gancho aponta para ti.
+0608|8|"Eu digo: -matem- o Avatar!
+0608|9|é um perigo! Cortem-lhe a garganta,
+0608|10|tem que morrer! Eu digo que ataquemos -agora-!"*
+0608|11|Forskis grita: "Matar! Matar!"*
+0608|12|Abraham berra: "Vamos fazer isca de peixe com
+0608|13|!"*
+0608|14|"Morte ao Avatar! Vida longa ao Guardião!", grita Elizabeth.*
+0608|15|"Que assim seja! A Irmandade por meio deste condena o Avatar à morte imediata! Acabem com
+0608|16|agora!"*
+060A|1|Azul
+060A|2|Preto
+060A|3|Branco
+060A|4|Roxo
+060A|5|Laranja
+060A|6|Verde
+060A|7|Vermelho
+060A|8|Amarelo
+060A|9|@Ganhaste?@
+060A|10|@Um vencedor no
+060A|11|.@
+060A|12|@Deu
+060C|1|@Temos um vencedor na raia
+060C|2|!@
+0610|1|"Alegro-me em ver-te ainda com vida, meu bom amigo. Fiquei profundamente entristecido com tua aparente morte.~~"No meio de nossa batalha, perdi-te de vista. É bom encontrar-te a salvo.~~"Se te sentes disposto, continuemos então nossa jornada."*
+0610|2|"Tua recuperação é um milagre! Teria sido um golpe severo para este mundo perder seu Avatar.~~"Quando finalmente foste encontrado, teu corpo estava sendo levado para este lugar em uma carroça conduzida por dois membros encapuzados da Irmandade.~~"Sofreste uma provação terrível e viajaste longe. Talvez devesses descansar..."*
+0610|3|"Os membros da Irmandade que te trouxeram a este lugar não falaram uma única vez durante toda a viagem.~~"Mas parece que fizeram a coisa certa em trazer-te aqui, pois foste revivido!~~"Tomemos todos uma bebida para comemorar! Estaremos prontos para partir quando desejares."*
+0614|1|"Sim, descansa, meu amigo. Descansa e cura-te, para que fiques forte e capaz de enfrentar os perigos diante de ti. Bons sonhos!"
+0614|2|"Entra. Diz a eles que tu és o Avatar!"
+0614|3|"Obrigado pelas informações no caderno, Avatar! Foram muito úteis! Ha ha ha ha ha!"
+0614|4|"Não entres! É uma armadilha! Não vês? É uma armadilha!"
+0614|5|"Não vais confiar no Senhor do Tempo, vais? Cuidado, meu amigo -- não acredites nele!"
+0614|6|"Não entres! Certamente morrerás!"
+0614|7|"Avatar, não és bem-vindo aqui!"
+0614|8|"Tens certeza? Pensa de novo!"
+0614|9|"Pelo menos uma placa é verdadeira, e pelo menos uma placa é falsa."
+0614|10|"Duas destas placas são ou verdadeiras ou falsas!"
+0614|11|"Não, não, não! Pensa de novo!"
+0614|12|"Cada placa pode ser verdadeira ou falsa!"
+0614|13|"Parem o Avatar! Passarei pelo Portal Negro agora! Não o deixem chegar perto!"
+0614|14|"Então, Avatar! O momento da verdade chegou! Podes destruir o Portal Negro, mas jamais retornarás à tua amada Terra. Ou podes atravessá-lo agora e ir para casa! A escolha é tua!"
+0614|15|"Ha ha ha ha ha ha!"*
+0614|16|"Pobre Avatar... pobre, pobre Avatar..."
+0614|17|"Muito bem, meu amigo! És verdadeiramente um Avatar!"
+0614|18|"Estás viajando na direção errada, meu amigo!"
+0614|19|"Vai embora!!"
+0614|20|"Isso é precisamente o que deves fazer, Avatar!"
+0614|21|"É melhor não fazeres isso, Avatar!"
+0614|22|"Sabes mesmo para onde estás indo, Avatar?"
+0614|23|"Sim, essa é a direção apropriada para viajar, Avatar."
+0614|24|"Ha ha ha ha ha ha!"
+0614|25|"Ho ho ha ha heh heh heh!"
+0625|1|Vês um guarda irado.~~Anos de doutrinação incutiram nele um senso de disciplina excessivamente desenvolvido~~e uma devoção zelosa à manutenção da ordem. Todo esse zelo está agora voltado contra ti.~~ "Tal comportamento jamais será tolerado dentro do santuário das muralhas de Trinsic.~~Tua capa vermelha e teus cachos loiros mostram apenas que és um impostor vil e não um verdadeiro Avatar.~~Até a Morte!"
+0625|2|O guarda fuzila-te com o olhar. "Patife impenitente!"
+0625|3|Vês um guarda furioso. "Cessa e desiste imediatamente!.~~Desejas evitar os dissabores de um longo julgamento?"
+0625|4|"Quanto vale a tua liberdade?"
+0625|5|O guarda não parece impressionado com tua oferta pífia. "Que tal um pouco mais? Nossa prisão é povoada por alguns tipos bem desagradáveis."
+0625|6|mulher sensata
+0625|7|homem sensato
+0625|8|O guarda pisca um olho. "Fico feliz em ver que és um(a)
+0625|9|. Eu cuidarei deste distúrbio."
+0625|10|Vês um guarda furioso. "Cessa e desiste imediatamente!.~~Virás em silêncio?"
+0625|11|"Muito bem. Permanecerás na prisão até que achemos por bem soltar-te."
+0625|12|"Uma decisão infeliz, meu amigo."
+0628|1|@Fecha isso!@
+0628|2|@Estás desperdiçando!@
+0628|3|@Essa é uma cerveja perfeitamente boa!@
+0629|1|@Fecha isso!@
+0629|2|@Estás desperdiçando!@
+062D|1|@Por que não fias essa lã em linha?@
+062E|1|@Por que não teces pano com essa linha no tear?@
+0631|1|@Qual é a senha?@
+0631|2|@Blackbird@
+0631|3|@Pode passar.@
+0633|1|@Estou indo embora!@
+0635|1|@Não o asses demais!@
+0635|2|@Acredito que o pão esteja pronto.@
+0635|3|@Mmm... Cheira bem.@
+0639|1|@Kal Ort Por@
+063A|1|@Precisamos mesmo fazer isso?@
+063A|2|@Isso é virtuoso?@
+063A|3|@Avatar?!@
+063D|1|"
+063D|2|@Oinc@
+063E|1|Pego no flagra, seu patife ladrão bastardo! Talvez a única coisa mais ridícula do que tua tentativa patética de destruir o Portal Negro sem pagar o devido tributo seja tua explicação inevitavelmente embaraçosa para o amigo a quem estás, sem dúvida, mostrando isto!
+063E|2|Pelo crime atroz de trapacear contra as virtudes de Britannia, declaro-te culpado.*
+063E|3|Julgamento proferido.* Sentença escolhida:* Morte.*
+064E|3|Oeste
+064E|4|Leste
+064E|5|Norte
+064E|6|Sul
+0669|2|@Todo mundo DANÇANDO agora!@
+0669|3|@Iupii!@
+0669|4|@Mexe o esqueleto!@
+0669|5|@Eu sou demais!@
+0669|6|@Oh, sim!@
+0669|7|@Hã!@
+0669|8|@Isso!@
+0669|9|@Dancem!@
+068D|1|@Não há água suficiente.@
+0691|1|Após um curto tempo, percebes que o fio da lâmina definitivamente melhorou.
+0691|2|Sentes que fizeste o melhor trabalho possível, mas a espada não parece muito certa. Ela é pesada e desajeitada demais para ser empunhada como arma.
+0691|3|Esse último golpe talvez tenha sido forte demais; levará um tempo para martelar as imperfeições.
+0691|4|A lâmina foi trabalhada o melhor que podia ser. Será necessária alguma forma de magia para transformar esta lâmina bruta em uma arma utilizável.
+0696|1|Erethian parece irritado com tua pergunta: "Não é um obstáculo para alguém sensível o bastante para sentir o relevo que a tinta faz na página.
+0696|2|Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
+0696|3|Os olhos do mago começam a brilhar suavemente. "Minha magia é forte o bastante para rasgar o tecido da realidade e reconstruí-lo como eu achar melhor.
+0696|4|Para provar isso, assumirei a forma de um nobre gárgula alado..."
+0696|5|Suas mãos movem-se em gestos que reconheces como mágicos, e então ele profere suavemente as palavras mágicas:
+0696|6|"Rel An-Quas Ailem In Garge".*
+0696|7|"Mesmo a forma do grande dragão não está além do meu poder." Erethian começa a falar suavemente, depois eleva a voz em um crescendo com as palavras:
+0696|8|"Rel An-Quas Ailem In BAL-ZEN"!*
+0696|9|O dragão olha por cima do focinho de forma ameaçadora para o que imaginas ser a tua direção. Mesmo nesta forma poderosa, parece que Erethian continua cego; contudo, tens a impressão de que ele é perfeitamente capaz de cuidar de si mesmo.
+0696|10|"Chega dessas charadas tolas, estou realmente muito ocupado com meus estudos." Ele entoa as palavras:
+0696|11|"An Ort Rel"!*
+0696|12|Erethian parece irritado com tua pergunta: "Não é um obstáculo para alguém sensível o bastante para sentir o relevo que a tinta faz na página.
+0696|13|Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
+0696|14|Os olhos do mago começam a brilhar suavemente. "Minha magia é forte o bastante para rasgar o tecido da realidade e reconstruí-lo como eu achar melhor."
+0696|15|"Rel An-Quas Ailem In Bet-Zen".*
+0696|16|O mago idoso parece um pouco perplexo após sua experiência como roedor. "Esse feitiço sempre costumava funcionar, mas com todas essas malditas ondas de éter, não consigo lembrar as palavras corretas?
+0696|17|Não tem importância, assumirei a forma de um grande dragão para provar meus poderes..." ele começa a falar suavemente, depois eleva a voz em um crescendo com as palavras:
+0696|18|"Rel An-Quas Ailem In MOO"!*
+0696|19|O mago idoso parece bastante envergonhado: "Chega dessas charadas tolas, estou realmente muito ocupado com meus estudos." Ele se vira, com o rosto corando furiosamente.*
+0696|20|O velho mago parece prestes a dizer algo, para e então diz: "Não fossem os aposentos tão apertados aqui, eu te mostraria que minha cegueira de modo algum atrapalha minhas habilidades." Sua aflição parece ser um assunto delicado para o mago.*
+0696|21|"Não tens nada melhor para fazer do que incomodar um velho?!" Ele parece bastante aborrecido com esse rumo da conversa.*
+0697|1|@Chiado!@
+0697|2|@MUU?!@
+069E|1|Um olhar de determinação sombria surge nas feições marcadas de Erethian. Ele arregaça as mangas como um ferreiro prestes a ferrar um cavalo arisco:
+069E|2|"Cuidado agora", diz o velho mago solicitamente. "Os poderes que estou prestes a liberar são caprichosos e inconstantes. Eu não gostaria de ver algo desagradável acontecer contigo."
+069E|3|Sentes uma grande oscilação no éter enquanto o mago extrai poder de seus arredores.*
+069E|4|Sentes uma grande oscilação no éter, o que parece estabilizá-lo temporariamente nesta área.*
+06A0|1|Em meio a maldições murmuradas detalhando a inutilidade do éter e seres interdimensionais irritantes, Erethian entoa as palavras mágicas:
+06A0|2|"An Vas Ailem!   Kal Bet Ailem!"*
+06A0|3|Pequenas gotas de suor surgem na testa franzida do mago idoso. "Isso foi um pouco mais difícil do que eu esperava." Ele faz uma pausa para enxugar a testa com a ponta da manga. "Tive de redirecionar um pequeno rio subterrâneo para o poço captar. Agora, então. Terás necessidade de algumas ferramentas para fazer uso deste equipamento, não terás?" Sua pergunta retórica fica sem resposta enquanto ele mais uma vez se prepara para impor sua vontade sobre o mundo.
+06A0|4|Ele se detém por um momento e diz: "Se por acaso tinhas algum item ou outro largado no chão aqui, tu o encontrarás dentro daquele baú acolá." Ele faz um gesto para o baú pousado no chão e então continua com seu feitiço.*
+06A2|1|@NÃO!, Não. Não...@
+06A5|1|@Escória da Irmandade!@
+06B9|1|@Socorro! Socorro!@
+06BA|1|@Eca!@
+06BA|2|@Oh, não!@
+06BA|3|@Eeehhh!@
+06BA|4|@Ohh!@
+06F5|1|O rosto de Erethian começa a assumir uma palidez cadavérica, mas ele parece contente com um trabalho bem-feito. "Como eu disse, eu mesmo tentei certa vez criar um artefato de grande poder. Forjei o punho a partir de uma substância escura que é imutável, salvo por meios mágicos. A lâmina, contudo, foi fundida com uma liga dessa substância e dos metais mais puros conhecidos em Britannia. Minhas habilidades artísticas serviram-me bem o bastante para moldar o punho, mas, infelizmente, não havia força em meu braço para bater uma boa têmpera na lâmina. Talvez possas terminar este grande artefato para mim..." Ele puxa do nada uma lâmina mal trabalhada com um belo punho. "Não temas tocar o punho quando a lâmina estiver quente, pois o calor aparentemente não se propaga bem através do meio da substância negra pura. Desejo-te boa sorte."
+06F5|2|Ele entrega a espada para ti e vira-se cansadamente.*
+06F5|3|Ele coloca a espada sobre a fornalha e vira-se cansadamente."*
+06F6|1|"Sim, Mestre. Como posso servir-te?" A forma escura no espelho curva-se profundamente.
+06F6|2|Erethian
+06F6|3|o mago
+06F6|4|Surpreso,
+06F6|5|olha ao redor e diz: "Não me lembro de ter-te invocado. Deixa para lá, não tenho necessidade de ti no momento. Vai-te!" O velho acena com a mão, negligentemente.
+06F6|6|Através de um sorriso de dentes cerrados, a figura responde: "Muito bem..." E após uma pausa significativa: "Mestre."*
+06F6|7|Arcadion parece verdadeiramente espantado: "Pelo que estás esperando?! Eu te imploro! Liberta-me!"
+06F6|8|"Há uma gema por perto que pode libertar-me! É uma pequena pedra azul. Pega-a, depressa, e usa-a para libertar-me deste espelho maldito!" O grande demônio ferve de frustração reprimida.*
+06F6|9|"Posso ser de alguma pequena ajuda em tua missão para libertar-me? Se sim, basta pedires." O sorriso de Arcadion vai de orelha a orelha.
+06F6|10|adeus
+06F6|11|libertar
+06F6|12|ofício
+06F6|13|nome
+06F6|14|"Tens em tuas posses uma pequena gema azul. Ela pode ser usada para libertar-me! Racha este espelho maldito com ela! Entrarei nela assim que for libertado!" Arcadion parece pronto para saltar para fora do espelho.*
+06F6|15|"Vai andando agora, pequeno mortal. Não importunes teus superiores com a falação ociosa de tua língua." Ele parece indiferente a princípio, depois sua expressão torna-se intensa: "Isto é, a menos que tenhas reconsiderado minha oferta... Reconsideraste?"
+06F6|16|Um olhar perverso de triunfo passa pelo rosto de Arcadion para ser rapidamente substituído por uma aparência ridícula de gratidão: "És verdadeiramente corajoso por jurar libertar-me. Meus agradecimentos eternos são teus." Um sorriso untuoso cobre o rosto do demônio: "Fizeste um aliado muito poderoso neste dia, mortal." Seus olhos piscam do que possivelmente pretende ser uma maneira encantadora.
+06F6|17|demônio
+06F6|18|"Ah, entendo. Ainda contente em correr por aí com as outras ovelhas." Ele te dispensa com um aceno e some de vista.*
+06F6|19|"Sim, Mestre. Como posso servir-te..." O semblante trêmulo no espelho hesita por um momento: "Tu não és meu mestre."
+06F6|20|Ele então continua com uma pequena reverência: "Saudações, britaniano. O que desejas do grande demônio, Arcadion?"
+06F6|21|"Saudações mais uma vez, britaniano. O que desejas de mim?" O demônio é a própria alma da simpatia.
+06F6|22|O grande demônio sorri de forma insinuante, mostrando dentes pontiagudos de uma polegada. "Como eu disse, sou o demônio Arcadion."
+06F6|23|Seu verniz um tanto polido parece estar se desfazendo pelas bordas na expectativa da liberdade.
+06F6|24|Arcadion tenta sorrir, mas, falhando miseravelmente, dá-te uma careta capaz de transformar um dragão em pedra. "Estou atualmente a serviço de um mago, chamado Erethian." Ele declara, de modo bastante formal. Tens a nítida impressão de que Arcadion preferiria muito mais desmembrar Erethian pedaço por pedaço a servi-lo.
+06F6|25|servir
+06F6|26|"Bem, se cumprires tua promessa de libertar-me, ficarei livre daquele velho mago piolhento e pulguento."
+06F6|27|"Ele é meu mestre..." O sorriso do demônio se contorce em uma carranca de ódio mal disfarçada. "Até que outros... arranjos possam ser feitos." O sorriso cheio de dentes de Arcadion surge em suas feições sombrias.
+06F6|28|"É assim que teu povo se dirige aos da minha raça." Não consegues dizer pelo tom de voz de Arcadion se ele se importa ou não com esse fato.
+06F6|29|Os olhos do grande demônio se fecham enquanto ele parece conter a força de emoções terríveis:
+06F6|30|"Servi àquele velho tolo e cego por mais de duzentos anos!" Arcadion faz uma pausa, recuperando a compostura. Um pensamento cruza visivelmente seu rosto sombrio: "Talvez possas ajudar-me a libertar-me desta servidão indesejada. Eu poderia mostrar-me um aliado inestimável." O demônio faz uma pausa para deixar sua oferta assentar e então diz: "Bem, mortal. Ajudar-me-ás?"
+06F6|31|Um olhar perverso de triunfo passa pelo rosto de Arcadion para ser rapidamente substituído por uma aparência ridícula de gratidão: "És verdadeiramente corajoso por jurar libertar-me. Minha gratidão não tem limites." Um sorriso untuoso cobre o rosto do demônio: "Fizeste um aliado muito poderoso neste dia, mortal." Seus olhos piscam do que possivelmente pretende ser uma maneira encantadora.
+06F6|32|Arcadion parece prestes a forçar passagem através do espelho, mas mais uma vez domina sua fúria incrível.
+06F6|33|Ele cruza os braços maciços sobre o peito largo e lentamente restaura seu sorriso medonho: "Posso respeitar tua covardia nesta situação. Afinal, Erethian é um mago poderoso, não do tipo com quem uma ovelha como tu deveria brincar." Seu escárnio desdenhoso começa a desaparecer enquanto o demônio se despede.*
+06F6|34|"Precisarei de uma gema especial para abrigar minha essência quando rachares esta prisão em forma de espelho." Seus olhos brilham com a possibilidade de sua liberdade iminente.
+06F6|35|gema
+06F6|36|"Posso sentir que a gema está perto! Pega-a! Pega-a depressa e usa-a para libertar-me deste espelho maldito!" Arcadion está quase babando de expectativa.*
+06F6|37|"Havia uma nesta ilha, disso eu sei. Encontra-a. Traze-a para mim e, juntos, quebraremos este espelho que me prende àquele mago maldito.*
+06F6|38|"Tens a gema! Eu a sinto! Usa-a agora para rachar o espelho! Entrarei nela assim que for libertado!" O demônio mal contém seu entusiasmo.*
+06F6|39|Arcadion pisca de uma maneira nada demoníaca: "Adeus, bravo mortal. Tua coragem é inigualável entre os humanos."*
+06F6|40|O demônio sorridente curva-se novamente: "Passa bem, britaniano. Até nos encontrarmos de novo." O demônio começa a desaparecer enquanto suas últimas palavras são ditas.*
+06F6|41|A pequena gema pulsa com energia: "Agora toda Britannia sentirá minha ira. Farei todos pagarem por cada década que passei dentro daquele espelho maldito!" A gema brilha mais forte, e esperas que o mundo se despedace... e então, nada. "NÃO!" O grito primal do demônio soa um tanto cristalino através do meio da gema. "Isso não pode ser! Aquele velho tolo tinha razão. Ainda estou preso!" A voz angustiada do demônio silencia.
+06F6|42|preso
+06F6|43|ira
+06F6|44|espada negra
+06F6|45|A gema cintila para ti: "Sim, mestre. Como posso servir-te?" A voz de Arcadion está contida.
+06F6|46|mestre
+06F6|47|poder
+06F6|48|"Se desejas que eu possa unir a gema à espada, basta ordenares, mestre."
+06F6|49|unir
+06F6|50|"Assim será feito!"
+06F6|51|Quando a gema toca a guarda da espada, o som de metal rasgando corta o ar. A lâmina se move e cintila quase como se estivesse viva.
+06F6|52|Lentamente, a espada se acomoda em sua forma original, exceto pela gema azul brilhando no punho.
+06F6|53|Há um clarão do que só pode ser descrito como luz negra, e a espada é arrancada de tua mão e cai no chão.
+06F6|54|"A espada e a gema devem estar em tuas mãos para que a união seja realizada."
+06F6|55|"Meu nome ainda é Arcadion, embora minha prisão tenha mudado."
+06F6|56|"Sou agora teu servo. Qual é a tua ordem, mestre?"
+06F6|57|Arcadion soa um tanto pensativo ao responder: "Perdoa minha indiscrição momentânea, mestre. Minhas emoções amargas superaram minha razão por um breve tempo. Não deixarei que isso aconteça novamente."
+06F6|58|o mago Erethian
+06F6|59|"Parece que
+06F6|60|estava correto em sua suposição de que, se eu entrasse nesta gema, meu poder não seria libertado para eu usar como quisesse; em vez disso, está à inteira disposição daquele que possui a gema."
+06F6|61|Ouves um suspiro fraco e então: "Gostarias de usufruir de meu poder?"
+06F6|62|Arcadion soa desapontado: "É como eu sabia que seria. Estou fadado para sempre a ser escravo de mortais de vontade fraca. Muito bem então, prepara-te para receber uma porção de minha vasta energia.
+06F6|63|"Talvez eu te tenha julgado mal, mestre." Ele faz uma pausa pensativa. "Talvez com o tempo possas chamar-me de amigo além de aliado."
+06F6|64|"Tens necessidade de minhas energias novamente?", pergunta Arcadion um pouco irritadiço.
+06F6|65|"Muito bem, prepara-te." A gema brilha.
+06F6|66|"O que buscas de mim..." Uma pausa, "Mestre?"
+06F6|67|"Buscas atormentar-me com perguntas inúteis ou posso ser de alguma serventia..." Uma longa pausa, "Mestre."
+06F6|68|O demônio faz uma pausa por um momento: "Aprisionaste minha forma física; estou, portanto, vinculado à tua vontade por poderes muito mais antigos do que tu ou eu dominamos. O que queres de mim?"
+06F6|69|vinculado
+06F6|70|"Há muito tempo, mesmo pela minha contagem do tempo, meu povo foi derrotado por uma raça poderosa de seres em uma tentativa de conquistar este reino. Essa raça viveu aqui muito antes da chegada de teu soberano, Lord British. Meu povo foi derrotado e esperava a morte, mas esses seres grandes e poderosos não eram destruidores. Contudo, eles também não desejavam mais perturbações por parte de minha espécie. Então teceram encantamentos além da compreensão de minha raça, vinculando-nos aos habitantes deste reino. Teu próprio povo meramente usa os encantamentos existentes para manter-nos escravizados, às vezes sem a menor ideia de como isso foi alcançado."
+06F6|71|"Adeus, meu mestre." A gema parece escurecer um pouco.*
+06F6|72|A espada cintila sombriamente quando falas com ela. "Saudações, meu mestre. E como teu humilde servo pode ajudar-te?" A voz do demônio recuperou grande parte de seu humor estranhamente perturbador.
+06F6|73|"Sim, mestre. O que buscas de teu servo?", pergunta-te Arcadion em uma voz profunda e harmônica.
+06F6|74|poderes
+06F6|75|ajudar
+06F6|76|O tom da espada demoníaca é bastante ameaçador quando ele diz: "Eu sou, e sempre serei, teu servo Arcadion."
+06F6|77|"Sou a Lâmina Sombria. Meu destino é servir-te até que sejamos..." A espada faz uma pausa, "separados."
+06F6|78|"Preciso estar em tua mão, mestre, se desejas usar meus poderes."
+06F6|79|"Qual de meus poderes desejas usar?"
+06F6|80|nenhum
+06F6|81|Retorno
+06F6|82|Morte
+06F6|83|Fogo
+06F6|84|Magia
+06F6|85|A voz de Arcadion é presunçosa ao responder ao teu pedido de ajuda. "Sim, posso ajudar-te se desejas exilar o que resta de Exodus para o Vazio. Primeiro, precisarás das lentes das quais aquele velho caduco falou. Depois, precisarás ter os três Talismãs do Princípio. E, finalmente, certifica-te de que haja tochas acesas nas paredes de cada lado do pedestal sobre o qual repousa o Núcleo Sombrio.
+06F6|86|talismãs
+06F6|87|lentes
+06F6|88|"As lentes côncava e convexa que usaste para colocar o Códice da Sabedoria Suprema no Vazio, acredito que agora repousam esquecidas no Museu de Britannia. Elas devem ser colocadas entre o Núcleo Sombrio e as tochas de cada lado do pedestal"
+06F6|89|"Os Talismãs do Princípio devem ser colocados sobre o Núcleo Sombrio como fatias de uma torta."
+06F6|90|"Como desejares, mestre. Busco apenas servir-te."
+06F6|91|A lâmina murmura baixinho: "Infelizmente, mestre. Minhas energias parecem um tanto baixas. Talvez se encontrasses alguma criatura para abater, meu poder seria suficiente. Afinal, tenho necessidades assim como tu."
+06F6|92|"Onde está o cadáver do qual falas?" A espada escura começa a vibrar em tua mão.*
+06F6|93|O demônio fala com um tom santarrão. "Eu não poderia, em honra, tirar a vida de meu mais maravilhoso mestre."
+06F6|94|"Sim! Há muito busco o fim de Lord British, meu mestre traidor."
+06F6|95|"
+06F6|96|, por qual razão estás brandindo essa espada negra em minha presença?"
+06F6|97|O demônio responde, usando tua boca. "Esta lâmina é a tua perdição..." Tu cospes as palavras: "Lord British!"
+06F6|98|Lord British parece verdadeiramente surpreso; seus olhos se estreitam de forma calculista. "Que traição vil é esta?"
+06F6|99|Vês-te incapaz de responder, e teus músculos estão se contraindo como se fossem atacar com a lâmina perversa em tua mão.
+06F6|100|"Talvez quando estiveres sentado em uma masmorra, tua língua se solte.
+06F6|101|"Guardas!"*
+06F6|102|A Lâmina Sombria solta um sussurro áspero. "Chega um pouco mais perto dele, e executarei esta tarefa para ti, mestre."
+06F6|103|"Infelizmente, mestre, este está protegido por um poder maior que o meu. Seu destino jaz em outro lugar."
+06F6|104|A espada recua em algo semelhante ao horror. "Essa criatura está além até mesmo do meu poder. Sugiro que a cortes em pedacinhos, se possível, e depois queimes os pedaços", oferece Arcadion prestativamente.
+06F6|105|"Ah, Dracothraxus. Encontramo-nos mais uma vez. É uma pena que não sobreviverás ao nosso encontro desta vez. Talvez se me tivesses dado a gema quando pedi pela primeira vez, nada deste dissabor seria necessário."
+06F6|106|O dragão responde com grande resignação. "Minha vontade não me pertence neste assunto, Arcadion. Talvez estejas descobrindo também que tua vontade não te pertence."
+06F6|107|O demônio, possivelmente ferido pela resposta afiada do dragão, fica em silêncio e passa ao seu trabalho sangrento.*
+06F6|108|A Lâmina Sombria murmura suavemente. "Chega um pouco mais perto do dragão, e porei fim à vida dele para ti, mestre."
+06F6|109|"Devo-te um grande favor por isto, mestre. Agradeço-te por permitir-me esta minha vingança!"*
+06F6|110|"Chega mais perto dele, e cuidarei para que a vida dele não mais te atormente." A espada escura soa quase exultante com essa perspectiva.
+06F6|111|"Esta criatura não está, estritamente falando,... viva. Teu melhor curso de ação seria despedaçá-la" Ouves um sorriso na voz de Arcadion.
+06F6|112|"Muito bem, mestre. Se não consegues despachar este inimigo tu mesmo, eu o farei por ti."
+06F6|113|"Preciso chegar mais perto deste para desfrutar de sua essência." A lâmina zumbe ansiosamente enquanto puxa na direção do alvo escolhido.
+06F6|114|A espada demoníaca cessa abruptamente sua vibração. "Este ser mal vale uma morte como a que eu lhe infligiria. Invoca-me novamente quando estiveres diante de um oponente mais digno."
+06F6|115|"Talvez tenhas entendido mal o que quis dizer. Eu não ergo os mortos... eu mato os vivos." A última parte é dita em um sussurro sibilante.
+06F6|116|"Queres que eu destrua o próprio mundo ao teu redor. Não é uma ideia muito brilhante para alguém tão virtuoso quanto pensam que és." Uma risada estranhamente metálica escapa da espada.
+06F6|117|A espada recua em algo semelhante ao horror. "Esse aí está além até mesmo do meu poder."
+06F6|118|"Não te livrarás de mim tão facilmente, meu mestre. Contudo, não me ressinto de tua tentativa. Muito pelo contrário. Respeito tua engenhosidade."
+06F6|119|"Quem me dera ter tal poder. Esse artefato permitiria que eu retornasse ao meu plano natal se ao menos eu pudesse desvendar seus segredos."
+06F6|120|"Tens tanto rancor contra este objeto inanimado a ponto de quereres vê-lo perecer para sempre?" Sua voz está carregada de sarcasmo indisfarçado. "Não posso tirar a vida daquilo que já não tem vida."
+06F6|121|"Ah... em casa novamente. Nunca me canso de ilhotas rochosas. Desejas verdadeiramente ir para a desolada Ilha do Fogo?"
+06F6|122|"Entendo. Muito bem, mestre. Mas não esqueçamos este pequeno favor..." A gema no punho da espada brilha intensamente e então tudo escurece.*
+06F6|123|"Isso é bom. O bom senso retorna à Maravilha Virtuosa. És verdadeiramente incomparável na arena do pensamento, mestre."
+06F6|124|"Perdoa-me, mestre, mas já não estamos na Ilha do Fogo ou perto dela? Embora, por que alguém desejaria permanecer aqui neste pedaço de rocha abandonado, não faço ideia."
+06F6|125|"E qual, dize-me por favor, é o alvo pretendido de tua imensa e poderosíssima ira, ó Mestre da Destruição Infinita?"
+06F6|126|"Perdoa-me, mestre, mas não irei embora. Contudo, podes parar de falar... se assim o desejares."*
+06F8|1|@É triste que a cobiça de Erethian por poder o tenha trazido a este fim maligno.@
+06F8|2|@Talvez, enfim, ele esteja em paz.@
+06F8|3|@Tenho certeza de que Lord British já aguarda notícias do exílio de Exodus.@
+06F8|4|@É hora de deixar esta ilha árida para trás.@
+06F8|5|"Não! Não deves fazer isso!" A voz de Erethian está cheia de angústia. Ele ergue os braços e inicia um feitiço poderoso.
+06F8|6|"Vas Ort Rel Tym..."
+06F8|7|Ele para no meio do feitiço e inicia outro, apontando para o Talismã do Infinito.
+06F8|8|"Vas An Ort Ailem!"
+06F8|9|Reconheces imediatamente a ressonância de um feitiço que deu errado, e aparentemente Erethian também. Um olhar de horror surge em suas feições enrugadas, que parecem ficar mais vincadas a cada segundo.*
+06FA|1|@Parece que a ilha próxima não está nada estável.@
+06FA|2|@Nem tudo está bem em Britannia. Talvez Lord British saiba a razão por trás deste tremor.@
+070A|1|@Eu te invoco!@
+0710|1|@Todos os golens estão vivos agora.@
+0710|2|*
+0710|3|no pentáculo de pedras.@
+0710|4|@O golem deve estar centralizado
+0710|5|pedra foi coberta
+0710|6|pedras foram cobertas
+0710|7|@Apenas
+0710|8|até agora.@
+0710|9|@O sangue deve cobrir as pedras.@
+0710|10|     Vas Flam Uus~~
+0710|11|Este pergaminho permitir-te-á realizar o ritual necessário para criar, ou reconstruir, criaturas de pedra e incutir nelas o poder do pensamento. Primeiro, reúne os materiais discutidos nos capítulos anteriores. Depois de teres realizado tal tarefa, deves consultar novamente este pergaminho e começar...
+0710|12|@Ele entregou o próprio coração... para que Adjhar pudesse viver!* Bem, sem querer ser mórbido, mas suponho que o encantamento deva funcionar agora.@

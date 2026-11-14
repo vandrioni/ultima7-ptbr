@@ -1,0 +1,568 @@
+0480|1|adeus
+0480|2|ofício
+0480|3|nome
+0480|4|Gorn
+0480|5|Vês uma mulher impressionante em trajes de guerreira. Ela olha para ti ferozmente.
+0480|6|"Alto!"
+0480|7|"O que queres?" exige Iriale.
+0480|8|"Chamo-me Iriale Silvermist. Quem és tu?"
+0480|9|O Avatar
+0480|10|"Eu não te conheço!"
+0480|11|"Não aprovo piadas."
+0480|12|Iriale sorri diabolicamente.~~"Eu impeço a entrada de pessoas. Desobedeceste à regra do Retiro de Meditação. Ian ficará muito descontente. É melhor saíres agora."
+0480|13|Retiro de Meditação
+0480|14|regra
+0480|15|"Tu a conheces. Os participantes do Retiro devem ficar fora desta caverna."
+0480|16|"Vem, 
+0480|17|, é melhor sairmos. Acredito que esta mulher está falando sério."
+0480|18|"É esse o nome daquele bárbaro fedorento que esteve aqui? Se o vires na -saída-, diz-lhe que se ele se aproximar de mim novamente, cortarei a cabeça dele!"
+0480|19|"Sim, trabalho para o Retiro de Meditação.~~"E trabalho para -ele-. -Ele- não te quer aqui. Dou-te apenas uma chance de dar meia-volta e sair.
+0480|20|"Tu vais sair?"
+0480|21|"Faze isso e eu te pouparei!" Ela observa enquanto te afastas.*
+0480|22|Ela vê teu queixo firme de determinação e assente com a cabeça. "Então morre, tolo!"*
+0480|23|"Fora daqui!"*
+0481|1|adeus
+0481|2|ofício
+0481|3|nome
+0481|4|relicário
+0481|5|medalhão
+0481|6|Joia da Coroa
+0481|7|Gancho
+0481|8|forasteiros
+0481|9|Diante de ti está um artesão de olhar perspicaz, obviamente preenchido pelo contentamento de uma vida pacífica.
+0481|10|"O que posso fazer por ti?" diz Russell.
+0481|11|"Sou Russell, um construtor naval."
+0481|12|"Construo navios em New Magincia. É uma profissão da qual gosto muito. Também vendo escrituras para os meus navios e sextantes com os quais se pode navegar em mar aberto."
+0481|13|sextantes
+0481|14|escrituras
+0481|15|New Magincia
+0481|16|"Mas eu já te vendi a escritura do 'The Nymphet'! Receio que esse era o único navio que eu tinha no momento."
+0481|17|"Desejas comprar o meu navio 'The Nymphet'? A escritura te custará 600 moedas de ouro."
+0481|18|"'The Nymphet' é teu, 
+0481|19|. Aproveita as águas."
+0481|20|"Estás carregando peso demais para levar tua escritura. Volta depois de largar algumas coisas."
+0481|21|"Minhas desculpas, 
+0481|22|, não tens ouro suficiente."
+0481|23|"Eu entendo, 
+0481|24|, os mares não são para todos."
+0481|25|"Quando minha loja estiver aberta novamente, ficarei mais do que feliz em te ajudar."
+0481|26|"Desejas comprar um dos meus belos sextantes? Custar-te-á 40 moedas de ouro."
+0481|27|"É teu, 
+0481|28|"Eu te daria teu sextante com todo o gosto, mas terás de largar alguma coisa! Estás carregando peso demais para levá-lo."
+0481|29|, alguns de nós conseguem navegar apenas com as estrelas a olho nu!"
+0481|30|"No momento minha loja está fechada. Se voltares durante o horário comercial, ficarei mais do que feliz em te ajudar."
+0481|31|"As coisas têm estado muito pacíficas em New Magincia. Tem havido poucos problemas com estranhos ultimamente."
+0481|32|estranhos
+0481|33|"Antes da tua chegada não havia um forasteiro em New Magincia há anos, exceto pelos sobreviventes do naufrágio."
+0481|34|naufrágio
+0481|35|"Eu encontrei os destroços. Três homens estavam agarrados a eles para salvar suas vidas."
+0481|36|três homens
+0481|37|destroços
+0481|38|"Eu nunca tinha visto um navio como aquele antes. As marcas mostram que foi construído por um construtor naval de Minoc chamado Owen. Não era muito bem construído."
+0481|39|"Eles eram de Buccaneer's Den. A maioria das pessoas que vem para cá vem porque se perdeu no caminho de ida ou volta de Buccaneer's Den."
+0481|40|Buccaneer's Den
+0481|41|"Os três homens desejam voltar. Dizem que há uma casa de jogos em Buccaneer's Den." Russell dá de ombros. "Como se isso fosse motivo para ir até lá.
+0481|42|"Ofereci-me para vender-lhes um navio, mas eles não tinham dinheiro. Na verdade, pareceram ofendidos quando não quis dá-lo de graça!"
+0481|43|"Os três forasteiros tentaram me oferecer algum tipo de quinquilharia para construir ou vender-lhes um navio. Parece o relicário que estás descrevendo."
+0481|44|quinquilharia
+0481|45|"Eu não teria aceitado a oferta deles, mas fiquei curioso. Mais tarde eles não disseram nada quando quis ver a quinquilharia novamente. Duvido que a tenham."
+0481|46|"Não pude deixar de notar teu medalhão. Ele parece um tanto sinistro. Não me lembro de já ter visto um igual antes."
+0481|47|"O Joia da Coroa acabou de partir daqui há pouco tempo. Não sei para onde se dirigia."
+0481|48|"Não ouvi mais nada sobre o Joia da Coroa desde a última vez que falamos dele."
+0481|49|"Bem quando o Joia da Coroa partiu, vi um homem com um gancho pular a bordo. Havia uma gárgula acompanhando-o."
+0481|50|"Não ouvi mais nada sobre esse homem, Gancho, desde a última vez que falamos dele."
+0481|51|"Passa bem, 
+0481|52|."*
+0482|1|adeus
+0482|2|ofício
+0482|3|nome
+0482|4|forasteiros
+0482|5|relicário
+0482|6|"Estás pronto para pagar tua conta?"
+0482|7|"Adeus, então!"*
+0482|8|Vês um homem de olhar malicioso e má postura que ri baixinho para si mesmo.
+0482|9|"Ora, se não é Dupre! -Sir- Dupre agora, não é?"
+0482|10|"Isso mesmo, Boris."
+0482|11|"Hmmm-- parece-me que ainda tens uma conta pendurada aqui? Sim?"
+0482|12|"Oh? Tenho?"
+0482|13|"Sim, de fato! Deixa-me ver... Acredito que o total que deves é de 74 moedas de ouro. Receio que devas pagar antes que eu possa falar contigo ou com qualquer um que esteja contigo."
+0482|14|Dupre parece envergonhado. Ele se vira para ti. "Meu amigo, podes me ajudar com isso?"
+0482|15|"Eu te agradeço, Avatar."
+0482|16|Entregas o ouro para Boris.
+0482|17|"É um prazer fazer negócios contigo, Sir Dupre! E bem-vindo à minha taberna!"
+0482|18|"Hmmm, para onde foi o nosso ouro?"*
+0482|19|"Receio que nossos bolsos estejam vazios demais!"*
+0482|20|"Bem, não vou te servir nem falar contigo até que tua conta seja paga!"*
+0482|21|"Olá novamente", diz Boris.
+0482|22|"Chama-me Boris."
+0482|23|"Eu administro A Donzela Modesta, aqui em New Magincia."
+0482|24|New Magincia
+0482|25|Donzela Modesta
+0482|26|"É uma pequena estalagem e taberna. Sou o dono, junto com minha esposa, Magenta. Gostarias de algo para comer ou beber, ou talvez de um quarto?"
+0482|27|quarto
+0482|28|comer ou beber
+0482|29|Magenta
+0482|30|"A Donzela Modesta está fechada para negócios agora. Mas, por favor, volta durante o horário comercial."
+0482|31|"Ela se tornou a prefeita de New Magincia após a morte do antigo prefeito, o pai dela, há vários anos. Ela tem feito um trabalho tão bom que ninguém se opôs a ela pelo cargo até hoje."
+0482|32|"Tenho certeza de que apreciarás nossa comida e bebida."
+0482|33|"Por que não passas a noite? Por apenas 3 moedas de ouro podes alugar um de nossos quartos. Desejas passar a noite?"
+0482|34|"Aqui está a chave do teu quarto. Ela só funcionará nesta estalagem."
+0482|35|"Desculpa, 
+0482|36|, deves livrar-te de parte da tua carga antes que eu possa te dar a chave do quarto."
+0482|37|"Não tens ouro suficiente para os meus quartos."
+0482|38|"Em outra noite, talvez."
+0482|39|"Em toda a Britannia não encontrarás um lugar que mude tão pouco. Até as pessoas parecem sempre as mesmas."
+0482|40|pessoas
+0482|41|"Há mercadores e trabalhadores, assim como alguma gente nova."
+0482|42|gente nova
+0482|43|trabalhadores
+0482|44|mercadores
+0482|45|"Seriam Russell, o construtor naval; Henry, o mascate; e Sam, o florista."
+0482|46|Sam
+0482|47|Henry
+0482|48|Russell
+0482|49|"Seriam Katrina, a pastora, e Constance, a carregadora de água."
+0482|50|Constance
+0482|51|Katrina
+0482|52|"Exceto pelos três forasteiros, a única pessoa relativamente nova na ilha é Alagner, o sábio."
+0482|53|Alagner
+0482|54|"Alagner não é de New Magincia, é claro, mas estabeleceu-se aqui depois de estudar o mundo, pois conhece bem o valor da nossa paz e solidão."
+0482|55|"Um artista e artesão brilhante, Russell se importa pouco com riqueza ou notoriedade. Ele se contenta simplesmente em construir seus belos navios e vê-los navegar."
+0482|56|"Katrina veio em auxílio do povo desta cidade em mais de uma ocasião. Ela fica com um sorriso interessante no rosto sempre que teu nome é mencionado."
+0482|57|"Isso é porque o Avatar é um dos meus amigos mais queridos."
+0482|58|"Não sou eu um dos teus amigos mais queridos, Katrina?"
+0482|59|"És um galanteador, Boris! Magenta sabe o quanto queres ser o amigo mais querido das outras mulheres que vivem na ilha?"
+0482|60|"Tu me torturas, Katrina!" Ele ri.
+0482|61|"Os pais de Henry eram tão pobres que é um milagre ele não ter morrido de fome. Acho que foi Constance quem o manteve firme. Ele a ama desde que eram crianças."
+0482|62|"Constance é uma órfã que foi criada principalmente por Katrina. Sua inocência só é superada por sua beleza. Ela é amada por todos." Boris olha fixamente para o nada por alguns segundos antes de cair em si.
+0482|63|Boris ri. "Terias de conhecer Sam pessoalmente. Ele é uma pessoa incrível que está aperfeiçoando a arte de aproveitar a vida."
+0482|64|"Um naufrágio trouxe três forasteiros à nossa ilha. Dizem os rumores que um deles é um cavalheiro endinheirado de Buccaneer's Den, e os outros dois são seus mercenários. Eles estiveram aqui bebendo uma noite. Não são o tipo de clientela que eu gostaria de servir em meu estabelecimento."
+0482|65|"Não desejo ouvir falar desse relicário nunca mais! Não me fales dele!"
+0482|66|"Tenho absoluta certeza de que nunca vi tal relicário. Porém, ficarei feliz em manter meus olhos abertos."
+0482|67|Contas a Boris o que ouviste do pirata, Battles. Ele começa a suar frio. "Viste através do meu engano. Eu o entregarei a ti." Ele abre um painel secreto atrás do balcão e olha lá dentro. Quando volta a olhar para ti, seu rosto perdeu toda a cor. "O relicário sumiu! Juro-te, não sei onde está!"
+0482|68|"Ainda não consegui encontrar o relicário!" Boris parece prestes a arrancar os cabelos. "Mas continuarei procurando até encontrá-lo!"
+0482|69|"Boa viagem!"*
+0483|1|adeus
+0483|2|ofício
+0483|3|nome
+0483|4|relicário
+0483|5|forasteiros
+0483|6|Vês uma mulher mais velha de aparência humilde. Ela te dá um sorriso amigável.
+0483|7|Magenta sorri. "Bom dia, 
+0483|8|. Posso ajudar-te?"
+0483|9|"Sou Magenta, de New Magincia."
+0483|10|New Magincia
+0483|11|"Sou a Prefeita de New Magincia e esposa de Boris."
+0483|12|Boris
+0483|13|Prefeita
+0483|14|"É um trabalho que exige pouca administração de fato. Tento principalmente garantir que todos estejam se dando bem uns com os outros. Fora isso, a cidade praticamente funciona sozinha."
+0483|15|administração
+0483|16|"Ora, até os impostos aqui são menos severos do que em qualquer outro lugar de Britannia. O Conselho Fiscal de Britannia às vezes se esquece de vir cobrar aqui por anos a fio."
+0483|17|"Boris é o estalajadeiro local e um pouco patife, se é que posso dizer isso. Mas ele serve uma boa bebida e conta uma boa história. Embora eu tenha de ficar de olho nele, eu o amo."
+0483|18|"Oh, nada é novo em New Magincia, como diz a piada por aqui. Mas é assim que gostamos. Temos poucos visitantes aqui."
+0483|19|visitantes
+0483|20|"Ouvi dizer que há outros três recém-chegados vagando por aí em algum lugar. Sempre tento dar às pessoas o benefício da dúvida, mas tem cuidado com eles."
+0483|21|recém-chegados
+0483|22|"Certamente alguns dos outros moradores já devem tê-los visto a esta altura. Talvez eles tenham mais informações."
+0483|23|Vês o relicário que Henry te descreveu pendurado no pescoço de Magenta. "Não é lindo? Encontrei-o no esconderijo secreto atrás do balcão do meu marido."
+0483|24|encontrei
+0483|25|"Eu nunca teria suspeitado de algo tão romântico vindo de Boris. O relicário deve ser uma surpresa para mim!"
+0483|26|surpresa
+0483|27|romântico
+0483|28|"Ele deve estar tentando voltar às minhas boas graças depois de todas as vezes em que o peguei cortejando mulheres e farreando."
+0483|29|"Bem, eu -achei- que ele fosse dá-lo para mim para compensar todas as vezes em que o peguei cortejando mulheres e farreando."
+0483|30|farreando
+0483|31|"Dize-me, achas que Boris poderia ter a intenção de dar este relicário para outra pessoa?"
+0483|32|Os olhos de Magenta se arregalam de choque. "Quem?"
+0483|33|não sei quem
+0483|34|Constance
+0483|35|"Não posso de forma alguma usar uma joia destinada a outra mulher. Como prefeita, encarrego-te, Avatar, da tarefa de devolvê-la a ela, ou mais propriamente à pessoa que pretendia dá-la a ela. Quanto a Boris... bem, lidarei com ele mais tarde!"
+0483|36|"Aqui está o relicário. Leva-o."
+0483|37|"Não posso dar-te o relicário. Estás sobrecarregado demais. Volta depois de teres largado algumas coisas."
+0483|38|Magenta parece intrigada. "Quem será que poderia ser?
+0483|39|Então Magenta fica com um brilho diabólico no olhar. "Pois bem. Vou arrancar isso dele a pancadas!"
+0483|40|Magenta suspira aliviada. "Fico feliz que tenhas dito isso. Agora não sentirei culpa alguma em ficar com ele."
+0483|41|"Estou lisonjeada que Boris compraria para mim um presente tão obviamente caro. Mas como ele poderia ter pago por isso?"
+0483|42|não sei como
+0483|43|roubado
+0483|44|Embora Magenta lute para manter a dignidade, não consegue esconder a decepção. "Como Prefeita, encarrego-te da tarefa de localizar o legítimo dono deste relicário e devolvê-lo a ele."
+0483|45|"Aqui está ele. Leva-o."
+0483|46|"Não tens espaço para carregar nem mesmo uma coisa tão pequena quanto esta! Se largares alguma coisa, eu te darei o relicário."
+0483|47|Magenta parece intrigada. Depois ela sorri. "Oh, bem. Certamente é bonito, não é? Se ele achou que isso melhoraria nossas relações conjugais, não estava de todo errado!"
+0483|48|"Bem, a princípio pensei que Boris tivesse comprado o relicário para mim como uma surpresa! Espera só até eu pôr as mãos naquele imprestável..." O rosto de Magenta fica tão vermelho quanto o cabelo dela.
+0483|49|"Aguardo ansiosamente pela próxima vez em que te verei."*
+0484|1|adeus
+0484|2|ofício
+0484|3|nome
+0484|4|forasteiros
+0484|5|encontrado
+0484|6|Vês um jovem desalinhado que está obviamente sofrendo de um coração partido.
+0484|7|Henry te cumprimenta. "É bom falar contigo novamente, 
+0484|8|!"
+0484|9|"Meu nome é Henry, 
+0484|10|."
+0484|11|"Ofício?! Quem consegue trabalhar quando está de coração partido?!"
+0484|12|coração partido
+0484|13|"Embora eu seja chamado de mascate, tenho a maior seleção de itens que pode ser encontrada em New Magincia."
+0484|14|New Magincia
+0484|15|"Vivi aqui toda a minha vida e nunca conheci nenhum outro lugar. É basicamente um lugar muito agradável onde as pessoas ainda seguem os velhos costumes e valores. O resto do mundo deve achar que nos deixou para trás, mas foram eles que perderam o que um dia existiu."
+0484|16|"Fui rejeitado pela mulher que amo."
+0484|17|mulher
+0484|18|Os olhos dele se iluminam. "O nome dela é Constance, ela é a mulher mais bonita do mundo e, por um tempo, estivemos apaixonados." O rosto dele se entristece e ele suspira profundamente. "Mas isso foi antes de eu cometer um erro terrível..."
+0484|19|erro
+0484|20|Constance
+0484|21|"Ela é a carregadora de água da cidade. Ela leva água do poço da Humildade para todas as casas da cidade."
+0484|22|"Prometi dar-lhe um relicário muito antigo e valioso como prova do meu afeto. Minha amiga de infância, Katrina, havia me dado o relicário."
+0484|23|Katrina
+0484|24|relicário
+0484|25|"Antes que eu pudesse dar-lhe o relicário, eu o perdi. Procurei por toda parte, mas não consigo encontrá-lo. Agora, Constance acha que sou um canalha e me abandonou."
+0484|26|perdi
+0484|27|"Katrina é uma pastora aqui em New Magincia. Ela é minha amiga desde que eu era menino."
+0484|28|"Tivemos algumas boas lembranças, não tivemos, Henry?"
+0484|29|"Oh, isso tivemos! Mas não quiseste ser minha namorada, então nos resignamos a ser 'apenas amigos' há muito tempo, não é verdade?"
+0484|30|"Como quiseres, querido Henry."
+0484|31|"Notei que tinha perdido o relicário logo depois de falar com aqueles três forasteiros ontem. Tu me ajudarias a encontrá-lo?"
+0484|32|"Oh, obrigado, 
+0484|33|! Se não fosse por ti, eu estaria perdido."
+0484|34|"Oh, bem... Sei que estás ocupado com tua própria jornada. Agradeço-te por ouvires minha história, 
+0484|35|"Há outros três forasteiros em New Magincia. Eles chegaram alguns dias antes de ti. O navio deles afundou e eles mal conseguiram chegar aqui com vida."
+0484|36|"Encontraste o relicário!"
+0484|37|Entregas o relicário para Henry. "Agora posso dá-lo a Constance e cumprir minha promessa a ela! Não tenho como te agradecer o suficiente, Avatar!"
+0484|38|"Fico feliz que esta situação tenha se concluído a teu favor, querido Henry."
+0484|39|"Meus agradecimentos a ti, Katrina."
+0484|40|Ele parece desolado quando não fazes menção de entregá-lo a ele. "Onde está?! Preciso dele se quiser provar meu valor à mulher que amo!"
+0484|41|"Viaja em segurança e fica bem."*
+0485|1|adeus
+0485|2|ofício
+0485|3|nome
+0485|4|forasteiros
+0485|5|canalhas
+0485|6|relicário achado
+0485|7|Vês uma jovem angelical que te dá um sorriso de completa inocência.
+0485|8|"
+0485|9|!", diz Constance de olhos arregalados, "O que posso fazer por ti?"
+0485|10|"Meu nome, 
+0485|11|, é Constance." Ela baixa os olhos timidamente.
+0485|12|"Carrego água do poço da humildade para todas as casas aqui em New Magincia."
+0485|13|New Magincia
+0485|14|poço da humildade
+0485|15|"A água do poço é pura e fresca. Se quiseres, servirei um pouco para ti."
+0485|16|Com um grande sorriso, Constance pega uma concha e a mergulha na água fresca do balde. Ela retira a concha e a entrega a ti. Bebes e achas a água deliciosa e muito refrescante.
+0485|17|"Na verdade, sinto-me bastante sedento também. Poderia tomar um pouco também?" Constance assente que sim e lhe entrega uma concha de água. Ele bebe com goles barulhentos.*
+0485|18|"Eu também estou me sentindo seco. Compartilharias tua água comigo, minha senhora?" Constance enche a concha com água para Shamino e ele bebe até a água escorrer pelo queixo.*
+0485|19|Vês Shamino cutucar Dupre. "Não vais tomar um gole?"
+0485|20|"Esperarei até encontrarmos algo um pouco mais forte do que água para saciar minha sede."*
+0485|21|Constance entrega a Spark uma concha cheia de água. Ele bebe tudo em um longo sorvo. Ao terminar, ele arrota. Com um sorriso envergonhado, ele se curva pedindo desculpas a Constance enquanto lhe devolve a concha.
+0485|22|"Se mudares de ideia alguma vez, basta me avisar."
+0485|23|"Há três forasteiros na ilha! Eles naufragaram aqui! Eu os conheci. O nome do líder deles é Robin."
+0485|24|Robin
+0485|25|"Nasci em New Magincia e vivi aqui toda a minha vida. Mas agora desejo partir, pois meu coração foi partido."
+0485|26|coração
+0485|27|"Outrora fui apaixonada por Henry, o mascate, mas então descobri que ele é um mentiroso e um canalha. Talvez em breve meu coração pertença a outro."
+0485|28|outro
+0485|29|Contas a Constance sobre os planos de Robin para ela. Ela te olha chocada. "Muito obrigada. Agora sei que o meu verdadeiro lugar é com Henry."
+0485|30|Contas a Constance como devolveste o relicário que havia sido roubado de Henry. "Oh, como pude duvidar do meu querido e amado Henry?", ela franze a testa. "Agradeço-te por me contares a verdade."
+0485|31|"Constance, lamento que as coisas tenham dado errado como deram, mas, se aceitares, gostaria que ficasses com este relicário como um símbolo do meu amor."*
+0485|32|"Meu doce Henry, meu coração pertence somente a ti."*
+0485|33|"Há um forasteiro encantador e misterioso na ilha chamado Robin. Ele diz que um dia poderá me mostrar o mundo e comprar-me muitas coisas belas." Constance suspira. "Ele até me deu algumas flores adoráveis."
+0485|34|"Ele é um homem rico e seus dois amigos são homens grandes e fortes. Eles têm me contado sobre um lugar que parece maravilhoso chamado Buccaneer's Den."
+0485|35|Buccaneer's Den
+0485|36|amigos
+0485|37|"Os nomes deles eram Battles e Leavell. Ambos me trataram como verdadeiros cavalheiros."
+0485|38|Leavell
+0485|39|Battles
+0485|40|"Buccaneer's Den deve ser uma terra de maravilhas. Há uma roda giratória que te dá dinheiro! Podes imaginar?! E banhos opulentos e luxuosos."
+0485|41|banhos
+0485|42|roda giratória
+0485|43|"Battles era quieto no início. Achei que ele tinha cara de mau, mas é gentil depois que o conheces. Ele me contou sobre os vários monstros que enfrentou e histórias emocionantes de como saqueava navios nos mares do sul."
+0485|44|"Leavell era encantador e espirituoso. Ele sempre consegue me fazer rir."
+0485|45|"Bem, certamente não têm nada parecido com isso em New Magincia. Eu nunca tinha sequer ouvido falar de tal coisa antes!"
+0485|46|"Isso não parece ótimo?"
+0485|47|Explicas gentilmente a Constance que Robin, Battles e Leavell eram canalhas com a intenção de lhe fazer grande mal. Ela fica bastante alarmada. Então explicas que eles não a incomodarão mais. Ela te agradece.
+0485|48|"Foi um prazer falar contigo, 
+0485|49|."*
+0486|1|adeus
+0486|2|ofício
+0486|3|nome
+0486|4|relicário
+0486|5|mostrar relicário
+0486|6|Irmandade
+0486|7|Vês um homem de ar patife vestido com o que parecem ser roupas velhas e surradas de algum nobre.
+0486|8|forasteiros
+0486|9|"Saudações, e como posso ser-te útil?" pergunta Robin.
+0486|10|"Meu nome, 
+0486|11|, é Robin. Um prazer conhecer-te. Cheguei a New Magincia há muito pouco tempo."
+0486|12|New Magincia
+0486|13|"Meu pai, um nobre muito respeitado cujo nome não difamarei mencionando, declarou-me bastardo e me deserdou. Mas ele me ensinou minha ocupação."
+0486|14|ocupação
+0486|15|"Ora, a mais glamorosa e respeitada das ocupações, 
+0486|16|. Ganhar em jogos de azar."
+0486|17|"Não sou daqui. Meus colegas e eu tivemos de deixar Buccaneer's Den às pressas após uma disputa com o dono do cassino. E foi uma viagem difícil, também."
+0486|18|viagem
+0486|19|disputa
+0486|20|Buccaneer's Den
+0486|21|colegas
+0486|22|"Meus amigos são Battles e Leavell. O ofício deles é proteger a mim e aos meus ganhos. Em troca, eles participam dos meus lucros."
+0486|23|Leavell
+0486|24|Battles
+0486|25|"Eu o resgatei do capitão dele, que estava prestes a fazê-lo andar na prancha. Joguei dados com aquele capitão pela vida do rapaz. Mais tarde, Battles liderou um motim que tomou o navio, e... bem, essa é outra história."
+0486|26|"Eu o resgatei de um bando de filhas de nobres furiosas que tinham acabado de descobrir que ele estava cortejando todas elas simultaneamente. Se não fosse por mim, ele certamente teria perecido! Mas estou me adiantando."
+0486|27|"É onde vivemos a maior parte do ano. Há muitos tipos perigosos lá e não é um lugar para ser visto carregando grandes quantias de dinheiro."
+0486|28|tipos perigosos
+0486|29|"Ganhei uma quantia obscena de ouro do cassino e 'O Senhor' do lugar, Gordy, acusou-me de trapacear. Ele mandou seu capanga, Sintag, atrás de nós. Piratas não gostam de perder!"
+0486|30|O Senhor
+0486|31|"Não me perguntes por que ele é chamado assim! Todos lá o chamam assim, porém!"
+0486|32|"Pegamos o primeiro navio que partia, mas antes de chegarmos ao continente ele afundou. Nós três mal conseguimos chegar a New Magincia com vida. Agora estamos ilhados aqui."
+0486|33|ilhados
+0486|34|"Não sei de nenhum. Eu mesmo acabei de chegar aqui."
+0486|35|"Um tipo perigoso em particular do qual deves ficar longe é um homem chamado Gancho. Ele te mataria por uma ninharia. Podes reconhecê-lo pelo gancho que ele tem no lugar da mão."
+0486|36|Gancho
+0486|37|"Não sei de mais nada. Se achas que eu cruzaria voluntariamente o caminho de alguém como ele, deves estar me confundindo com outra pessoa!"
+0486|38|"Estamos tentando voltar para Buccaneer's Den. Eu esperava vender um relicário de ouro que chegou às minhas mãos para pagar nossa passagem de volta, mas receio que esteja perdido. Se te deparares com ele, não deixes de me avisar."
+0486|39|"És um membro da Irmandade! Há anos tenho visto membros da Irmandade ganhando apostas altas na Casa de Jogos. Podes me contar o segredo deles?"
+0486|40|"É claro que podes. Mas não suspeito que o farás." Robin dá de ombros.
+0486|41|"Perdoa-me se não acredito em ti."
+0486|42|"Isso mesmo. Não podemos pagar pelo maldito navio vendido pelo construtor naval.
+0486|43|"Mas dize-me, deves ter chegado aqui de alguma maneira! Tens algum tipo de navio no qual possamos deixar a ilha?"
+0486|44|"Eu poderia te pagar bem se nos levasses de volta a Buccaneer's Den."
+0486|45|pagar
+0486|46|"Se encontrares uma maneira de sair desta ilha, por favor, permite-nos partir contigo."
+0486|47|"É claro que não posso te pagar agora mesmo neste instante. Mas quando chegarmos a Buccaneer's Den, prometo-te, conseguirei pôr as mãos em muito dinheiro."
+0486|48|dinheiro
+0486|49|"Sim, dinheiro! Pois encontrei algo aqui em New Magincia que valerá mais do que ouro em Buccaneer's Den."
+0486|50|algo
+0486|51|"Antes que eu te diga o que é, prometes levar a mim e aos meus companheiros de volta a Buccaneer's Den?"
+0486|52|Robin te olha nos olhos. "És verdadeiramente um bom amigo. Suponho então que eu deva te contar o que estamos planejando levar de volta de New Magincia."
+0486|53|levar de volta
+0486|54|"Então não posso confiar em ti o suficiente para te contar meus planos. Vai embora."
+0486|55|"Já que és verdadeiramente um amigo, sei que posso te pedir um favor. Por que não trazes aquele relicário perdido de volta para mim e falaremos mais sobre essas coisas?" Ele te lança um sorriso perverso.
+0486|56|"Já que trouxeste meu relicário de volta para cá, suponho que posso confiar em ti. Pretendo levar Constance de volta conosco e vendê-la ao gerente dos banhos."
+0486|57|"Agora que sei que posso confiar em ti, posso revelar-te nosso plano. Pretendo levar outra passageira em teu barco de volta conosco para Buccaneer's Den. O nome dela é Constance e ela deve render um bom preço de Glenno, o gerente dos banhos. O suficiente para pagar minhas dívidas, pagar-te pela passagem e ainda sobrar bastante para mais uma tentativa na Casa de Jogos!"
+0486|58|barco
+0486|59|"Deves preparar teu barco para deixar este lugar imediatamente. Meus rapazes e eu pegaremos Constance e então nos juntaremos a ti. Mas podes me dizer onde teu barco está localizado?"
+0486|60|Dás a Robin a localização do teu barco. Ele lentamente cai em uma gargalhada maligna. "Agradeço-te, amigo. Tudo o que nos resta é eliminar uma última ponta solta. Agora que sabemos onde está teu barco, lucraremos mais com nosso investimento simplesmente matando-te e tomando-o."*
+0486|61|"Perdeste o estômago para o nosso jogo, eh? Se esse é o caso, então meus rapazes e eu não temos escolha a não ser matar-te para proteger nosso segredo!"*
+0486|62|"Foi um prazer falar contigo, 
+0486|63|."*
+0487|1|adeus
+0487|2|ofício
+0487|3|nome
+0487|4|relicário
+0487|5|O homem diante de ti te examina com olhos desconfiados. Ele tem uma postura ligeiramente agachada, como se estivesse constantemente pronto para atacar o mundo ao seu redor.
+0487|6|forasteiros
+0487|7|"O quê?" pergunta Battles.
+0487|8|"Battles. Eu mesmo sou um forasteiro em New Magincia."
+0487|9|New Magincia
+0487|10|"Fui contratado como guarda-costas do Mestre Robin, assim como meu parceiro, Leavell. O pagamento é bom."
+0487|11|Leavell
+0487|12|Robin
+0487|13|"Robin é um nobre apostador de altas paradas que ganha a vida num cassino em Buccaneer's Den."
+0487|14|"Uma vida que não teria sido nem de perto tão lucrativa se não fosse pelos teus bons serviços, Battles."*
+0487|15|"Brigado, Milorde."*
+0487|16|cassino
+0487|17|nobre apostador
+0487|18|"Apostar é como Robin ganha a vida. Acho que ele nunca teve um emprego normal em toda a vida dele!"
+0487|19|"Ora, agradeço-te pelo elogio, Battles!"*
+0487|20|"O cassino em Buccaneer's Den se chama Casa de Jogos e é o lugar mais fabuloso que já vi na minha vida. Nunca esquecerei a primeira vez que Robin me levou lá. Ele saiu com cem moedas de ouro por menos de uma hora de trabalho!"
+0487|21|"Ele é um mulherengo, isso sim. Mas não vás pensando que ele não sabe se virar numa luta. Seria o teu último erro."
+0487|22|"Eu quase consigo te vencer na luta de braço, Battles, seu cachorro velho!"*
+0487|23|"Har! Har! Har! Har!"
+0487|24|luta
+0487|25|mulherengo
+0487|26|"Ora, calculo que Leavell já partiu quase tantos corações quanto eu fiz parar de bater!"
+0487|27|"Tantos assim!"*
+0487|28|"Só a prática que Leavell teve em se defender de maridos ciumentos já faria de qualquer homem um mestre combatente!"
+0487|29|"Forasteiros? ~~Deves estar falando de nós!" Battles bufa alto.
+0487|30|"Estamos querendo sair desta rocha tediosa, New Magincia, e voltar para Buccaneer's Den. Se tiveres um jeito de nos levar até lá, para longe destes camponeses patifes, o Mestre Robin te pagará bem."
+0487|31|camponeses patifes
+0487|32|rocha tediosa
+0487|33|"Podes imaginar passar tua vida inteira aqui sem nada acontecendo dia após dia após dia? É o bastante para deixar um homem louco!"
+0487|34|"As pessoas aqui têm tanta falta de instrução que nunca sequer ouviram falar de apostas antes! Nunca ouviram falar de apostas? É disso que se trata a vida!"
+0487|35|"Eu vi um relicário igualzinho ao que estás descrevendo na posse do Mestre Robin. A última vez que o vi foi... Deixa ver... Foi bem antes de nós três irmos beber na Donzela Modesta."
+0487|36|"Nos vemos por aí."*
+0488|1|adeus
+0488|2|ofício
+0488|3|nome
+0488|4|relicário
+0488|5|Vês um jovem equilibrando uma adaga na ponta do dedo. Ele se esforça para te ignorar.
+0488|6|forasteiros
+0488|7|Leavell equilibra sua adaga na ponta do dedo. Num borrão de movimento, ele a agarra no ar, apontando para ti. Ele te encara nos olhos.
+0488|8|"Sou Leavell."
+0488|9|"Junto com Battles, sou guarda-costas do Mestre Robin. Se não fosse por ele, eu teria ido parar na prisão em vez de em New Magincia."
+0488|10|New Magincia
+0488|11|prisão
+0488|12|Robin
+0488|13|Battles
+0488|14|"Não sei do que estás falando."
+0488|15|"Ele tem olho de falcão e é mais rápido que um gato. Seria sábio da tua parte mostrar-lhe respeito."
+0488|16|"Har! Har! Estás certíssimo, Leavell!"
+0488|17|respeito
+0488|18|rápido
+0488|19|olho
+0488|20|"Se Battles não tivesse avistado aquela tempestade se aproximando, estaríamos todos mortos com certeza!"
+0488|21|tempestade
+0488|22|"Ela cobrou um preço terrível do nosso barco, mas, para falar a verdade, já vi coisas muito piores."
+0488|23|"Já vi que Battles tem reflexos mais rápidos do que uma cobra."
+0488|24|"Sim, fiz coisas para ser colocado na prisão. Mas não me envergonho da minha vida. Não tenho de prestar contas a ti sobre isso."
+0488|25|"E já que estás nisso, podes mostrar respeito a mim também", diz Leavell com um sorriso de escárnio.
+0488|26|"Ele é um apostador de profissão, que ganha seus lucros nas mesas da Casa de Jogos em Buccaneer's Den."
+0488|27|"Em breve voltaremos e o dinheiro jorrará como vinho doce mais uma vez, eh, Leavell?"
+0488|28|Buccaneer's Den
+0488|29|profissão
+0488|30|"Apostar é o que Robin faz por dinheiro. Mas ele passa tanto tempo falando sobre Lord British que pensarias que ele é da realeza ou algo assim!"
+0488|31|De repente, Leavell fica com uma expressão envergonhada no rosto e para de falar.*
+0488|32|"Chega de falar sobre isso, Leavell!"*
+0488|33|"Tivemos algum infortúnio na última vez que estivemos lá. O Senhor na Casa de Jogos descobriu o sistema do Mestre Robin e o fez perder muito do seu ouro."
+0488|34|sistema
+0488|35|O Senhor
+0488|36|"Ele havia criado um método engenhoso de trapacear em todos os vários jogos na Casa da Sorte. Isso lhe rendeu várias vezes o seu peso em moedas de ouro, tenho certeza."
+0488|37|"Quando o Mestre Robin não pôde pagar suas dívidas, O Senhor mandou seu capanga, Sintag, e seus patifes atrás de nós. Tivemos de partir no primeiro navio que saía de Buccaneer's Den. Não sei por que ele é chamado de 'O Senhor'."
+0488|38|navio
+0488|39|Sintag
+0488|40|"Battles e eu somos mais do que capazes de dar conta de Sintag..." *
+0488|41|"É, estás coberto de razão, nós poderíamos ter dado conta dele! Teríamos cortado a garganta dele como a de uma ovelha! Har!" *
+0488|42|"Mas Gordy havia contratado um bando de rufiões para nos perseguir. É uma pena. Eu gostaria de ter lhe ensinado uma lição ou duas. Na verdade, um dia acho que o farei."
+0488|43|"O navio em que navegávamos afundou, deixando-nos encalhados aqui. Tivemos sorte de chegar a New Magincia com vida!"
+0488|44|encalhados
+0488|45|afundou
+0488|46|"A tripulação não conseguia acreditar! A embarcação era quase nova. Havia navegado todo o caminho desde Minoc sem um problema. Na verdade, aquela foi a primeira tempestade que aquele navio já havia enfrentado. Nenhum tripulante sobreviveu, pobres coitados."
+0488|47|"Se tivesses alguma maneira de nos levar de volta a Buccaneer's Den, o Mestre Robin te recompensaria generosamente."
+0488|48|"Camponeses tolos e ovelhas. A única coisa que vale um segundo olhar em toda esta cidade é Constance."
+0488|49|Constance
+0488|50|tolos e ovelhas
+0488|51|"Aqui, o que não é um é o outro. Este lugar é tão isolado que é atrasado. O que é pior, eles preferem que seja assim!"
+0488|52|"Ela dá ânimo ao passo de um homem! Estamos de olho nela, estamos sim!" Leavell rapidamente limpa a garganta e desvia o olhar de ti momentaneamente.
+0488|53|"Embora eu mesmo não tenha visto tal relicário, talvez devas perguntar ao Mestre Robin sobre isso."
+0488|54|Com isso, Leavell volta a brincar com sua adaga.*
+04DD|1|Avatar
+04DD|2|A mulher olha para cima surpresa e diz: "Não estou trabalhando no momento e peço-te que respeites minha privacidade. Se desejas falar comigo, vem aos Banhos no final da noite."*
+04DD|3|adeus
+04DD|4|ofício
+04DD|5|nome
+04DD|6|Esta mulher atraente olha para ti com surpresa e diz: "Um momento! Acabaste de te divertir, não foi? Por favor, volta quando estiveres descansado."*
+04DD|7|Vês uma jovem deslumbrante com olhos sedutores.
+04DD|8|"Olá, bonitão!
+04DD|9|"Olá. Tens certeza de que não queres mesmo falar com Roberto?"
+04DD|10|"Tudo bem, docinho. O que quer que faça teu sangue ferver... 
+04DD|11|"Então é melhor falares com Roberto! Ele provavelmente faz mais o teu tipo."*
+04DD|12|Quem és tu?"
+04DD|13|"Bem, estou muito feliz em te conhecer, 
+04DD|14|."
+04DD|15|"Olá, 
+04DD|16|"Oh ho! Um Avatar de verdade em carne e osso?
+04DD|17|"Digo-te, deveríamos nos conhecer melhor!"
+04DD|18|"E mulher, ainda por cima! E eu achando que já tinha visto de tudo..."
+04DD|19|"Olá novamente, 
+04DD|20|", diz Wench.
+04DD|21|"Podes me chamar apenas de... Wench."
+04DD|22|Ela manda um beijo para ti.
+04DD|23|Ela ri alto. "Deves estar brincando!" Ela se recompõe e diz: "É meu dever garantir que estejas confortável enquanto estiveres nos Banhos."
+04DD|24|confortável
+04DD|25|Os Banhos
+04DD|26|"Trabalho aqui desde que abriu. Eu adoro. Não sou explorada nem um pouco. Ganho pilhas de ouro e levo uma vida ótima."
+04DD|27|Ela pisca para ti. "Conheço muitos homens gentis, também!"
+04DD|28|"Bem, poderíamos nadar nas piscinas termais, ou poderias receber uma massagem. Ou poderíamos apenas conversar.~~"Ou... poderias vir comigo para a Sala Comunitária e eu te 'mostrarei' o meu 'ofício'!"
+04DD|29|Sala Comunitária
+04DD|30|conversar
+04DD|31|massagem
+04DD|32|nadar
+04DD|33|"Queres juntar-te a mim na Sala Comunitária?"
+04DD|34|Wench te conduz a uma sala privada.~~"Na verdade não é uma Sala Comunitária coisa nenhuma. Estaremos completamente a sós", ela dá uma risadinha. ~~"A propósito, foi bom teres me escolhido. Roberto e Martine gostam de roubar ouro de seus clientes. Posso ter uma moral questionável, mas não sou ladra! Agora, vamos ao que interessa, sim?"
+04DD|35|Um tempo depois, após a mulher ter te mostrado mais truques do que um mago no palco, emerges da Sala Comunitária um Avatar muito mais feliz.
+04DD|36|"Não há problema, 
+04DD|37|Wench te ajuda com tuas roupas e te conduz para a água morna da fonte termal. A sensação é maravilhosa e preferirias ir dormir, mas sabes que tens uma missão a cumprir. Depois de um tempo, Wench te ajuda a sair da água e te vestes.
+04DD|38|Wench te ajuda com tuas roupas e te conduz a uma mesa confortável. Deitas de bruços e a mulher habilmente amassa e massageia teus músculos doloridos, levando-te lentamente a um estado de relaxamento total. Depois de um tempo, Wench te ajuda a levantar e te vestes.
+04DD|39|Wench dá de ombros. "Por mim, tudo bem! Sobre o que falaremos? Já sei! Queres saber um segredo?"
+04DD|40|"Sabias que existem passagens secretas nas montanhas conectando os prédios em Buccaneer's Den? É verdade! Tenho quase certeza de que a entrada é pela Casa de Jogos, e sei que há um caminho para Os Banhos a partir das passagens!"
+04DD|41|Wench faz beicinho. "Bem, deixa para lá, então!"
+04DD|42|Tu e Wench falam sobre vários outros assuntos quando percebes que estás passando tempo demais no balneário. Há uma missão a cumprir!
+04DD|43|"Oh, por favor, volta logo, 
+04DD|44|!"
+04DD|45|Wench manda um beijo para ti.*
+04DD|46|Wench acena em despedida.*
+04DE|1|adeus
+04DE|2|ofício
+04DE|3|nome
+04DE|4|Vês um homem bonito e musculoso com um ar de malícia.
+04DE|5|"Sim, posso ajudar-te?" pergunta Glenno.
+04DE|6|"Glenno ao teu dispor!"
+04DE|7|"Sou o gerente dos Banhos.
+04DE|8|"A taxa de entrada é de 300 moedas de ouro. Tudo está incluído neste preço fixo. Gorjetas não são necessárias. Queres entrar?"
+04DE|9|"Excelente! Aqui está tua chave!
+04DE|10|"Tuas mãos estão cheias demais para carregar a chave!"*
+04DE|11|"O que estás tentando aprontar? Não tens 300 moedas de ouro!"*
+04DE|12|"Bem, fica para outra hora, então! Não te arrependerás se vieres! Vale muito o preço."*
+04DE|13|"Entra! Por favor, relaxa! Diverte-te! Permite que um de nossos anfitriões ou anfitriãs torne tua estadia mais confortável. 
+04DE|14|Ele nota teu medalhão. "Membros da Irmandade são especialmente bem-vindos!"
+04DE|15|Irmandade
+04DE|16|"Por favor! Sente-te em casa. Se quiseres uma bebida, avisa-me."
+04DE|17|"Uhm, espera um minuto. Quantos anos tens, garoto?"*
+04DE|18|"Uhm, dezoito."*
+04DE|19|"Não pareces ter dezoito."*
+04DE|20|"Está bem, tenho dezesseis."*
+04DE|21|"Também não pareces ter dezesseis. Bem, deixa para lá. Podes entrar. Mas certifica-te de que a gerência não te veja." Glenno coça a cabeça. "Sim, mas... não! Eu sou a gerência! Está bem, entra. Só não causes problemas."*
+04DE|22|"Isso aí! Garotas!"*
+04DE|23|Iolo sussurra para ti: "Acho que o jovem Spark aprendeu muito enquanto se aventurava contigo!"*
+04DE|24|bebida
+04DE|25|Os Banhos
+04DE|26|"Por favor, vem visitar-nos no final da noite, quando nossos anfitriões e anfitriãs estão aqui!"
+04DE|27|"Os Banhos existem para o prazer dos visitantes de Buccaneer's Den. Podes banhar-te em nossas piscinas termais. Podes relaxar em nossa Sala Comunitária e socializar com nossos atraentes anfitriões ou anfitriãs. Podes beber bons vinhos e cervejas. Podes apreciar nossa coleção de belas obras de arte. Podes... escapar para um mundo de sonhos!"
+04DE|28|belas obras de arte
+04DE|29|Sala Comunitária
+04DE|30|anfitriões
+04DE|31|piscinas termais
+04DE|32|"Eles vieram de toda a Britannia para atender a todos os teus desejos! Eu, Glenno, assegurei-lhes que Os Banhos são o estabelecimento mais prestigiado de seu tipo em qualquer lugar do mundo conhecido. Provavelmente é o único estabelecimento de seu tipo no mundo conhecido!"
+04DE|33|"A água tem garantia de ser pura, morna e purificadora."
+04DE|34|"Podes deitar-te confortavelmente entre as muitas almofadas e travesseiros macios. Conhece teu vizinho. Conhece teu vizinho 'muito bem'!"
+04DE|35|"Ah, sim, aquelas são obras-primas eróticas do pincel do artista britâniano Glen Johnson. Nota como as curvas naquela ali são extremamente naturalistas, não concordas?"
+04DE|36|"Sim, sou um membro. Se não fosse pela Irmandade, eu não seria o gerente dos Banhos! Servi bem ao grupo, confiei em meus muitos irmãos, busquei a unidade e... bem, meu mérito precedeu minha recompensa! E tudo isto... foi minha recompensa!" Glenno sorri como se fosse um gato que acabou de engolir um rato.
+04DE|37|recompensa
+04DE|38|"Sim, a Irmandade me deu este lugar. Eles são os donos disto, sabes." De repente, Glenno leva a mão à boca, como se tivesse dito algo que não deveria. "Quero dizer, a Irmandade só é dona da -terra- onde foi construído. Eu -construí- Os Banhos com o dinheiro com o qual fui recompensado pela Irmandade. Então, chega disso -- diverte-te. Devo cuidar dos negócios!" Com isso, Glenno se afasta de ti.*
+04DE|39|"Saindo tão cedo?"*
+04DE|40|@Vinho e mulheres!@
+04DE|41|@Precisas de uma garota, marujo?@
+04DE|42|@Que tal um garanhão, dama?@
+04DE|43|@Relaxa aqui nos Banhos!@
+04DF|1|Avatar
+04DF|2|A mulher olha para cima surpresa e diz: "Não estou trabalhando no momento e peço-te que respeites minha privacidade. Se desejas falar comigo, vem aos Banhos no final da noite."*
+04DF|3|adeus
+04DF|4|ofício
+04DF|5|nome
+04DF|6|Esta mulher atraente olha para ti com surpresa e diz: "Querido, acabaste de te divertir, não foi? Por favor, volta quando estiveres descansado."*
+04DF|7|Vês uma bela jovem com um ar tropical.
+04DF|8|"Olá, bonitão!
+04DF|9|"Olá, querido. Tens certeza de que não queres falar com Roberto?"
+04DF|10|"Está bem, docinho. O que quer que esquente teu sangue..."
+04DF|11|"Então é melhor falares com ele! Ele provavelmente faz mais o teu gosto."*
+04DF|12|"Qual é o teu nome?"
+04DF|13|"Como estás, 
+04DF|14|? Estou tão feliz em te conhecer!"
+04DF|15|"Olá, 
+04DF|16|."
+04DF|17|"Oh, por favor! Mais um Avatar, não!"
+04DF|18|Martine respira fundo e então sorri.
+04DF|19|"Bem, querido, não importa quem sejas. Vamos nos divertir de qualquer maneira."
+04DF|20|"Olá novamente, 
+04DF|21|", diz Martine.
+04DF|22|"O nome que uso aqui é Martine. Tu entendes..." Ela pisca para ti.
+04DF|23|"Querido, meu ofício é fazer-te feliz.
+04DF|24|"Meu caro, meu ofício é servir-te.
+04DF|25|"É importante que estejas confortável enquanto visitas Os Banhos."
+04DF|26|confortável
+04DF|27|Os Banhos
+04DF|28|"É um lugar fabuloso para trabalhar. Eu simplesmente adoro. Não trabalharia em nenhum outro lugar. Tenho mais ouro do que jamais poderia gastar."
+04DF|29|Martine manda um beijo para ti. "Conheço muitos tipos de pessoas interessantes, também!"
+04DF|30|"Tens muitas opções. Poderíamos nadar em nossas piscinas termais. Ou eu poderia fazer uma massagem em ti. Ou poderíamos simplesmente conversar.~~"Mas se queres mesmo me conhecer melhor, deveríamos visitar a Sala Comunitária..."
+04DF|31|Sala Comunitária
+04DF|32|conversar
+04DF|33|massagem
+04DF|34|nadar
+04DF|35|"Queres juntar-te a mim na Sala Comunitária?"
+04DF|36|Martine te conduz a uma sala privada.~~"Na verdade não é uma Sala Comunitária coisa nenhuma. Estaremos completamente a sós!"~~ Um tempo depois, após a mulher ter te mostrado mais truques do que um mago de rua trapaceiro, emerges da Sala Comunitária um Avatar muito mais feliz.
+04DF|37|"Tudo bem, querido."
+04DF|38|Martine te ajuda com tuas roupas e te conduz para a água morna da fonte termal. A sensação é fabulosa e adorarias ir dormir; mas sabes que tens uma missão a concluir. Depois de um tempo, Martine te ajuda a sair da água e te vestes.
+04DF|39|Martine te ajuda com tuas roupas e te conduz a uma mesa confortável. Deitas de bruços e a mulher habilmente amassa e massageia teus músculos doloridos, levando-te lentamente a um estado de esquecimento. Depois de um tempo, Martine te ajuda a levantar e te vestes.
+04DF|40|Martine sorri. "Por mim está ótimo, querido. Aposto que tens muitas histórias para contar sobre tuas aventuras, sim? Dize-me! Já estiveste nas passagens secretas nas montanhas? Sabias que estão todas conectadas? Sei que há uma porta secreta que dá direto nos fundos deste prédio!" Ela sussurra: "Acredito que a entrada seja pela Casa de Jogos."~~Tu e Martine falam sobre vários outros assuntos até perceberes que passaste tempo demais no balneário. Há uma missão a concluir!
+04DF|41|"Espero ver-te novamente em breve, querido!"
+04DF|42|Martine manda um beijo para ti.*
+04DF|43|Martine acena em despedida.*

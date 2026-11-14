@@ -1,0 +1,693 @@
+0403|1|adeus
+0403|2|ofício
+0403|3|nome
+0403|4|"Lamento, não me junto a ladrões."
+0403|5|"Está bem, suponho que tenhas aprendido a lição. Voltarei ao grupo."
+0403|6|Amber
+0403|7|sossegar
+0403|8|sair do grupo
+0403|9|entrar no grupo
+0403|10|Teu velho amigo Shamino está diante de ti e te maravilhas ao ver que ele finalmente chegou ao que alguns chamariam de 'meia-idade'.
+0403|11|"Sim, 
+0403|12|?" pergunta Shamino.
+0403|13|Teu amigo olha para ti como se tivesses perdido o juízo. "Sou Shamino. -Sha-mi-no-."
+0403|14|"Eu esperaria que fosse aventurar-me contigo! Estou farto de perambular por Britain. Há muito que poderíamos estar realizando! Onde estiveste, afinal?"
+0403|15|"Mas por favor, diz-me o que te traz aqui!"
+0403|16|crime em Trinsic
+0403|17|realizando
+0403|18|Britain
+0403|19|"Bem, não sei se estás ciente, mas estamos tendo muitos problemas com a magia em geral, e com os Portais Lunares."
+0403|20|Portais Lunares
+0403|21|magia
+0403|22|"Sim, tenho estado em Britain ultimamente, tentando encontrar trabalho. Sabes que as aventuras surgem com pouca frequência. É preciso encontrar -outras- distrações. O que me lembra... tenho teu relógio de bolso."
+0403|23|relógio de bolso
+0403|24|distrações
+0403|25|"Tu o deixaste na última vez em que visitaste Britannia. Aqui está."
+0403|26|Shamino entrega-te o relógio de bolso.
+0403|27|"Opa. Tuas mãos estão cheias demais para pegá-lo. Pergunta-me sobre ele mais tarde."
+0403|28|"Já te dei o relógio de bolso, 
+0403|29|. Espero que não o tenhas perdido de novo!"
+0403|30|"O de sempre. Não vejo nossos velhos amigos com frequência, e Lord British raramente encontra trabalho para mim. Certamente não tenho tempo para mulheres ou bebida -- amadureci um pouco."*
+0403|31|"Cof, ouvi algo sobre uma atriz, não?"*
+0403|32|"O que sabes disso?"*
+0403|33|"
+0403|34|, pergunta-lhe sobre 'Amber'."*
+0403|35|"És um porco, Iolo."
+0403|36|Lord British
+0403|37|amigos
+0403|38|"Sugiro que vás imediatamente vê-lo!"*
+0403|39|"Ainda bem que não pareço tão envelhecido quanto -ele-!"
+0403|40|"Queres dizer Iolo e Dupre, presumo?"
+0403|41|Dupre
+0403|42|Iolo
+0403|43|"Queres dizer aquela desculpa esfarrapada de arqueiro?"*
+0403|44|"Cuidado com o que dizes, patife!"*
+0403|45|"Sim, esse é o Iolo!"
+0403|46|"Certamente ele está por aí em algum lugar. Onde o deixaste pela última vez?"
+0403|47|"Queres dizer aquele mulherengo e beberrão incorrigível?"*
+0403|48|"Não te esqueças de que meu simples polegar pode esmagar tua cara como um doce macio."*
+0403|49|"Sim, esse é o Dupre!"*
+0403|50|"É -Sir- Dupre para ti!"*
+0403|51|"Sir Vomito? Disseste Sir Vomito?"*
+0403|52|"Du-pre-!"*
+0403|53|"Perdoa-me, Sir Vomito!"*
+0403|54|"Não vou mais ouvir isso."*
+0403|55|"Creio que ele está em Jhelom."
+0403|56|"Ele deve estar por aí em algum lugar!"
+0403|57|Shamino parece aliviado. "Estou -tão- feliz que me tenhas pedido isso." Ele reúne seu equipamento e prepara-se para te seguir.
+0403|58|"Hmmm. Não gosto de grandes multidões. Esperarei até que teu grupo seja menor antes de me juntar."
+0403|59|"Hmmm. Queres apenas que eu espere aqui ou queres que eu vá para casa?"
+0403|60|ir para casa
+0403|61|esperar aqui
+0403|62|"Muito bem. Aguardarei teu retorno."*
+0403|63|"Realmente detesto isso, mas se insistes." Shamino recolhe seus pertences a contragosto.*
+0403|64|Shamino escuta enquanto lhe contas a história. "Eu ficaria honrado em juntar-me e ajudar-te a investigar este assunto."
+0403|65|"Estou perplexo com a incapacidade deles de funcionar adequadamente."
+0403|66|"É uma pena que estejas isolado aqui."
+0403|67|"A magia por toda Britannia parece estar perturbada. Diga-se, lembras-te de Nicodemus na grande floresta? Ele enlouqueceu e está terrivelmente tolo. Talvez devêssemos visitá-lo."
+0403|68|"Não funciona bem. Não compreendo."
+0403|69|"Provavelmente funcionará extremamente bem agora, 
+0403|70|."
+0403|71|Vês um brilho nos olhos de Shamino quando mencionas o nome dela. Ele está obviamente apaixonado.~~"Ela é uma atriz que conheço."
+0403|72|"Aquela mulher! Ela não consegue entender que preciso das minhas aventuras! Não posso sossegar. -Ainda-! Em breve, talvez."~~Shamino parece preocupado. "Amadureci. Um pouco."
+0403|73|Shamino curva-se levemente.*
+0407|1|adeus
+0407|2|ofício
+0407|3|nome
+0407|4|sair do grupo
+0407|5|Vês um homem elegante e esguio, vestido com estilo e muita desenvoltura.
+0407|6|"Como posso ajudar-te, 
+0407|7|?" pergunta Sentri.
+0407|8|"Não te lembras de mim? Sou Sentri! Já nos aventuramos juntos no passado!"
+0407|9|"Quando não estou me aventurando com velhos amigos, sou treinador em Britain. Especializo-me em combate com espadas. Sou muito bom nisso, como deves lembrar."
+0407|10|"Mas eu largaria tudo para me juntar ao teu grupo se não estiveres sobrecarregado demais."
+0407|11|entrar no grupo
+0407|12|amigos
+0407|13|treinar
+0407|14|espadas
+0407|15|Britain
+0407|16|"Não vejo muito nossos velhos amigos Iolo, Shamino ou Dupre."
+0407|17|Dupre
+0407|18|Shamino
+0407|19|Iolo
+0407|20|Sentri saca sua espada tão rápido que parece um relâmpago. Ele faz alguns movimentos elegantes, cortando o ar com a lâmina. "Nenhum inimigo ficará de pé depois que eu acabar com ele!"
+0407|21|Sentri curva-se. "Estou muito contente em juntar-me ao teu grupo."
+0407|22|"Gosto de grupos pequenos, Avatar. Estás viajando com um grupo grande demais para o meu gosto. Se perderes alguém pelo caminho, volta e terei prazer em juntar-me a ti."
+0407|23|"Queres que eu espere aqui ou vá para casa?"
+0407|24|ir para casa
+0407|25|esperar aqui
+0407|26|"Muito bem. Esperarei aqui até que retornes."*
+0407|27|"Adeus, 
+0407|28|. Se precisares de meus serviços novamente, terei o maior prazer em atender."*
+0407|29|"Estou ficando cansado do lugar. Está passando por dores de crescimento das quais a burguesia não tem ciência. Nem tudo é tão sereno quanto os nobres apresentam."
+0407|30|não é sereno
+0407|31|"Bem, por exemplo, tenta ir a uma das cidades menores, digamos, Paws. É um lugar de gente pobre. Fede, também. E fica logo além dos limites de Britain. Mais dinheiro deveria ser investido para melhorar a terra como um todo, não apenas construindo prédios novos na capital. Não sei o que Lord British está pensando!"
+0407|32|Lord British
+0407|33|"Minha taxa é de 30 moedas de ouro por sessão de treinamento. Está bem assim?"
+0407|34|"Então roubarei outra pessoa!" Sentri ri alto.
+0407|35|"Receio que devo manter minha política de treinar apenas durante meu horário de trabalho. Isso se aplica a -todos- os meus amigos."
+0407|36|"Como sou membro do teu grupo, eu te treinarei de graça!"
+0407|37|"Como estás, amigo? Pareces estar precisando de um pouco de treinamento tu mesmo!"*
+0407|38|"Que é isso? Todo mundo zomba do meu físico!"*
+0407|39|"Não estou zombando, Iolo. Estou falando sério!" Sentri ri.
+0407|40|"Sinto falta daquele sujeito!"
+0407|41|"Diga-se, Shamino, ainda passas o tempo vestindo roupas de mulher?"*
+0407|42|"-O quê-?!?!"*
+0407|43|"Ou estás desperdiçando tua vida num covil de curandeiro, agora que estás na meia-idade?"*
+0407|44|"Cuidado, amigo. Essas são palavras de briga!"*
+0407|45|Sentri dá um soco amigável em Shamino. "E é só isso que elas são, meu caro amigo. Palavras! É bom ver-te!"
+0407|46|"Seria bom compartilhar uma piada ou duas com ele!"
+0407|47|"Ah, meu bom amigo Dupre! Tens alguma boa cerveja contigo?"*
+0407|48|"Estás brincando? Eu -sempre- tenho cerveja!"*
+0407|49|"Então deveríamos tomar um pouco antes que outra pessoa o faça!"
+0407|50|"Seria um prazer. Contudo, devo ser prudente e guardar a cerveja para quando precisarmos dela."*
+0407|51|Sentri apalpa a cabeça de Dupre. "Estás te sentindo bem, Dupre? Ou o título de cavaleiro fez algo ao teu cérebro?"
+0407|52|"Não, mas eu ficaria feliz em parar numa taberna e dividir algumas canecas contigo!"*
+0407|53|"Mmmm! Parece-me ótimo! Na próxima vez que passarmos por um lugar, vamos parar!"
+0407|54|"Quero ver aquele encrenqueiro imprestável! Ele agora é cavaleiro, ouvi dizer! Sir Dupre, veja só!"
+0407|55|"Nunca o vejo muito. Ele fica naquele castelo dele o tempo todo. Nunca sai. Não admira que não faça ideia do que está acontecendo neste país."
+0407|56|"Até mais tarde."*
+0409|1|adeus
+0409|2|ofício
+0409|3|nome
+0409|4|sair do grupo
+0409|5|Henry
+0409|6|relicário
+0409|7|forasteiros
+0409|8|Vês tua velha companheira Katrina parecendo apenas ligeiramente mais velha do que quando a viste durante tua última visita.
+0409|9|"Olá novamente, 
+0409|10|!" Katrina cumprimenta-te com um sorriso.
+0409|11|"Ora," ela pisca para ti, "sei que faz muito tempo, mas certamente não podes ter esquecido de mim. Sou Katrina. Uma de teus velhos companheiros."
+0409|12|Vocês compartilham uma risada amigável em seu reencontro.
+0409|13|tempo
+0409|14|velhos companheiros
+0409|15|"Ah, sim, Iolo, Shamino e Dupre."
+0409|16|Dupre
+0409|17|Shamino
+0409|18|Iolo
+0409|19|"Embora haja uma vasta diferença em como o tempo passa em nosso mundo e neste, tenho certeza de que envelheci ao menos um pouco," diz ela agradavelmente.
+0409|20|"Ora, depois da última vez que te acompanhei em tuas aventuras, estabeleci-me na vida pacata de pastora em New Magincia."
+0409|21|New Magincia
+0409|22|pastora
+0409|23|"Se tiveres necessidade de mim, eu poderia juntar-me ao teu grupo novamente."
+0409|24|entrar no grupo
+0409|25|"Seguindo-te por aí, 
+0409|26|! Jamais sentirei falta de New Magincia!"
+0409|27|"Cuido do meu rebanho, e dos moradores da cidade também, quando precisam de mim."
+0409|28|"Seria uma honra, 
+0409|29|!"
+0409|30|"Prefiro grupos menores, Avatar. Talvez mais tarde."
+0409|31|"Queres que eu espere aqui ou devo ir para casa?"
+0409|32|ir para casa
+0409|33|esperar aqui
+0409|34|"Ficarei feliz em esperar aqui até que retornes."*
+0409|35|"Se achas melhor, eu irei. Se precisares de mim novamente, basta pedir."*
+0409|36|"Estamos isolados aqui. Não recebemos notícias do mundo lá fora. A vida é muito parecida com o que era na última vez que visitaste Britannia, há duzentos anos. Tenho muitos amigos aqui."
+0409|37|isolados
+0409|38|"É assim que gostamos daqui. Agora temos outros três forasteiros na ilha -- além de ti. É claro, dificilmente poderias ser chamado de forasteiro. Este é o maior número de visitantes que tivemos em anos.~~"Mas não temas, 
+0409|39|, raramente me sinto solitária."
+0409|40|visitantes
+0409|41|solitária
+0409|42|"Tenho muitos amigos aqui. Quando me sinto solitária, converso com Alagner, o Sábio, Russell, o construtor naval, ou Henry, o mascate."
+0409|43|Russell
+0409|44|Alagner
+0409|45|"Ele é um homem sábio que sabe muitas coisas e conta histórias maravilhosas. Alagner veio para cá para retirar-se do mundo exterior. Não sei por quê."
+0409|46|"Ele tem coração de marinheiro, alma de artista e mãos de artesão. Nunca viveu seu sonho de navegar pelo mundo. Seus navios fazem isso por ele."
+0409|47|"Henry tem sido um amigo muito querido há anos. Ele é um homem simples, mas bom, que não tem um pingo de ódio no coração por ninguém. Gosto tanto dele que lhe dei uma valiosa relíquia de família."
+0409|48|relíquia de família
+0409|49|"Como ele não tem muito dinheiro, dei a Henry meu relicário de ouro para que ele pudesse entregá-lo à sua amada Constance. Não tenho falado com ele ultimamente, mas devo confessar que estou preocupada com ele."
+0409|50|preocupada
+0409|51|"Logo depois que Henry partiu levando o relicário, vi os três forasteiros na ilha, caminhando na mesma direção."
+0409|52|"Os três visitantes vêm de Buccaneer's Den. Eu os conheci logo após a chegada deles e conversamos brevemente. Robin é o que se veste como um apostador e os outros dois, Battles e Leavell, parecem ser valentões."
+0409|53|"Iolo deveria estar em nosso grupo aventurando-se conosco."
+0409|54|"Como tens te mantido todos esses anos, Iolo?"*
+0409|55|"Os anos não foram tão generosos comigo quanto obviamente foram contigo, milady."*
+0409|56|"Ha! Vejo que ainda és um patife, Iolo."*
+0409|57|"Shamino deveria estar aqui conosco."
+0409|58|"É um fio grisalho que vejo em teu cabelo, Shamino?"*
+0409|59|"Não é! Onde?"*
+0409|60|"Talvez seja apenas um truque da luz."*
+0409|61|"Não posso evitar sentir um pouco de falta de Dupre. Não o vejo desde que foi sagrado cavaleiro."
+0409|62|"Sir Dupre, já terminaste teus estudos?"*
+0409|63|Dupre parece confuso. "Meus estudos, milady?"*
+0409|64|"De todos os vários estabelecimentos de bebida em Britannia!"*
+0409|65|"Oh, sim, claro, meus estudos! Continuar minha educação sempre foi da mais alta importância para mim."*
+0409|66|"Dias agradáveis, 
+0409|67|."*
+040A|1|Abraham
+040A|2|Elizabeth
+040A|3|s
+040A|4|valente guerreiro
+040A|5|nobre encantador
+040A|6|eremitas
+040A|7|limo
+040A|8|raposas
+040A|9|harpias
+040A|10|"Não precisamos nos preocupar com estas abelhas, desde que tenhamos algumas de minhas confiáveis flechas."
+040A|11|abelhas
+040A|12|Irmandade
+040A|13|"Saudações, viajante
+040A|14|."
+040A|15|vil enganador
+040A|16|adeus
+040A|17|ofício
+040A|18|nome
+040A|19|apresentar
+040A|20|"Eu sou Tseramed, o lenhador. Tu és um 
+040A|21|"Chamo-me Tseramed. Sois membros da Irmandade? Como te chamas?"
+040A|22|Avatar
+040A|23|"O Avatar! Que estranho acaso. Diz-me, Avatar, por qual nome és chamado?"
+040A|24|"Bem-vindo, 
+040A|25|"
+040A|26|Teu porte é nobre.
+040A|27|Talvez pudesses apresentar-me aos teus companheiros?"
+040A|28|"Não confio na Irmandade, e muito especialmente em 
+040A|29|"Não tenho apreço pela Irmandade. Falaremos disso quando eu te conhecer melhor."
+040A|30|"Sim. Talvez eu esteja me dirigindo ao ilustre 
+040A|31|?"
+040A|32|"Não faz muito tempo, a Irmandade começou a espalhar sua influência por toda Britannia.
+040A|33|"Nos primeiros dias, eles atraíram muitos jovens brilhantes e entusiasmados, entre eles meu amor, Lady M.
+040A|34|Uma mulher tão inteligente não poderia deixar de subir nas fileiras deles. Seu superior direto era 
+040A|35|.
+040A|36|Numa noite sombria, ela caiu gravemente enferma. Segundo amigos meus, 
+040A|37| proibiu-a de visitar o curandeiro local. Quando soube disso, ela já havia falecido.
+040A|38|Ela descansa agora para sempre no cemitério de Yew, que seu sono seja em paz. Vasculhei a terra atrás de 
+040A|39|, mas nunca encontrei minha presa. Na verdade, parece que toda vez que me aproximo de minha caça, eles já desapareceram! Minha busca nunca terminará de verdade."
+040A|40|Lady M.
+040A|41|Yew
+040A|42|tu manchas o título de Avatar!
+040A|43|"Canalha, 
+040A|44| não esqueci tua transgressão, nem o crime maligno que se seguiu a ela.
+040A|45|Ó alma negra como o breu!"
+040A|46|"A juventude é dela para sempre."
+040A|47|"Viajo contigo, 
+040A|48|, para ajudar-te com minha arte florestal."
+040A|49|floresta
+040A|50|"Sou apenas um humilde lenhador. Ganho meu sustento da floresta e encontro conhecimento em suas profundezas.
+040A|51|Explorei toda esta região."
+040A|52|conhecimento
+040A|53|"Como eu disse, minha arte florestal abrange toda esta floresta, até mesmo as cavernas na montanha."
+040A|54|cavernas
+040A|55|lugares secretos
+040A|56|Talvez apresentações sejam apropriadas primeiro.
+040A|57|Podemos conversar mais após as apresentações...
+040A|58|"A floresta é um lugar selvagem, mas um tanto domado nos últimos anos. Lá dentro, 
+040A|59|, ainda podes encontrar criaturas das quais só se fala em lendas."
+040A|60|criaturas
+040A|61|"Ao norte de minha cabana há uma fenda profunda nas montanhas. Lá dentro vivem abelhas de tamanho capaz de rivalizar com ovelhas ou cães de caça. Suas asas agitam as folhas ao voar, e elas zumbem com um ruído de fazer homens fugirem de medo."
+040A|62|"Alguns entraram para nunca mais voltar. Talvez ainda estejam lá... A morte é gananciosa e reserva um destino para aqueles de igual intenção."
+040A|63|morte
+040A|64|montanhas
+040A|65|"Por muitos anos morei junto às montanhas. Muitas léguas sumiram sob meus pés errantes. Às profundezas do pântano escuro eu fui, e aos cumes das montanhas. Conheço as árvores da floresta e os lugares secretos da terra."
+040A|66|pântano
+040A|67|"Ao norte do contraforte da montanha há um pântano denso. Limos mortais espreitam lá dentro, guardando uma fonte límpida. Ao redor, toda a água é fétida e nauseante.
+040A|68|Para dentro de tuas botas a mistura imunda se infiltrará, trazendo náusea e tontura. O viajante sábio usa botas de pântano em tais lugares.
+040A|69|Para leste, norte e oeste esse lamaçal é drenado. Através de Yew e passando pela Abadia corre o rio a oeste. Os outros dois curvam-se para o norte até o mar."
+040A|70|mar
+040A|71|Abadia
+040A|72|"Abadia da Empatia é seu nome correto, 
+040A|73|. Praticam artes antigas lá, sendo a mais antiga a fermentação e destilação de bebidas. A demanda pelos produtos deles é alta em Yew."
+040A|74|"Cidadãos de natureza reclusa sentem-se em paz lá. Dentro da floresta ficam seus prédios, muitos tão cobertos de vegetação que parecem parte da mata."
+040A|75|"A leste de minha morada a mata é fechada, mas um viajante conhecedor da floresta pode encontrar as casas lá."
+040A|76|"O mar! Suas ondas acalmam um humor agitado, mas sua fúria é inigualável. Pergunta àqueles que vivem nele! É uma dádiva viver junto a ele e colher sua safra natural. Lanço uma linha quando posso.
+040A|77|Tu te perguntas que mistérios o mar deve guardar?"
+040A|78|"Eu também me pergunto. Mas os feitos daqueles que viajam nele me são mais familiares. Já vi piratas desembarcarem na costa norte."
+040A|79|piratas
+040A|80|"Talvez não gostes tanto do mar quanto eu..."
+040A|81|"Talvez desembarquem para esconder seu saque na floresta. Nunca os segui."
+040A|82|"Saltando da costa ergue-se uma estreita cordilheira. Perigosos e afiados erguem-se os penhascos daquelas montanhas. As cavernas lá guardam perigo, e morte para os incautos."
+040A|83|"Morte para os gananciosos. Morte para qualquer um que roube dos moradores das cavernas."
+040A|84|"Sim. Tais que devorariam os incautos e deixariam os ossos limpos. Na floresta há harpias, e limo nas margens do pântano, e abelhas nas cavernas.
+040A|85|"Boa caça também vive na floresta: raposas e afins."
+040A|86|"Harpias! À batalha! Vamos matá-las imediatamente!"
+040A|87|"Um horror voador deformado. Não gostarias de encontrar uma."
+040A|88|"Um organismo perigoso é o limo esverdeado. Ácido ao toque, ele lança pseudópodes em sua presa a três passos de distância.
+040A|89|"Sem nunca dormir, não tem mente e é composto principalmente de substâncias venenosas. Ele engolfa e devora animais indefesos vorazmente."
+040A|90|"Ataca-o com fogo! O limo não tem defesa contra isso."
+040A|91|Vê como é lustroso o pelo daquela raposa.
+040A|92|"Astuta é a raposa, e arisca com os humanos. Jamais pertenceremos à floresta como elas pertencem.
+040A|93|"Abelhas como estas podem ser domadas com minhas flechas especiais!"
+040A|94|flechas
+040A|95|"Abelhas tais como nunca viste! Grandes como um lobo elas são, com asas que se estendem por mais de um palmo de comprimento.
+040A|96|Uma criatura picada por elas cairá num sono profundo, semelhante à morte."
+040A|97|"Cacei-as em muitas ocasiões, pois uso o veneno delas em minhas flechas. E gosto do mel delas. Talvez juntos possamos viajar até a caverna para pegar um pouco?"
+040A|98|entrar no grupo
+040A|99|"Eu fabrico minhas flechas com os ferrões de abelhas gigantes. Com elas pode-se pôr um inimigo para dormir."
+040A|100|Devo transformar estes ferrões em flechas?
+040A|101|Se quiseres, eu ficaria feliz em dar-te uma dúzia de minhas flechas especiais. Estás interessado?
+040A|102|"Usa-as com cuidado, pois mesmo um arranhão pode fazer alguém dormir!" diz ele, entregando-te 
+040A|103| flecha
+040A|104|"Talvez quando estiveres carregando menos peso eu possa entregá-las a ti."
+040A|105|"Muito bem, 
+040A|106|"Eu ficaria honrado, 
+040A|107|"Parece, 
+040A|108|, que já tens companheiros de viagem mais do que suficientes."
+040A|109|sair do grupo
+040A|110|"Queres que eu espere aqui ou devo ir para casa?"
+040A|111|ir para casa
+040A|112|esperar aqui
+040A|113|"Muito bem! Esperarei por ti!"*
+040A|114|. Passa bem."*
+040A|115|"Falando de cavernas e montanhas, há alguns que moram perto, ou talvez dentro, da caverna das abelhas. São eremitas."
+040A|116|"Um dia vislumbrei um homem e uma mulher nas profundezas da caverna enquanto caçava. Desde então, eu os vi duas vezes. Creio que são ex-cidadãos de Yew, embora eu não saiba como vivem em harmonia com as abelhas."
+040A|117|"Estas são as pessoas que eu vi!"
+040A|118|"Estas pessoas são os eremitas de que falei antes."
+040A|119|"Talvez aqueles eremitas ainda estejam morando na caverna."
+040A|120|"Isso me faz lembrar de uma história. Gostarias de ouvi-la?"
+040A|121|"Um dia, enquanto caminhava pela beira do pântano, deparei-me com uma cena estranha. Uma raposa estava encurralada num pequeno monte no meio do pântano, e por todo o redor do monte contorcia-se limo verde.
+040A|122|Lentamente o limo rastejou em direção à raposa, quando de repente a raposa trotou diretamente sobre a superfície da gosma!
+040A|123|Ilesa, a raposa disparou para dentro da mata, deixando o limo contorcendo-se para trás. Por isso imagino que as vítimas do limo sejam aquelas pegas dormindo, ou desprevenidas."
+040A|124|"Talvez outra hora."
+040A|125|"Perdoa-me, 
+040A|126|, mas teu semblante traz à minha mente uma estátua que vi certa vez. Era a imagem do antigo herói conhecido como o Avatar.
+040A|127|Não és tu essa mesma alma honrada?"
+040A|128|Aquele escultor fez-te justiça.
+040A|129|És muito mais bela do que qualquer imagem em pedra poderia retratar.
+040A|130|"Nobre herói, é uma honra conhecer-te. 
+040A|131|"Devo estar enganado. Adeus."
+040A|132|"^
+040A|133|, se te agradar, eu ficaria honrado em viajar contigo. Tenho habilidade com armas e posso oferecer-te meu conhecimento e minha arte florestal..."
+040A|134|"Até a próxima, 
+040A|135|."*
+040F|1|Vês uma mulher oriental de beleza estonteante. Ela está armada até os dentes.
+040F|2|"Desejas falar comigo novamente?" pergunta Eiko.
+040F|3|Detém tua mão!
+040F|4|adeus
+040F|5|ofício
+040F|6|nome
+040F|7|"Meu nome é Eiko."
+040F|8|"Não tenho ofício. Tenho uma demanda. Minha demanda é compartilhada com minha meia-irmã, Amanda."
+040F|9|demanda
+040F|10|"Estamos deixando esta masmorra agora que nossa demanda terminou."
+040F|11|Amanda
+040F|12|"Dezoito anos atrás, meu pai foi assassinado por um ciclope chamado Iskander Ironheart. Minha meia-irmã Amanda e eu somos suas únicas parentes vivas e juramos vingá-lo."
+040F|13|Iskander
+040F|14|pai
+040F|15|"Nosso pai era um mago chamado Kalideth. Ele trabalhava para encontrar a causa das perturbações nas ondas etéreas que vêm impedindo a magia de funcionar há mais de vinte anos, bem como a loucura que aflige todos os magos desde então."
+040F|16|"Nosso pai era um homem sábio e bondoso. Sua morte foi uma perda para toda Britannia." Ela funga.
+040F|17|"O assassino dele merece morrer."
+040F|18|"Nenhuma de nós sabia que a outra existia até depois da morte de nosso pai."
+040F|19|"Eu sempre senti como se tivesse uma irmã em algum lugar. Mas atribuía esses sentimentos à solidão natural que uma criança sente ao perder o pai. Descobrir uma sobre a outra foi a única coisa boa que me aconteceu desde a morte de meu pai."
+040F|20|"Sim, sei que não estou pronunciando corretamente. Entendo que ele tem um apelido mais humano que é, na verdade, uma tradução da antiga língua dos ciclopes. Mas não sei qual é."
+040F|21|Explicas a Eiko o que descobriste. Kalideth havia enlouquecido quando lutou com Iskander, e a fonte do que está causando os problemas com a magia e a mente dos magos foi o que realmente matou Kalideth!
+040F|22|"Então, se descobriste a verdadeira força que matou meu pai, minha vingança contra Iskander seria injusta."
+040F|23|"Como podes dizer isso? Pensei que fosses minha irmã? És uma traidora!"
+040F|24|"Adeus."
+04E9|1|adeus
+04E9|2|ofício
+04E9|3|nome
+04E9|4|Vês um jovem artista que acena para ti.
+04E9|5|"Sim?" pergunta Paul.
+04E9|6|"Eu sou Paul. Os nomes de meus colegas são Meryl e Dustin."
+04E9|7|"Nós encenamos um Auto da Paixão sobre a Irmandade. Custa apenas 2 moedas de ouro por pessoa para assistir. Se quiseres que o encenemos, por favor, diz."
+04E9|8|encenar
+04E9|9|Irmandade
+04E9|10|Auto da Paixão
+04E9|11|"Um Auto da Paixão é um conto de moralidade encenado no palco."
+04E9|12|"Seria muito mais simples assistir à peça."
+04E9|13|"Lamento dizer que estamos em nosso intervalo. Por favor, retorna à área do palco durante o horário normal."
+04E9|14|"Gostarias de ver nosso Auto da Paixão?"
+04E9|15|Paul pega teu ouro. "Agradecemos-te. Se quiseres acomodar-te, começaremos."
+04E9|16|"Oh, céus. Receio que não tenhas ouro suficiente para pagar pela apresentação. Outra hora, espero."*
+04E9|17|"Lamento. Parece que meus colegas atores não estão disponíveis. O Auto da Paixão fechou temporariamente."*
+04E9|18|"Outra hora, então, espero."*
+04E9|19|O ator curva-se para ti.*
+04E9|20|@Vê o Auto da Paixão!@
+04E9|21|@A Irmandade apresenta...@
+04E9|22|@Vem ver o Auto da Paixão!@
+04E9|23|@Nós te entreteremos!@
+04EA|1|Vês uma atriz de meia-idade com uma expressão muito séria. Ela não pode falar contigo porque está se concentrando em seu papel no Auto da Paixão. Talvez devas falar com Paul.*
+04EA|2|@Vê o Auto da Paixão!@
+04EA|3|@A Irmandade apresenta...@
+04EA|4|@Vem ver o Auto da Paixão!@
+04EA|5|@Nós te entreteremos!@
+04EB|1|Vês um ator baixo e atarracado de quarenta e tantos anos. Ele não pode falar contigo agora porque está se concentrando em suas falas para o Auto da Paixão. Talvez devas falar com Paul.
+04EB|2|@Vê o Auto da Paixão!@
+04EB|3|@A Irmandade apresenta...@
+04EB|4|@Vem ver o Auto da Paixão!@
+04EB|5|@Nós te entreteremos!@
+04ED|1|adeus
+04ED|2|ofício
+04ED|3|nome
+04ED|4|veneno
+04ED|5|Vês um homem mais velho, de ar muito autoritário, que olha para ti com preocupação pensativa.
+04ED|6|"Estou muito contente que tenhas vindo ver-me novamente," diz Kessler.
+04ED|7|"Meu nome é Kessler."
+04ED|8|"Administro a botica aqui em Britain."
+04ED|9|botica
+04ED|10|"Embora a função normal de um boticário seja administrar poções e reagentes mágicos, hoje em dia trabalho quase exclusivamente para Lord British tentando estudar um problema específico."
+04ED|11|problema
+04ED|12|estudar
+04ED|13|poções
+04ED|14|"Elas certamente não são uma invenção recente aqui em Britannia! Poções são líquidos que possuem certas qualidades mágicas usadas para todo tipo de propósito, como o tratamento de ferimentos e doenças. Tenho uma certa quantidade delas à venda, se estiveres interessado."
+04ED|15|comprar poções
+04ED|16|qualidades mágicas
+04ED|17|"Desde que os magos se tornaram tão ineficazes, fomos forçados a desenvolver outras formas de realizar todas as coisas que costumávamos depender dos magos para fazer. Infelizmente, muitos desses novos métodos ainda não foram testados."
+04ED|18|não testados
+04ED|19|"Ainda sabemos muito pouco sobre os efeitos da maioria das substâncias que usamos. Muitas causam mais problemas do que resolvem, ou reagem de forma diferente se tomadas em conjunto com outros elementos. Algumas podem fazer-te ficar dependente delas para tua saúde e outras podem simplesmente ser venenosas."
+04ED|20|"Estou estudando os efeitos de uma substância específica conhecida como veneno de cobra-prateada. Mas estou enfrentando várias dificuldades."
+04ED|21|dificuldades
+04ED|22|cobra-prateada
+04ED|23|"Como se pode deduzir pelo nome, é o veneno extraído da perigosa cobra-prateada. O fascínio que muitas pessoas possuem por essas criaturas criou uma grande curiosidade sobre o próprio veneno."
+04ED|24|curiosidade
+04ED|25|"Há quem afirme que os gárgulas tomam o veneno, o que resulta no aprimoramento deles em combate e coisas assim. Ora, isso pode ser apenas um mito, mas a curiosidade que as pessoas sentem é bem real."
+04ED|26|"Minha maior dificuldade é encontrar qualquer quantidade significativa de veneno de cobra-prateada. Mas não é de forma alguma minha única dificuldade."
+04ED|27|outras dificuldades
+04ED|28|encontrar
+04ED|29|"Se por acaso encontrares algum veneno de cobra-prateada, traze-o de volta para mim aqui. Eu te pagarei cinquenta moedas de ouro por cada frasco dele que puderes fornecer."
+04ED|30|"As pessoas precisam ser alertadas sobre o quão perigoso é o veneno de cobra-prateada. Para esse fim, desejo anunciar minhas descobertas perante Lord British e um consórcio de lordes e prefeitos, mas para fazer isso preciso primeiro terminar meu estudo."
+04ED|31|"Recentemente houve um aumento dramático no uso de uma substância muito estranha. As pessoas começaram a ingerir propositalmente o veneno da cobra-prateada."
+04ED|32|ingerir
+04ED|33|"A cobra-prateada produz um veneno extremamente tóxico, mas quando tomado em quantidades menos que letais, causa uma variedade de efeitos estranhos."
+04ED|34|efeitos
+04ED|35|"Por algum tempo o veneno aumentará o desempenho físico e mental da pessoa, permitindo que trabalhe mais duro, por exemplo. Mas depois que os efeitos passam, ele prejudicará o usuário permanentemente."
+04ED|36|prejudicar
+04ED|37|"Primeiro faz o usuário sentir-se extremamente cansado e acaba causando a descamação da pele. O veneno é uma substância perigosa e não deves consumi-lo sob nenhuma circunstância."
+04ED|38|"Não tens nenhum frasco de veneno!"
+04ED|39|Kessler examina o frasco cuidadosamente.
+04ED|40|Kessler examina os frascos cuidadosamente.
+04ED|41|Ele olha para ti e assente. "Isto é de fato veneno de cobra-prateada. Eu te pagarei 50 moedas de ouro por frasco. Tudo bem?"
+04ED|42|Kessler abre sua bolsa e paga-te 
+04ED|43| moedas de ouro.
+04ED|44|"Estás sobrecarregado demais para carregar mais dinheiro."
+04ED|45|"Vejo que tens uma quantidade de veneno de cobra-prateada em tua posse. Talvez devêssemos conversar mais."
+04ED|46|"Muito bem."
+04ED|47|"A Botica está fechada. Abre do meio-dia até a meia-noite. Podes retornar então."
+04ED|48|"Sempre mantenho um estoque fresco de ingredientes e um inventário de poções preparadas caso alguém precise delas. Gostarias de comprar uma?"
+04ED|49|"Não deixes de voltar se algum dia precisares de poções."
+04ED|50|"Foi bom falar contigo, 
+04ED|51|."*
+04EE|1|adeus
+04EE|2|ofício
+04EE|3|nome
+04EE|4|O homem diante de ti espreguiça-se e inspira profundamente.
+04EE|5|"Dia glorioso, 
+04EE|6|." Perrin abre um sorriso.
+04EE|7|"Por favor, 
+04EE|8|, chama-me Perrin. Resido aqui na Abadia da Empatia."
+04EE|9|Abadia da Empatia
+04EE|10|"Sou um erudito, 
+04EE|11|. Queres treinamento no reino dos livros?"
+04EE|12|"Meu preço é 45 moedas de ouro por cada sessão de treinamento, mas também te ensinarei o pouco que sei sobre magia. Isto é aceitável?"
+04EE|13|"Muito bem, 
+04EE|14|."
+04EE|15|"Perdoa-me, sou um pouco zeloso demais em minha busca por estudantes. Espero que retornes no futuro."
+04EE|16|"Este é um local agradável. Gosto da privacidade, que me dá a chance de estudar quando preciso. A Fraternidade fica do outro lado da estrada, e estou perto de uma curandeira. Além disso, comecei um estudo sobre os efeitos de lidar com a morte para agentes funerários. Estou usando Tiery como estudo de caso."
+04EE|17|Tiery
+04EE|18|curandeira
+04EE|19|Fraternidade
+04EE|20|"Essa é a abadia. Os monges que residem lá são famosos por sua habilidade de produzir um vinho requintado. Perto dali ficam o Alto Tribunal e uma prisão."
+04EE|21|prisão
+04EE|22|Alto Tribunal
+04EE|23|vinho
+04EE|24|"Deverias experimentar um pouco. Os monges o produzem há mais de trezentos anos!"
+04EE|25|"O oficial de lá chama-se Sir Jeff. Pelo que ouço, ele comanda tudo com mão de ferro. Não invejo o carcereiro que trabalha com ele. Deve ser extremamente difícil ficar perto de um disciplinador tão rígido o dia inteiro."
+04EE|26|"Fica logo atrás do tribunal. E," ele sorri, "tenho orgulho de dizer que essa é pelo menos uma coisa sobre a qual não sei nada."
+04EE|27|"Ele é o agente funerário que mora logo ao norte da Fraternidade."
+04EE|28|"Ainda não a conheci, mas sei que ela ama os animais. Já a vi brincando com os cervos e esquilos que habitam esta região."
+04EE|29|"Adeus, 
+04EE|30|. Muita sorte em tuas jornadas."*
+04EF|1|Diante de ti está um homem magricela com um sorriso bobo no rosto. Ele segura uma lanterna numa mão e uma colher suja na outra.
+04EF|2|"Olá, novamente," diz Owings. Ele sorri e toca a aba de seu capacete de mineração para ti.
+04EF|3|adeus
+04EF|4|ofício
+04EF|5|nome
+04EF|6|"Meu nome é Owings," diz ele, dando-te um rápido aperto de mão sacudido. "Prazer em conhecer-te."
+04EF|7|"O nome do meu parceiro é Malloy."
+04EF|8|"Tu já conheces meu parceiro, Malloy."
+04EF|9|"Eu faço o que ele faz." Owings aponta o polegar para Malloy, que cava ao seu lado. O homem gordo está tentando cinzelar a parede de rocha usando apenas uma colher. O polegar de Owings o atinge nas costas.
+04EF|10|Malloy olha para ti e dá um aceno amigável enquanto vai se levantar. Ao fazer isso, ele bate a cabeça. Ouves uma pancada alta. Ele diz: "Oooooooohh!" bem alto. Seu grito ecoa por toda a extensão da galeria da mina. Podes sentir a poeira das rachaduras no teto pousando em teu ombro.*
+04EF|11|Owings de repente parece muito nervoso e joga ambos os braços sobre a cabeça. Há um estrondo terrível e sentes o chão sob teus pés começar a tremer. Após um momento, o tremor diminui. Ambos parecem muito aliviados.*
+04EF|12|Malloy leva uma das mãos à cabeça machucada e tateia o chão com a outra. Ele acaba encontrando e pegando um capacete metálico de mineração. Com cuidado, coloca-o sobre a cabeça, que ainda parece doer. Podes ver que o topo da cabeça de Malloy mal cabe nele.*
+04EF|13|"Permite-me reformular isso. Eu faço o que ele faz, exceto que eu sempre usa meu capacete." Com isso, Owings assente com força, jogando a cabeça para cima e para baixo. Isso faz seu capacete cair sobre os olhos.*
+04EF|14|Malloy olha para ti e para Owings, fazendo para ambos uma careta emburrada e incrédula.*
+04EF|15|olhos
+04EF|16|capacete
+04EF|17|tremor
+04EF|18|"Normalmente estou cavando, mas ultimamente não consigo encontrar meu parceiro Malloy. Então suponho que meu ofício seja procurá-lo. Para onde será que ele foi?"
+04EF|19|Owings põe a mão em teu ombro e leva um dedo aos lábios. "Shhhhh! Fica bem quieto! Este é um túnel antigo. Mikos, o capataz, diz que qualquer barulho alto repentino pode provocar um desmoronamento!"*
+04EF|20|Malloy volta a cavar. O esforço do trabalho faz seu capacete cair. Ele suspira, pega-o, coloca-o de volta e retorna ao trabalho. Quase imediatamente ele cai de novo. Ele o coloca de volta. Cai. Ele o coloca de volta. Malloy grunhe e suspira. Cai. Desanimado, ele o coloca de volta. Isso acontece tantas e tantas vezes que é quase doloroso assistir. Finalmente, Malloy apenas deixa o capacete largado lá e tem um acesso de raiva. Ele treme e morde a própria mão para não gritar de frustração.*
+04EF|21|Owings aproxima-se de Malloy e leva o dedo aos lábios. "Shhhhhh!" Olhando para baixo, Owings vê o capacete de Malloy no chão. "Não te lembras de Mikos te dizendo para sempre usar teu capacete?" diz ele. Owings o pega e limpa a poeira. Ele o empurra no topo da cabeça dolorida de Malloy, fazendo Malloy franzir o rosto de dor. "Não precisa me agradecer!" diz Owings. Com isso, ele sacode a cabeça para cima e para baixo, fazendo a frente de seu capacete cair sobre os olhos. Ele estende os braços às cegas.*
+04EF|22|Malloy olha para Owings e para ti, fazendo para ambos uma careta emburrada.*
+04EF|23|Estendes a mão e empurras o capacete de Owings para trás para que não cubra mais seus olhos. Ele sorri para ti, agradecido. Ele tira o capacete para coçar o topo da cabeça. Coloca-o de volta e ele imediatamente inclina-se de novo sobre os olhos.*
+04EF|24|Malloy observa isso, dá um sorriso afetado e balança a cabeça lentamente.*
+04EF|25|capacete de Owings
+04EF|26|"Mikos, o capataz desta mina, disse-nos para sempre usar um capacete. É muito importante. Nós dois até enviamos um capacete de mineração para Lord British. Um homem engraçado vestido igualzinho ao Avatar contou-nos como Lord British havia sido atingido na cabeça por objetos que caíram - duas vezes! Então enviamos um capacete para ele."*
+04EF|27|Parece que Malloy não aguenta mais ficar de fora da conversa. "Foi ideia -minha- enviar o capacete a Lord British," diz ele orgulhosamente. "Embora ainda não tenhamos recebido resposta dele sobre isso, tenho certeza de que encontrará alguma maneira de nos agradecer." O capacete de Malloy cai e ele fica parado ali por um longo tempo antes de recuperar a compostura para pegá-lo novamente.*
+04EF|28|"És uma pessoa bondosa por arrumar meu capacete para mim," diz Owings, dando-te um grande sorriso.
+04EF|29|Vês Malloy olhar com muita desconfiança para o capacete de Owings. "Estás usando meu chapéu!" Ele solta um "Hmmmf!" rosnado e arranca o capacete da cabeça de Owings. Malloy tira o seu capacete, jogando-o displicentemente no chão. Em seguida, coloca o capacete de Owings. Cabe-lhe perfeitamente. Malloy abre para vocês dois um grande sorriso condescendente. Com um aceno seco, vira-se para voltar ao trabalho.*
+04EF|30|Owings olha para Malloy e depois de volta para ti. Ele está muito confuso. "Isso não foi muito legal, Malloy! Pegaste meu chapéu!" O rosto de Owings fecha-se numa grande carranca. Seu lábio inferior começa a tremer.
+04EF|31|meu chapéu
+04EF|32|Owings estica-se e tira o capacete de mineração da cabeça de Malloy com tanto cuidado que ele não percebe. Owings coloca o capacete de volta com uma risadinha sorrateira de triunfo. Apontando para o chapéu, ele dá tapinhas nas costas de Malloy para mostrar o que fez.*
+04EF|33|Malloy para de cavar e vai se levantar. Ao fazer isso, bate a cabeça no teto. Mais uma vez, faz uma pancada alta. Malloy diz "Oooooh!" Depois de sacudir a cabeça para clarear as ideias, dá um passo lento na direção de Owings. Ele está muito irritado - tão irritado que não percebe que pisou dentro do outro capacete e que este ficou preso em seu pé. Pegando sua colher, ele dá um golpe no nariz de Owings com ela.*
+04EF|34|Ao ser atingido no nariz, Owings joga a cabeça para trás, fazendo seu capacete cair. "Ooh! Meu capacete!" grita ele.*
+04EF|35|Malloy está tão furioso que não consegue mais se conter. "Esse não é o teu capacete! É o meu capacete!" grita ele. Isso envia um eco estrondoso pela galeria da mina. Podes sentir uma chuva de poeira e pedras caindo. Há um estrondo baixo e uma vibração sinistra da terra. Owings e Malloy ficam tão assustados que, em pânico, trombam um no outro. O pé de Malloy - aquele com o capacete preso - escorrega e ele cai sentado no traseiro. Ambos cobrem a cabeça na expectativa de um enorme desmoronamento.*
+04EF|36|desmoronamento
+04EF|37|Após alguns momentos de expectativa temerosa, o tremor diminui. O túnel ainda está de pé, intacto. "Achei que estava perdido!" diz Owings. Com isso, um grande pedaço de rocha cai do teto e acerta em cheio a cabeça de Owings. Faz uma pancada alta. Owings começa a fazer bico e a chorar como uma criança.
+04EF|38|Malloy aponta para Owings e ri até as lágrimas escorrerem pelo rosto. Olhando de relance para o teto, Malloy começa a tatear à procura de seu capacete. Finalmente, apalpando debaixo de si mesmo, ele puxa o capacete, em cima do qual havia caído! Olhando para o chapéu, Malloy descobre que seu peso o amassou. Está arruinado. Ele o coloca mesmo assim, parecendo extremamente ridículo, e suas lágrimas de riso transformam-se em lágrimas de tristeza. Agora, ambos desabam em ataques de choro infantil. Malloy olha para Owings e diz: "Esta é mais uma bela confusão em que nos meteste!"*
+04EF|39|Owings e Malloy, ambos incapazes de parar de chorar, acenam em despedida.*
+04EF|40|"Bom dia para ti, 
+04EF|41|."*
+04F0|1|adeus
+04F0|2|ofício
+04F0|3|nome
+04F0|4|"Eu te agradeço,
+04F0|5|. Verdadeiramente possuis grande honra! Espero um dia poder retribuir-te por tua bondade!"*
+04F0|6|És recebido por um homem com uma expressão azeda.
+04F0|7|"Humpf," diz Anton.
+04F0|8|"Eu," diz ele coçando o nariz, "sou Anton, não que te importasses comigo. A menos, é claro, que estejas prestes a colocar-me no tronco."
+04F0|9|*
+04F0|10|"Sê educado, Anton. Tenho certeza de que 
+04F0|11| tem verdadeiro interesse em teu nome."
+04F0|12|tronco
+04F0|13|importasses
+04F0|14|"Que tipo de pergunta maldita e estúpida é essa? Estou na prisão! Que tipo de ofício eu poderia ter?"
+04F0|15|"É, pergunta estúpida."
+04F0|16|"Relaxa, Anton. Tenho certeza de que terás um ofício novamente bem cedo." Ele se vira para ti.~~"Ele era aprendiz do sábio Alagner, que lhe pediu para descobrir informações sobre a Irmandade..."
+04F0|17|"Silêncio, tolo! Eles vão me matar com certeza, agora!" Ele olha para ti com desespero.*
+04F0|18|"Já te esqueceste, caro Anton? Tu divulgaste essa informação a eles há algum tempo."*
+04F0|19|"Divulguei?"*
+04F0|20|Ele assente.*
+04F0|21|Anton vira-se para o troll.~~"Divulguei?"*
+04F0|22|O troll assente.*
+04F0|23|"Oh, bem, então. Continua!"*
+04F0|24|"Como eu dizia, o instrutor dele o enviou para observar a Irmandade. É claro, ele foi descoberto e trazido para cá para ser torturado." Ele se vira de volta para Anton.~~"Não temas, contudo, Anton. Em pouco tempo estarás livre de novo, podendo retornar ao teu tutor, Alagner, e retomar teus estudos," diz ele, sorrindo.*
+04F0|25|Alagner
+04F0|26|Irmandade
+04F0|27|"Sim, é provável que me mantenham nele da próxima vez até eu apodrecer. Ou, no mínimo, até eu morrer com as chicotadas do troll."
+04F0|28|chicotadas
+04F0|29|eles
+04F0|30|"Estou sendo mantido aqui por espionagem, 
+04F0|31|. É uma acusação falsa, mas provavelmente vão me matar mesmo assim...."
+04F0|32|falsa
+04F0|33|espionagem
+04F0|34|"Bem, tão poucas pessoas se importam, na verdade."
+04F0|35|"Bem, certamente não sou culpado de tal ato!"
+04F0|36|"Pensar que eu buscaria informações por qualquer razão que não fosse aprimorar-me com conhecimento é mais do que absurdo! É... é... ridículo, isso sim!"
+04F0|37|"Ora, a Irmandade, 
+04F0|38|."
+04F0|39|"O troll me espanca muitas vezes durante o dia. Não conseguirei sobreviver por muito mais tempo."
+04F0|40|"Ora, ora, Anton, certamente não pode ser tão terrível assim. Afinal, a Irmandade está nos fornecendo um lugar para ficar e mais comida do que poderíamos... mais comida... Bem, eles também estão nos dando comida!"*
+04F0|41|"Ele é um sábio que reside em New Magincia. Talvez o homem mais instruído de toda Britannia! E agora," ele suspira, "não terei mais a oportunidade de colher conhecimento de seu volumoso acervo de sabedoria."
+04F0|42|"Ora, eles são um grupo maravilhoso de pessoas que buscam constantemente trazer saúde, felicidade e espiritualidade ao povo de Britannia."
+04F0|43|Com o dedo indicador, ele faz sinal para que te aproximes e baixa a voz.~~"Uma ova que são! Vou partir deste covil do mal assim que tiver a chance. E aconselho-te a fazer o mesmo!"
+04F0|44|"Não tenhas tanta pressa, 
+04F0|45|, pois o mundo como o conhecemos em breve deixará de existir."*
+04F1|1|"Vão embora, matadores de abelhas!"*
+04F1|2|adeus
+04F1|3|ofício
+04F1|4|nome
+04F1|5|Vês um homem nu que parece um pouco selvagem. Ele não está nem um pouco preocupado por estar sem roupas.
+04F1|6|"Hã?" pergunta Papa.
+04F1|7|"Eu sou Murray."
+04F1|8|"Mim Papa!" O homem abre um sorriso, revelando vários dentes faltando. Ele coça o traseiro despreocupadamente.
+04F1|9|Cadê tuas roupas?
+04F1|10|"Ei, que ofício? Estou me divertindo muito aqui. Deixa-me em paz!"
+04F1|11|O homem parece confuso. "Ofício? Mim sem ofício. Mim viver. Mim viver aqui com Mama. Não precisar ofício. Caverna dar tudo."
+04F1|12|caverna
+04F1|13|Mama
+04F1|14|"Elas me dão coceira, então não uso nenhuma."
+04F1|15|"Roupas?!" O homem ri com gosto e bate na barriga. "Sem roupas, sem roupas," garante-te ele, ainda rindo.
+04F1|16|"Bela dama, não é?" Ele te cutuca e pisca.
+04F1|17|"Mmm. Mama! Mim Papa. Ela Mama. Nós fazer zug-zug. Talvez um dia fazer Menino ou Menina!"
+04F1|18|"Adoramos a caverna. As abelhas não nos incomodam. Quando elas dormem, pegamos nosso mel. Assamos camundongos na fogueira. Eles não são nada maus. Deverias prová-los!"
+04F1|19|"Caverna boa pra nós. Nós ficar longe de abelhas. Elas não machucar nós. Nós não machucar elas. Nós pegar mel quando elas dormir. Nós comer camundongos na caverna. Assar eles na fogueira. Muito bom!"*
+04F1|20|"Acho que vou vomitar."*
+04F1|21|camundongos
+04F1|22|mel
+04F1|23|abelhas
+04F1|24|"Elas não vão te incomodar se não as incomodares."
+04F1|25|"Elas amigáveis se nós não machucar elas."
+04F1|26|O homem vê Tseramed e franze a testa. Ele aponta para ti em acusação. "Caçar abelhas?"
+04F1|27|"Vai embora!" O homem cospe em ti e se vira.*
+04F1|28|Ele aponta para Tseramed. "Ele caçador de abelhas! Vai embora!" O homem cospe em ti e se vira.*
+04F1|29|"Isto é uma farsa, eu te digo! Estas pessoas não são selvagens! São britannianos!"*
+04F1|30|"Ele me parece bem selvagem!"*
+04F1|31|amigáveis
+04F1|32|O homem esfrega a barriga e sorri, lambendo os lábios.~~ "Hummmmmmmmmmmmm!"
+04F1|33|O homem esfrega a barriga e estala os lábios com a boca.~~"Mmmmmmmmmmmmmmm!"
+04F1|34|"Claro. Elas conhecem a Mama e a mim. Somos amigos delas."
+04F1|35|O homem assente. "Elas conhecer Mama e mim. Nós amigos das abelhas. Abelhas deixar nós pegar mel quando abelhas dormir. Abelhas não gostar dar mel se abelhas acordadas."
+04F1|36|Mama e tu
+04F1|37|"Eu te disse. Estamos aqui há muito tempo."
+04F1|38|"Mama e mim morar na caverna desde bebês."
+04F1|39|"Avatar! Eles devem ter sido abandonados aqui! Ora, devem ser irmão e irmã!"
+04F1|40|bebês
+04F1|41|O homem assente. "Nós bebês então."
+04F1|42|És de Yew?
+04F1|43|Os olhos do homem se arregalam, ele percebe que estás falando sério e então revira os olhos para o chão.~~"Maldição! Está bem. Tu me pegaste. Tens razão. Mama e eu somos de Yew," o homem fala numa voz perfeita, ressoando inteligência. Ele então ri com gosto. "Mas nós te enganamos direitinho, não foi?!"
+04F1|44|Yew
+04F1|45|"Isso mesmo. Meu nome verdadeiro é Murray. Mama é na verdade Myrtle. Eu era um boticário totalmente licenciado na cidade até que o Conselho Fiscal de Britannia veio atrás de mim. Eles queriam arrancar até a camisa das minhas costas, então eu a dei para eles!
+04F1|46|"Desde então, Myrtle e eu preferimos viver aqui embaixo com as abelhas. A vida é tão... despreocupada aqui embaixo. Escolhemos viver com a natureza. Agora, se não te importas, vou isolar-me de ti e dizer-te adeus."*
+04F1|47|Papa sorri e acena.*
+04F2|1|adeus
+04F2|2|ofício
+04F2|3|nome
+04F2|4|Vês um homem atraente e de aparência estudiosa.
+04F2|5|"Sim, 
+04F2|6|," pergunta Taylor. "Posso ajudar-te?"
+04F2|7|Emps
+04F2|8|fogos-fátuos
+04F2|9|"Meu nome é Taylor, 
+04F2|10|."
+04F2|11|Julius
+04F2|12|"Estudo a flora, a fauna e a geografia locais aqui no mosteiro."
+04F2|13|mosteiro
+04F2|14|geografia
+04F2|15|fauna
+04F2|16|flora
+04F2|17|"Há muitas plantas belas nesta área. Estou trabalhando para aprender sobre todas elas."
+04F2|18|"Muitas espécies diferentes de animais residem na floresta. Encontrei algumas fascinantes em meus estudos."
+04F2|19|"Nossa ordem chama-se Fraternidade da Rosa."
+04F2|20|ordem
+04F2|21|. Outra monja, Aimi, mora aqui na Abadia. Ela é pintora e jardineira."
+04F2|22|jardineira
+04F2|23|pintora
+04F2|24|Kreg
+04F2|25|Ele sorri. "Entre nós, ela é uma jardineira muito melhor."
+04F2|26|"Ela cultiva as flores mais adoráveis que já vi! Tens de vê-las para acreditar que existem."
+04F2|27|"Uso meu conhecimento da paisagem local para auxiliar em meus estudos. Quanto melhor conheço o local, mais longe posso viajar da Abadia da Fraternidade e ainda ter certeza de que conseguirei retornar -- ao contrário de um colega monge meu."
+04F2|28|colega
+04F2|29|"Ele se perdeu há algum tempo enquanto observava a área em busca de pássaros -- a Mariquita-de-face-dourada, creio que era. Infelizmente, ele viajou longe demais, e não tivemos notícias dele desde então.~~"Não desejo sofrer o mesmo destino."
+04F2|30|"Esse nome não me soa familiar, 
+04F2|31|. Talvez ele não seja desta área."
+04F2|32|"Julius? Não posso ter certeza, mas é possível que seja alguém que agora reside no... cemitério. Ouvi esse nome ser mencionado como alguém que foi trazido à Abadia para ser enterrado, embora eu não saiba quem o trouxe e não me lembre de quem ouvi isso. Espero mesmo que ele não fosse um amigo teu," diz ele, pesaroso.
+04F2|33|"Os fogos-fátuos?" ele ri. "Duvido que existam. Sei que muitas pessoas parecem acreditar neles, mas nunca vi nenhum.~~ "Se queres mesmo saber, a lenda popular sustenta que eles habitam a área da floresta, perto dos Emps. Supostamente, os Emps são capazes de falar com eles." Ele dá de ombros. "Podes procurá-los se esse for teu desejo, mas eu mesmo não desperdiçaria um tempo precioso."
+04F2|34|tempo precioso
+04F2|35|"Há tantas coisas empolgantes para investigar... flores de árvores, por exemplo, 
+04F2|36|"Ah, os Emps. Não consegui colher muitas informações sobre eles.~~"Eles vivem na borda leste da floresta profunda, não muito longe daqui.~~"Assemelham-se a macacos, mas apenas ligeiramente. São extremamente ariscos e raramente se sentirão à vontade o bastante para se aproximar de um humano.~~ "A única maneira pela qual consegui ver um Emp de perto ocorreu quando por acaso eu tinha mel na mochila, que acabara de pegar na Caverna das Abelhas. A criatura apareceu, olhou fixamente para mim por alguns minutos e então pediu -- pediu, digo eu -- pelo meu mel. Creio que são empáticos, daí o nome deles.~~ "Uma espécie bastante interessante, não concordas?"
+04F2|37|Caverna das Abelhas
+04F2|38|mel
+04F2|39|"O mel das cavernas é bastante saboroso, mas raramente alguém consegue pegá-lo sem lutar. As Cavernas das Abelhas podem ser um lugar um tanto perigoso."
+04F2|40|"A Caverna das Abelhas fica a sudoeste da Abadia. Mas se estás planejando uma viagem até lá, cuidado com as abelhas gigantes que vivem nas cavernas. O veneno delas é muito tóxico.~~
+04F2|41|"Se desejares, posso dar-te uma bomba de fumaça que repelirá as abelhas por um curto período. Queres?"
+04F2|42|"Aqui está."
+04F2|43|"Talvez devas aliviar tua carga antes de pegar a bomba."
+04F2|44|"Muito bem. Mas tem cuidado se passares pelas cavernas!"
+04F2|45|"Que teu conhecimento aumente com teus encontros com a natureza, 
+04F2|46|."*
+04F3|1|Vês diante de ti um homem baixo e roliço com um sorriso pomposo no rosto. Ele segura uma lanterna numa mão e uma colher suja na outra.
+04F3|2|"Olá, bom amigo," diz Malloy. "Um prazer ver-te novamente."
+04F3|3|adeus
+04F3|4|ofício
+04F3|5|nome
+04F3|6|capacete no pé
+04F3|7|"Meu nome é Malloy. Prazer em conhecer-te." Malloy curva-se educadamente.
+04F3|8|O rosto de Malloy traz um sorriso exasperado. "Meu parceiro ali é Owings," diz ele, apontando para Owings, o homem magricela cavando ao seu lado. "Onde estão tuas maneiras?! Diz olá ao nosso visitante!"
+04F3|9|"Já conheces meu parceiro ali," diz ele, apontando para Owings.
+04F3|10|"Olá!" diz Owings, dando-te um grande sorriso. A frente de seu capacete de mineração cai sobre seus olhos. Cego, ele tateia o ar ao seu redor.*
+04F3|11|Malloy balança a cabeça com tristeza.*
+04F3|12|Malloy recupera a compostura. "Olá, sou Malloy. Peço desculpas pelas palhaçadas infantis do meu parceiro."
+04F3|13|"Normalmente meu ofício é cavar, mas como meu parceiro Owings parece estar desaparecido, suponho que meu ofício seja procurá-lo. Espero que nada tenha acontecido ao pequeno sujeito."
+04F3|14|"Owings e eu estamos trabalhando como engenheiros de minas, um cargo que tivemos a sorte de conseguir bem recentemente. Estamos trabalhando num projeto especial para a Companhia de Mineração de Britannia."*
+04F3|15|Owings assente com força, jogando a cabeça para trás e baixando-a de uma vez. "Isso está absolutamente certo, Malloy."*
+04F3|16|"Isso está absolutamente certo, Malloy," diz Owings. Ele assente com força, o que faz seu capacete cair sobre os olhos.*
+04F3|17|projeto especial
+04F3|18|engenheiros de minas
+04F3|19|"Meu parceiro e eu não somos exatamente engenheiros de minas, embora tenhamos viajado para Minoc para nos tornarmos mineradores. Viemos para cá com um mapa..."*
+04F3|20|"Foi o mapa que o homem engraçado vestido como o Avatar nos vendeu!"*
+04F3|21|"Isso está correto. Mas quando chegamos aqui, descobrimos que a Companhia de Mineração de Britannia já possuía os direitos sobre esta área de terra!"*
+04F3|22|"Aquele homem engraçado vestido como o Avatar mentiu para nós." Owings coça a cabeça, pensativo. "A Companhia de Mineração de Britannia queria nos jogar nas prisões de Yew por invasão de concessão!"*
+04F3|23|"Consegui convencê-los de que seríamos mais valiosos para a Companhia de Mineração de Britannia se viéssemos trabalhar para eles." Malloy abre um sorriso orgulhoso.*
+04F3|24|homem engraçado
+04F3|25|mapa
+04F3|26|"Pagamos quase cem moedas de ouro por aquele mapa. Deveria levar a um local de minerais valiosos encontrados há mais de cem anos. Foi um investimento formidável. O mapa era uma antiguidade, mas parecia não ter mais do que alguns anos de idade! Não se vê uma conservação assim todo dia!"
+04F3|27|"Alguém nos disse o nome dele. Deixa-me ver se consigo lembrar... Sullivan, acho que era. Nome engraçado para um Avatar, mas aí está!"
+04F3|28|"Owings e eu estamos agora envolvidos num projeto especial muito importante, mas é segredo. Podemos confiar em ti?"
+04F3|29|"Nesse caso, agradeço-te por tua honestidade. Na verdade, não me importo se uma pessoa não é digna de confiança. Mas alguém que não é digno de confiança e é desonesto quanto a isso, isso é algo que não consigo tolerar."*
+04F3|30|Vês Owings assentir com a cabeça com muito entusiasmo. Um segundo depois, ele tem uma expressão muito confusa no rosto.*
+04F3|31|"A Companhia de Mineração de Britannia pediu-nos para cavar um túnel até New Magincia! Isso revolucionará a indústria de mineração."
+04F3|32|"Eles não querem que ninguém descubra. Disseram que trazer mais equipamento de mineração para cá só deixaria as pessoas desconfiadas, então mandaram que começássemos usando estas colheres!" Owings ergue orgulhosamente sua colher para mostrá-la a ti. Ele sorri.
+04F3|33|"Sim, era um projeto tão especial que nos disseram que éramos os únicos em quem conseguiam pensar que sequer tentariam fazer tal coisa!" Malloy abre um sorriso orgulhoso. "Bem, vamos, Owings, é melhor voltarmos ao trabalho. Temos um cronograma a cumprir."
+04F3|34|cronograma
+04F3|35|túnel
+04F3|36|Malloy olha para ti e leva um dedo aos lábios. "Shhhhhhhh!!! Pedi-te para não falares disso com ninguém!"
+04F3|37|"Owings, dá uma olhada naquele cronograma e descobre como estamos indo."
+04F3|38|Owings inclina-se e vai pegar um pergaminho muito grande. Ao tocar na ponta dele, faz com que saia rolando pela galeria da mina. Enquanto rola, vai se desenrolando e deixando uma longa trilha de papel para trás. Owings corre atrás dele, mas não consegue fazer muito mais do que emaranhar as pernas no longo rolo de papel. Quando finalmente alcança a outra ponta, está uma bagunça ilegível.
+04F3|39|"Dá-me isso!" diz Malloy enquanto arranca um pedaço do pergaminho. Ele o examina por um momento. "De acordo com isto, terminaremos em... cento e setenta e três anos! Owings, temos de começar a trabalhar mais rápido!" Os dois voltam a cavar com suas colheres. Enquanto cavam, Malloy vira-se para Owings e diz: "Esta é mais uma bela confusão em que me meteste!"
+04F3|40|Malloy chuta com o pé, tentando soltar o capacete que está preso ali. Ele olha para Owings e faz bico: "Por que não fazes algo para me ajudar?!"
+04F3|41|Owings agarra o capacete no pé de Malloy e tenta soltá-lo. Após vários puxões ferozes, ele se solta com um estalo alto. Owings puxa o capacete direto contra o próprio rosto, fazendo uma pancada alta.
+04F3|42|Malloy é lançado para trás, gritando em pânico. Ele bate a nuca na parede de rocha atrás de si. Tira o capacete amassado e aponta para ele. "Ainda bem que eu estava usando isto ou poderia ter me machucado!" Com isso, uma pedra solta despenca do teto e acerta em cheio sua cabeça. Malloy diz "Ooooooh!" Owings cai num acesso de risadinhas. Malloy faz para ti uma careta emburrada e incrédula.
+04F3|43|Tanto Malloy quanto Owings param o que estão fazendo e dão-te um aceno amigável de despedida.*
+04F3|44|"Bom dia para ti, 
+04F3|45|."*

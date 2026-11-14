@@ -1,0 +1,748 @@
+04CA|1|adeus
+04CA|2|ofício
+04CA|3|nome
+04CA|4|Elizabeth e Abraham
+04CA|5|Vês um jovem bronzeado, musculoso e bonito, que exala muita vivacidade e simpatia.
+04CA|6|"Sim?", pergunta Ian.
+04CA|7|"Eu sou Ian."
+04CA|8|"Sou o diretor deste Retiro de Meditação para membros da Irmandade."
+04CA|9|Retiro de Meditação
+04CA|10|diretor
+04CA|11|"Administro as várias atividades e conduzo os iniciados em seus exercícios de meditação."
+04CA|12|exercícios
+04CA|13|atividades
+04CA|14|"As atividades do retiro consistem em treinamento e estudos filosóficos."
+04CA|15|"Todos os membros devem crescer até ouvir e compreender a voz que os guia pelo caminho da Força Interior. Os exercícios de meditação aceleram esse processo."
+04CA|16|voz
+04CA|17|"É aquela voz que se ouve por dentro. Todos temos a capacidade de ouvi-la. Alguns conseguem ouvi-la com muita facilidade e não precisam participar das sessões aqui no Retiro de Meditação. Outros, porém, acham mais difícil ouvir a voz. Então precisam estudar no Retiro."
+04CA|18|"Foi criado pela Irmandade para que novos membros possam frequentá-lo e aprender mais sobre nosso grupo, entrar em contato consigo mesmos e tornar-se irmãos melhores na Irmandade. A maior parte do trabalho é feita dentro da barreira."
+04CA|19|barreira
+04CA|20|em contato
+04CA|21|"A maioria das pessoas que vêm para a Irmandade está lutando contra os fracassos da própria vida. No fundo, têm medo de si mesmas. Aqui no Retiro de Meditação as pessoas aprendem a acreditar em si mesmas. E fortalecem essa crença aprendendo a melhor forma de aplicar a filosofia da Irmandade à própria vida."
+04CA|22|"Foi erguida para manter fora os que não são membros. Dentro da barreira, os membros da Irmandade acham muito mais fácil ouvir sua voz interior. Cada membro recebe uma chave que pode usar a qualquer momento."
+04CA|23|chave
+04CA|24|"Ah, mas não és um verdadeiro membro da Irmandade! Estás usando um medalhão falsamente. Não posso te deixar entrar. Adeus."*
+04CA|25|"Oh, gostarias de meditar conosco, meu irmão?"
+04CA|26|"Então aqui está tua chave. Sê feliz! Ah, mais uma coisa. Há uma regra que deve ser seguida."
+04CA|27|regra
+04CA|28|"Ah. Então não posso te dar uma chave."
+04CA|29|"És membro da Irmandade?"
+04CA|30|@Não acredito em ti. Tu
+04CA|31|@Então tu
+04CA|32|deves ir a Britain e falar com Batlin em nossa sede lá. Só ele pode te iniciar devidamente na Irmandade."
+04CA|33|"Não te aventures na caverna que encontrarás dentro da barreira. A caverna é proibida aos participantes."
+04CA|34|"Infelizmente, acabaste de te desencontrar deles. Meus bons amigos Elizabeth e Abraham estiveram aqui entregando fundos. Acredito que foram daqui para Buccaneer's Den."
+04CA|35|"Não os vejo há um bom tempo."
+04CA|36|"Adeus."*
+04CB|1|o Avatar
+04CB|2|Irmandade
+04CB|3|adeus
+04CB|4|ofício
+04CB|5|nome
+04CB|6|Elizabeth e Abraham
+04CB|7|Vês um homem de ombros largos e ar solene.
+04CB|8|"Sim,
+04CB|9|?", diz Cador.
+04CB|10|O homem aperta tua mão. "Eu sou Cador."
+04CB|11|"E teu nome é?"
+04CB|12|"O quê? Queres me dizer que és quem trouxe aquelas gárgulas para nossa preciosa terra?" Ele fica furioso.~~"Amante de demônios!"*
+04CB|13|"Fico feliz em te conhecer,
+04CB|15|"Supervisiono a filial local da Companhia de Mineração Britaniana em Vesper. Nós extraímos muitos minerais diferentes."
+04CB|16|minerais
+04CB|17|Nós
+04CB|19|"Ouro e chumbo."
+04CB|20|"É o nome da nossa cidade. Liana, na prefeitura, pode te dar qualquer outra informação de que precises, mas moro aqui com minha família desde que a filial abriu."
+04CB|21|família
+04CB|23|"É uma organização maravilhosa. Realizam muitas obras de caridade e eventos especiais - desfiles e coisas assim." Ele aponta para o medalhão. "Como podes ver, sou membro. Acredito plenamente na tríade da força interior."
+04CB|24|"Aliás, dois representantes da Irmandade acabaram de estar aqui. Disseram que era importante ver como funcionava a economia de uma cidade antes de abrir uma filial nela. Percebes o que isso significa?" Ele sorri com orgulho. "Vão construir uma filial da Irmandade aqui em Vesper."
+04CB|25|tríade
+04CB|26|"São os três princípios básicos da Irmandade: Busca a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa."
+04CB|27|"Eram os dois representantes da Irmandade que estiveram aqui! Só ficaram um minuto ou dois. Não faço ideia de onde estão agora."
+04CB|28|"Trabalho com Mara e com uma gárgula chamada Lap-Lem."
+04CB|31|"Ela é uma trabalhadora fantástica. Melhor do que a maioria dos homens com quem já trabalhei na mina."
+04CB|32|"Bem, para uma gárgula, ele não é tão preguiçoso. Trabalha muito mais duro do que aquele outro que saiu, Anmanivas. Mas eu o dispensaria de bom grado se não precisássemos de mais braços."
+04CB|33|"Ela cuida dos registros na prefeitura."
+04CB|34|"Sim, minha esposa, Yvella, e minha filha, Catherine."
+04CB|35|"Foi um prazer,
+04CC|1|o Avatar
+04CC|2|adeus
+04CC|3|ofício
+04CC|4|nome
+04CC|5|Vês uma mulher bem musculosa, que ergue a cabeça ao notar tua presença.
+04CC|6|"Sim,
+04CC|8|A mulher agarra tua mão e a sacode com vigor. "Olá. Meu nome é Mara."
+04CC|9|"Qual é o teu?"
+04CC|10|"O Avatar!", ela grita com raiva. "Ora, tu és o responsável por trazer aquelas gárgulas malditas para nossa bela terra!"*
+04CC|11|"É bom te conhecer!"
+04CC|12|Ela flexiona os músculos com orgulho: "Sou mineradora em Vesper."
+04CC|14|"Esta costumava ser uma cidade agradável", ela olha ao redor, aparentemente conferindo se há alguém por perto, "até as gárgulas ficarem tão rebeldes. Agora a maioria de nós passa tempo demais se perguntando quando as gárgulas vão decidir que querem nos matar."
+04CC|15|nós
+04CC|16|gárgulas
+04CC|17|Ela dá de ombros. "Não há nada a dizer, exceto que são uma ameaça. Esta cidade seria um lugar muito melhor sem elas."
+04CC|18|"Bem, sei que Cador pensa como eu, assim como a esposa dele. Já ouvi o prefeito expressar preocupação com elas. Não conheço muito bem a escrivã dele, Liana."
+04CC|20|prefeito
+04CC|21|esposa
+04CC|23|"Yvella é uma mulher adorável. Passa os dias cuidando da filha deles, Catherine."
+04CC|24|"Só a vi algumas vezes. Não a conheço bem o bastante para dizer isto, mas acho que está zangada com alguma coisa, pois vive de mau humor."
+04CC|25|"Ele é o responsável por administrar as minas. E faz um bom trabalho. Costuma se juntar a mim no Lagarto Dourado."
+04CC|26|Lagarto Dourado
+04CC|27|"O nome dele é Auston. Gosto dele, mas suspeito que Liana é quem realmente mantém Vesper em ordem."
+04CC|28|"É a taberna aqui de Vesper. Yongi é o taberneiro. Ele serve uma caneca de cerveja bem decente."
+04CC|29|Mara aperta tua mão e te dá um tapa nas costas, dizendo: "Passa bem, amigo!"*
+04CD|1|adeus
+04CD|2|ofício
+04CD|3|nome
+04CD|4|Um homem forte e poderoso olha para ti e assente em cumprimento.
+04CD|5|"O que posso fazer por ti?", pergunta Zaksam.
+04CD|6|"Eu sou Zaksam", declara com orgulho.
+04CD|7|"Ensino outros a treinar para serem lutadores fortes. Sou treinador aqui em Vesper."
+04CD|8|treinar
+04CD|10|"Ensino aqui há muitos anos. Gosto da cidade, mas não simpatizo muito com alguns dos moradores."
+04CD|11|moradores
+04CD|12|cidade
+04CD|13|"A terra a nordeste é um pouco seca, mas o oásis e as margens próximas nos dão bastante água para beber e tomar banho."
+04CD|14|"A maioria de nós é respeitável, mas há alguns sobre os quais tenho dúvidas. Blorn e o prefeito, por exemplo.
+04CD|16|prefeito
+04CD|17|"Não é que eu não confie nele. Só tenho dúvidas quanto à capacidade dele de governar a cidade. O nome dele é Auston. Fala com ele e vê por ti mesmo o que achas. Melhor ainda, fala com a escrivã dele, Liana."
+04CD|18|"Desse aí não gosto nem um pouco. Não confio nele. Ele me lembra aquelas gárgulas."
+04CD|19|gárgulas
+04CD|20|"O que há para dizer, senão que não as deixes chegar perto demais ou vão te roubar. A qualquer dia podem tentar usar de violência para tomar a cidade. O próprio prefeito pediu que eu lute se for preciso. Embora não tema a morte, não anseio por essa batalha."
+04CD|21|violência
+04CD|22|roubar
+04CD|23|"Já ouvi dizer que alguns dos meus concidadãos tiveram coisas roubadas por aquelas criaturas miseráveis."
+04CD|24|"Como decerto sabes, todas as gárgulas são propensas a ataques gratuitos de violência. Seria bem natural esperar que a usassem em benefício próprio e egoísta."
+04CD|25|"Posso te treinar por 40 moedas de ouro. Está bem assim?"
+04CD|26|"Talvez da próxima vez,
+04CD|28|"Posso te treinar quando eu estiver no meu salão de treinamento,
+04CD|29|. Sente-te à vontade para me procurar quando estiver aberto."
+04CD|30|"Que tua força seja teu guia."*
+04CD|31|@Zzzzz . . .@
+04CD|32|@Aumenta tua perícia aqui!@
+04CD|33|@Aumenta tua força aqui!@
+04CD|34|@Luta melhor, fica mais forte!@
+04CD|35|@Defende-te contra as gárgulas!@
+04CD|36|@Mmmmm, excelente vinho!@
+04CE|1|adeus
+04CE|2|ofício
+04CE|3|nome
+04CE|4|Um homem muito alinhado, bem-cuidado e bondoso está diante de ti.
+04CE|5|"Saudações,
+04CE|6|. Como posso te ajudar?"
+04CE|7|Ele sorri para ti. "Ah, excelente. Não tens medo de fazer perguntas. Lembra-te: não existem perguntas estúpidas, apenas perguntas tolas. Meu nome é Eldroth,
+04CE|9|"Eu, meu amigo, sou o provisor. E, se me permites a imodéstia, também conselheiro de Vesper. Quem sabe um dia eu possa te dar conselhos,
+04CE|10|. Pois lembra-te: o que não nos mata nos deixa feridos."
+04CE|11|comprar
+04CE|13|"Sim,
+04CE|14|, esta cidade está cheia de pessoas maravilhosas a quem já dei conselhos."
+04CE|15|conselhos
+04CE|16|pessoas
+04CE|17|"Dormir cedo e cedo levantar faz de Jack um rapaz maçante."
+04CE|18|"Desejas fazer uma compra. Excelente. Mas lembra-te: uma moeda de ouro poupada é uma moeda de ouro não gasta."
+04CE|19|"Talvez possas esperar até minha loja abrir,
+04CE|20|"Sobre quem desejas saber? Auston? As gárgulas? Liana? Cador? Talvez Yongi?"
+04CE|21|ninguém
+04CE|25|gárgulas
+04CE|27|"Liana é uma excelente jovem que trabalha como escrivã na prefeitura."
+04CE|28|"Ele é o taberneiro do Papo Dourado." Ele para, balança a cabeça e se corrige. "Digo, do Lagarto Lourado", ele franze a testa. "Não, é o Lagarto Dourado. Sim, é isso!"
+04CE|29|"Cador supervisiona as minas. Ele e a esposa, Yvella, têm uma filha adorável chamada Catherine."
+04CE|30|"O prefeito? Eu pensaria que já o terias conhecido a esta altura,
+04CE|31|. Ele está fazendo um excelente trabalho. Talvez não saibas disto", ele cora, "mas fui eu quem sugeriu que ele se candidatasse ao cargo."
+04CE|32|"Temo que promovam um levante. Sei que Auston pensa o mesmo, pois há bem pouco tempo me procurou e pediu minha orientação para se preparar para um incidente assim. Vou te avisar assim como avisei a ele. Lembra-te sempre,
+04CE|33|, a melhor defesa é uma boa defesa!"
+04CE|34|"Adeus,
+04CE|35|. Nunca te esqueças: a grama é sempre mais verde quando chove."
+04CE|36|@Um ponto a tempo gasta mais linha.@
+04CE|37|@Nunca batas num homem quando não puderes.@
+04CE|38|@O pássaro que madruga acorda primeiro.@
+04CE|39|@Um pássaro na mão se debate.@
+04CF|1|o Avatar
+04CF|2|adeus
+04CF|3|ofício
+04CF|4|nome
+04CF|5|"Ah, meu bom amigo Dupre. O que posso fazer por ti neste belo dia?"
+04CF|6|"Ah, mestre Yongi, sempre pronto a oferecer uma caneca do teu melhor."
+04CF|7|Cuidando do balcão está um homem de ar jovial. "Bem-vindo ao Lagarto Dourado."
+04CF|8|"Bem-vindo de volta ao Lagarto Dourado. O que posso fazer por ti?", pergunta Yongi.
+04CF|9|"Meu nome é Yongi,
+04CF|11|"E tu és?"
+04CF|12|"Isso mesmo,
+04CF|13|. Tens toda razão. Se não queres me contar, não me importo nem um pouco." Ele pisca.
+04CF|14|"Bem-vindo à minha taberna,
+04CF|15|"Tens toda razão,
+04CF|16|. Não há necessidade de dizer teu nome a ninguém."
+04CF|17|"Ora, cuido do meu balcão. E empresto o ouvido aos fregueses", acrescenta, tocando a orelha direita para dar ênfase.
+04CF|18|comprar
+04CF|19|fregueses
+04CF|21|"Ora, eu não ia querer morar em nenhum outro lugar. Claro, esta cidade seria um lugar melhor se pudéssemos nos livrar daqueles chacais, as gárgulas."
+04CF|22|gárgulas
+04CF|23|"Gárgulas! O que tem elas? São as coisas mais vis, malignas, cruéis e desprezíveis que já rastejaram por esta grande terra. Não me canso de te dizer para ficar longe delas. Só posso imaginar que bela cidade esta seria se não houvesse mais gárgulas. Claro, sei que esses cães provavelmente estão dizendo o mesmo de nós. Todo mundo sabe que uma noite dessas vão vir matar todos nós enquanto dormimos."
+04CF|24|"Ora, outro dia mesmo uma atacou Blorn. Vai lá, pergunta a ele sobre isso."
+04CF|26|"Bem, quem eu realmente conheço em Vesper são meus fregueses habituais: Cador, Mara e Blorn. Talvez queiras falar com Auston, o prefeito, ou com a escrivã dele, Liana. Ah, essa sim é uma bela moça." Ele pisca para ti.
+04CF|29|"Ele costumava vir aqui toda noite, até ser morto numa briga." Os olhos do taberneiro se estreitam enquanto fala.
+04CF|30|"Ele vem aqui toda noite depois do trabalho. Bom homem, trabalhador esforçado."
+04CF|31|"Ela trabalhava com Cador nas minas. Era mais homem do que a maioria dos homens, aquela lá. E morreu assim também - numa briga aqui na taberna!", diz ele, olhando para ti com desconfiança.
+04CF|32|"Ela trabalha com Cador nas minas. Dura feito pedra, aquela lá. É mais homem do que a maioria dos homens da cidade."
+04CF|33|"Aí está um que sabe das coisas. Ele sabe o que há de errado com esta cidade! Gárgulas! É isso que há de errado. Ele as odeia, odeia mesmo."
+04CF|34|"Até foi abordado por um daqueles chacais não faz muito tempo. Pergunta a ele sobre isso, por que não perguntas?"
+04CF|35|"Estás querendo comida ou bebida?"
+04CF|36|bebida
+04CF|37|comida
+04CF|38|"Que a estrada se erga ao teu encontro!"*
+04CF|39|@Zzzzz . . .@
+04CF|40|@Refrescos aqui!@
+04CF|41|@Toma uma bela taça de vinho aqui!@
+04CF|42|@Temos as melhores bebidas aqui!@
+04CF|43|@Proibida a entrada de gárgulas!@
+04D0|1|adeus
+04D0|2|ofício
+04D0|3|nome
+04D0|4|O homem diante de ti estreita os olhos até virarem fendas ao te ver.
+04D0|5|Blorn suspira pesadamente. "Por que me incomodas agora?"
+04D0|6|gárgulas
+04D0|7|devolver amuleto
+04D0|9|"Blorn, se fazes questão de saber."
+04D0|10|"Não creio que queira te dizer."
+04D0|11|Um rosnado escapa da garganta dele.~~"O que tem as malditas gárgulas? Não me digas que és um amante de gárgulas."
+04D0|12|"És nojento, porco!" Ele cospe na tua bota.*
+04D0|13|"Isso é bom, meu amigo."~~Uma súbita inspiração parece cruzar o rosto dele.~~"Talvez possas me ajudar. Como sem dúvida sabes, fui atacado por uma gárgula cruel não faz muito tempo. Ele quase tirou minha vida!~~"Seria uma grande honra,
+04D0|14|, se concordasses em me vingar! Estás disposto?"
+04D0|15|"Eu te agradeço,
+04D0|16|, obrigado. Mas devo te avisar: ele é uma gárgula muito violenta. O nome dele é Lap-Lem, que significa 'matador de homens'. E não menciones meu nome, pois ele me odeia mais do que a qualquer outro humano e certamente te atacaria sem provocação se meu nome fosse mencionado."
+04D0|17|"Pois bem,
+04D0|18|. Não passas de um covarde." Ele balança a cabeça.
+04D0|19|Ele te fuzila com o olhar por um momento, depois dá de ombros, resmungando: "Não é como se ele tivesse ganhado isso honestamente nem nada..."
+04D0|20|"Toma! Espero que o estrangule!" Ele enfia o amuleto na palma da tua mão. "E espero que ele te estrangule também, maldito!"
+04D0|21|"Nem sequer tens espaço para isso! Sai daqui, filho de um chacal!"*
+04D0|22|"Mataste o chacal?"
+04D0|23|"Maravilha! És mesmo um amigo de confiança. Agradeço pela tua ajuda!" Ele abre um sorriso para ti.
+04D0|24|"Bem, tenho certeza de que terás tempo logo, pois certamente ele virá para cá me atacar de novo."
+04D0|25|Ele dá um leve aceno de cabeça e um grunhido baixo, voltando aos seus afazeres.*
+04D1|1|adeus
+04D1|2|ofício
+04D1|3|nome
+04D1|4|Elizabeth e Abraham
+04D1|5|Vês um homem de meia-idade com a testa franzida, como se estivesse constantemente preocupado.
+04D1|6|"Como posso te ajudar,
+04D1|8|"Por favor, chama-me de Auston."
+04D1|9|Ele suspira antes de responder. "Sou o Prefeito de Vesper."
+04D1|11|"Era um lugar agradável no passado. Mas agora,
+04D1|12|, o tumulto entre as pessoas daqui e aquelas gárgulas tem causado muitos problemas."
+04D1|13|pessoas
+04D1|14|problemas
+04D1|15|"Preocupa-me que as gárgulas fiquem inquietas e nos ataquem. Blorn não tem ajudado em nada." Ele aponta para o próprio peito. "Sou o encarregado de manter a ordem aqui. Se não houver ordem, a responsabilidade será minha. Perguntei a Eldroth o que fazer em caso de levante e estou tentando planejar de acordo."
+04D1|16|gárgulas
+04D1|19|"Não confio nelas mais do que tu,
+04D1|20|, mas, oficialmente, também são cidadãs. Temo que algum dia tentem tomar o controle da cidade à força."
+04D1|22|"É minha escrivã. É muito eficiente. Eu não conseguiria governar Vesper sem ela."
+04D1|23|pena
+04D1|24|-- é uma pena o que houve com ele --
+04D1|26|"Tento manter contato com o maior número possível de cidadãos, mas não conheço todos tão bem. Sei que Cador
+04D1|27|está no comando da filial local da Companhia de Mineração Britaniana desde que ela abriu. É casado com Yvella. Creio que são membros daquela organização, a Irmandade.~~"Claro, há Eldroth, e um treinador, e também Yongi. E", ele fecha a cara ao acrescentar o último, "Blorn. Além disso, devias falar com Liana. Ela conhece algumas pessoas que eu não conheço. Receio não conhecer a todos tão bem quanto deveria."
+04D1|29|treinador
+04D1|30|"Eu pensaria que já saberias." Ele alisa a barba.~~"Cador foi morto numa briga no Lagarto Dourado. Foi o primeiro ato desse tipo em Vesper. Muito estranho."
+04D1|31|"Eldroth atua como nosso conselheiro. Tem dado conselhos ao povo da nossa cidade há... bem, mais tempo do que consigo lembrar. Ele é dono da loja de provisões."
+04D1|32|"Zaksam é nosso treinador. Ele pode te ensinar a te defender melhor. Caso as gárgulas causem problemas, conforta-me saber que ele defenderia nosso lado."
+04D1|33|"Ele serve bebidas na taberna. Muitos afirmam que ele é o melhor taberneiro deste lado do deserto. Vem gente de toda Britannia para falar com ele", diz com orgulho.
+04D1|34|"Não sei bem o que pensar dele. Não sei o que faz da vida, mas sei que as gárgulas o odeiam mais do que ao resto de nós. Tenho medo do que vai acontecer, já que é óbvio que ele nutre o mesmo sentimento por elas."
+04D1|35|"São membros da Irmandade. Acabaram de estar aqui para ver sobre abrir uma filial em Vesper. Imagino que vamos permitir. Acredito que o casal foi para Moonglow. Disseram que estavam a caminho de lá para conduzir uma sessão de treinamento para o líder da filial local. Mas sei que iam passar na filial da Companhia de Mineração Britaniana ao sair da cidade. Não sei por quê."
+04D1|36|"Não vejo aquele casal da Irmandade há muitos e muitos dias. Não faço ideia de onde poderiam estar agora."
+04D1|37|"Adeus,
+04D2|1|adeus
+04D2|2|ofício
+04D2|3|nome
+04D2|4|Vês uma mulher baixa com um ar distraído no rosto.
+04D2|5|"Qual é teu assunto?"
+04D2|6|Interrompendo o trabalho, a mulher se vira para olhar para ti apenas o tempo suficiente para responder: "Meu nome é Liana."
+04D2|7|"Sou a escrivã do prefeito. Sou responsável por cuidar dos registros e documentos oficiais em Vesper."
+04D2|8|prefeito
+04D2|10|"Gosto da cidade, mas é tão longe de Britain que atrai algumas pessoas realmente... incomuns."
+04D2|11|incomuns
+04D2|12|pessoas
+04D2|13|"Respeito Auston fora do cargo. Mas", acrescenta, erguendo as sobrancelhas, "como prefeito, ele é frouxo demais. Tem medo de tomar partido em qualquer questão. Não acho que devesse ter se voluntariado para a eleição."
+04D2|14|"Bem, há dois tipos estranhos: Mara e Yongi. E há Blorn - esse é ruim, e... bem... claro, há Eldroth. E", diz com um calafrio, "as gárgulas."
+04D2|15|gárgulas
+04D2|20|"Sinto-me mal pelas coisas que disse agora que ela se foi. Que pena que tenha sido morta naquela briga de bar."
+04D2|21|"Mara? Ela precisa aprender a agir como mulher. Esse jeito másculo dela não engana ninguém."
+04D2|22|"Yongi não passa de um bêbado. A única razão pela qual abriu uma taberna foi ter uma desculpa para comprar grandes quantidades de álcool a preço de atacado. E não lhe perguntes sobre as gárgulas, a menos que queiras que ele fale até cansar tuas orelhas. Ele as odeia quase tanto quanto Blorn!"
+04D2|23|"Ele é simpático, suponho, mas também é um velho gagá e tolo. Acho que não tem miolos há mais de uma década."
+04D2|24|"Aí está um encrenqueiro e ladrão, se é que já vi um. Ele precisa pensar em deixar a cidade - e depressa, se sabe o que é bom para ele. Há uma coisa de que gosto nele, porém - odeia as gárgulas mais do que ninguém!"
+04D2|25|"Aí está uma criatura nojenta para ti. Acho que tinham um nome melhor quando os chamávamos de demônios!"
+04D2|26|"Aliás..." Ela te entrega um pedaço de papel.
+04D2|27|"Bem, há Cador, Yvella e Zaksam - esses são os normais."
+04D2|31|"Ele é o treinador. Um ótimo lutador, pelo que ouço dizer."
+04D2|32|"É uma pena que esteja morto. Ouvi muitos elogiarem a capacidade dele como líder nas minas."
+04D2|33|morto
+04D2|34|"Cador é o chefe da filial da Companhia de Mineração Britaniana aqui em Vesper."
+04D2|35|"Ele foi morto num massacre brutal na taberna de Yongi. Ninguém sabe ao certo o que aconteceu, mas suponho que é assim que muita gente encontra a morte quando bebe." Ela dá de ombros.
+04D2|36|"Ela é a esposa de Cador."
+04D2|37|Ela assente para ti e volta aos seus afazeres.*
+04D3|1|adeus
+04D3|2|ofício
+04D3|3|nome
+04D3|4|És recebido com um sorriso por esta gárgula.
+04D3|5|"Estar feliz em te ver de novo, humano." Lap-Lem sorri.
+04D3|6|dar amuleto
+04D3|7|"Ser conhecido por ti como Lap-Lem."
+04D3|10|"Significar 'aquele da rocha'."
+04D3|11|"Ser minerador. Ser agora o único minerador da minha raça nesta cidade."
+04D3|12|cidade
+04D3|13|raça
+04D3|14|único minerador
+04D3|15|"Saber de muitas gárgulas que trabalham nas outras minas, mas ver que a mina de Vesper só tem humanos agora."
+04D3|16|"Chamar-se Vesper. Ser o único lugar, além de partes de Britain, onde gárgulas vivem com humanos. Dizer-te que aqui há mais conflitos." Ele suspira.~~"Perguntar-me se Terfin seria uma escolha melhor para manter um lar."
+04D3|18|conflitos
+04D3|19|"Ver os humanos crescerem em hostilidade contra nós. Infelizmente, ver também muitas gárgulas começarem a demonstrar sentimentos mútuos. Esperar que a situação nunca se torne violenta."
+04D3|20|"Ser a cidade natal das gárgulas. Ter sido construída há duzentos anos, quando o códice foi posto no vazio e as gárgulas ficaram sem lugar para morar. Embora não seja proibido, nenhum humano mora lá."
+04D3|21|"Contar-te que havia outro - Anmanivas. Ter saído por causa do ódio racial. Ficar sentado agora na taberna o dia todo com o irmão, Foranamo. Sentir pena de Anmanivas e do irmão, mas precisar do ofício." Ele dá de ombros.~~"Suportar o ódio."
+04D3|22|"Saber do incidente?
+04D3|23|"Sentir muito pelo ataque, mas ter sido em defesa de um pertence." Ele abaixa a cabeça, como que envergonhado.
+04D3|24|"Sentir vergonha. Não querer nada além da devolução do meu pertence pelo humano."
+04D3|25|pertence
+04D3|26|"Ter tido um amuleto de valor sentimental. Ter sido roubado pelo humano." Ele olha para os próprios pés. "Querer de volta."
+04D3|27|"Ter voltado com o amuleto?"
+04D3|28|Ele abre um largo sorriso quando lhe devolves a joia.~~"Agradecer-te, humano! Ser um exemplo para tua raça!"
+04D3|29|"Ah. Não estar com o amuleto contigo." Ele se anima e sorri. "Voltar mais tarde com o amuleto!"
+04D3|30|"Esperar ver-te de novo em breve."*
+04D4|1|o Avatar
+04D4|2|adeus
+04D4|3|Irmandade
+04D4|4|ofício
+04D4|5|nome
+04D4|6|Catherine meio-dia
+04D4|7|A mulher madura que vês tem uma expressão preocupada no rosto.~~"Bom dia,
+04D4|8|. Eu sou Yvella." Ela faz uma reverência. "Posso saber teu nome?"
+04D4|9|"Prazer em te conhecer,
+04D4|11|"Ora, ora,
+04D4|12|, não devias mentir assim."
+04D4|13|"Bom dia,
+04D4|14|"Eu sou Yvella,
+04D4|15|"Cuido da minha filha, Catherine, enquanto Cador está no trabalho."
+04D4|18|"Não ouviste falar da Irmandade? É uma organização maravilhosa. Realizam desfiles e festivais e até construíram abrigos para os desabrigados por toda Britannia. Meu marido soube deles há algum tempo, e somos membros felizes desde então."
+04D4|19|marido
+04D4|20|"Cador era meu marido. Era o supervisor da Companhia de Mineração Britaniana aqui em Vesper. Não consigo acreditar que ele se foi", ela soluça.~~"Eu disse a ele várias e várias vezes que aquela taberna era um mau lugar para passar a noite. E agora ele está morto, deixando a mim e a Catherine sem marido e sem pai!"
+04D4|21|"Cador é meu marido. É o supervisor da Companhia de Mineração Britaniana aqui em Vesper."
+04D4|22|"Ele costuma estar na taberna a esta hora. Bem que eu gostaria que ele não fosse lá toda noite com aquela... aquela... mulher!"
+04D4|23|mulher
+04D4|25|"O nome dela é Mara. É colega mineradora. É muito simpática, mas também muito bonita. Não gosto que meu marido passe tanto tempo com ela."
+04D4|26|"Bem, seria uma cidade adorável se não fossem aquelas... aquelas... gárgulas. São seres repugnantes. Acho que Auston devia expulsá-las da cidade."
+04D4|27|gárgulas
+04D4|29|"É o nosso prefeito. Eldroth recomendou que o elegêssemos, então, claro, nós o elegemos. Contudo, cá entre nós, acho que devíamos ter alguém novo se Auston não fizer algo depressa. Aliás, tu devias te candidatar a prefeito,
+04D4|30|. O que achas? Gostarias de te candidatar a prefeito?"
+04D4|31|"Concordo, devias considerar a ideia."
+04D4|32|"É uma pena. Acredito que serias perfeito para o cargo."
+04D4|34|"É o conselheiro da nossa cidade. Homem muito sábio, esse Eldroth. Também vende provisões."
+04D4|35|"Feras absolutamente miseráveis. Graças aos céus a maioria delas fica do lado delas do oásis. Não sei como Cador aguenta trabalhar com elas. Bem, para ele, quero dizer. Só há uma que ainda trabalha lá."
+04D4|36|"Toma", diz ela, remexendo nas vestes. Por fim, encontra um pedaço de pergaminho e o entrega a ti.
+04D4|37|"Preocupo-me com ela. Todo dia, ao meio-dia, ela parece desaparecer por algumas horas. Ela tem essas ideias tolas de que as gárgulas são amigáveis e honradas. Temo que esteja visitando o outro lado do oásis. Ah, espero mesmo que não."
+04D4|38|"Sabes aonde minha filha vai ao meio-dia?"
+04D4|39|"Vais me contar?"
+04D4|40|Depois que lhe contas, ela responde: "Eu sabia! Essa menina precisa aprender a ter juízo. Misturando-se com aquelas criaturas vis. Imagina!" Ela balança a cabeça.
+04D4|41|"Se ao menos o pai dela estivesse aqui hoje, mostraria àquela criatura detestável o lugar dela!"
+04D4|42|"Espera só até eu contar ao pai dela sobre isto! Ele e Mara certamente vão cuidar da situação.!"
+04D4|43|"Eu te agradeço,
+04D4|44|. Vou pôr um fim nisto imediatamente!"*
+04D4|45|Depois que lhe contas, ela responde: "Duvido que isso seja verdade,
+04D4|46|, mas vou averiguar o assunto. Agradeço pela tua preocupação."
+04D4|47|"Sai daqui e para de me atormentar! És cruel,
+04D4|49|"Ah, bem. Agradeço pela tua preocupação."
+04D4|50|"Boa viagem,
+04D5|1|adeus
+04D5|2|ofício
+04D5|3|nome
+04D5|4|gárgula
+04D5|6|Vês diante de ti uma menina com uma expressão despreocupada. Quando ela te nota, arregala os olhos e exclama: "Tu és a pessoa de um dos livros de For... de um dos -meus- livros de histórias! És o Avatar!"
+04D5|7|"Como vais,
+04D5|8| Avatar?" Ela faz uma reverência.
+04D5|9|"Meu nome é Catherine,
+04D5|11|"Não tenho ofício,
+04D5|12| Avatar. Moro com meu pai e minha mãe aqui em Vesper."
+04D5|14|mãe
+04D5|15|pai
+04D5|16|"Ele é o supervisor das minas,
+04D5|17|"Claro, agora ele se foi..." Ela olha para os próprios pés.
+04D5|18|"Sim,
+04D5|19| Avatar. Ela está lá agora mesmo." Ela aponta, aparentemente indicando sua casa.
+04D5|20|"É o nome da nossa cidade,
+04D5|21| Avatar. Se estiveres perdido, talvez queiras falar com a escrivã da cidade."
+04D5|22|"Desculpa,
+04D5|23| Avatar, minha mãe me disse para nunca falar com estranhos." Ela se vira rapidamente.*
+04D5|24|Uma lágrima brilha ao rolar suavemente pelo rosto dela. "Ele não existe mais. Meu - meu pai o matou por falar comigo, e - e a culpa é toda tua!" Ela se vira, soluçando.*
+04D5|25|"Adeus,
+04D6|1|adeus
+04D6|2|ofício
+04D6|3|nome
+04D6|4|menina
+04D6|5|Vês uma gárgula sem asas, muito grande e forte.
+04D6|6|"Desejar-te um bom dia, humano", diz For-Lem.
+04D6|7|"Atender por For-Lem."
+04D6|9|"Significar 'aquele que é forte'."
+04D6|10|"Fazer pequenos serviços para outros. Também registrar lendas das gárgulas por escrito."
+04D6|11|lendas
+04D6|12|outros
+04D6|13|"Ser amigo de Lap-Lem e saber que ele é um bom minerador. Também conhecer Ansikart, que nos lembra da Singularidade nestes tempos difíceis."
+04D6|14|tempos difíceis
+04D6|15|"Estar zangado com os humanos. Ser tratado mal e com desprezo. Não saber por quê", ele dá de ombros.
+04D6|16|"Ter muitas histórias interessantes sobre nossa raça. Estar escrevendo todas para as gerações futuras."
+04D6|17|gerações
+04D6|18|histórias
+04D6|19|"Ter muitos mitos empolgantes de antes dos encontros do Avatar com nossa raça. Compartilhar o conceito de herói com os humanos, mas ter tido heróis diferentes da nossa própria história."
+04D6|20|"Temer pelo futuro dos jovens gárgulas. Dizer-te que sabem pouco sobre sua herança. Sentir que é importante educá-los, e à prole que vier depois deles, em nossos costumes e história."
+04D6|21|Uma expressão de preocupação surge rapidamente no rosto dele.~~"Falar da menina humana, Catherine? Não querer fazer mal a ela." Ele estende as mãos.~~"Ler mitologia das gárgulas para ela apenas durante o dia. Ter sido pedido por ela!" Os olhos dele se arregalam.~~"Pedir que não contes aos pais dela, pois vão castigá-la." Ele parece esperançoso. "Não contar, combinado?"
+04D6|22|"Estar tomando a decisão certa." Ele parece aliviado. "Agradecer-te, humano." Ele sorri.
+04D6|23|"Estar cometendo um erro." Ele parece desapontado. "Fazer a menina ser castigada agora por minha causa." Ele balança a cabeça.~~"Sentir-me responsável. Estar muito triste."
+04D6|24|"Dizer-te adeus, humano."*
+04D7|1|adeus
+04D7|2|ofício
+04D7|3|nome
+04D7|4|A gárgula alada tem um ar muito calmo. Quando te vê pela primeira vez, um sorriso de reconhecimento surge em seu rosto. "Apresentar saudações, Avatar."
+04D7|5|"Perguntar como ajudar-te?"
+04D7|6|"Chamar-me Ansikart."
+04D7|8|"Significar 'mestre-antissecura'."
+04D7|9|"Servir comida e bebida a outros."
+04D7|10|outros
+04D7|11|comprar
+04D7|12|"Pedir desculpas, mas pedir que voltes quando estiver aberto."
+04D7|13|"Conhecer todas as gárgulas em Vesper. Querer saber sobre algumas em específico?"
+04D7|14|"Querer informações, talvez, sobre o provisor ou o sábio?
+04D7|15|provisor
+04D7|16|sábio
+04D7|17|"Avisar-te que muitos guardam ressentimento pelo mau tratamento que recebem. Ter cuidado, por favor."
+04D7|19|"Ser uma cidade cheia de ódio - ter os humanos nos odiando e saber que muitos os odeiam, especialmente Anmanivas e Foranamo. Não ser uma coisa boa." Ele parece entristecido.
+04D7|22|"Chamar-se Wis-Sur."
+04D7|23|"Ser uma grande mente, instruída em muitas coisas."
+04D7|24|"Ter sido outrora uma grande mente. Estar agora paranoico e recluso. Sentir pena de Wis-Sur."
+04D7|25|"Ser Aurvidlem. Ter ficado carrancudo ultimamente, mas não saber por quê."
+04D7|27|"Ser trabalhador da cidade."
+04D7|29|"Trabalhar para a companhia de mineração daqui. Ser a única gárgula ainda minerando aqui." Ele assente.~~"Ser muito tolerante, como For-Lem."
+04D7|30|tolerante
+04D7|31|"Trabalhar agora apenas com humanos, que o odeiam e humilham. Continuar trabalhando, porém, apesar disso. Ser bastante tolerante com a intolerância humana." Ele assente, como que para enfatizar o que diz.
+04D7|32|ter sido
+04D7|33|"Ter sido morto por ti nesta mesma taberna. Não lembrar?~~"Ter sido culpa dele, mas ainda assim dizer-te que sinto remorso por ele e pelo irmão."
+04D7|34|ser
+04D7|35|"Ter trabalhado nas minas com Lap-Lem, mas ter saído há pouco tempo." Ele balança a cabeça.~~"Odiar os humanos que trabalham lá e que vivem do outro lado do oásis. Ser violento demais. Não
+04D7|36|mais permitido do outro lado."
+04D7|37|"Ser irmão de Anmanivas e ter sido criado pelo mesmo progenitor. Odiar os humanos tanto quanto Anmanivas e", ele suspira, "não
+04D7|38|mais permitido visitar o lado humano."
+04D7|39|"Esperar que tragas a paz novamente ao nosso povo, Avatar."*
+04D8|1|adeus
+04D8|2|ofício
+04D8|3|nome
+04D8|4|Vês uma gárgula alada de postura imponente.
+04D8|5|"Dar-te as boas-vindas, humano", diz Wis-Sur.
+04D8|6|A gárgula alada à tua frente tem um olhar desvairado.
+04D8|7|"Ir embora, humano! Não ter nada que queiras!", grita Wis-Sur.
+04D8|8|"Chamar-me Wis-Sur, que significa 'sol sábio'."
+04D8|9|"Vender magia a outros."
+04D8|10|magia
+04D8|11|outros
+04D8|12|"Ter interesse em feitiços, reagentes ou poções?"
+04D8|13|poções
+04D8|14|reagentes
+04D8|15|feitiços
+04D8|16|"Conhecer apenas as outras gárgulas em Vesper. Dizer-te para perguntar a Ansikart, que conhece todas as outras gárgulas daqui. Contar-te sobre um dos seguintes?"
+04D8|21|"Ser provisor em Vesper."
+04D8|22|"Cumprir diversas tarefas para a cidade. Ser um trabalhador bom e forte."
+04D8|23|"Ser minerador da Companhia de Mineração Britaniana."
+04D8|24|"Dizer adeus, humano."*
+04D8|25|"Perguntar-me por que queres saber."*
+04D8|26|"Vender os poucos itens que possuo."
+04D8|27|vender
+04D8|28|"Querer comprar algo?" Ele te olha com cuidado, como se não tivesse certeza se deve vender para ti.~~"Ser possível", diz ele, assentindo. "Perguntar o que precisas?"
+04D8|29|nada
+04D8|30|"Suspeitar que estás desperdiçando meu tempo!"
+04D8|31|"Ser bom que vás embora."*
+04D9|1|o Avatar
+04D9|2|O ódio da gárgula é tão amargo que ele resiste ao feitiço.*
+04D9|3|adeus
+04D9|4|ofício
+04D9|5|nome
+04D9|6|A gárgula olha fixamente para ti, descontente com a interrupção.
+04D9|7|"Não ter desejo de te dizer. Exigir saber quem és!"
+04D9|8|Quando a gárgula ergue os olhos para ti, a raiva lhe cruza o rosto. Ele se levanta depressa, derrubando a bebida.
+04D9|9|humano
+04D9|10|diz ele, apontando para ti.
+04D9|11|humanos
+04D9|12|diz ele, apontando para ti e teus companheiros.
+04D9|15|"Ser a causa da nossa infelicidade."
+04D9|16|A gárgula ao lado dele também se levanta.~~"Ser a razão da nossa pobreza. Morrer,
+04D9|17|, morrer!"*
+04D9|18|As duas gárgulas tiram a mesa do caminho com facilidade e avançam para te atacar.*
+04D9|19|Ele tira a mesa do caminho com facilidade e avança para te atacar.*
+04D9|20|"Mandar-te ir embora!"*
+04D9|21|"Não ter nenhum!" Ele te fuzila com o olhar."
+04D9|22|Ele te dispensa com um grunhido.*
+04D9|23|Embora te fuzile com o olhar ao passar, a gárgula parece concentrada demais em chegar ao seu destino para se incomodar contigo.*
+04DA|1|o Avatar
+04DA|2|A raiva da gárgula é tão grande que ele resiste ao feitiço.*
+04DA|3|adeus
+04DA|4|ofício
+04DA|5|nome
+04DA|6|A gárgula está claramente descontente com a intromissão da tua presença.
+04DA|7|"Não ter desejo de te dizer. Exigir saber quem és!"
+04DA|8|humano
+04DA|9|humanos
+04DA|10|A gárgula rosna ao se virar para olhar para ti. Ele se levanta,
+04DA|11|pondo a mão no ombro da gárgula ao lado dele.*
+04DA|12|A outra gárgula também se levanta. A raiva lhe cruza o rosto quando aponta o dedo para ti.~~"Ser a causa da nossa infelicidade,
+04DA|14|"Ser a razão da nossa pobreza. Morrer,
+04DA|15|, morrer!"*
+04DA|16|"Mandar-te ir embora!"*
+04DA|17|"Não ter nenhum!" Ele te fuzila com o olhar."
+04DA|18|Ele te dispensa com um grunhido.*
+04DA|19|A gárgula para apenas o tempo suficiente para te lançar um olhar ameaçador.*
+04DB|1|adeus
+04DB|2|ofício
+04DB|3|nome
+04DB|4|A gárgula diante de ti tem uma expressão azeda no rosto.
+04DB|5|"Oferecer-te saudações, humano", diz Aurvidlem.
+04DB|6|"Chamar-me Aurvidlem. Reconhecer que és o Avatar."
+04DB|7|"Fornecer provisões a outros em Vesper."
+04DB|9|outros
+04DB|10|comprar provisões
+04DB|11|"Ser uma cidade cheia de preconceito e ódio. Saber que os humanos esperam que comecemos um confronto violento.~~"Acreditar que os humanos merecem isso", ele dá de ombros, "mas esperar que meus irmãos demonstrem mais controle do que isso."
+04DB|12|"Não estar vendendo neste momento. Voltar amanhã para comprar provisões."
+04DB|13|"Haver apenas algumas gárgulas morando na cidade. Conhecer principalmente Wis-Sur e", ele dá um leve grunhido, "Ansikart. Também saber de alguns sem asas."
+04DB|15|"Haver apenas algumas gárgulas morando na cidade. Conhecer principalmente Wis-Sur e Ansikart, e saber de alguns sem asas."
+04DB|16|Os olhos dele correm depressa de um lado para o outro antes de finalmente se fixarem em ti.~~"Saber que, desde a mudança em Wis-Sur, Ansikart ganhou respeito demais. Ter certeza de que estudei mais e seria um líder mais sábio e melhor aqui. Estar insatisfeito com Ansikart como escolha."
+04DB|17|mudança
+04DB|18|"Não ter certeza de quando a mudança aconteceu, mas ter afetado muito Wis-Sur. Ver agora que ele evita os outros e se isola. Estar preocupado com Wis-Sur."
+04DB|19|"Despedir-me de ti."*
+04DC|1|adeus
+04DC|2|Irmandade
+04DC|3|ofício
+04DC|4|nome
+04DC|5|"Foi muita bondade tua me soltar da cela. Agora voltarei à minha antiga vida. Bom dia!"*
+04DC|6|O homem na prisão te cumprimenta com um sorriso bem largo.
+04DC|7|"Ora, olá,
+04DC|8|. De que maneira eu poderia te ajudar neste belo dia?"
+04DC|9|"Eu sou Sullivan,
+04DC|10|", diz ele agradavelmente. "Quem serias tu?"*
+04DC|11|o Avatar
+04DC|12|"Prazer em te conhecer,
+04DC|13|." Ele move a mão para apertar a tua, mas é impedido pelas grades.~~"Ah, bem, desculpa,
+04DC|14|. Considera tua mão devidamente apertada."
+04DC|15|"Claro,
+04DC|16|. Eu entendo." Ele sorri.
+04DC|17|"Ah, entendo. Opa..." Ele dá de ombros.
+04DC|18|Opa
+04DC|19|"Bem, com toda a honestidade,
+04DC|20|, não tenho ofício. Embora, por um tempo, eu tenha sido um patife ladrão."
+04DC|21|patife
+04DC|22|"É realmente um grupo fantástico de pessoas,
+04DC|23|. Espalhamos orientação e prosperidade às pessoas que vivem em nossa bela terra. Claro, no momento, meus colegas membros estão um pouco... descontentes comigo."
+04DC|25|"Isso é minimizar um bocado!"*
+04DC|26|descontentes
+04DC|27|prosperidade
+04DC|28|orientação
+04DC|29|"A Irmandade ensina as pessoas a seguir seus líderes como ovelhas. Consegues pensar em orientação melhor?"
+04DC|30|"Quando um membro se comporta direitinho e segue as instruções e tudo o mais, ele - ou ela - consegue ouvir a 'voz interior' que ensina a ganhar nos jogos. Foi por essa exata razão que entrei!", ele abre um largo sorriso.~~"Contudo, ainda não ouvi a voz."
+04DC|31|"Bem, ao que parece eu não tinha me esforçado o bastante para ser merecedor do empréstimo que... adquiri do cofre lá em cima."
+04DC|32|empréstimo
+04DC|33|merecedor
+04DC|34|Como pode, ele se inclina na tua direção. Talvez pela primeira vez na vida inteira, fica sério. "Na verdade, merecer é um termo relativo. Finalmente percebi - ficar no potro de tortura por muitas horas durante o dia deixa tempo para várias constatações - a verdadeira natureza da Irmandade. Batlin, Abraham e Danag estão todos enganados.~~Quando o Guardião aparecer aqui em Britannia, não tenho dúvida de que simplesmente eliminará todo mundo, inclusive os líderes da Irmandade." O sorriso dele volta.~~"É por isso que decidi tirar tudo o que pudesse da Irmandade e de Britannia agora, antes que todos sejamos mortos."
+04DC|35|potro de tortura
+04DC|36|"Bem... eu ia devolver o dinheiro uma hora ou outra. Só precisava dele para ganhar mais nos jogos."
+04DC|37|"O que o tolo quer dizer é que costumava vestir uma fantasia e fingir ser tu, na tentativa de arrancar mercadorias dos proprietários."*
+04DC|38|"Muito verdade, Avatar. O disfarce funcionou bem demais. Foi uma verdadeira vergonha, para ser sincero. Eu não devia ter saído impune e, de fato, estou sendo devidamente castigado por isso agora."
+04DC|39|"Ah, só que estive me passando por ti há algum tempo para pegar itens de lojistas sem pagar. Bem, -estivera-, na verdade. Agora estou sendo devidamente castigado por isso."
+04DC|40|"Eu te agradeço."*
+04DC|41|"De nada." Ele assente.*
+04DC|42|"Bem, até ser pego, eu ia de loja em loja por toda Britannia, fingindo ser 'o Avatar'. Os donos ficavam mais do que felizes em me dar inúmeros presentes. Realmente levas uma boa vida,
+04DC|44|"Pergunta a ele sobre os impostos,
+04DC|46|impostos
+04DC|47|presentes
+04DC|48|"Ah, qualquer coisa que eu pedisse - armas, armaduras, provisões, feitiços. Claro, eu não tinha utilidade real para os feitiços, mas era bom adquiri-los de graça, mesmo assim."
+04DC|49|Ele sorri.~~"O Conselho Tributário Britaniano criou um imposto para arrecadar dinheiro para o governo. Não tive vontade de pagar", ele dá de ombros, "então não paguei. E, claro", diz ele, sorrindo, "agora costumam me pôr naquele belo potro de tortura."~~Ele estica o pescoço e observa a prancha de madeira.~~"Excelente acabamento." Ele assente. "De fato, é de longe o melhor potro de tortura que já vi!"
+04DC|50|"Não é o mais belo potro de tortura que já viste? Acabamento primoroso, belos detalhes."
+04DC|51|"Bons dias,
+04DC|52|. Vejo-te em breve no mundo da superfície!"*
+0841|1|cerveja
+0841|2|vinho
+0841|3|presunto
+0841|4|bolo
+0841|5|rações de carneiro
+0841|6|nada
+0841|7|a garrafa
+0841|8|a fatia
+0841|9|a porção
+0841|10|por 10 porções
+0841|11|"Fazer qual compra?"
+0841|12|"Estar tudo bem."
+0841|14|Ser um preço aceitável?"
+0841|15|"Querer quantos?"
+0841|16|"Estar combinado!"
+0841|17|"Não ter capacidade de carregar tanto!"
+0841|18|"Estar sem ouro suficiente!"
+0841|19|"Querer outro item?"
+084C|1|tecido
+084C|2|jarro
+084C|3|balde
+084C|4|barril de pólvora
+084C|5|pá
+084C|6|frascos de óleo
+084C|7|tocha
+084C|8|nada
+084C|9|cada
+084C|10|cada
+084C|11|o rolo
+084C|12|a dúzia
+084C|13|"Comprar qual item?"
+084C|14|"Estar bem."
+084C|16|. Ser aceitável?"
+084C|17|"Querer comprar quantos conjuntos de doze?"
+084C|18|"Querer comprar quantos?"
+084C|19|"Estar feito!"
+084C|20|"Ser incapaz de carregar tanto, humano."
+084C|21|"Não ter a quantia certa de ouro!"
+084C|22|"Comprar mais alguma coisa?"
+087A|1|saco de dormir
+087A|2|picareta
+087A|3|barril de pólvora
+087A|4|enxada
+087A|5|pá
+087A|6|bolsa
+087A|7|mochila
+087A|8|frascos de óleo
+087A|9|tocha
+087A|10|nada
+087A|11|cada
+087A|12|a dúzia
+087A|13|"O que posso te vender?"
+087A|14|"Muito bem."
+087A|16|. Isso é aceitável?"
+087A|17|"Quantos conjuntos de doze gostarias?"
+087A|18|"Quantos gostarias?"
+087A|19|"Muito bem!"
+087A|20|"Sinto muito, mas é impossível carregares tanto peso!"
+087A|21|"Não tens ouro suficiente para isso", diz ele, balançando a cabeça.~~"Pássaros demais na mão valem um arbusto."
+087A|22|"Gostarias de comprar mais alguma coisa?"
+0924|1|"Estar de acordo?"
+0949|1|poção laranja
+0949|2|poção vermelha
+0949|3|poção roxa
+0949|4|poção azul
+0949|5|nada
+0949|6|cada
+0949|7|"Querer qual item?"
+0949|8|"Compreender."
+0949|9|"Ser bom. Não querer te vender nada."
+0949|11|Aceitar o preço?"
+0949|12|"Estar combinado!"
+0949|13|"Ser incapaz de carregar tanto, humano!"
+0949|14|"Não ter ouro suficiente para isso!"
+0949|15|"Querer mais alguma coisa?"
+094A|1|pérola negra
+094A|2|raiz de mandrágora
+094A|3|cinza sulfurosa
+094A|4|seda de aranha
+094A|5|musgo-sangue
+094A|6|nada
+094A|7|"Querer qual item?"
+094A|8|"Compreender."
+094A|9|"Ser bom. Não querer te vender nada."
+094A|11|Concordar com o custo?"
+094A|12|"Querer quantos?"
+094A|13|"Estar combinado!"
+094A|14|"Ser incapaz de carregar tanto, humano!"
+094A|15|"Não ter ouro suficiente para isso!"
+094A|16|"Querer mais alguma coisa?"
+094B|1|"Ser minha oferta final --
+094B|3|"Querer
+094B|4|moedas de ouro."
+094B|5|"Aceitar?"
+094B|6|"Ter um acordo."
+094B|7|"Perguntar-me por que me incomodaste."
+094B|8|"Ter outra oferta?"
+094B|9|"Notar que claramente não estás interessado."
+094B|10|"Aceitar tua oferta."
+094B|11|"Ficar contente", diz ele. "Ter querido guardar mesmo assim! Mandar-te ir embora."
+094B|12|"Estar combinado!"
+094B|13|"Ser tolice aceitar tão pouco!"
+094B|14|"Cobrar mais da próxima vez. Ter vendido barato demais para ti!"
+094C|1|"Ter interesse em qual círculo?"
+094C|2|Sexto
+094C|3|Quinto
+094C|4|Quarto
+094C|5|Terceiro
+094C|6|Segundo
+094C|7|Primeiro
+094C|8|nenhum
+094C|9|"Compreender."
+094C|10|"Perguntar-me por que me incomodas tanto!"
+094C|11|Luz
+094C|12|Localizar
+094C|13|Grande Apagar
+094C|14|Grande Acender
+094C|15|nada
+094C|16|Grande Luz
+094C|17|Destruir Armadilha
+094C|18|Encantar
+094C|19|Jato de Fogo
+094C|20|Enxame
+094C|21|Amaldiçoar
+094C|22|Envenenar
+094C|23|Paralisar
+094C|24|Conjurar
+094C|25|Revelar
+094C|26|Maldição em Massa
+094C|27|Relâmpago
+094C|28|Campo de Fogo
+094C|29|Dissipar Campo
+094C|30|Explosão
+094C|31|Sono em Massa
+094C|33|Golpe de Chamas
+094C|34|Clonar
+094C|35|Anel de Fogo
+094C|36|"Comprar qual feitiço?"
+094C|37|"Estar bem."
+094C|38|"Custar
+094C|39|moedas de ouro pelo feitiço
+094C|40|."
+094C|41|"Concordar!"
+094C|42|"Estar sem grimório, humano."
+094C|43|"Não ter ouro suficiente para isso!"
+094C|44|"Ver que já tens esse feitiço."
+094C|45|"Ter interesse em outro feitiço?"
+094D|1|linguado
+094D|2|pão
+094D|3|rações de carneiro
+094D|4|nada
+094D|5|por uma porção
+094D|6|por um pão
+094D|7|por 10 porções
+094D|8|"O que vais querer?"
+094D|9|"Se tu o dizes. Sei que aquele maldito Conselho Tributário Britaniano ou sei lá o quê deixou o custo das coisas alto demais! Quem sabe da próxima vez!"
+094D|11|Isso é aceitável?"
+094D|12|"Quanto vais querer?"
+094D|13|"Feito!"
+094D|14|"Tens que aliviar tua carga primeiro!"
+094D|15|"Não tens o ouro. Não posso fazer negócio assim!"
+094D|16|"Queres mais alguma coisa?"
+094E|1|cerveja
+094E|2|vinho
+094E|3|hidromel
+094E|4|nada
+094E|5|a garrafa
+094E|6|"O que vais querer?"
+094E|7|"Se tu o dizes. Sei que aquele maldito Conselho Tributário Britaniano ou sei lá o quê deixou o custo das coisas alto demais! Quem sabe da próxima vez!"
+094E|9|. Achas o preço aceitável?"
+094E|10|"Feito!"
+094E|11|"Tens que aliviar tua carga primeiro!"
+094E|12|"Não tens o ouro. Não posso fazer negócio assim!"
+094E|13|"Queres mais alguma coisa?"
+094F|1|Depois de uma corrida bem rápida, ele se vira e diz: "Ainda não tens fôlego suficiente. Se assim desejares, poderei te treinar mais adiante."
+094F|2|Reúnes teu ouro e o contas, e vês que tens
+094F|3|moedas de ouro no total.
+094F|4|"Parece que não tens ouro suficiente para treinar neste momento."
+094F|5|Depois de uma curta corrida, ele se vira e diz: "Já és tão forte quanto eu! Receio que não haja mais nada que eu possa te ensinar."
+094F|6|Pagas
+094F|7|moedas de ouro, e a sessão de treino começa.
+094F|8|você sente
+094F|9|sente
+094F|10|tivesse
+094F|11|ela
+094F|12|ele
+094F|13|tivesse
+094F|14|Depois de meia hora de treino de combate,
+094F|15|como se
+094F|16|aprendido a aplicar melhor a força ao lutar.

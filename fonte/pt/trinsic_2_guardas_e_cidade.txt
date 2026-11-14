@@ -1,0 +1,199 @@
+040B|1|adeus
+040B|2|ofício
+040B|3|nome
+040B|4|mulher
+040B|5|homem
+040B|6|O camponês te olha como se tivesse visto um fantasma! "Iolo! Este
+040B|7| surgiu do nada! Socorro!"*
+040B|8|Vês um camponês aflito. "És mesmo o Avatar?"
+040B|9|Petre se curva diante de ti. "^
+040B|11|Petre parece confuso. "Não devias zombar de mim!" Ele te dá as costas.*
+040B|12|"O que foi,
+040B|13|?", pergunta Petre.
+040B|14|pegadas
+040B|15|assassinato
+040B|18|Irmandade
+040B|19|"Olha nos estábulos! É horrível! Responderei às tuas perguntas, mas primeiro olha nos estábulos!"*
+040B|20|"Eu me chamo Petre", diz o homem, fungando.
+040B|21|"Eu cuido dos estábulos."
+040B|22|estábulos
+040B|23|"Trabalho aqui há anos. Posso te vender um belo cavalo com carruagem, se quiseres. O animal e a carruagem ficam num pequeno abrigo logo depois do portão norte da cidade."
+040B|24|"Agora mesmo este lugar me dá arrepios!"~~Os olhos dele estão arregalados de medo.
+040B|25|"O Prefeito só me deixou limpar lá dentro vinte e quatro horas depois que partiste de Trinsic. Ele achava que devíamos manter intacto o local do crime. Bem, se queres saber, posso te dizer que ainda fede como o fim do mundo lá dentro!"
+040B|26|carruagem
+040B|27|"Encontrei o pobre Christopher e Inamo hoje cedo. Não toquei em nada. Fiquei enjoado, fiquei mesmo!"
+040B|30|"Homem bom. Ele fazia as ferraduras dos meus cavalos."
+040B|31|"Ele trabalhava por pouquíssimo dinheiro. Fazia as tarefas básicas nos estábulos e na taverna. Eu o deixava dormir no quartinho dos fundos. Deve ter estado no lugar errado, na hora errada."
+040B|32|"O cavalo e a carruagem saem por 60 moedas de ouro. Queres um título de posse?"
+040B|33|"Muito bem. Nada como um pequeno negócio para tirar da cabeça aquela cena medonha nos estábulos."
+040B|34|"Ah, minha nossa. Tuas mãos estão cheias demais para pegar o título!"
+040B|35|"Ah. Não tens ouro suficiente para comprar o título."
+040B|36|"Fica para outra vez, então."
+040B|37|"Elas levam para a saída dos fundos, não é? Devem ser as pegadas do assassino!"~~Os olhos dele se arregalam mais um pouco.~~"Ou... dos assassinos!"
+040B|38|"Não quero me juntar a eles, mas parecem gente direita."
+040B|39|"Não conheço o homem muito bem. Não tenho negócios com ele."
+040B|40|"Esse é o filho de Christopher. Bom rapaz."
+040B|41|Petre bagunça o cabelo do menino.~~"Este aqui é o filho de Christopher. É um bom rapaz, o Spark, quando não está surrupiando coisas de lojistas honestos."
+040B|42|"Adeus", diz o homem, fungando.*
+040D|1|adeus
+040D|2|assassinato
+040D|3|ofício
+040D|4|nome
+040D|5|senha
+040D|7|Irmandade
+040D|8|navio
+040D|9|Gancho
+040D|10|Vês um sujeito rabugento com uma atadura ensanguentada na cabeça.
+040D|11|"Precisas de mais alguma coisa?", pergunta Gilberto. Notas que o ferimento dele está sarando bem.
+040D|12|"Eu sou Gilberto."
+040D|13|"Faço a vigia noturna no portão do cais."
+040D|14|"Deve ter ocorrido pouco antes de me nocautearem."
+040D|15|nocautearem
+040D|16|"Foi perto do nascer do sol. Eu estava olhando para o mar. De repente, senti um golpe na nuca."~~ Ele faz uma careta de dor.
+040D|17|dor
+040D|18|golpe
+040D|19|Gilberto ainda parece um pouco zonzo, mas seu gesto indica que não deseja tua ajuda.~"Minha cabeça ainda está zunindo, mas logo ficarei bem."
+040D|20|"Quando dei por mim, estava no chão. Johnson, o guarda do turno seguinte, me sacudia. Fiquei apagado uns dez minutos. Sei disso porque o sol tinha acabado de despontar no horizonte. E o 'Joia da Coroa' já tinha zarpado!"
+040D|21|Joia da Coroa
+040D|23|"Esqueci de dizer? É um navio que passou a noite atracado aqui. Creio que estava para zarpar rumo a Britain. Podes perguntar a Gargan, o Construtor Naval, para ter certeza. Enfim, não vi meus agressores", resmunga o guarda.
+040D|25|agressores
+040D|26|"Hmmm. Será que pularam para o navio? A esta altura podem estar em Britain!"
+040D|27|"É um bom homem, mas talvez não queiras chegar muito perto dele. Podes pegar alguma coisa."
+040D|28|"Se queres um navio, precisas conseguir uma escritura com o construtor naval. E também precisas da senha para sair da cidade."
+040D|29|"O que foi?"
+040D|30|Por favor
+040D|31|Vida longa ao rei
+040D|32|Hã, não sei
+040D|33|Blackbird
+040D|34|"Muito bem. Podes passar."*
+040D|35|"Não podes passar."*
+040D|36|"Não sabes a senha. O Prefeito pode te dar a senha certa."
+040D|37|"Ele faz o turno da manhã no cais."
+040D|38|Ele dá de ombros.~~"Estás perguntando ao homem errado. Acho que são gente direita. Nunca tive problemas com eles."
+040D|39|O guarda pensa um instante.~~"Não. Não posso dizer que vi um homem com um gancho."
+040D|40|"Não tive muitos negócios com ele."
+040D|41|"Adeus. Cuida das tuas costas."*
+040E|1|"Falarei contigo depois da reunião da Irmandade."*
+040E|2|"Preciso ir à reunião da Irmandade! Estou atrasado! Podemos conversar amanhã?"*
+040E|3|adeus
+040E|4|ofício
+040E|5|nome
+040E|6|senha
+040E|7|assassinato
+040E|8|Gancho
+040E|10|Irmandade
+040E|11|Joia da Coroa
+040E|12|Vês um guarda atento e sem rodeios.
+040E|13|"O que foi?", pergunta Johnson, sério.
+040E|15|"Faço a vigia da manhã no cais. Autorizo as idas e vindas de cada navio."
+040E|16|navio
+040E|17|"Fiquei sabendo. Quando cheguei ao meu posto, ao nascer do sol, encontrei Gilberto caído no chão. Se perguntas se vi alguma coisa, não vi. Ninguém passou por mim desde que cheguei ao cais."
+040E|18|"O navio partiu logo depois do nascer do sol. Creio que rumou para Britain. Podes perguntar a Gargan, o Construtor Naval."
+040E|19|"Sim, sou membro. Gostarias de te juntar a nós?"
+040E|20|"Então deves ir ver Batlin em Britain."
+040E|21|"Quem perde és tu."
+040E|22|"Homem bom. É o líder da nossa filial aqui em Trinsic."
+040E|23|"Se queres um navio, precisas conseguir uma escritura com o construtor naval. E também precisas da senha para sair da cidade."
+040E|24|escritura
+040E|25|"O que foi?"
+040E|26|Por favor
+040E|27|Vida longa ao rei
+040E|28|Hã, não sei
+040E|29|Blackbird
+040E|30|"Muito bem, podes passar."*
+040E|31|"Não podes passar."*
+040E|32|"Não sabes a senha. Sinto muito. O Prefeito pode te dar a senha certa."
+040E|33|"Um homem com um gancho? Não, não vi ninguém a noite toda nem a manhã toda."
+040E|34|"Podes comprá-la de Gargan, o Construtor Naval."
+040E|35|"Bom dia."*
+0326|1|adeus
+0326|2|ofício
+0326|3|nome
+0326|4|senha
+0326|5|Vês um guarda durão que leva o trabalho -muito- a sério.
+0326|6|"Meu nome não importa."
+0326|7|"Mantenho vilões e patifes fora de Trinsic e registro todos que saem. Precisas de uma senha para sair."
+0326|8|"Qual é a senha?"
+0326|9|Por favor
+0326|10|Vida longa ao rei
+0326|11|Hã, não sei
+0326|12|Blackbird
+0326|13|"Muito bem, podes passar."*
+0326|14|"Não sabes a senha. Sinto muito. O Prefeito pode te dar a senha certa."
+0326|15|"Adeus."*
+0411|1|adeus
+0411|2|serviços
+0411|3|assassinato
+0411|4|ofício
+0411|5|nome
+0411|7|Irmandade
+0411|8|Vês um sujeito solene em trajes de curandeiro.
+0411|9|"Olá de novo", diz Chantu. "Como posso te ajudar?"
+0411|10|"Meu nome é Chantu", diz ele, com uma leve mesura.
+0411|11|"Sou o curandeiro de Trinsic. Posso curar, tratar envenenamento ou ressuscitar qualquer um dos teus amigos. Ou a ti, é claro."
+0411|12|"É triste para Britannia quando acontecem coisas assim. Christopher era um bom homem. Espero que peguem o vilão."
+0411|13|O curandeiro franze a testa. "A Irmandade não valoriza os esforços dos curandeiros em Britannia. Embora faça coisas admiráveis, a Irmandade tem visão curta quanto à necessidade de curandeiros. Acreditam que nosso trabalho pode ser feito pela tal 'Tríade da Força Interior' deles."
+0411|14|Chantu nota teu medalhão e arregala os olhos.
+0411|15|"Perdoa-me,
+0411|16|, não quis te ofender."
+0411|17|O curandeiro dá de ombros. "Ele cumpre seu dever como acha melhor. E eu cumpro o meu."
+0411|18|"Adeus."*
+0411|19|@Sentindo-te melhor?@
+0411|20|@Como estamos hoje?@
+0411|21|@Tua febre baixou.@
+0411|22|@Tenta dormir...@
+0414|1|adeus
+0414|2|assassinato
+0414|3|ofício
+0414|4|nome
+0414|5|Vês um lutador robusto, mas aparentemente entediado.
+0414|6|"Sim?", pergunta Markus.
+0414|7|"Sou Markus, o treinador."
+0414|8|"Sou treinador aqui em Trinsic", diz ele, ríspido. "Se quiseres aumentar tua habilidade em combate, posso ajudar."
+0414|9|treinar
+0414|11|"Ouvi falar, mas garanto que não sei nada dos detalhes." Markus boceja.
+0414|12|O lutador dá de ombros. "A cidade é razoável." Ele funga.
+0414|13|"O treino comigo custa 20 moedas de ouro. Caro demais, não é?"
+0414|14|Markus boceja. "Muito bem."
+0414|15|"Por favor, vem ao meu local de trabalho durante o dia."
+0414|16|"Adeus", diz o lutador, com uma mesura.*
+0416|1|Caroline te pede para falar baixo. A reunião da Irmandade está em andamento.*
+0416|2|"Oh! Não posso parar para falar contigo agora! Estou atrasada para a reunião da Irmandade!"*
+0416|3|adeus
+0416|4|assassinato
+0416|5|ofício
+0416|6|nome
+0416|7|Vês uma jovem de sorriso radiante.
+0416|8|"Olá de novo!", diz Caroline, animada.
+0416|9|"Meus pais me chamaram de Caroline", diz ela, orgulhosa.
+0416|10|"Não tenho um 'ofício' propriamente dito. Dedico minhas energias a ajudar a Irmandade. Espero recrutar novos membros."
+0416|11|Irmandade
+0416|12|Ela parece preocupada. "É terrível! Christopher era um homem bom. Sabias que ele era um dos nossos membros? Não consigo acreditar que morreu..."
+0416|13|membros
+0416|14|"Da Irmandade. Nós nos reunimos toda noite no salão. Devias visitar!"
+0416|15|filosofia
+0416|16|sociedade
+0416|17|"Toda noite, às nove horas, fazemos uma reunião no salão da Irmandade. Considera-te convidado."
+0416|18|"Adeus!"*
+0416|19|@Vem ao Salão da Irmandade!@
+0416|20|@Busca a Unidade!@
+0416|21|@Confia em Teu Irmão!@
+0416|22|@O Mérito Precede a Recompensa!@
+04EC|1|Ellen leva o dedo aos lábios. Há uma reunião da Irmandade em andamento.*
+04EC|2|"Olá. Perdoa a grosseria, mas estou atrasada para a reunião da Irmandade. Podemos conversar outra hora?"*
+04EC|3|É uma mulher que parece agradável e acolhedora. "Tenho orgulho de conhecer o Avatar", diz ela, radiante.
+04EC|4|"Sim, Avatar?", pergunta Ellen.
+04EC|5|adeus
+04EC|6|assassinato
+04EC|7|ofício
+04EC|8|nome
+04EC|9|"Meu nome é Ellen."
+04EC|10|"Cuido da contabilidade na filial da Irmandade. Trabalho com meu marido, Klog."
+04EC|12|Irmandade
+04EC|13|"É terrível, não é? Claro que passei a noite toda em casa com Klog."
+04EC|14|"Talvez possas chamá-la de 'filosofia confiante'. Nós nos reunimos aqui na filial toda noite."
+04EC|15|filial
+04EC|16|filosofia
+04EC|17|"A Irmandade tem filiais por toda Britannia. É uma sociedade filosófica muito popular."
+04EC|18|"Meu marido Klog é um líder de filial maravilhoso. É uma inspiração para todos os membros de Trinsic."
+04EC|19|"Adeus. Espero te ver de novo em breve."*

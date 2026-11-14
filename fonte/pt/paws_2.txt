@@ -1,0 +1,402 @@
+04AC|2|Não é da tua conta
+04AC|3|adeus
+04AC|4|ofício
+04AC|5|nome
+04AC|6|desculpas
+04AC|7|Tobias roubou
+04AC|8|livro-caixa
+04AC|9|devolver veneno
+04AC|10|Vês um homem de olhos que deslizam devagar de um lado para o outro, com um sorriso torto nos lábios. Ele se aproxima e te olha de cima a baixo. "Ah, deve haver um espetáculo itinerante na cidade!", diz, rindo com desdém. "Que bela fantasia de palhaço! Quem és tu?"*
+04AC|11|"Muito bem,
+04AC|12|. O que queres?"
+04AC|13|"Cão grosseiro!"*
+04AC|14|"És um tolo desprezível, desesperado para que gostem de ti. Eu teria pena de ti, se não te detestasse ainda mais!"*
+04AC|15|"Saudações,
+04AC|16|", diz Morfin.
+04AC|17|"Meu nome é Morfin."
+04AC|18|"Sou um comerciante com um dos negócios mais prósperos de Paws, que inclui o matadouro."
+04AC|19|matadouro
+04AC|21|comerciante
+04AC|22|"Ah, vendo um pouco disto e daquilo, aqui e ali. Onde há demanda, tento fornecer."
+04AC|23|fornecer
+04AC|24|demanda
+04AC|25|"Há bastante demanda pelo veneno da serpente prateada em certas regiões, por exemplo."
+04AC|26|"Mantenho de vez em quando um pequeno estoque de veneno de serpente prateada, que vendo ao boticário de Britannia por um lucro modesto. O governo tenta controlar a venda até determinar quão perigosos são os efeitos."
+04AC|27|efeitos
+04AC|28|boticário
+04AC|29|"Ele se chama Kessler."
+04AC|30|"Suponho que meus negócios deem lucro bastante para eu me mudar para Britain, mas aqui tudo é bem mais barato. É claro, o roubo me deixou um pouco alerta.~~"Se quiseres saber mais sobre o povo daqui, fala com o casal que cuida do abrigo da Irmandade, Feridwyn e Brita."
+04AC|31|roubo
+04AC|32|"Imagino que notaste o cheiro. Se foi o caso, peço desculpas." Ele dá de ombros, sorrindo, e ergue as palmas das mãos.~~"Penso nele como o cheiro do sucesso. Podes comprar carne, se quiseres."
+04AC|33|comprar carne
+04AC|34|"Vendo carneiro, carne de boi e presunto. Qual gostarias?"
+04AC|35|presunto
+04AC|36|carne de boi
+04AC|37|carneiro
+04AC|38|nada
+04AC|39|"O matadouro está fechado. Volta quando estiver aberto, e te venderei carne."
+04AC|40|"Em outra ocasião, talvez."
+04AC|41|"Custa 3 moedas de ouro cada. Ainda tens interesse?"
+04AC|42|"Quantos queres?"
+04AC|43|"Aqui está."
+04AC|44|"Não tens espaço para esta carne."
+04AC|45|"Não tens ouro para isso,
+04AC|46|. Talvez outra coisa."
+04AC|47|"Talvez da próxima vez,
+04AC|49|"Custa 2 moedas de ouro cada. Ainda tens interesse?"
+04AC|50|"Custa 4 moedas de ouro cada. Ainda tens interesse?"
+04AC|51|veneno
+04AC|52|"Um crime terrível, que me causou considerável prejuízo. E deixou a comunidade preocupada com seus pertences também."
+04AC|53|"Serei teu humilde servo, se ajudares a investigar o caso. Aceitas?"
+04AC|54|"Então cooperarei plenamente,
+04AC|55|." Ele se curva.
+04AC|56|"Espero então que o culpado seja revelado de outro modo."
+04AC|57|"Agradeço por resolveres o mistério de quem estava por trás disso."
+04AC|58|"És um estranho em Paws. Cuidado com o ladrão que anda por esta cidade! O culpado roubou uma quantidade do meu valioso veneno de serpente prateada!"
+04AC|59|"Peço desculpas pela minha grosseria de antes,
+04AC|60|. Depois percebi que és uma pessoa honesta. Por favor, perdoa meus insultos." Ele se curva, transbordando falsidade.
+04AC|61|Contas a Morfin que viste o livro-caixa dele. "Espera,
+04AC|62|! Admito que vendo Veneno de Serpente Prateada a outros lugares além do Boticário. Mas o que faço não é -exatamente- contra a lei!"
+04AC|63|lei
+04AC|64|vendo
+04AC|65|"Meu estoque vem de velhos amigos em Buccaneer's Den. De onde eles tiram, quem sabe?"
+04AC|66|"Tenho um contrato registrado com a Companhia Britaniana de Mineração. Eles o usam para fazer as gárgulas trabalharem mais horas. Parece que gárgulas resistem melhor aos efeitos do Veneno de Serpente Prateada. Pobres diabos." Ele sorri com malícia da própria piada.
+04AC|67|"São bem conhecidos. O veneno de serpente prateada é um reagente que, ingerido em pequenas doses, aumenta temporariamente a força física, a resistência e a rapidez, além de trazer euforia.~~"Quando o efeito passa, a pessoa fica bastante esgotada. Isso costuma fazê-la querer tomar de novo.~~"O uso prolongado provoca uma condição que deteriora a pele, até fazê-la apodrecer.~~"Por fim, uma dose grande demais, ou o acúmulo de doses, é fatal, pois o veneno é mortal.~~"Pode até ter propriedades curativas em outros usos que ainda não descobrimos, mas quem o usar deve ter cautela."
+04AC|68|usuário
+04AC|69|"Não tenho certeza de que Tobias roubou o veneno. Não vi em Tobias nenhum sinal de uso, e conheço bem os sintomas. Mas, pensando agora, notei que Garritt anda muito cansado. Parece agitado num instante e doente no outro."
+04AC|71|"Não creio ter notado ninguém na cidade com sintomas de uso do veneno. De agora em diante ficarei atento, então pergunta de novo mais tarde."
+04AC|72|"Talvez devas revistar as coisas de Garritt! O que me lembra: eu o vi brincando perto do matadouro mais cedo. Ele deixou cair esta chave. Talvez abra algo... significativo."
+04AC|73|"Eu a darei a ti quando tuas mãos não estiverem tão cheias."
+04AC|74|"Agradeço por desmascarares o ladrão e devolveres meu veneno."
+04AC|75|"Então Garritt era o culpado, é? Pensando bem, não me surpreende. De agora em diante preciso vigiar melhor meu veneno."
+04AC|76|"É claro, desejo que me devolvas o veneno, se o recuperaste."
+04AC|77|"Bom dia para ti."*
+04AD|1|adeus
+04AD|2|ofício
+04AD|3|nome
+04AD|4|Vês uma velhinha que te dá um sorriso de doçura de avó. Logo percebes que ela enxerga mal.
+04AD|5|"Ora, olá de novo,
+04AD|6|. É tão bom te ver!", diz Beverlea.
+04AD|7|"Meu nome é Beverlea."
+04AD|8|"Ora, cuido da Casa dos Itens aqui em Paws."
+04AD|10|Casa dos Itens
+04AD|11|"É uma loja de antiguidades e itens usados. Cuidar da loja me mantém jovem e ativa. É animador vender ao povo pobre desta cidade coisas que de outro modo talvez não pudesse comprar."
+04AD|12|comprar
+04AD|13|"Aqui em Paws o povo tem pouco dinheiro, mas isso não importa, pois todos cuidam uns dos outros."
+04AD|14|"Há muitas coisas raras e finas para comprar na minha loja. Pechinchas que não existem em nenhum outro lugar de Britannia."
+04AD|15|coisas finas
+04AD|16|"Minha loja está fechada agora. Costumo abrir à tarde."
+04AD|17|"Deixa-me ver... Há um berço à venda. Um cavalo de balanço. Um sino. Uma ampulheta. Uma escarradeira. Um alaúde. Um sextante... Como ando mais devagar ultimamente, deixo os clientes se servirem e levarem o que compraram. Desde que me paguem antes, é claro. Confio que as pessoas me paguem o valor certo. Receio estar quase cega."
+04AD|18|sextante
+04AD|19|alaúde
+04AD|20|escarradeira
+04AD|21|ampulheta
+04AD|22|sino
+04AD|23|cavalo de balanço
+04AD|24|berço
+04AD|25|"Esse velho berço embalou Gorn, o Bárbaro, quando era bebê. Podes ver uma rachadura na lateral, prova de que até criança Gorn já era forte. Posso deixar por dez moedas de ouro. Queres comprar o berço?"
+04AD|26|"Então podes levar. Espero que aproveites."
+04AD|27|"Não tens ouro suficiente!"
+04AD|28|Uma expressão azeda passa pelo rosto de Beverlea. "Muito bem. Talvez outra coisa te interesse."
+04AD|29|"Este é o cavalo de balanço que pertenceu a uma menina de Britain chamada Diane. Ela se tornou uma das melhores amazonas que já montaram um cavalo. Posso deixar esta peça rara e incomum por doze moedas de ouro. Queres comprar?"
+04AD|30|"Então podes levar o cavalo de balanço. É teu!"
+04AD|31|"Não tens dinheiro suficiente para pagar!"
+04AD|32|Beverlea revira os olhos. "Só dando uma olhada, é? Não tenhas pressa."
+04AD|33|"Esse sino veio da Alta Corte de Justiça de Yew. Tocava para anunciar o início das sessões. Posso vender esta interessante peça por seis moedas de ouro. Queres comprar?"
+04AD|34|"Podes levar teu sino. Que o uses com saúde!"
+04AD|35|"Não tens dinheiro suficiente para comprar!"
+04AD|36|"Sem vontade de um sino hoje?" Ela franze os lábios, na melhor tentativa de sorriso. "Talvez outra coisa te agrade."
+04AD|37|"Também tenho uma ampulheta antiga. Comprei de um velho tão caduco que não lembrava como usá-la! Vendo por cinco moedas de ouro. Queres comprar?"
+04AD|38|"Agradeço. Podes levar tua ampulheta."
+04AD|39|"Não tens dinheiro suficiente."
+04AD|40|"Não te interessa a ampulheta?" Ela suspira. "Muito bem. Olha à vontade. Tenho todo o tempo do mundo." Notas uma ponta de sarcasmo na voz dela.
+04AD|41|"Maldita cabeça velha e memória fraca! A ampulheta já foi vendida?! Não! Deve ter sido roubada! Uma das poucas pessoas desonestas desta cidade deve ter levado!"
+04AD|42|"Também tenho uma velha escarradeira. Já foi usada por... muita gente. Podes ficar com ela por uma moeda de ouro. Leva! Por favor!"
+04AD|43|"Agradeço! Agora podes ir, e por favor não te esqueças de levá-la ao sair!"
+04AD|44|"Não tens nem uma moeda de ouro! Nem a decência de me avisar que eu estava perdendo tempo falando contigo."
+04AD|45|"Tenho muitas outras coisas na loja. Muitas de alta qualidade e grande valor também. Continua olhando, por favor."
+04AD|46|"Tenho à venda um alaúde que foi de um bardo viajante, que o perdeu em um jogo de dados. Peço vinte moedas de ouro. Uma pechincha! Gostarias de comprar?"
+04AD|47|"Agradeço, gentil cliente. Podes levar teu alaúde. Vejo que és um verdadeiro artista, que aprecia a qualidade."
+04AD|48|"Não tens dinheiro para o alaúde!"
+04AD|49|"Muito bem, então. Continua olhando. Afinal, é para isso que a loja existe." Tens a impressão de ouvir Beverlea resmungar sozinha por alguns instantes depois disso, mas não tens certeza.
+04AD|50|"Tenho um sextante vendido pelo mundialmente famoso construtor naval Owen, de Minoc. Vão construir um monumento a ele, pelo que sei. Enfim, o marinheiro que me vendeu tinha acabado de passar por uma experiência angustiante no mar. Disse que ia se aposentar. Obviamente não percebeu o valor deste item. Mas posso deixar por vinte moedas de ouro. Queres comprar?"
+04AD|51|"Podes levar teu sextante! E que tenhas sempre bons ventos!"
+04AD|52|"Não tens dinheiro suficiente!"
+04AD|53|"Tenho certeza de que tenho algo que te interesse. Olha à vontade."
+04AD|54|"Um bom dia para ti,
+04AD|55|." *
+04AD|56|@Antiguidades?@
+04AD|57|@Curiosidades? Bugigangas?@
+04AD|58|@Enfeites? Antiguidades?@
+04AD|59|@Colecionáveis? Antiguidades?@
+04AE|1|adeus
+04AE|2|ofício
+04AE|3|nome
+04AE|4|Vês um mendigo apoiado em uma muleta. Os olhos dele brilham como diamantes, de pura amargura.
+04AE|5|"Dias felizes,
+04AE|6|?", pergunta Komor.
+04AE|7|"Meu nome é Komor."
+04AE|8|"Sou dançarino,
+04AE|9|." Ele não consegue ficar sério e quase cai das muletas.*
+04AE|10|mendigo
+04AE|11|"Há! Há! Há! Há! Há! Há! Essa foi boa, Komor!"*
+04AE|12|"Nem sempre fui mendigo. Como Fenn e Merrick, também fui fazendeiro. Mas os tempos pioraram, e em Paws os tempos são sempre ruins."
+04AE|13|dar
+04AE|17|"Fenn e eu somos companheiros e seremos até morrer. Dividimos nossa vasta riqueza."*
+04AE|18|riqueza
+04AE|19|companheiros
+04AE|20|"Há! Há! Há! Há! Com essa tua sagacidade, devias estar no palco!"*
+04AE|21|"Fenn e eu somos amigos desde bebezinhos."
+04AE|22|"Aposto que não imaginavas que acabaríamos assim. Hein, Fenn?"*
+04AE|23|"Nem nos meus sonhos mais loucos, Komor.*"
+04AE|24|"Pois é, Fenn e eu dividimos tudo o que temos. Ou seja, a roupa do corpo e o catarro na garganta!"
+04AE|25|"Um ovo podre de primeira, ele é. Merrick nos deu as costas e agora passa toda noite em uma cama quentinha. Mais do que qualquer um de nós tem há um bom tempo."
+04AE|26|cama
+04AE|27|deu as costas
+04AE|28|"Um verdadeiro paraíso, não é?"
+04AE|29|"A única coisa pior que esta vida miserável é ter Merrick farejando por aqui, tentando nos recrutar! Maldito parasita!"
+04AE|30|"Merrick dorme no abrigo da Irmandade. Também lhe dão comida. Ele precisou entrar antes de o ajudarem."
+04AE|31|Irmandade
+04AE|32|abrigo
+04AE|33|"O abrigo? É o prédio grande cheio de hipócritas bajuladores. Não deve ser difícil achar!"
+04AE|34|"Podíamos ter entrado, mas é uma gente ruim. Quem é tão bonzinho assim só pode estar tramando algo. Há concessões que não fazemos, nem para sobreviver."
+04AE|35|"Podes me dar um dinheirinho?"
+04AE|36|Quanto?
+04AE|43|"Obrigado,
+04AE|45|"Não consigo pegar teu dinheiro, por algum estranho motivo."
+04AE|46|"Hunf! Não tens todo esse ouro! És quase tão pobre quanto eu!"
+04AE|47|"Tudo bem. Vai viver tua vida em paz e felicidade."
+04AE|48|"Mantém a cabeça erguida,
+04AE|50|@Uma moeda para um desgraçado?@
+04AE|51|@Uma pequena esmola, boa pessoa?@
+04AE|52|@A piedade pode mudar tua sorte!@
+04AE|53|@Algum dinheiro para mim, amigo?@
+04AF|1|adeus
+04AF|2|ofício
+04AF|3|nome
+04AF|4|ladrão
+04AF|5|Vês um mendigo. Pela cara dele, não dá para saber se vai rir ou chorar.
+04AF|6|"Perdão,
+04AF|7|", diz Fenn.
+04AF|8|"Meu nome é Fenn,
+04AF|10|Depois que contas sobre o frasco de veneno, ele diz: "Fizeste um favor à cidade ao desmascarar aquele pirralho imprestável do Garritt como ladrão! Talvez agora as pessoas comecem a ver a hipocrisia da Irmandade!"
+04AF|11|"Sei que o menino Tobias é inocente, não importa o que digam Feridwyn e a Irmandade dele."
+04AF|12|"Toma cuidado, pois há um ladrão nesta cidade! Roubaram veneno de serpente prateada do comerciante Morfin, que cuida do matadouro."
+04AF|13|Ele desvia o olhar, envergonhado. "Não tenho nenhum,
+04AF|14|nenhum
+04AF|15|"Eu era fazendeiro, em tempos mais prósperos. Trabalhava com Komor e Merrick."
+04AF|16|dar
+04AF|19|"É meu melhor amigo e o homem mais corajoso que conheço."
+04AF|21|"Ah, por favor! Estás me fazendo chorar!"*
+04AF|22|"Merrick entrou para a Irmandade para morar no abrigo, o coitado."
+04AF|23|Irmandade
+04AF|24|abrigo
+04AF|25|"Se a Irmandade quer mesmo ajudar as pessoas, por que nos deixa passar fome só porque não queremos entrar? Essa eles não sabem responder!"
+04AF|26|fome
+04AF|27|"Hunf! Se tens o azar de querer morar lá, é melhor ficar na esquina comigo e com Komor."
+04AF|28|esquina
+04AF|29|"Mesmo com os bolsos vazios, ainda há alguma piedade neste mundo. Pedir esmola não é uma profissão de orgulho, mas há piores."
+04AF|30|piores
+04AF|31|"Pelo menos não precisamos fazer o que Merrick faz. Ele recruta para a Irmandade."
+04AF|32|"Não te preocupes. Não vamos passar fome. De vez em quando, Camille manda o filho Tobias com comida e roupas para nós."
+04AF|35|"Camille é uma boa mulher. Mora na fazenda vizinha à leiteria."
+04AF|36|"É um bom rapaz, sempre disposto a dar uma mão. Ao contrário daquele pirralho grosseiro, o Garritt."
+04AF|37|veneno
+04AF|39|"Tobias não se envolveria nesse tipo de coisa. Tenho certeza de que não é ladrão."
+04AF|40|envolveria
+04AF|41|"Se estás atrás desse ladrão de veneno, seria bom perguntar a Andrew."
+04AF|43|"Andrew é dono da leiteria e mora em frente à fazenda de Camille e ao matadouro. Talvez tenha visto algo."
+04AF|44|"É filho de Feridwyn e Brita, que cuidam do abrigo. Garritt atravessa a rua para nos evitar."
+04AF|45|"Também não queremos gente como ele andando do nosso lado da rua!"*
+04AF|46|"Podes me dar um dinheirinho?"
+04AF|47|Quanto?
+04AF|55|"Obrigado,
+04AF|56|"Parece que também não tens dinheiro!"
+04AF|57|"Sinto muito se te incomodei,
+04AF|58|Fenn abaixa a cabeça.
+04AF|59|"Boa sorte para ti,
+04AF|61|@Uma moeda para comer?@
+04AF|62|@Ajuda um pobre mendigo!@
+04AF|63|@Mostra generosidade!@
+04AF|64|@Ajuda um menos afortunado!@
+04B0|1|adeus
+04B0|2|ofício
+04B0|3|nome
+04B0|4|ladrão
+04B0|5|roubo resolvido
+04B0|6|Vês um rapaz alegre e bonito, que acena com simpatia ao te ver chegar.
+04B0|7|"Saudações,
+04B0|8|", diz Andrew.
+04B0|9|"Meu nome é Andrew. Como vais,
+04B0|11|"Sou o dono da leiteria aqui em Paws."
+04B0|13|leiteria
+04B0|14|"Sim, vendo leite e queijo. A leiteria fica entre a fazenda de Camille e o matadouro."
+04B0|15|queijo
+04B0|16|leite
+04B0|17|matadouro
+04B0|19|"Um galão custa 3 moedas de ouro. Tens interesse em comprar?"
+04B0|20|"Aqui está", diz ele, entregando o jarro. "Queres outro?"*
+04B0|21|"Não tens espaço para o jarro."
+04B0|22|"Não tens ouro para isso,
+04B0|23|. Talvez em outra ocasião."
+04B0|24|"Talvez da próxima vez,
+04B0|26|"Eu teria prazer em te vender um jarro de leite, mas por enquanto a leiteria está fechada."
+04B0|27|"Vendo fatias por 2 moedas de ouro cada. Ainda tens interesse?"
+04B0|28|"Quantas queres?"
+04B0|29|"Aqui está."
+04B0|30|"Não tens espaço para este queijo."
+04B0|31|. Talvez outra coisa."
+04B0|32|"Entendo,
+04B0|33|. Talvez quando estiveres com mais fome."
+04B0|34|"Eu teria prazer em te vender queijo, mas por enquanto a leiteria está fechada."
+04B0|35|"Camille é uma boa mulher. Ainda defende as velhas virtudes. Cuida da fazenda sozinha. Bem, com a ajuda do filho, Tobias."
+04B0|37|"Um rapaz bem defensivo. Não posso dizer que o conheça muito."
+04B0|38|"É claro, todos estão alvoroçados com essa história do veneno sumido."
+04B0|39|veneno
+04B0|40|"Pode estar escondido em qualquer lugar. Com todo o comércio nesta cidade, seria fácil esconder. Não sei muito mais sobre a substância. Talvez o próprio Morfin saiba que efeitos ela pode causar."
+04B0|41|"Toma cuidado, pois há um ladrão nesta cidade! Roubaram veneno de serpente prateada de Morfin."
+04B0|43|"Tranquilizaste o povo da cidade ao encontrar o culpado!"
+04B0|44|"O matadouro é de Morfin, o comerciante. Ele está sempre ocupado, indo e vindo a toda hora, às vezes carregando coisas."
+04B0|45|"Ele comprou o matadouro há alguns anos, pouco depois de entrar para a Irmandade. Conheci o antigo dono."
+04B0|46|antigo dono
+04B0|47|"Eu era só um rapazinho quando vi o velho matadouro pela primeira vez. O velho dono até me mostrou o depósito uma vez. A porta fica trancada. Acho que Morfin guarda a chave em algum lugar da casa."
+04B0|48|"Espero ter ajudado em alguma coisa,
+04B1|1|"Avatar! Meu filho Tobias foi acusado injustamente! Ele não é ladrão! E não acredito que encontraram um frasco de veneno com ele. Tenho certeza de que foi plantado lá! Por favor, eu te imploro! Por favor, limpa o nome do meu filho. Ele não fez nada de errado!
+04B1|2|"Sei que meu filho Tobias sofre por não ter pai. Fiz o melhor que pude para criá-lo bem sozinha, mas esta fazenda dá tanto trabalho que temo não ter tempo suficiente para ele. Mas sei no coração que meu filho não é ladrão."*
+04B1|3|"Posso sugerir que fales de novo com Morfin? Talvez tenha reconhecido sinais do uso dessa substância asquerosa em outras pessoas da vila."
+04B1|4|adeus
+04B1|5|ofício
+04B1|6|nome
+04B1|7|ladrão
+04B1|9|Tobias inocentado
+04B1|10|Vês uma camponesa. Ela esfrega as mãos, cobertas de terra e de marcas do trabalho duro.
+04B1|11|"Meus sonhos se tornaram realidade. És o Avatar, não és? Eu te reconheci na hora!"
+04B1|12|"Como vais,
+04B1|13|?", pergunta Camille.
+04B1|14|"Meu nome é Camille, Avatar. É uma honra te conhecer."
+04B1|15|"Cuido de uma pequena fazenda aqui em Paws com meu filho, Tobias. Sou viúva."
+04B1|18|fazenda
+04B1|19|"Planto algumas coisas. Principalmente cenouras e trigo."
+04B1|20|trigo
+04B1|21|cenouras
+04B1|22|"Acho minhas cenouras especialmente saborosas. Gostarias de comprar algumas? Custam só uma moeda de ouro por três."
+04B1|23|"Quantas desejas?"
+04B1|24|"Tenho certeza de que vais adorar."
+04B1|25|"Primeiro precisas aliviar tua carga. Depois posso te dar umas cenouras deliciosas."
+04B1|26|"Sinto muito, Avatar." Ela balança a cabeça, triste. "Não tens ouro para prová-las."~~ Ela te olha por um momento, pensativa. Baixando a voz, diz:~~"Vai, Avatar, pega uma."
+04B1|27|Sorrindo com gentileza, ela te entrega uma cenoura.
+04B1|28|"Estás carregando coisas demais..." Ela parece mesmo desapontada.
+04B1|29|"Como quiseres, Avatar, mas são muito boas!"
+04B1|30|cenoura
+04B1|31|"Isso me lembra. Este pacote precisa ir ao moinho hoje. Se puderes entregar, Thurston vai te pagar. Aceitas?"
+04B1|32|"Não deixes de levar isto a Thurston, o dono do moinho. Ele vai te pagar pelo trabalho."
+04B1|33|"Estás carregando coisas demais! Larga alguma coisa, e então te entrego."
+04B1|34|"Entendo que estás ocupado com tua missão, Avatar."
+04B1|35|"A vida é dura aqui em Paws. É uma cidade de gente pobre, com todos os males que a pobreza traz. Pelo menos a Irmandade nos dá algum alívio."
+04B1|36|Irmandade
+04B1|37|males
+04B1|38|"Conheço meu filho. Sei que está crescendo infeliz. Mas não acredito que roube."
+04B1|39|"No fundo é um bom menino. Trabalha duro e sente falta do pai."
+04B1|40|"Não sei se confio na Irmandade. Sem dúvida fez coisas boas neste mundo, então não pode ser de todo ruim. Ou, pelo menos, as pessoas nela não podem ser de todo ruins."
+04B1|41|"Recentemente, nossa cidade foi assolada por um ladrão."
+04B1|42|"Roubaram veneno de serpente prateada do comerciante Morfin, que cuida do matadouro."
+04B1|43|"Não me importa o que Feridwyn diz! Meu filho não é ladrão!"
+04B1|44|"Aquele homem, Feridwyn, sabe que não confio na Irmandade, e por isso me considera sua inimiga pessoal. Não sei por que me atacaria por meio do meu filho, mas não pode conseguir."
+04B1|45|Contas a Camille como descobriste que o ladrão era Garritt e que o filho dela foi inocentado. "Quero te agradecer por encontrares o ladrão da nossa cidade e limpares o nome do meu filho. Faz bem ao coração ver que o Avatar voltou e se importa o bastante com o povo de Britannia para resolver nossos problemas aqui em Paws. Mais uma vez, Avatar, obrigada."
+04B1|46|"Boa viagem, Avatar."*
+04B2|1|adeus
+04B2|2|ofício
+04B2|3|nome
+04B2|4|ladrão
+04B2|5|veneno
+04B2|6|Vês um rapaz emburrado, que parece não querer te olhar nos olhos.
+04B2|7|"Era só o que faltava. Mais um Avatar", resmunga ele baixinho.
+04B2|8|"Sim, Avatar?", pergunta Tobias.
+04B2|9|"O que queres?", pergunta Tobias.
+04B2|10|"Continuo sendo Tobias!"
+04B2|11|"Eu sou Tobias. Suponho que eu deva acreditar que és alguém importante."
+04B2|12|"Sou novo demais para ter ofício. Só ajudo minha mãe na fazenda."
+04B2|13|fazenda
+04B2|14|mãe
+04B2|15|"Ela se chama Camille. Ela fala de ti. Ou melhor, fala do Avatar, foi o que quis dizer. Algumas pessoas da cidade acham que ela é louca porque ainda acredita nas Oito Virtudes."
+04B2|16|"Já a conheceste."
+04B2|17|"Mas, graças a ti, respeito mais as crenças dela."
+04B2|18|Oito Virtudes
+04B2|20|"És mesmo o Avatar?"
+04B2|21|"Sim, acredito que sejas o verdadeiro Avatar." Tobias sorri brevemente.
+04B2|22|"Tu não és Avatar nenhum!" Tobias franze a testa.
+04B2|23|"Acho que talvez tenhas um pouquinho do jeito do Avatar. Há um pouco do Avatar em todo mundo, ou é o que minha mãe diz."
+04B2|24|"Eu sabia que não passavas de um impostor."
+04B2|25|"Minha mãe me levou ao Santuário do Sacrifício quando eu era mais novo. Foi logo depois que meu pai morreu, então não me lembro muito bem.~~Acho que não existe mais, pois ela nunca fala em voltar lá.~~Talvez não queira mencionar porque há muita gente na cidade que pertence à Irmandade. E porque isso a deixa triste."
+04B2|26|Irmandade
+04B2|27|"Minha mãe planta grãos."
+04B2|28|"Não reconheces uma fazenda quando vês uma?"
+04B2|29|"Certamente consegues achar a fazenda. Fica logo ao norte do abrigo."
+04B2|30|Tobias te olha como se te achasse meio lerdo.
+04B2|31|abrigo
+04B2|32|grãos
+04B2|33|"De vez em quando ela vende grãos a Thurston, o moleiro, para podermos ir à taverna ou comprar leite na leiteria de vez em quando, mas em geral só plantamos para comer."
+04B2|34|leiteria
+04B2|36|"É aquele lugar logo ao sul daqui. A Irmandade cuida dele."
+04B2|37|"É uma das poucas pessoas da cidade de quem gosto. É gentil conosco."
+04B2|38|"A leiteria fica ao sul do abrigo. Andrew, o homem que cuida dela... o pai dele era amigo do meu."
+04B2|39|Pela primeira vez, ele te olha nos olhos. "Odeio a Irmandade! O único da minha idade na cidade é aquele imbecil do Garritt, e ele só fala disso! Vive tentando convencer minha mãe a entrar." Ele cerra o punho, com raiva. "Por favor, não fales mais deles."
+04B2|40|mãe entrar?
+04B2|42|"Esses malditos da Irmandade sabem que todo mundo está sempre a uma refeição da miséria. Dizem que devemos entrar logo, porque o abrigo só serve para ajudar membros da Irmandade. Se um dia precisarmos morar lá, talvez nos recusem em favor de outros membros."
+04B2|43|"Há um ladrão à solta em Paws! Ele roubou veneno de serpente prateada de Morfin, dono do matadouro. Ninguém sabe quem é."
+04B2|44|"Não sei nada sobre o veneno roubado. Fui acusado injustamente!"
+04B2|45|acusado injustamente
+04B2|46|"É isso mesmo! Foi Garritt. Eu sei que foi. Ele estava no meu quarto outro dia, quando voltei do campo. Disse que procurava uma bola, mas não acredito. Podes acreditar ou não, não me importa. Mas, se és mesmo o Avatar, vais saber que digo a verdade."
+04B2|47|Contas a Tobias como descobriste que o ladrão era Garritt. "Obrigado,
+04B2|48|, por não acreditar que eu era o culpado. Não sei se és mesmo o verdadeiro Avatar, mas com certeza tens o jeito do Avatar."
+04B2|49|"É o único outro menino da cidade perto da minha idade. Os pais dele não querem que brinque comigo, porque acham que 'andar com esse tipo de gente' vai 'prejudicar a educação' dele, ou alguma bobagem assim. Não suporto aquele desgraçadinho. E odeio o jeito como toca aquela maldita flauta de pã!"
+04B2|50|"Aquele pirralho mimado do Garritt deve ter plantado o veneno no meu quarto! Ele vive por aí à toa, mesmo com os pais desaprovando que brinque comigo. Sei que está tramando algo! Devias olhar no quarto DELE!"
+04B2|51|"Adeus, Avatar. Boa sorte para ti."*
+04B2|52|"Segue teu caminho, então, ó grande e sábio Avatar."*
+04B3|1|adeus
+04B3|2|ofício
+04B3|3|nome
+04B3|4|ladrão
+04B3|8|Vês a taverneira da cidade. Ela parece muito ocupada, mas claramente tem orgulho do trabalho.
+04B3|9|Polly sorri. "O que posso fazer por ti,
+04B3|11|"Eu sou Polly. É um prazer te conhecer."
+04B3|12|"Dona do Cão Salgado, o melhor lugar para comer e beber em toda Paws, ao teu dispor."
+04B3|13|quarto
+04B3|14|comprar
+04B3|16|"Porém, o Cão Salgado está fechado agora. Por favor, volta no horário de funcionamento."
+04B3|17|"Por apenas 5 moedas de ouro, podes alugar um dos nossos lindos quartos. Queres passar a noite aqui?"
+04B3|18|"Aqui está a chave da estalagem. Só funciona uma vez."
+04B3|19|"Sinto muito,
+04B3|20|, precisas largar alguns volumes antes que eu te dê a chave."
+04B3|21|"Sinto muito mesmo,
+04B3|22|, mas os quartos custam mais ouro do que tens."
+04B3|23|"Talvez em outra noite, então."
+04B3|24|"Na verdade, não há outras estalagens nem tavernas em Paws. É um lugar pequeno, mas nossa comida e nossa bebida são bem boas, sinceramente."
+04B3|25|"Há um ladrão nesta cidade! Roubaram veneno de serpente prateada de Morfin, o comerciante que cuida do matadouro."
+04B3|26|"Ele era fazendeiro. Não é má pessoa. Só teve muito azar. Agora é um membro devoto da Irmandade."
+04B3|27|"Morfin é um comerciante muito astuto e bem-sucedido, e também membro da Irmandade, mas não posso deixar de sentir que venderia a própria mãe pelo preço certo. Não é de admirar que o ladrão o tenha escolhido."
+04B3|28|Contas a Polly o que ouviste Thurston dizer sobre ela. Ela fica completamente surpresa. "Thurston disse mesmo isso de mim! Sempre gostei dele, mas, para falar a verdade, sempre achei que eu não era boa o bastante para ele!"
+04B3|29|"Bom dia para ti,
+08CD|1|vinho
+08CD|2|cerveja
+08CD|3|pão
+08CD|4|queijo
+08CD|5|uvas
+08CD|6|hidromel
+08CD|7|carne-seca
+08CD|8|nada
+08CD|9| a garrafa
+08CD|10| o pão
+08CD|11| a fatia
+08CD|12| o cacho
+08CD|13| por 10 pedaços
+08CD|14|"O que queres comprar?"
+08CD|15|"Tudo bem."
+08CD|17| Podes pagar meu preço?"
+08CD|18|Quantos
+08CD|19|conjuntos
+08CD|20|queres?
+08CD|22|"Excelente."
+08CD|23|"Não consegues carregar tanta coisa."
+08CD|24|"Não tens ouro para isso!"
+08CD|25|"Há mais alguma coisa que queiras comprar?"

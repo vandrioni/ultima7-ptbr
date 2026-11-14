@@ -1,0 +1,409 @@
+041A|1|Os olhos de Batlin se estreitam em fendas vermelhas enquanto ele praticamente te atravessa com o olhar.
+041A|2|"Tens o Cubo! Não podes usá-lo contra -mim-!"
+041A|3|Dito isso, Batlin se vira com um floreio e desaparece diante dos teus olhos!*
+041A|4|Batlin olha para ti e volta o olhar para a tempestade invernal do Armagedom. "Há muitos anos, Avatar, fui a Skara Brae, a cidade-fantasma. O mundo como está agora me lembra aquele lugar morto. Em Skara Brae tive uma experiência espiritual tão profunda que nunca a contei a outra alma. Gostaria de compartilhá-la contigo agora, Avatar.
+041A|5|"Lá em Skara Brae vi um homem chamado O Torturado. Perguntei a esse morto, por favor, qual é a resposta para a questão da Vida e da Morte. Ele não respondeu, e perguntei de novo. Supliquei que me concedesse uma pequena parcela de sabedoria. Qual é a resposta para a questão da Vida e da Morte?! Ele nada disse, mas nos olhos dele... Nos olhos dele pude ver, Avatar, que não podia me responder, pois não havia resposta a dar. Nenhuma resposta para a questão da Vida e da Morte! Foi então que compreendi. Nenhum sentido! Nenhuma virtude! Nenhum valor!!!... Eu te louvo, Avatar, por alcançares essa mesma iluminação libertadora!"*
+041A|6|"Estás pronto para responder a perguntas do Livro da Irmandade?"
+041A|7|"Excelente, Avatar!"
+041A|8|Vencendo um tremor de hesitação, tomas um longo e profundo gole da taça. Batlin se aproxima de ti. "Que a notícia se espalhe por toda parte: nosso mais novo membro é ninguém menos que o Avatar!"
+041A|9|Os outros membros da Irmandade aclamam com prazer.
+041A|10|"Muito bem, Avatar."
+041A|11|"Permite-me entregar teu medalhão da Irmandade." Batlin te dá o medalhão. "Por favor, usa teu medalhão o tempo todo, pois será um símbolo para todos que o virem de que caminhas com a Irmandade. Coloca-o no pescoço imediatamente! Ah, e... bem-vindo à Irmandade, Avatar."*
+041A|12|"Estás carregado demais para receber teu medalhão da Irmandade. Precisas aliviar tua carga."*
+041A|13|"Meu caro Avatar. Precisas compreender que deves saber tudo o que há para saber sobre a Irmandade antes que eu possa te iniciar. Por favor, estuda teu Livro da Irmandade e volta a mim.
+041A|14|Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
+041A|15|"Volta quando estiveres pronto."*
+041A|16|adeus
+041A|17|ofício
+041A|18|nome
+041A|19|Elizabeth e Abraham
+041A|20|entrar
+041A|21|pacote
+041A|22|pacote entregue
+041A|23|entrega feita
+041A|24|baú
+041A|25|medalhão
+041A|26|maçãs
+041A|27|voz
+041A|28|Retiro de Meditação
+041A|29|Vês um senhor mais velho e rotundo, ao mesmo tempo humilde e digno. Seus olhos gentis transmitem carinho pelo próximo.
+041A|30|Os olhos do homem se fixam no medalhão da Irmandade em teu pescoço.
+041A|31|"Meu caro amigo, estás te fazendo passar por membro da Irmandade! Tira esse medalhão agora mesmo!"*
+041A|32|"Não falarei contigo a menos que tires esse medalhão da Irmandade. Estás te fazendo passar por membro da Irmandade!"*
+041A|34|, meu caro, caríssimo amigo! Que maravilha te ver de novo!", diz Batlin.
+041A|35|"Meu nome, bom amigo, é Batlin. E é de fato um privilégio conhecer o Avatar em carne e osso."
+041A|36|"Já fui druida. Agora sou o líder e o criador da Irmandade. Ela cresce rapidamente por toda Britannia e me mantém muito ocupado, como bem podes imaginar. Ha! Ha! Ha!"
+041A|37|Irmandade
+041A|38|"A Irmandade foi fundada há vinte anos, com a plena aprovação e o apoio de Lord British. É uma sociedade de buscadores espirituais que se esforçam para alcançar os mais altos níveis do potencial humano e compartilhar livremente esse conhecimento com todos."
+041A|39|espirituais
+041A|40|"A Irmandade promove a filosofia da cognição sanguínea, uma forma de aplicar à vida uma ordem positiva de pensamento, por meio do que se chama Tríade da Força Interior."
+041A|41|Tríade
+041A|42|cognição sanguínea
+041A|43|"Procuramos evitar os erros cometidos por místicos e sábios desde o início dos tempos. Eles aplicam os padrões do passado, como as virtudes, por exemplo, para julgar o presente, e assim não o percebem corretamente. Procuramos examinar nossa vida presente em seus próprios termos e ver o mundo como ele é."
+041A|44|virtudes
+041A|45|"São perfeitamente adequadas para quem sente que ainda precisa delas, seja qual for o motivo. Mas ninguém, nem mesmo tu, hás de admitir, Avatar, consegue cumpri-las à perfeição. Portanto, são uma filosofia baseada, no fim das contas, no fracasso. Nunca afirmamos que nossos ensinamentos substituem as virtudes. Porém, nossa crença se baseia no sucesso, não no fracasso."
+041A|46|"A Tríade da Força Interior é simplesmente um conjunto de três valores básicos que, aplicados em união, permitem ser mais criativo, satisfeito e bem-sucedido na vida."
+041A|47|valores
+041A|48|"Os três valores da Tríade da Força Interior são Busca a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa."
+041A|49|Mérito
+041A|50|Confiança
+041A|51|Unidade
+041A|52|"Quando dizemos Busca a Unidade, é simplesmente nossa forma de expressar que o povo de Britannia deve cooperar e trabalhar junto. Um sentimento valioso, tenho certeza de que concordas."
+041A|53|"O que a Irmandade quer dizer com isso é que as pessoas são todas iguais e o mundo é, de modo geral, um lugar acolhedor e generoso. A confiança que depositamos uns nos outros é como as engrenagens que mantêm nossa sociedade unida. Bem verdadeiro, não achas?"
+041A|54|"Permite-me explicar o sentido de O Mérito Precede a Recompensa. Cada um de nós busca algo que deseja da vida, e devemos nos esforçar para sermos dignos do que buscamos. Tenho plena certeza de que seria difícil discordares."
+041A|55|"Ah, meus bons colegas Elizabeth e Abraham acabaram de estar aqui. Partiram hoje de manhã para Minoc, a negócios da Irmandade. Cuidam da distribuição e da coleta de fundos."
+041A|56|"Não vi meus colegas desde a última vez que estiveram aqui. É gente ocupada."
+041A|57|Batlin sorri e balança a cabeça. "Não estás tendo muita sorte em encontrá-los, não é? Estiveram aqui depois de um trabalho em Jhelom, mas agora foram a Vesper ver como abrir uma filial lá."
+041A|58|"Mas já és membro, Avatar! Só se entra uma vez!"
+041A|59|"Não completaste tuas tarefas. Lembra que O Mérito Precede a Recompensa. Quando completares as missões, poderás entrar."
+041A|60|"Ah! Espero que tuas mãos não estejam cheias demais para pegar o pacote."
+041A|61|"Excelente! Aqui está. Agora deves seguir teu caminho!"*
+041A|62|"Avatar! Já estou cansado disto! Por favor, abre espaço no teu inventário para o pacote!"*
+041A|63|"Parabéns, Avatar, e nosso agradecimento por entregares com sucesso nosso pacote a Elynor de Minoc. Agora temos outra tarefa antes que possas entrar para a Irmandade. Como entregaste o pacote, provaste ser digno de realizar outra missão."
+041A|64|missão
+041A|65|"Avatar, entregaste o pacote a Elynor de Minoc?"
+041A|66|"Abriste o pacote?"
+041A|67|"Sabias que foste instruído a não abri-lo. Confiamos que cumpririas nossas instruções à risca, e essa confiança foi quebrada."
+041A|68|"Não é o que Elynor de Minoc nos diz. Confiamos que cumpririas nossas instruções à risca, e essa confiança foi quebrada.
+041A|69|"Soube que o conteúdo do pacote também sumiu, e isso é de fato muito grave!
+041A|70|"Receio que devas cumprir uma missão para nós, como prova de confiança, se quiseres realmente começar a caminhar com a Irmandade."
+041A|71|Os olhos de Batlin se arregalam de surpresa.
+041A|72|"O que aconteceu? Perdeste o pacote?"
+041A|73|"Ora, ora, ora. Isso é muito lamentável. Confiamos em ti para entregar o pacote, e essa confiança foi quebrada. Receio que devas cumprir uma missão para nós, como prova de confiança, se quiseres realmente começar a caminhar com a Irmandade."
+041A|74|"Por favor, entrega nosso pacote, Avatar. Temos mais assuntos a tratar quando terminares."*
+041A|75|"Visitarás a masmorra de Destard, nas montanhas logo a oeste de Trinsic. Não te preocupes, está completamente deserta. Lá encontrarás um baú com fundos da Irmandade, escondido por segurança há poucos dias. Reconhecerás o baú porque ele contém, além de ouro, dois medalhões da Irmandade. O local provavelmente também está marcado com um cajado da Irmandade. Traz esses fundos sem perder uma só moeda, e terás cumprido tua missão. Não precisas trazer o baú, só o ouro. Agora, segue teu caminho!"*
+041A|76|"Ah, sim, voltaste da Masmorra Destard! Mas espera! Não vejo os fundos da Irmandade que devias trazer! O que aconteceu?!"
+041A|77|navio afundou
+041A|78|piratas
+041A|79|monstros
+041A|80|um salteador
+041A|81|"Ora, tua história é absurda! Recuso-me a acreditar!" Batlin funga, irritado.
+041A|82|"Monstros! Há monstros à espreita na masmorra Destard?! Bem, então peço desculpas pelo incômodo."
+041A|83|"Com certeza podes fazer melhor que isso! Se simplesmente não queres responder à minha pergunta, por que não dizes logo?"
+041A|84|Batlin revira os olhos devagar. "Devias ter sido bardo, com as histórias com que me brindas!"
+041A|85|"Permite-me entregar teu medalhão da Irmandade." Batlin te dá o medalhão. "Por favor, usa o medalhão o tempo todo. Coloca-o no pescoço imediatamente! Ah, e... bem-vindo à Irmandade, Avatar."
+041A|86|"Não podes receber teu medalhão da Irmandade. Estás carregado demais!"*
+041A|87|"Enquanto estás aqui, fica à vontade para saborear uma maçã. Tenho certeza de que acharás as melhores de toda Britannia. Os Pomares Reais as fornecem à Irmandade."
+041A|88|"Quando uma pessoa caminha com a Irmandade por tempo suficiente e aplica a Tríade da Força Interior à sua vida, limpa a mente de todos os pensamentos conflitantes e improdutivos, a ponto de poder ouvir de fato sua voz interior da razão. Essa voz da razão é o núcleo da tua mente interior, que te guia por puro instinto, sabedoria e lógica irrepreensível. Quando alguém começa a ouvi-la e a seguir sua orientação, alcança o auge da iluminação. Talvez a ouças um dia."
+041A|89|"Só membros ativos ou em potencial da Irmandade conhecem o conceito de 'a voz'. Poderei te contar mais quando fizeres o teste da Irmandade."
+041A|90|teste
+041A|91|"Ah, estás pronto para entrar para a Irmandade?"
+041A|92|"Até que estejas pronto para entrar, não posso te contar mais sobre o teste."
+041A|93|"É um retiro longe das pressões e distrações do dia a dia, para onde novos membros da Irmandade podem ir estudar as filosofias da Irmandade. Fica em uma ilha a leste de Serpent's Hold."
+041A|94|"Até nosso próximo encontro, Avatar."*
+041B|1|adeus
+041B|2|ofício
+041B|3|nome
+041B|4|audição
+041B|7|Dá para ver a criatividade literalmente transbordando deste sujeito. Ele te olha com interesse.
+041B|8|"Sim, sim?", dispara Raymundo. "O que queres? Estou ocupado!"
+041B|9|"Eu sou Raymundo."
+041B|10|"Ora, sou famoso em toda a terra! Nunca ouviste falar de mim?"
+041B|11|"Eu te disse!
+041B|12|"-Sério-!? Estou surpreso! Mas deixa para lá...
+041B|13|"Sou o Diretor do Teatro Real aqui em Britain. Também sou o Dramaturgo Residente. E de vez em quando componho uma música. Às vezes atuo, mas não é sensato atuar em algo que se dirige.~
+041B|14|"Estamos trabalhando em uma peça no momento."
+041B|15|"Passa no teatro durante o dia e assiste aos ensaios da nossa peça."
+041B|16|peça
+041B|17|Teatro Real
+041B|18|"É uma coisinha que escrevi, chamada 'As Provações do Avatar'. É sobre uma figura lendária da história britaniana." O artista te olha de cima a baixo.
+041B|19|"Hmmm. Tens uma certa qualidade... já atuaste em um palco?"
+041B|20|"Foi o que pensei!
+041B|21|"Bem, não importa. Tenho certeza de que logo te adaptarias.
+041B|22|"Oficialmente, as audições acabaram e o elenco está fechado. Porém, precisamos de alguém para substituir no papel do Avatar. Gostarias de fazer uma audição?"
+041B|23|"Excelente! Precisas ir à Loja de Roupas de Gaye e comprar uma fantasia de Avatar. Posso fazer tua audição quando te vir com os trajes -adequados-. Vai lá depressa, sou um homem ocupado."*
+041B|24|"Não? Nunca sonhaste em atuar no palco? Ver teu nome em tochas? Vestir a velha maquiagem e a peruca? Curvar-te sob aplausos estrondosos? Bem, então some daqui, não tenho tempo para conversa com o público."*
+041B|25|"É um espaço maravilhoso, não achas? Foi inaugurado só no ano passado, graças ao patrocínio de alguns cidadãos ricos da nossa grande cidade."
+041B|26|cidadãos
+041B|27|patrocínio
+041B|28|"A construção do teatro foi paga pela Casa da Moeda Real, mas a companhia depende apenas do apoio de pessoas como tu. Gostarias de fazer uma modesta contribuição de, digamos, dez moedas de ouro à nossa companhia?"
+041B|29|"Agradeço. Mostraste ser um verdadeiro mecenas das artes e uma pessoa de cultura e refinamento."
+041B|30|"Tua atuação nada convincente te entregou! Não tens dez moedas de ouro!"
+041B|31|"Dá um pão a um homem e o alimentarás por um dia; dá-lhe uma peça e talvez alimentes sua alma por toda a vida! Depois de ver uma de nossas produções, tenho certeza de que reconsiderarás."
+041B|32|"Vejo que estás pronto? Muito bem. Vai para o centro do palco, por favor."
+041B|33|"Onde está tua fantasia? Não podes fazer audição sem fantasia!"*
+041B|34|"Vem ao teatro no horário dos ensaios, por favor."*
+041B|35|Raymundo respira fundo e sorri.
+041B|36|"Ah, mulher adorável. É uma pena que se interesse mais por política do que pelo palco. Mas devo dizer que nos damos muitíssimo bem!"
+041B|37|"É uma figura e tanto, não é?" O rosto de Raymundo se enche de orgulho.
+041B|38|"Puxou ao velho pai, devo dizer. Com certeza será um grande ator. Ou escritor. Ou diretor. Ou produtor."
+041B|39|"Bem, realmente não tenho liberdade para revelar os nomes dos nossos mecenas. Mas a maioria pertence à Irmandade."
+041B|40|Irmandade
+041B|41|mecenas
+041B|42|"São pessoas que contribuem com nosso teatro. Vêm de todas as origens e têm pouco em comum, além do amor pelo bom teatro."
+041B|43|"Para quem não é artista, deram contribuições generosas ao teatro. Para mim, são pessoas -ótimas-!" Ele esfrega as mãos de contentamento.
+041B|44|"Mas eu não sou membro."
+041B|45|"Já vais? Sinto muito, não dou autógrafos."*
+041B|46|@Mais alto! Não estou ouvindo!@
+041B|47|@Vai para a direita do palco, por favor.@
+041B|48|@Tenta essa cena de novo.@
+041B|49|@Do começo, por favor.@
+041C|1|adeus
+041C|2|ofício
+041C|3|nome
+041C|4|É um ator alto e magricela, de joelhos ossudos.
+041C|5|Ele usa uma peruca de mulher e está vestido de mulher.
+041C|6| diz ele em falsete.
+041C|7|Jesse pigarreia. "Olá de novo!"
+041C|8|O ator fala em falsete.
+041C|9|"Eu sou Jesse e sou uma estrela."
+041C|10|Ele dá um tapa no próprio rosto e fala com a voz normal: "Opa, desculpa! Estou tão mergulhado no papel que às vezes esqueço que não sou mulher!"
+041C|11|"Trabalho no Teatro Real como ator. Já fiz -todos- os grandes papéis da minha carreira. Agora tenho a chance de fazer o papel da minha vida: o Avatar!"
+041C|13|Teatro Real
+041C|14|"Como precisa agradar às massas, nunca temos a oportunidade de fazer obras experimentais, só o mingau tradicional da mediocridade. Mas é um espaço maravilhoso, com uma acústica fantástica."
+041C|15|obras experimentais
+041C|16|massas
+041C|17|"O povo gosta de histórias de aventuras heroicas, cavaleiros de armadura, princesas lindas, reis sábios, magos, monstros malignos. Toda essa bobagem."
+041C|18|"O papel é muito desafiador. Tenho uma infinidade de falas e precisei treinar por semanas para me preparar para a enorme quantidade de ação exigida. Este papel fará de 'Jesse' um nome conhecido em todo lar!"
+041C|19|falas
+041C|20|desafiador
+041C|21|"É facilmente a produção teatral mais ambiciosa já concebida. São mais de cem horas de peça. É muito tempo para uma plateia."
+041C|22|"Minhas maiores falas são:~~"Nome!"~~"Ofício!"~~"Adeus!"
+041C|23|"Minha obra favorita é algo que Raymundo escreveu para mim, chamada 'Três em uma Braguilha'. Fico no palco e convido a plateia a rasgar comigo uma roupa de baixo em pedacinhos, que depois são colocados em urnas funerárias e misturados com cola de trigo. Os pedaços de pano, não os espectadores. Então a plateia pode colar os pedaços onde quiser no meu corpo."
+041C|24|"Adeus. Não deixes de vir ao espetáculo quando estrear!"*
+041C|25|@Nome!@
+041C|26|@Ofício!@
+041C|27|@Sim! Hã, quer dizer, Não!@
+041C|28|@Adeus!@
+041D|1|adeus
+041D|2|ofício
+041D|3|nome
+041D|4|Este ator tem muita presença de palco e uma voz retumbante.
+041D|5|Stuart te olha de cima para baixo. "Sim?"
+041D|6|"Meu nome verdadeiro é Stuart. Meu nome artístico é Laurence."
+041D|8|"Sou o maior ator que já existiu", proclama ele, sem modéstia alguma. "Estou fazendo o personagem 'Iolo' na nova peça."
+041D|10|"É o nome de um herói meu em particular."
+041D|11|Stuart fica visivelmente melindrado. "Sim. Mais uma vez me deram o papel de coadjuvante! Sirvo muito mais para fazer o Avatar, mas Raymundo me escolheu? Nãããão!"
+041D|12|"Mas tu não te pareces nada comigo!"*
+041D|13|"E quem és tu, posso saber?"*
+041D|14|"Ora, eu sou o Iolo -verdadeiro-!"*
+041D|15|"Claro que és. E eu sou o verdadeiro Lord British. Deves me achar um asno, para pensar que eu acreditaria nisso."*
+041D|16|Teu amigo sussurra para ti. "Esses atores. Um pessoal melindroso, hein?"*
+041D|19|"Acho que é um bom diretor. Mas nunca me dá os papéis certos. E pensar que fui à escola com ele! Fizemos parte da nossa primeira equipe de palco juntos!"
+041D|20|Stuart sussurra para ti: "Jesse é totalmente errado! Ora, -tu- darias um Avatar melhor que ele! E -tu- provavelmente não conseguirias atuar nem para sair de um saco de reagentes! Isso não diz nada de ti, mas de Jesse."
+041D|21|atuar
+041D|22|"Atuar é a forma mais elevada de arte. Permite sair de si mesmo e tornar-se outra pessoa. É como um jogo!"
+041D|23|"Adeus. Não deixes de vir ao espetáculo quando estrear!"*
+041D|24|@Eu sou Iolo, meu soberano!@
+041D|25|@Ouço algo a leste!@
+041D|26|@Esta é a Masmorra Despise!@
+041D|27|@Prepara o arco para usá-lo!@
+041E|1|adeus
+041E|2|ofício
+041E|3|nome
+041E|5|Esta atriz adorável está vestida de rata.
+041E|6|"Olá!", diz Amber.
+041E|7|"Eu sou Amber."
+041E|8|"Sou atriz no Teatro Real. Faço o papel de Sherry, a Ratinha, na nova peça."
+041E|9|peça
+041E|11|Teatro Real
+041E|12|"É um espaço lindo para atuar. Dediquei minha vida à atuação, sabias?"
+041E|13|dediquei
+041E|14|espaço
+041E|15|"O próprio Raymundo ajudou no projeto do teatro."
+041E|16|"Na verdade, esta será minha estreia no teatro. Eu trabalhava como garçonete, esperando minha primeira chance."
+041E|17|"Cá entre nós, acho que a peça fede." Ela pisca para ti.
+041E|18|"Dá para imaginar tamanha bobagem? Não acredito que tenha existido uma Sherry, a Ratinha. Onde já se ouviu falar de uma rata que fala! Ainda mais estas falas! Eu preferia fazer uma rainha. Bem mais a minha cara, eu diria."
+041E|19|rainha
+041E|20|falas
+041E|21|"Preciso decorar esta historinha infantil absurda chamada 'A Arrepiante Aventura de Hubert'.
+041E|22|"Perguntei a Raymundo sobre isso, e ele deu um chilique. Disse que não seria historicamente exato. Rá! Como se isso importasse!"
+041E|23|"Cabecinha de Titica!", exclama ela. Então corre até ele e o beija na boca. Shamino fica vermelho e arrasta os pés.*
+041E|24|"Na frente do Avatar não, Titica!"*
+041E|25|"Ao diabo com o Avatar!" Ela o beija de novo. "O Avatar é o último que vai te convencer a sossegar."
+041E|26|"Conheces meu amado? Deve estar afogando as mágoas no Javali Azul. Aquele patife preguiçoso! Não vou deixá-lo sair por aí em aventuras. Está na hora de sossegar. Podes dizer a ele que eu falei!"
+041E|27|"Adieu!"*
+041E|28|@Hubert, o Leão, era...@
+041E|29|@Por que eu digo isso?@
+041E|30|@Minha fantasia é grande demais.@
+041E|31|@-Odeio- minhas falas!@
+041F|1|adeus
+041F|2|ofício
+041F|3|nome
+041F|4|É uma criancinha fofa segurando uma boneca.
+041F|5|"Oi!", exclama Kristy.
+041F|7|"Kristy, como Nicholas, é uma das nossas órfãs. Um membro do Grande Conselho a encontrou em uma casa abandonada em Paws."
+041F|8|"Pega-pega! Brincando de pega-pega!"
+041F|9|A criancinha sai correndo atrás de um colega do berçário.*
+041F|10|Kristy parece confusa. "Canta. Cavalinho. Rosa. Campeã."
+041F|11|campeã
+041F|13|cavalinho
+041F|14|canta
+041F|15|Kristy fica mais do que feliz em cantar. "A-B-C-D-E-F-G! H-I-K-M-M-M-O-P! Q-T-W-Y-X-Z!" Ela tem orgulho da música, embora não tenha acertado direito.
+041F|16|"Amo cavalinho!" Ela balança com força no cavalo de balanço.
+041F|17|Kristy abraça forte a boneca. "Rosa!"
+041F|18|"Sou campeã!", proclama ela bem alto.
+041F|19|"Ela vive dizendo isso. Não sei bem o que significa. Algo a ver com uma competição."
+041F|20|"Tchau, tchau!"*
+041F|21|@Peguei! É contigo!@
+041F|22|@Não me pegas!@
+041F|23|@Nhé nhé! É contigo!@
+041F|24|@Pega-me se puderes!@
+0420|1|adeus
+0420|2|ofício
+0420|3|nome
+0420|4|Esta criancinha cheia de energia brinca com vontade quando te vê. Ela para o que está fazendo.
+0420|5|"Oi!" Max sorri para ti.
+0420|7|"Ele diz que se chama Max."
+0420|8|"Brincando de pega-pega!"
+0420|9|O menino sai correndo para pegar outra criança.*
+0420|10|"Sou menino engraçado!" Max ri histericamente. "Makth canta também!"
+0420|11|canta
+0420|12|menino engraçado
+0420|13|"Tu menino engraçado -também-!" Max ri feito louco enquanto joga a chupeta em ti. Ele aponta e diz: "Binky!"
+0420|15|Max acena com a cabeça, furioso. "Binky! Pega Binky! Pega Binky!" ~~Percebes que o menino quer que a pegues. Pelo visto é uma brincadeira que só criancinhas entendem. Tu a pegas e entregas a ele, que a enfia na boca na hora.
+0420|16|Max fica de pé e berra: "O velho Lord British tinha uma fazenda, -i-a-i-a-ô-! Na fazenda tinha um dragonete, -i-a-i-a-ô-! Com um -rrroar- -rrroar- aqui, um -rrroar- -rrroar- ali, aqui um -rrroar-, ali um -rrroar-, por todo lado um -rrroar- -rrroar-!    O velho Lord British tinha uma fazenda, -i-a-i-a-ô-!"
+0420|17|"Tchau, tchau!"*
+0420|18|@Peguei! É contigo!@
+0420|19|@Não me pegas!@
+0420|20|@Nhé nhé! É contigo!@
+0420|21|@Pega-me se puderes!@
+0421|1|adeus
+0421|2|ofício
+0421|3|nome
+0421|4|Vês uma criança que acabou de começar a andar.
+0421|5|"Êêê! Vuuuu!", entoa Nicholas.
+0421|6|"O nome dele é Nicholas."
+0421|8|A criancinha está claramente muito envolvida em um pega-pega e não vai parar para falar.*
+0421|9|"Ora, o ofício dele é molhar a fralda! Não é mesmo, Nicholas?", diz Nanna, falando como bebê.
+0421|10|"Êêê! Fra-lda!"
+0421|11|"Nicholas é um dos nossos órfãos. Foi deixado em frente ao castelo certa manhã. É triste quando acontece esse tipo de coisa."
+0421|12|fralda
+0421|13|molhou
+0421|14|Notas que a fralda de Nicholas está molhada.
+0421|15|"Ah, minha nossa. Ele se molhou, não foi? Poderias fazer a gentileza de trocá-lo para mim? Eu agradeceria!"
+0421|16|"Iiii! Fra-lda! Êêêê!", diz Nicholas, feliz.
+0421|17|"As fraldas estão ali naquela mesa. Se puderes usar uma no Nicholas...."
+0421|18|Nicholas aponta para as fraldas na mesa.
+0421|19|"Tchau, tchau!"*
+0421|20|@Peguei! Contigo!@
+0421|21|@Pega eu! Pega eu!@
+0421|22|@Nhé nhé!@
+0421|23|@Peguei! Êêê!@
+0422|1|Nanna te lança um olhar severo por incomodá-la durante a reunião da Irmandade, bem parecido com o olhar de uma professora que tiveste na escola.*
+0422|2|"Não imagino onde Batlin possa estar. Ele nunca perdeu uma reunião da Irmandade!"
+0422|3|"Oh! Olá! Não posso parar para falar agora. Estou indo à reunião da Irmandade!"*
+0422|4|adeus
+0422|5|ofício
+0422|6|nome
+0422|7|Vês uma senhora idosa de classe trabalhadora, que transborda doçura.
+0422|8|"Sim, posso ajudar?", pergunta Nanna.
+0422|9|"Ah, todos me chamam simplesmente de 'Nanna'."
+0422|10|"Cuido do Berçário Real. Sou a babá destas crianças maravilhosas."
+0422|11|crianças
+0422|12|babá
+0422|13|Berçário Real
+0422|14|"Nasceram muitos bebês em Britannia nos últimos anos, então Lord British criou este berçário. É bom que os nobres e as nobres tenham este luxo, para poderem cuidar de suas tarefas diárias."
+0422|15|luxo
+0422|16|"Ufa! Estás sentindo o cheiro que estou sentindo, Avatar?"*
+0422|17|"Acho que é cheiro de fraldas, rapaz. Quando fores pai um dia, vais conhecer esse cheiro muito bem."*
+0422|18|"Bem, eu os alimento, troco as fraldas e leio em voz alta todos os livros que vês por aí. Por sorte, tenho Sherry para me ajudar."
+0422|20|livros
+0422|21|"Lord British os trouxe da terra natal dele. São muito estranhos para nós aqui em Britannia, mas as crianças gostam mesmo assim."
+0422|22|"Sherry é uma ratinha especial que mora aqui no castelo há muitos e muitos anos. Ela recita histórias para as crianças."
+0422|23|"São adoráveis, não são? A cada dia parecem aprender mais. Na maior parte do tempo são uma alegria." Nanna sussurra para ti, em tom de cumplicidade: "E outras vezes eu as jogaria fora junto com a água do banho, com muito gosto!"
+0422|24|"As crianças devem estar lá fora brincando com Sherry agora."
+0422|25|"Sim, acho que é mesmo um luxo. Os mais pobres de Britannia certamente não têm um serviço assim para cuidar dos filhos. Os ricos têm vantagem." Notas uma ponta de amargura na voz dela.
+0422|26|vantagem
+0422|27|"Não quero reclamar de modo algum. Adoro meu trabalho. Mas, ao contrário do que muitos nobres pensam, existe em Britannia uma divisão de classes maior do que nunca. Os impostos são insuportáveis. Os ricos ficam mais ricos e os pobres mais pobres, como diz o ditado."
+0422|28|impostos
+0422|29|divisão de classes
+0422|30|"O Conselho Britaniano de Impostos nos suga a todos até o fim. Principalmente as classes baixa e média."
+0422|31|"Bem, olha ao redor! Há homens ricos que vivem em castelos opulentos. E logo ali fora há pobres vivendo em casebres. Sabes que há gárgulas com asas e gárgulas sem asas? Pois a raça humana está ficando igualmente dividida. Não há mais unidade nestas terras. Foi por isso que entrei para a Irmandade."
+0422|32|filosofia
+0422|33|Irmandade
+0422|34|Ela nota teu medalhão. "Mas tu já sabes de tudo isso!
+0422|35|"Devias mesmo vir a uma reunião. Aprenderias muito!"
+0422|36|"Bom dia! Volta logo para outra visita!"*
+0423|1|adeus
+0423|2|serviços
+0423|3|ofício
+0423|4|nome
+0423|5|Vês um curandeiro que parece sábio e honesto.
+0423|6|"Eu aguardava tua chegada, Avatar. As notícias correm depressa. É um prazer te conhecer!"
+0423|7|"Olá de novo, Avatar!", diz Csil, sorrindo.
+0423|8|"Sou Csil, o Curandeiro, embora em uma vida passada me chamassem de Abrams. Tornei-me Csil quando fui promovido."
+0423|9|promovido
+0423|10|"Sou o curandeiro de Britain há muitos anos. Se quiseres usar meus serviços, é só dizer. Será um prazer ajudar."
+0423|11|"Quando me chamava Abrams, morava na ilha de New Magincia e fiz lá meu aprendizado. Minha clínica cresceu, e logo eu viajava de navio a Moonglow para ver pacientes."
+0423|12|clínica
+0423|13|pacientes
+0423|14|"Logo eu tinha pacientes em três ilhas. Foi então que Lord British ficou sabendo da minha clínica."
+0423|16|"Minha clínica cresceu rapidamente. Sou um homem modesto, mas posso dizer que era um curandeiro popular."
+0423|17|"Ele é provavelmente o melhor curandeiro de toda Britannia. Ora, curou um, hã, problema específico que tive em pouquíssimo tempo."*
+0423|18|"Ah, é? Que problema foi esse?"*
+0423|19|"Deixa para lá. O mundo inteiro não precisa saber disso."*
+0423|20|"Bem, o próprio Lord British foi acometido de uma enfermidade. Ele me chamou. Cheguei ao castelo assim que pude deixar meus pacientes e examinei o rei. Parecia que algo havia infestado seu sangue. Tenho uma teoria a respeito, que estou convencido de que está correta. Outros, porém, não pensam como eu."
+0423|21|outros
+0423|22|teoria
+0423|23|"Acredito que a maioria das doenças é causada por minúsculos seres vivos. Não podemos vê-los a olho nu. Porém, estou desenvolvendo um instrumento que -consegue- ver essas criaturas. Creio que um dia a cura não dependerá da magia, mas de algum tratamento que torne a pessoa menos vulnerável a esses seres vivos. Como são animais biológicos, chamo esse tratamento teórico de 'antibióticos'. O que achas, Avatar? Estou no caminho certo?"
+0423|24|"Ótimo. Foi o que pensei."
+0423|25|"Não? Hmmm." Csil parece preocupado. "Bem, não consigo acreditar na arcaica tradição de sangrar uma pessoa até a doença deixar o corpo. Deve haver outro jeito..."~~Csil olha suas anotações, preocupado com a validade da teoria.
+0423|26|"Há um grupo de pessoas que não incentiva meus estudos. Não nos damos nada bem. Acho que têm algo contra curandeiros, que vai além da simples desconfiança. Sabes de quem estou falando?"
+0423|27|Csil assente. "Foi o que pensei. A Irmandade não é... bem o que parece."
+0423|28|"Não?" Csil abaixa a voz. "A Irmandade."
+0423|29|Irmandade
+0423|30|"Eles têm uma doutrina que define suas crenças. Acreditam que, diante da dor, a pessoa não tem escolha senão passar por ela para ser uma 'pessoa melhor'. Não concordo. Ninguém deveria passar por dor desnecessária. Mas... eles têm direito à própria opinião."
+0423|31|"Adeus, Avatar."*
+0424|1|adeus
+0424|2|ofício
+0424|3|nome
+0424|4|Vês um jovem lutador esguio, com um estilo bem elegante.
+0424|5|"Olá de novo!", diz Zella.
+0424|6|"Meu nome é Zella."
+0424|7|"Sou treinador. Especializo-me em combate corpo a corpo. Afinal, um lutador nunca sabe quando pode encontrar um adversário e de repente se ver desarmado. Chamo isso de 'boxe'. O boxe não é só um método de luta, é uma arte."
+0424|8|treinar
+0424|9|combate
+0424|10|"O campo de batalha tem muitas arenas. Quase qualquer situação pode surgir. Todo lutador deve conhecer e dominar muitas formas de combate. Tenho minha própria teoria de luta."
+0424|11|teoria
+0424|12|arenas
+0424|13|"Todas as arenas de combate, todos os estilos que se aprendem com as várias armas, não são a luta em sua forma mais pura. Para ser mesmo um grande lutador, é preciso ir à fonte de todo o conhecimento de luta."
+0424|14|"Assim como um castelo é construído a partir dos alicerces, também o é um lutador. Não se pode simplesmente começar aprendendo a lutar com armas. Armas são apenas uma extensão das extremidades da pessoa. Um verdadeiro lutador aprende primeiro usando essas extremidades."
+0424|15|extremidades
+0424|16|lutador
+0424|17|"Não te enganes. Lutadores se fazem, não nascem prontos. Todo o talento natural do mundo de nada adianta se não houver coração e vontade de vencer. Parte dessa vontade é a coragem de buscar os próprios limites e se esforçar para superá-los."
+0424|18|"Teus braços. Tuas pernas. Teus punhos. É isso que faz o 'boxe'."
+0424|19|"Meu preço pelo treino é de 45 moedas de ouro. Está bom?"
+0424|20|"Então que encontres treino mais barato em outro lugar."
+0424|21|"Faz a gentileza de voltar no horário normal de treino, por favor."
+0424|22|"Bom dia para ti."*
+0425|2|adeus
+0425|3|ofício
+0425|4|nome
+0425|5|comprar
+0425|6|comida
+0425|7|bebida
+0425|8|Vês uma mulher atraente de uns cinquenta anos, com um sorriso caloroso. "Bem-vindo! Quem és tu, estranho?"
+0425|9|"Ora, olá,
+0425|11|"Uau! Ei, pessoal! Este aqui é o Avatar!"
+0425|12|Todos no Javali Azul riem.
+0425|13|"E aposto que estás precisando de uma bebida, não é?"
+0425|14|"Droga! Como ela sabia?"
+0425|15|"Ah, é mesmo?", diz ela, fingindo surpresa. "Ora, sempre quis conhecer o Avatar!"
+0425|16|"O que vai ser,
+0425|17|?", pergunta Lucy.
+0425|18|"O que posso fazer por ti,
+0425|19|"Eu sou Lucy!"
+0425|20|"Cuido do Javali Azul. A taverna mais antiga de Britannia."
+0425|21|"Se quiseres algo para comer ou beber, é só dizer!"
+0425|22|Javali Azul
+0425|23|Ela se dirige a Dupre. "E tu, bonitão? Queres comer alguma coisa?" Ela pisca os longos cílios.*
+0425|24|"Minha cara, tu deixarias qualquer homem com fome!"*
+0425|25|"Gosto dos teus amigos,
+0425|26|"Terei prazer em te servir, se vieres à taverna no horário de funcionamento!"
+0425|27|"Lugar ótimo para uma farra! Existe há séculos! Herdei do meu avô. Gosto porque adoro cozinhar. E comer." Ela ri. "E beber!" Ela ri de novo.~~"Mas gosto principalmente porque conheço muita gente interessante. Como tu,
+0425|29|gente
+0425|30|farra
+0425|31|"Tens cara de quem gosta de uma boa farra!
+0425|32|"Volta à taverna à noite para ouvir nossa banda da casa, Os Avatares!"
+0425|33|Os Avatares
+0425|34|"Nossa banda da casa, Os Avatares, está tocando na outra sala!"
+0425|35|farra boa
+0425|36|Lucy ri. "Farra! Cantoria! Dança! Comida! Bebida! Tudo em um tempo e lugar onde se pode parar e aproveitar a vida! Dá para ver que faz tempo que não provas os prazeres simples da vida em Britannia!"
+0425|37|"É um grupo local popular. Tenho certeza de que vais gostar,
+0425|38|"Ah, adoro conhecer homens que gostam de sair por aí 'matando' coisas!"
+0425|39|"Tudo o que sirvo é delicioso. Recomendo muito que proves o prato de Folha-de-Prata. Vale cada moeda de ouro!"
+0425|40|Folha-de-Prata
+0425|41|"Sirvo a melhor cerveja e o melhor vinho de Britain."
+0425|42|"É feito da raiz de uma árvore muito rara. Simplesmente magnífico!"
+0425|43|"Falo contigo depois!"*

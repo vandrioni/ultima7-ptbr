@@ -1,0 +1,556 @@
+0406|1|Avatar
+0406|2|A criatura te ignora.*
+0406|3|adeus
+0406|4|ofício
+0406|5|nome
+0406|6|A criatura símia te observa atentamente por alguns minutos. Então, dando de ombros, caminha cautelosamente até ti. "Eu sou Trellek. Teu nome é?"
+0406|7|O Emp te observa intensamente por alguns minutos. Então, dando de ombros, caminha cautelosamente até ti. "Eu sou Trellek. Teu nome é?"
+0406|8|"És saudado."
+0406|9|"És saudado, 
+0406|10|."
+0406|11|ideia de Saralek
+0406|12|Sem permissão
+0406|13|fogos-fátuos
+0406|14|Julius
+0406|15|entrar no grupo
+0406|16|"Meu nome ainda é Trellek."
+0406|17|Ele te olha confuso.~~"O significado de 'ofício' não é claro para mim. 'Trabalho' é a palavra que queres dizer?"
+0406|18|"Sou um coletor de comida."
+0406|19|coletor
+0406|20|"Nenhum ofício é tido por mim."
+0406|21|"Todos os Emps são coletores de comida. Principalmente frutas são buscadas por nós."
+0406|22|Emps
+0406|23|frutas
+0406|24|"Frutas têm sabor agradável, como o mel que nos deste!"
+0406|25|"Eu sou um Emp. Saralek é uma Emp. Salamon é uma Emp. Tu", ele sorri, "és um humano."
+0406|26|Salamon
+0406|27|Saralek
+0406|28|"Saralek é minha companheira de laço. 'Esposa' é como a chamarias. Meu lar é o lar dela."
+0406|29|lar
+0406|30|"Árvores Folha-de-Prata são nossos lares", ele assente.
+0406|31|Folha-de-Prata
+0406|32|"Árvores Folha-de-Prata não podem ser explicadas por mim em termos humanos. Lamento. Outro humano deveria ser perguntado por ti?" ele dá de ombros, imitando o gesto humano muito bem.
+0406|33|"Salamon é a Emp mais sábia. Humanos já foram conhecidos por ela. -Muitas- coisas foram vistas por ela. Ela é muito experiente e instruída."
+0406|34|"Fogos-fátuos são conhecidos por mim", ele assente. "Fogos-fátuos são encontrados na mata. Qual é tua preocupação?"
+0406|35|falar com eles
+0406|36|mata
+0406|37|"Falar com fogos-fátuos ainda é teu desejo? Então ajudar-te é minha meta. Um apito pode ser feito por mim."
+0406|38|apito
+0406|39|"Correta estava minha companheira de laço. Um apito pode ser feito por mim."
+0406|40|"A residência dos fogos-fátuos é um prédio de pedra numa montanha no meio da floresta."
+0406|41|"Um som de assobio é feito pelos Emps quando a fala é realizada por nós. Uma imitação desse som pode ser criada por um apito especial", diz ele com entusiasmo.~~Ele começa a procurar rapidamente ao redor por um galho de árvore caído, seco e oco. Logo encontra um que o satisfaz. Aparentemente sem jeito, ele vira de costas para ti e faz movimentos semelhantes a alguém tirando a rolha de um cantil.~~Após alguns minutos nisso, ele se vira e te entrega o apito.
+0406|42|"Aqui está teu apito."
+0406|43|"Menos itens devem ser carregados por ti para levares este apito."
+0406|44|"Tua afirmação é um mistério. Que eu fale com os fogos-fátuos é o que queres?"
+0406|45|Ele olha ao redor, aparentemente examinando a área.~~ "Nenhum fogo-fátuo está aqui para conversa."
+0406|46|ir até lá
+0406|47|"Teu querer não me é transmitido." Ele dá de ombros.
+0406|48|"Julius foi um bom humano. Seu grande feito foi salvar uma família Emp de um grande incêndio anos atrás." Ele te encara diretamente.~~"Mas a história dele é triste, sendo sobre sua morte por fumaça demais no corpo. O corpo dele está no cemitério perto da Abadia. Ele é um humano que os Emps chamam de 'herói'."
+0406|49|"Teu desejo é que eu viaje contigo?"
+0406|50|"Meu desejo é esse também. Mas esse não é o desejo de Saralek, minha esposa. A permissão dela deve primeiro ser obtida."
+0406|51|"Tu és muito estranho, 
+0406|52|"Boa sorte é desejada para ti."*
+0406|53|@És saudado.@
+0406|54|@Olá é dito a ti.@
+0406|55|@Um bom dia é desejado para ti.@
+0406|56|@O dia está agradável.@
+0406|57|@Zzzzz...@
+0462|1|A criatura te ignora.*
+0462|2|A fêmea símia parece nervosa.
+0462|3|A fêmea Emp parece nervosa.
+0462|4|Saralek te cumprimenta. "Olá é dito a ti, humano."
+0462|5|Trellek
+0462|6|permissão de Salamon
+0462|7|adeus
+0462|8|ofício
+0462|9|nome
+0462|10|Ela se encolhe por um momento e depois dá um passo cauteloso à frente. "Sou chamada de Saralek."
+0462|11|"'Ofício' não é compreendido. Família é o que queres dizer?"
+0462|12|família
+0462|13|"Sim, sou parte de uma família. A árvore Folha-de-Prata é meu lar. Sou unida por laço a Trellek."
+0462|14|Folha-de-Prata
+0462|15|"Trellek é meu marido."
+0462|16|"Trellek foi encontrado por ti?" Ela sorri com orgulho e dá mais um passo à frente. "O que foi dito por ele?"
+0462|17|juntar-se ao grupo
+0462|18|"Há cada vez menos árvores Folha-de-Prata. Muitas são derrubadas com frequência. Em breve, nenhuma árvore Folha-de-Prata existirá para nossos lares."
+0462|19|derrubadas
+0462|20|"As árvores são cortadas por um humano com um item brilhante e afiado."
+0462|21|"Juntar-se a ti é o desejo dele?"
+0462|22|Ela pensa por um momento. "A partida dele não é desejada por mim." Ela se vira para olhar diretamente para ti. "Mas juntar-se a ti pode ser uma ação sábia." Ela suspira.
+0462|23|"A permissão de Salamon deve ser obtida primeiro. Então a minha permissão será concedida. Teu retorno a mim é necessário para isso."
+0462|24|Salamon
+0462|25|"Isso é bom!" Ela parece muito feliz e aliviada.
+0462|26|"Ela é uma Emp muito sábia. Muitos humanos já foram conhecidos por ela. Conhecimento e experiência são os talentos dela."
+0462|27|Os olhos dela começam a marejar.~~ "Lamento. Uma mentira foi contada por mim. A partida de Trellek não é desejada por mim. A permissão não será dada."~~ A expressão dela muda.~~ "Qual é a razão de teres pedido isso a ele?"
+0462|28|deixa para lá
+0462|29|aventura
+0462|30|fogos-fátuos
+0462|31|"Aventura não é o desejo de Trellek."
+0462|32|Ela dá de ombros.
+0462|33|Ela sorri animada.~~"Teu desejo é encontrar fogos-fátuos?"
+0462|34|"Uma ideia de como podes ser ajudado por Trellek é tida por mim. Fogos-fátuos são contatados pelo assobio de Trellek. Um apito para ti pode ser feito por ele, talvez. Falar com ele novamente deveria ser tua próxima ação."
+0462|35|"Oh." Ela parece deprimida novamente.
+0462|36|"Adeus é dito a ti, humano."*
+0463|1|Vês um gárgula sem asas com uma terrível doença de pele. Parece que seu rosto está caindo em pedaços.
+0463|2|"Querer mais alguma coisa?" pergunta Fodus.
+0463|3|adeus
+0463|4|ofício
+0463|5|nome
+0463|6|"Chamar-me Fodus."
+0463|7|"Ser um escavador nas minas. Estar procurando minério de ferro e chumbo e..."
+0463|8|e...
+0463|9|"O minério secreto..."
+0463|10|Uma onda de delírio passa pelo gárgula. "Ir... ir voltar ao trabalho agora, Mikos!... Estar trabalhando duro!... Não ter necessidade de me dar mais do fluido prateado..."
+0463|11|fluido prateado
+0463|12|minério secreto
+0463|13|"Chamar-se... pedra-negra."
+0463|14|pedra-negra
+0463|15|"Estar o veio localizado numa área oculta da mina..." Os olhos do gárgula reviram na cabeça. Ele está obviamente doente.
+0463|16|"Precisar da peçonha... ter mais peçonha..."
+0463|17|"Ir voltar ao trabalho agora, Mikos..."*
+0464|1|A criatura te ignora.*
+0464|2|A criatura símia à tua frente se aproxima com muita cautela. Após alguns minutos te olhando de cima a baixo, ela inclina a cabeça na tua direção.~~"Tu és humano."
+0464|3|O Emp à tua frente se aproxima com muita cautela. Após alguns minutos te olhando de cima a baixo, ele inclina a cabeça na tua direção.~~"Tu és humano."
+0464|4|"És saudado por mim, humano." Tavenor se aproxima lentamente.
+0464|5|adeus
+0464|6|ofício
+0464|7|nome
+0464|8|"Tavenor é meu nome."
+0464|9|"O significado de 'ofício' não é compreendido."
+0464|10|explicar ofício
+0464|11|"Nenhum ofício é tido por mim. Comida é coletada por mim e minha família."
+0464|12|comida
+0464|13|"'Ofício' agora é compreendido por mim. Nenhum ofício é tido por mim. Comida é coletada por mim e minha família." Ele te observa com cuidado. "Teu ofício é derrubar árvores Folha-de-Prata, sim?"
+0464|14|"Era o que eu esperava. Tu és uma ameaça. Pede-se que pares, por favor." Ele te dá as costas.*
+0464|15|"A verdade é conhecida por mim, mas acreditar é difícil para mim."
+0464|16|*
+0464|17|"A verdade é dita pelo humano", diz Trellek ao outro Emp. "Ele é digno de confiança. A boa vontade dele foi sentida por mim."*
+0464|18|O Emp assente para Trellek e depois se vira para ti. "A verdade agora está clara para mim. Deseja-se boa sorte a ti."
+0464|19|O Emp te observa por mais algum tempo. "Tuas boas intenções são conhecidas por mim. Pede-se que sejas o mensageiro. Humanos não serão destruidores, por favor."
+0464|20|Folha-de-Prata
+0464|21|"Frutas e leite são comidas de Emp. Especialmente frutas são apreciadas por mim. Carnes", ele balança a cabeça,~~"-não- são apreciadas pelos Emps."
+0464|22|leite
+0464|23|frutas
+0464|24|carnes
+0464|25|"Leite é bom. Leite com mel é preferido por mim."
+0464|26|mel
+0464|27|"Árvores Folha-de-Prata são lares dos Emps."
+0464|28|"Carnes vêm de animais mortos. Matar é mau. Destruir é mau."
+0464|29|"Frutas são boas e doces - como mel!"
+0464|30|"Mel é a comida favorita de todos os Emps!"
+0464|31|"Diz-se 'adeus' a ti."*
+0465|1|A criatura te ignora.*
+0465|2|Vês uma fêmea símia enrugada.
+0465|3|Vês uma fêmea Emp enrugada.
+0465|4|"És saudado, humano."
+0465|5|Trellek
+0465|6|adeus
+0465|7|ofício
+0465|8|nome
+0465|9|"Eu sou Salamon", diz ela.
+0465|10|"Estou sem ofício. Todos os Emps são sem ofícios. Coletar comida e construir abrigos são os ofícios dos Emps."
+0465|11|Ela te lança um olhar severo.~~"Há um ofício para Trellek."
+0465|12|construir abrigos
+0465|13|coletar comida
+0465|14|"Árvores Folha-de-Prata são onde os lares dos Emps podem ser encontrados."
+0465|15|"Apenas frutas, vegetais e laticínios são comidos pelos Emps. Pão também é comido."
+0465|16|-apenas-?
+0465|17|pão
+0465|18|laticínios
+0465|19|frutas e vegetais
+0465|20|"Leite, queijo e manteiga são laticínios."
+0465|21|"Pão é difícil de fazer para os Emps. Fogões ou fornos não são possuídos pelos Emps. Mas pão é muito apreciado."
+0465|22|"Frutas e vegetais são nossos favoritos. Muitos são doces."
+0465|23|doces
+0465|24|"Coisas doces são desejadas pelos Emps. Mel é o mais doce! Mais mel é tido por ti?"
+0465|25|Os olhos dela se arregalam e seus lábios se abrem num sorriso enorme e esperançoso.~~"Mais mel será dado por ti?"
+0465|26|"És agradecido", diz ela, pegando o mel.
+0465|27|"Um truque maldoso foi feito por ti", diz ela, franzindo a testa.
+0465|28|Ela parece surpresa, mas logo se recompõe.~~"Teus sentimentos são compreendidos por mim", ela suspira.
+0465|29|Ela suspira, obviamente desapontada.
+0465|30|"Nenhuma carne de animal morto - o que é chamado de 'carne' pelos humanos - é comida por um Emp."
+0465|31|carne
+0465|32|carne de animal
+0465|33|"Carne não tem bom gosto", ela estremece. "Não é preferida!"
+0465|34|"Toda violência é abominada pelos Emps. Nenhuma matança é desejada, nem mesmo pelo que vós, humanos, chamais de comida."
+0465|35|Ela pega o documento de ti, sorrindo ao ver a assinatura de Ben. "Trellek tem permissão para se juntar a ti. Deseja-se sorte e rapidez a ti."
+0465|36|"O contrato assinado deve ser visto por mim."
+0465|37|"A permissão te será dada mais tarde. Há uma tarefa que deve ser realizada primeiro.~~"Há um lenhador que mora na parte oeste da floresta. Árvores Folha-de-Prata estão sendo derrubadas por ele. As casas dos Emps ficam nas árvores Folha-de-Prata. Um contrato deve ser assinado pelo lenhador para parar."
+0465|38|"Minha condição é compreendida por ti?" Sem esperar tua resposta, ela te entrega um documento.
+0465|39|"Agora estás em posse do contrato."
+0465|40|"Não há espaço suficiente em teu equipamento para o contrato."
+0465|41|"Trellek é outro Emp. Ele deveria ser contatado por ti.~~"Há muito dano à floresta e às árvores Folha-de-Prata. O dano é causado pelo teu povo, humano. A responsabilidade de reverter o dano também é tua, humano.~~"Trellek deve ser procurado por ti", diz ela enfaticamente. "Ele deve ser convidado a se juntar a ti."
+0465|42|"Minha esperança é pelo teu bem-estar, humano."*
+0465|43|@És saudado.@
+0465|44|@A natureza é o lar de muitos.@
+0465|45|@Um bom dia é desejado para ti.@
+0465|46|@A natureza é sábia.@
+0466|1|adeus
+0466|2|ofício
+0466|3|nome
+0466|4|Senhor do Tempo
+0466|5|ampulheta
+0466|6|encantar
+0466|7|Teu velho amigo Nicodemus tem um olhar distante nos olhos.
+0466|8|"Quem és tu?" pergunta Nicodemus. "Oh, eu me lembro. Lembro-belembro! Ha ha ha!"
+0466|9|"Olá novamente, 
+0466|10|", diz Nicodemus.
+0466|11|"Essa é uma ótima pergunta. Alguns dias eu de fato consigo lembrar. Vejamos... hoje... Sim! Eu sou Nicodemus! Nicodomus! Nicodimus! Nico-nico-kukodamus! Ha ha ha!"
+0466|12|"Estás falando com Nicodemus."
+0466|13|"Enlouquecer completamente! Pois é exatamente isso que está acontecendo! Minha magia não funciona mais! Toda vez que tento transformar algo num draco, só vira um tritão! Oh, tritãozinho-bonitinho-fujãozinho!" Ele fala com uma criatura imaginária ao seu lado. "Quem te perguntou? Sai daqui!" Ele se vira para ti. "Desculpa. Esse maldito tritão vive tentando sabotar minha conversa. Enfim... Suponho que eu possa te vender alguns reagentes, poções ou feitiços. Preciso ganhar a vida de algum gado. Digo, de algum modo! Essa foi de Algum Gado! Ha ha ha!"
+0466|14|poções
+0466|15|magia
+0466|16|"Ora, realizar magia! Parece que a perturbação no éter foi reparada! Também posso te vender alguns reagentes ou feitiços."
+0466|17|reagentes
+0466|18|feitiços
+0466|19|"Magia? Que magia!? Toda a magia do mundo ficou completamente de pernas para o ar! Oh, blerpsi-flerpsi! Ha ha ha! São palavras bobas, não são? É uma pena que não sejam mágicas! Ha ha ha!"
+0466|20|"O éter foi reparado. Os magos do mundo estão em dívida contigo."
+0466|21|"Desejas comprar alguns feitiços?"
+0466|22|"Deixa para lá, então!"
+0466|23|"Desejas comprar alguns reagentes?"
+0466|24|"Poções? O que te faz pensar que tenho poções? Tens certeza de que não queres Loções? Certamente tenho loções! Oções, sloções, moções, voções! Ha ha ha! Espera! Oh, sim! Eu tenho poções! Eu te disse, não disse?! Vejamos... Tenho esta poção preta aqui. Não tenho certeza do que ela faz exatamente, mas tenho quase certeza de que torna alguém invisível.
+0466|25|"Sim, tenho poções. Bem, tenho esta preta. É uma poção de invisibilidade.
+0466|26|"Tu a queres por, digamos, 75 moedas de ouro?"
+0466|27|"Aqui está a poção."
+0466|28|"Não tens espaço suficiente para carregar a poção!"
+0466|29|"Estás tentando me enganar? Não tens ouro suficiente!"
+0466|30|"Então por que mencionaste isso? Deixa-me em paz!"
+0466|31|"Senhor do Tempinho Limpinho? Hmmm. Não o conheço. Espera! Conheço sim. Ele tem um grande bigode preto e três pares de calças? Não! Eu sei quem ele é. É o sujeito que veio consertar meu relógio de sol outro dia, certo?"
+0466|32|"Bem que eu achei! Diz a ele que aquela porcaria ainda não funciona! Ela me dá três sombras! Sombras, lombras, uupiii! Ha ha ha!"
+0466|33|"Não é ele? Hmmm. Então deve ser o homem em quem não estou pensando!"
+0466|34|"Espera! Lembrei! Ele é meu oponente na Ponte do Cavaleiro! Jogamos na minha quadra de Ponte do Cavaleiro logo ao norte da minha casa."
+0466|35|"Não falo com o Senhor do Tempo há meses! Como vai aquele velho rabugento? Dá lembranças minhas a ele. Diz a ele que sinto falta dos nossos jogos de Ponte do Cavaleiro!"
+0466|36|Ponte do Cavaleiro
+0466|37|"É um jogo de tabuleiro em tamanho real. Tenho um livro por aqui em algum lugar que contém as regras."
+0466|38|"Sim, acabei de encantá-la."
+0466|39|"Esse Senhor do Tempo te disse o quê? Uma ampulheta! Não tenho nenhuma maldita ampulheta! Ampulheta, borboleta, pirueta! Ha ha ha! Espera! Uma ampulheta encantada? Isso me soa familiar. Din-don, din-don! Ha ha ha! Espera! Eu me lembro. Eu tinha uma ampulheta. Eu a vendi. Para uma cigana. Ou foi para um negociante de antiguidades? Acho que posso tê-la vendido para uma cigana negociante de antiguidades em Britain. Ou Paws. Em algum lugar daquele lado da terra. Mas se a memória não me falha, aquela ampulheta esgotou seu encantamento, e foi por isso que a vendi. Suponho que, se o éter for reparado, eu possivelmente possa reencantá-la. Traze-a para mim e veremos o que podemos fazer. Já sei! Podemos jogar uma animada partida de xadrez! Mas só se eu der as cartas o tempo todo. Não confio em ti."
+0466|40|"Minha velha ampulheta! Claro que me lembro dela! Acredito que a vendi para uma negociante de antiguidades em Paws. Talvez eu consiga reencantá-la se a trouxeres para mim."
+0466|41|"O que é isto? Algum tipo de ampulheta? Espera! Parece vagamente familiar! Ladrão!! Esta é a minha ampulheta! Venho procurando por ela há anos! Onde a conseguiste, patife? Vou te transformar num pato!"~~Nicodemus entoa algum feitiço e aponta para ti, mas nada acontece.~~"Raios! Não és mais grasnador do que eu. Nada mais funciona. Grasnador, falador, batedor, voador! Ha ha ha!"
+0466|42|"Minha velha ampulheta! Suponho que eu possa revitalizar o encantamento nela."
+0466|43|"Encantar? Queres que eu encante esta coisa miserável? Deves ter o cérebro de um sapo! Sapinho, papinho, trapinho, capinho! Ha ha ha!~~"Faze-me um favor, Senhor Avatar. Repara a droga do éter, sim? Faze isso e poderei encantar tua glampulheta. Digo, farinheta. Digo, ampulheta. Diz isso ao teu 'Senhor do Tempo'. Também podes dizer a ele que ele precisa de um banho."
+0466|44|"Ficarei muito feliz em encantar a ampulheta. Depois de libertares o éter, estou em grande dívida contigo. Deixa-me vê-la..."
+0466|45|Nicodemus pega a ampulheta e a estuda por um momento. Ele a coloca sobre uma mesa e fecha os olhos, concentrando-se. Entoa algumas palavras, joga alguns reagentes no ar e passa a mão sobre o artefato.~~"Isso deve bastar." Ele devolve a ampulheta para ti.
+0466|46|"Onde está ela? Tu não tens a ampulheta!"
+0466|47|"Tchau, tchau, bobão, bobão, tchau, tchau! Ha ha ha!"*
+0466|48|"Adeus, 
+0466|49|."*
+0467|1|O homem franze a testa para ti. "Tu usas o símbolo daquele que é o mais vil dos grupos, A Irmandade. Prepara-te para morrer!"*
+0467|2|Olhando-te com cuidado, o homem à tua frente assume uma postura agressiva.
+0467|3|"Bom dia, 
+0467|4|", diz Thad friamente.
+0467|5|adeus
+0467|6|ofício
+0467|7|nome
+0467|8|Ele te encara por um momento. "Thad é o meu nome, 
+0467|9|."
+0467|10|"Ofício? Não tenho tempo para um ofício. Estou numa missão para livrar esta terra daquilo que a assola como uma praga!"
+0467|11|praga
+0467|12|missão
+0467|13|"Dediquei toda a minha vida a isto; nada ficará em meu caminho, nem mesmo Batlin."
+0467|14|Batlin
+0467|15|"Ele é o líder da organização maldita, A Irmandade!"
+0467|16|A Irmandade
+0467|17|"Certamente já ouviste falar da Irmandade, uma organização sumamente vil e maligna. Ela infestou até mesmo a bela floresta de Yew!"
+0467|18|Yew
+0467|19|"Sei pouco sobre suas práticas, mas sei que vivem fora dos limites da decência moral. Eles sequestraram minha amada irmã, Millie, e lançaram um feitiço de encantamento. Agora ela vive como eles. Jurei remover esse feitiço perverso e exterminarei a organização inteira se isso se mostrar necessário!~~ "Tu também abraçaste uma causa semelhante, imagino. Sim?"
+0467|20|"Excelente." Ele aperta tua mão. "És de fato um guerreiro digno, 
+0467|21|"Não?" Ele parece genuinamente surpreso. "Então talvez consideres assumir minha missão à tua própria maneira."
+0467|22|"Eu já imaginava. És verdadeiramente um guerreiro honrado."
+0467|23|"Que espécie de patife és tu? Retira-te da minha presença antes que eu decida arrancar-te dessa tua vida miserável!"*
+0467|24|"Conheço a terra, mas não as pessoas. Não há nada de útil que eu tenha para te dizer." Ele parece pensativo por um momento. "Talvez eu possa te ajudar um pouco. Sei que há dois caçadores que às vezes frequentam esta área. Uma, uma mulher, carrega uma lança. O outro é um arqueiro. Isso é tudo o que posso te dizer."
+0467|25|"Que teus esforços dêem frutos, 
+0467|26|."*
+0468|1|adeus
+0468|2|ofício
+0468|3|nome
+0468|4|Vês um homem apoiado num arco longo.
+0468|5|Bradman te cumprimenta. "Salve, 
+0468|6|."
+0468|7|"Eu sou Bradman."
+0468|8|"Ora, é meu ofício treinar os muitos que visitam Yew para se tornarem mais ágeis."
+0468|9|muitos
+0468|10|treinar
+0468|11|Yew
+0468|12|Penni
+0468|13|"A floresta atrai muitas pessoas que querem passar algum tempo longe das cidades maiores como Minoc e Britain. Então elas vêm para Yew.~~"E há algo na mata que faz a maioria das pessoas querer explorar." Ele dá tapinhas em seu arco.~~"É aí que isto entra. O arco é a ferramenta de sobrevivência na floresta. E eu", ele aponta o polegar para o peito, "ensino proficiência com o arco."
+0468|14|arco
+0468|15|explorar
+0468|16|"Há muitas coisas empolgantes para ver na floresta. Não passa um dia sem que eu veja algo interessante: um novo tipo de pássaro, uma bela borboleta ou, o melhor de tudo - um cervo."
+0468|17|"É minha arma de escolha. É preciso um olho aguçado e um braço firme para atirar com precisão. Acho que tem mais fineza do que uma espada ou uma lança, por exemplo."
+0468|18|"Eu amo a floresta. É muito bela. Além disso", ele ergue o arco, "mudei-me para cá para ficar perto dos dois grandes arqueiros, Iolo e Tseramed."*
+0468|19|Iolo cora. "Sinto-me honrado, meu amigo. Não sabia que tinha um admirador nesta parte da terra." Ele faz uma reverência a Bradman, que retribui o gesto.*
+0468|20|"Obrigado por tuas gentis palavras, bom senhor. Talvez possamos praticar algum dia no futuro."*
+0468|21|"Eu ficaria imensamente honrado, milorde!"
+0468|22|Tseramed
+0468|23|"Ele é um grande arqueiro que reside na floresta. Mudou-se para cá para ficar longe das cidades que crescem rápido demais."
+0468|24|"Se quiseres treinar, cobro 30 moedas de ouro. Ainda estás interessado?"
+0468|25|"Eu entendo, 
+0468|26|"Conheceste Penni? Espero que não tenhas treinado com ela", ele pisca. "Ela é uma amiga valiosa, mas caça tão bem quanto uma erva daninha e é desajeitada como um boi. Receio que ela não saiba nada sobre luta."
+0468|27|"Que as árvores se abram diante de ti, 
+0468|28|."*
+0469|1|adeus
+0469|2|ofício
+0469|3|nome
+0469|4|O homem te cumprimenta com olhos severos e desconfiados.
+0469|5|"Qual é o teu assunto, 
+0469|6|?"
+0469|7|"Eu sou Sir Jeff, 
+0469|8|."
+0469|9|"Sou o oficial do Alto Tribunal na prisão aqui na Abadia."
+0469|10|Abadia
+0469|11|oficial
+0469|12|"Faço parte do poder judiciário do governo de Britannia. É meu ofício garantir que os criminosos sejam levados à justiça."
+0469|13|criminosos
+0469|14|"Já temos dois prisioneiros, mas há muitos patifes que ainda andam soltos."
+0469|15|patifes
+0469|16|prisioneiros
+0469|17|"Tu, é claro, nunca os conheceste", diz ele, franzindo a sobrancelha, "mas temos um pirata e", ele faz uma pausa, "um troll. Se desejares vê-los, fala com Goth, o carcereiro."
+0469|18|Goth
+0469|19|"Vê por ti mesmo, os cartazes publicados de vilões conhecidos estão no livro de registros no tribunal."
+0469|20|"Ele só está trabalhando aqui há algumas semanas, mas já sei que não é digno de confiança. Há algo obviamente inescrupuloso nele. Ele não é amigo teu, é?"
+0469|21|"Eu já suspeitava." Ele se afasta de ti.*
+0469|22|"Não", diz ele, observando-te de perto, "é claro que não é."
+0469|23|"Os monges vivem e estudam lá, mas fazem pouco mais do que produzir vinho. Bem, sei que uma deles cuida do jardim."
+0469|24|"Mantém teu coração e tua mente no caminho reto, 
+046A|1|adeus
+046A|2|ofício
+046A|3|nome
+046A|4|Vês um homem desgrenhado, porém elegante, falando sozinho.
+046A|5|"Hã, que foi isso? Ah, és tu, 
+046A|6|."
+046A|7|"Meu nome é Tiery, 
+046A|8|"Hã, como é? Ah, meu ofício. Ora, eu cuido bem dos meus amigos no cemitério aqui na Abadia da Empatia, isso sim."
+046A|9|amigos
+046A|10|Abadia da Empatia
+046A|11|"Como assim se eu 'batia em tia Bia'? Claro que não. Eu nunca cheguei nem perto da tia Bia. Quem te disse isso?"
+046A|12|Batia em tia Bia
+046A|13|"Abadia da Empatia? Ora, aqui mesmo é a Abadia da Empatia, 
+046A|14|. Num quero me intrometer, mas se tu num sabes onde estás, por que vieste parar aqui?" Ele balança a cabeça. "É bem como eu tava dizendo pro Darek outro dia: 'Se tu nunca queres te perder', eu disse, 'nunca vás a lugar nenhum'."
+046A|15|"Que têm de errado os corpos? Eu num faço nada além de enterrar eles! Um sujeito pode se meter num baita apuro espalhando boatos assim."
+046A|16|corpos
+046A|17|enterrar
+046A|18|"Barry? Ah, ele. Num sei do que estás falando. Eu nunca conheci a mulher do Barry! Isso foi só uma mentira que andam espalhando sobre mim."
+046A|19|Barry
+046A|20|"Eu já te disse que esse é o meu ofício."
+046A|21|"Isso mesmo. Meus amigos! Eu enterro eles. É meu ofício." Ele semicerra os olhos para ti. "A menos, 
+046A|22|, que estejas perguntando sobre as pessoas daqui?"
+046A|23|pessoas
+046A|24|"Não! Claro que eu num uso frestas pra espiar. Que tipo de pergunta é essa pra se fazer a um sujeito, 
+046A|25|?"
+046A|26|fresta pra espiar
+046A|27|"Bem, só conheço umas poucas pessoas aqui, mas vou tentar ajudar o melhor que puder. Sobre quem tu queres saber? Meus dois melhores amigos são Garth e Darek, mas costumo falar com a Nina e o Bart quando tenho chance.~~
+046A|28|"Recentemente, aquele tal de Perrin lá do outro lado tem passado algum tempo comigo. Ele é um sujeito muito bom. Meio sabichão demais, talvez, 
+046A|29|, mas gosto dele mesmo assim. Mais alguém sobre quem gostarias de saber?"
+046A|30|"Bem, aquele tal de Perrin seria melhor pra perguntar do que eu, 
+046A|31|. Ele sabe de muita coisa, aquele lá sabe."
+046A|32|"Muito bem então, fico feliz em poder te apresentar a alguns dos meus amigos."
+046A|33|"Bom dia, 
+046A|34|. Tem uma boa viagem. Vou dar um 'olá' pro Malc por ti."*
+046B|1|Avatar
+046B|2|Vês um grande ciclope. Ele olha para ti e pisca o olho, irritado.
+046B|3|"O que queres?" diz Iskander.
+046B|4|adeus
+046B|5|ofício
+046B|6|nome
+046B|7|Eiko e Amanda
+046B|8|"Sou do clã Coração de Ferro, o décimo primeiro filho de Valador. Chamam-me de Iskander."
+046B|9|"Meu povo ciclope diz que sou um herói. Muitos de vós, humanos, dizeis que sou um monstro. Sem dúvida, a verdade está em algum lugar no meio."
+046B|10|monstro
+046B|11|herói
+046B|12|"Cento e oitenta e nove anos atrás, matei os sete Príncipes Observadores quando usaram sua magia para roubar o olho do líder da nossa tribo, mas tais coisas agora são história antiga e não têm mais importância."
+046B|13|história antiga
+046B|14|olho
+046B|15|tribo
+046B|16|"Em inúmeras ocasiões causei o fim desagradável de intrusos humanos que acreditavam erroneamente que nossa raça não servia para nada além de ser saqueada. Mas não tenho rixa contigo." Ele faz uma pausa para te examinar. "Por ora."
+046B|17|contigo
+046B|18|"Tu sabes o meu nome, mas eu ainda não sei o teu. Gosto de saber com quem estou falando. Qual é o teu nome?"
+046B|19|"Já ouvi falar de ti, Avatar. Já entraste em conflito contra a nossa espécie antes, eu sei. Mas também ouvi os relatos de tuas missões heroicas e espirituais e acredito que sejas um homem justo e nobre. Podes me chamar de amigo."
+046B|20|"Um prazer conhecer-te, 
+046B|21|."
+046B|22|"Os da minha tribo são um povo pacato. Eles cultivam o solo rochoso, mas também são ótimos fabricantes de ferramentas. Fui enviado para encontrar uma nova terra natal para eles."
+046B|23|terra natal
+046B|24|"O olho de um ciclope é considerado uma grande iguaria por algumas das raças menos gentis de Britannia. Duas vezes criaturas vis tentaram arrancar o meu, e duas vezes jantei seus corações."
+046B|25|"Na época me chamavam de 'Menino Prodígio'. Por quase cem anos esse foi o apelido pelo qual fui conhecido. Fiquei imensamente grato quando pararam com isso!"
+046B|26|Menino Prodígio
+046B|27|Iskander semicerra o olho para ti. "Não comeces com isso de novo!"
+046B|28|"Minha aldeia fica a muitos dias de viagem daqui. O povo de lá deseja um lugar onde possa viver em paz com os arredores. Ainda não encontrei tal lugar, mas procurarei por toda parte até encontrar."
+046B|29|toda parte
+046B|30|paz
+046B|31|"Embora eu tenha duzentos e seis anos, não muito tempo para alguém da minha raça, já tenho o coração de um velho. As aventuras de um herói não me atraem mais. Anseio por me estabelecer com meu povo e passar os dias cuidando dos campos ou na minha oficina construindo coisas."
+046B|32|"Minhas buscas me trouxeram a este lugar medonho. Presumi incorretamente que, como a magia não funciona, seria relativamente seguro. Foi aqui que fiquei perplexo diante de um terrível enigma."
+046B|33|enigma
+046B|34|magia
+046B|35|"Parado à porta de uma sala neste lugar, vi a enorme imagem de um tetraedro. Quando tentei me aproximar dele, uma onda de amnésia passou por mim. Mais uma vez eu estava parado à porta. Não conseguia lembrar de mais nada."
+046B|36|amnésia
+046B|37|tetraedro
+046B|38|"Acredito que essa seja a palavra que vós, humanos, usais para descrever um poliedro de quatro faces."
+046B|39|"Essa mesma onda de amnésia me atingiu toda vez que tentei me aproximar do tetraedro. Não sei que tipo de magia vil é essa."
+046B|40|magia vil
+046B|41|"Agora que destruíste o misterioso tetraedro, concluirei minha exploração deste lugar. Tenho a sensação de que a terra natal que procuro está muito longe, mas nunca se sabe onde estará a próxima pista que me levará a ela."
+046B|42|"Talvez consigas resolver este mistério. Eu não consegui até agora. Mas permanecerei aqui até que seu segredo seja revelado."
+046B|43|"Eu te advirto que este lugar não é seguro. Ele guarda perigos desconhecidos. Talvez fizesses melhor em deixar este lugar."
+046B|44|"Certamente sabes que a magia não funciona mais como outrora. Há quem diga que a era da magia acabou. Se assim for, temo que não reste mais lugar neste mundo para o meu povo."
+046B|45|"É claro, agora que destruíste o tetraedro, toda a magia foi restaurada. Eu te parabenizo por teu feito heroico!"
+046B|46|"Sim, já ouvi esses nomes antes. São os nomes de duas guerreiras que estão atrás de mim por vingança. Elas dizem que matei o pai delas e devo admitir-te que é verdade. Eu matei o pai delas."
+046B|47|matei o pai delas
+046B|48|vingança
+046B|49|"Sei que Eiko e Amanda estão atrás de mim há algum tempo em busca de vingança. Por mim, que venham. Não ficarei parado esperando por elas, nem fugirei delas. Quando me encontrarem, estarão livres para tentar fazer justiça contra mim. Se vencerem, então tinha que ser. Se não vencerem, não terei remorsos."
+046B|50|"O nome do pai delas era Kalideth. Ele sofria da loucura dos magos. Seu ataque contra mim foi sem provocação. Por alguma razão, ele culpava meu povo pela falha da magia. Suas próprias magias ainda eram bastante potentes e eu mal sobrevivi ao confronto. Matei Kalideth em legítima defesa, mas eu não queria matá-lo. Desejo que ainda reste alguma magia neste mundo e lamentei a morte dele tanto quanto qualquer um."
+046B|51|"Adeus, Avatar."*
+046B|52|"Adeus, 
+046B|53|."*
+046B|54|"Adeus."*
+046C|1|adeus
+046C|2|ofício
+046C|3|nome
+046C|4|A mulher te cumprimenta com olhos brilhantes.
+046C|5|"Olá, 
+046C|6|", diz Reyna.
+046C|7|cemitério
+046C|8|trouxe flores
+046C|9|curar
+046C|10|"Eu sou Reyna", diz ela, tirando o cabelo do rosto.
+046C|11|"Sou curandeira. Escolhi abrir minha tenda aqui perto da floresta."
+046C|12|floresta
+046C|13|animais
+046C|14|"Quis viver e trabalhar aqui porque a terra é muito bonita. Encontrei muitas coisas para fazer e ver. Infelizmente, a floresta é tão espalhada que ainda não conheci muitos dos outros que moram nesta área. Sei que a Abadia fica logo do outro lado do caminho da minha casa.~~"E em algum lugar por perto há um erudito." Ela parece pensativa por um momento. "Além disso, acredito que haja uma prisão logo a leste da Abadia.
+046C|15|prisão
+046C|16|erudito
+046C|17|Abadia
+046C|18|"Nunca a vi de fato", ela ri, "mas dizem os boatos que as celas ficam bem ao lado do tribunal, para um encarceramento rápido e fácil após o julgamento."
+046C|19|"Ouvi de Aimi que ele é brilhante, e... também um tanto zeloso demais ao instruir os interessados em aumentar seu conhecimento."
+046C|20|Aimi
+046C|21|"Ela é a monja que cuida do jardim na Abadia."
+046C|22|"Ela é uma dos monges que vivem na Abadia. No momento, é a única outra pessoa que de fato conheci aqui na floresta."
+046C|23|"Foi assim que esta área - a Abadia da Empatia - recebeu seu nome, dos monges que vivem na abadia da Irmandade da Rosa. Dizem que fazem um vinho delicioso. Uma dos monges cuida de um belo jardim em seu tempo livre. Aliás, costumo comprar flores dela.~~ Mas", ela abre um sorriso, "quanto aos outros monges, tudo o que os vejo fazer é produzir vinho e vagar pelo campo."
+046C|24|outros
+046C|25|flores
+046C|26|"Aimi é a única que conheci, mas sei que há um ou dois outros que fazem vinho lá."
+046C|27|"Sim, eu as compro para minha mãe."
+046C|28|mãe
+046C|29|Sei que já existem flores muito belas aqui, mas nunca serão suficientes para demonstrar quanta falta ela faz. 
+046C|30|Ela olha para os próprios pés e depois de volta para ti. É óbvio que está lutando contra a vontade de chorar.~~ "Há vários meses, minha mãe faleceu em sua cidade natal. Ela nasceu aqui nas florestas e pediu para ser enterrada aqui, perto de mim. Todas as manhãs venho até aqui visitá-la e colocar flores junto ao seu túmulo.~~ "Mas", uma lágrima solitária escapa e escorre por sua bochecha, "sou a única integrante da nossa família que mora por perto. Ninguém mais consegue visitar ou deixar flores com muita frequência.~~"O túmulo dela parece tão vazio às vezes." Ela olha para o horizonte e suspira. "
+046C|31|Seria bom se houvesse alguma maneira de trazer mais flores para ela."~~Ela se vira rapidamente e olha para ti.~~"Sinto muitíssimo por divagar desse jeito. Por favor, desculpa-me, 
+046C|32|."
+046C|33|tenho flores
+046C|34|Os olhos dela se iluminam ao ver o buquê de flores.~~ "São lindas! És bondoso demais, 
+046C|35|, em trazer flores para minha mãe! Mal posso esperar para colocá-las junto ao túmulo dela."
+046C|36|"Por teu gentil presente de flores, eu te ajudarei pela metade do preço." Ela sorri para ti.
+046C|37|"Sinto muito, 
+046C|38|, mas, a menos que seja uma emergência, prefiro esperar até que minha tenda esteja aberta."
+046C|39|emergência
+046C|40| e teus companheiros
+046C|41|Ela rapidamente examina a ti
+046C|42|.
+046C|43|"Tens razão, 
+046C|44|. Esta é uma verdadeira emergência!"
+046C|45|"Sinto muito, mas teus ferimentos não são mortais. Talvez possas me visitar quando minha tenda estiver aberta."
+046C|46|Ela sorri timidamente.~~"Eu amo muito os animais. Quando era bem jovem, encontrei uma pomba doente que não consegui curar. Desde então, comecei a estudar as artes da cura, para poder ajudar outros animais que precisassem de cuidados.~~ "É claro", ela ri, "agora que tenho as habilidades, eu as uso para ajudar pessoas também."
+046C|47|"Adeus, 
+046C|48|"Agradeço-te pelo buquê!
+046C|49|"Que a saúde sempre te acompanhe!"*
+046D|1|adeus
+046D|2|ofício
+046D|3|nome
+046D|4|Vês um monge vagando aparentemente sem rumo.
+046D|5|"Saudações, 
+046D|6|. Posso ajudar-te?" pergunta Wayne.
+046D|7|"Podes chamar-me de Irmão Wayne, 
+046D|8|."
+046D|9|"Meu ofício? Bem, eu, hã, não tenho realmente um no momento." Ele olha para os próprios pés.
+046D|10|no momento
+046D|11|"Sim, estou... Bem, estou perdido, 
+046D|12|. Sou da Abadia ao sul daqui... ou ao norte.... Talvez a noroeste." Ele apoia o queixo na mão e olha para cima.~~"Sudeste?"
+046D|13|Abadia
+046D|14|perdido
+046D|15|"Bem... tenho certeza de que não é permanente." Ele cora. "Só preciso me orientar, só isso", diz ele de forma pouco convincente.
+046D|16|"Sou um monge da Irmandade da Rosa. Estudo geografia e natureza com um irmão chamado Taylor."
+046D|17|Taylor
+046D|18|natureza
+046D|19|geografia
+046D|20|"Bem", ele dá de ombros, "suponho que eu deveria ter estudado um pouquinho melhor." Ele sorri sem jeito.
+046D|21|"Há tantas coisas belas para se ver em Britannia. Tanto os animais quanto as plantas oferecem encantamento ao observador."
+046D|22|plantas
+046D|23|animais
+046D|24|"Bem, na verdade não o vejo há algum tempo. Presumo que ele ainda esteja continuando seus estudos."
+046D|25|"Ah, sim, 
+046D|26|, elas são maravilhosas de se ver. Recomendo-te fortemente que observes sempre os teus arredores. Caso contrário, 
+046D|27|, perderás muita coisa na vida: flores, árvores, pássaros... pontos de referência!"
+046D|28|pássaros
+046D|29|árvores
+046D|30|flores
+046D|31|"Ah, meu assunto menos favorito. Acho as árvores muito menos interessantes do que os pássaros."
+046D|32|"Meu tipo favorito de animal! Os pássaros são tão livres, capazes de voar vastas distâncias. Como eu gostaria de poder vagar pelos céus abertos... especialmente considerando minha situação atual. Pode-se ver muito mais lá do alto, tenho certeza disso!"
+046D|33|"Plantas muito, muito adoráveis. Todas as cores do arco-íris e mais algumas. Uma dos monges na Abadia tinha um lindo jardim de flores. Pelo que sei, ela ainda deve cuidar dele, 
+046D|34|Ela ainda cuida.
+046D|35|"Excelente, 
+046D|36|. Fico feliz em saber disso. Seria uma pena se Aimi desistisse disso por seu outro... passatempo."
+046D|37|outro passatempo
+046D|38|"Aimi também pinta. Ou melhor, faz uma tentativa ousada. Devo, é claro, elogiá-la por seus esforços."
+046D|39|"Meus favoritos são os pássaros, especialmente a Mariquita-de-Face-Dourada. Adoro segui-los e observá-los. Eles não parecem ter um senso de direção muito bom, contudo." Ele suspira. "Mas há uma grande variedade de espécies nesta terra."
+046D|40|"Que a boa sorte te guie pela trilha da vida."*
+046E|1|adeus
+046E|2|ofício
+046E|3|nome
+046E|4|Irmão Wayne
+046E|5|Vês um mago com um olhar alucinado.
+046E|6|Vês um mago com um olhar sereno.
+046E|7|"Estás falando comigo?" pergunta Garok, desconfiado.
+046E|8|O mago te encara por um momento. "És do Conselho Fiscal de Britannia?"
+046E|9|"Então não sou ninguém!"*
+046E|10|"Bom para ti. Eu teria que te matar. Sou Garok Al-Mat. Pelo menos, da última vez que olhei no espelho, era quem eu era!"
+046E|11|"Já gostei de ti! Sou Garok Al-Mat."
+046E|12|Conselho Fiscal
+046E|13|Garok parece prestes a arrancar os próprios cabelos de repente, mas se contém.~~"Eu sou... -era-... um mago. Até que tudo deu errado. Estou tentando corrigir as coisas."
+046E|14|corrigir
+046E|15|mago
+046E|16|"Eu sou, e sempre fui, um mago. Eu estava aqui embaixo tentando localizar o que havia de errado com as ondas etéreas, mas elas parecem estar bem agora."
+046E|17|ondas etéreas
+046E|18|Garok de repente dá um tapa no lado da própria cabeça.~~ "Sai daí! Maldito sejas! Sai daí! Ninguém te convidou para entrar na minha cabeça! Vai embora!"~~Garok se bate novamente, sacode a cabeça como um cão molhado e faz um som borbulhante com os lábios.~~Garok olha para ti e sorri. "Assim está melhor. Agora, o que era mesmo... ah sim, lembrei. Não acreditas que sou um mago? Pois eu sou. Moro nas montanhas. Mas agora estou perdido nesta masmorra miserável."
+046E|19|perdido
+046E|20|tua cabeça
+046E|21|"Normalmente moro nas montanhas, mas estou perdido nesta masmorra."
+046E|22|"Minha magia não está funcionando!
+046E|23|"Minha magia não estava funcionando!
+046E|24|"Atribuí isso a uma perturbação nas ondas etéreas! Eu tinha que descobrir o que estava acontecendo. Então aqui estou!"
+046E|25|"Há uma voz na minha cabeça. Algum demônio de algum tipo. Está sempre me parabenizando por coisas. E em outras vezes me repreende por coisas. Eu -sei- que não é minha consciência. Eu -sei- como -ele- soa! Isto é... outra pessoa."
+046E|26|voz
+046E|27|"Comecei a ouvi-la por volta da época em que minha magia começou a falhar. Não acho graça nenhuma."
+046E|28|"Minha bola de cristal me disse que a fonte dos meus problemas estava numa masmorra, mas não disse qual. Esta foi a primeira masmorra que explorei na vida. Não encontrei nada que pudesse me ajudar e não consigo achar a saída!"
+046E|29|"Vim aqui para baixo para encontrar a fonte dos meus problemas. Minha bola de cristal me disse que estava numa masmorra, mas não disse qual. Esta é minha primeira expedição a uma masmorra, e agora estou perdido."
+046E|30|masmorra errada
+046E|31|saída
+046E|32|Explicas a Garok que o Gerador de Tetraedro está localizado na Masmorra Deceit.~~"Hmmmm. Ideia certa. Masmorra errada."
+046E|33|"Tu sabes o caminho para a saída?"
+046E|34|Dizes a Garok como sair da masmorra.~~"Ora, parece tão simples! Meus miolos devem estar me perdendo!~~ "Eu te agradeço! Agora preciso ir andando. Aliás, agora que sei o caminho, posso usar o pouco de magia que ainda me resta para me teleportar. É preciso saber a direção em que se está viajando se quiseres te teleportar!~~"Diga-me, por me ajudares, gostarias de ficar com alguns reagentes inúteis? Por inúteis, quero dizer que são inúteis para mim. Provavelmente são reagentes perfeitamente bons. Fica à vontade para levá-los. Tu os queres?"
+046E|35|"Ótimo. Uma coisa a menos para eu carregar."
+046E|36|"Oh. Não tens espaço. Que pena."
+046E|37|Garok dá de ombros. "Como quiseres. Obrigado mesmo assim."
+046E|38|Observas enquanto Garok se vira, entoa um feitiço e desaparece.*
+046E|39|"Oh. Estás tão perdido quanto eu, é? Então certamente morreremos aqui dentro."
+046E|40|"Grrrr! Eles são um espinho no meu pé! Vêm me procurando há três anos! Negligenciei declarar uma certa quantia de renda pela distribuição de reagentes e, de alguma forma, me descobriram. A propósito, se algum dia quiseres me visitar nas montanhas, posso te vender reagentes a preços reduzidos!"
+046E|41|"Sim, lembro-me dele! Ele está perdido também! Sabes se ele encontrou a saída? Dá lembranças minhas quando falares com ele."
+046E|42|"Adeus."*
+046F|1|adeus
+046F|2|ofício
+046F|3|nome
+046F|4|Vês um troll, amuado em sua cela. Enquanto ele respira, podes ver suas costelas saltando sob o couro.
+046F|5|"Que tu quer?" rosna Gharl.
+046F|6|"Eu Gharl."
+046F|7|Ele balança a cabeça. "Sem ofício. Caçar. Comer. Dormir. Agora", ele aponta ao redor da cela, "não caçar, não comer, só dormir."
+046F|8|dormir
+046F|9|comer
+046F|10|caçar
+046F|11|"Eu bom caçador. Pegar muitas coisas."
+046F|12|"Eu ainda fazer isso", diz ele, dando de ombros. "Mas não tão bom como em casa."
+046F|13|casa
+046F|14|Ele te encara de forma estranha e diz: "Com outros trolls, cara-de-carne! Debaixo de pontes."
+046F|15|"Não comer." Ele balança a cabeça. "Não alimentar. Odiar carcereiro!" ele rosna.
+046F|16|oferecer comida
+046F|17|"Tu dá comida?" O rosto dele exibe uma mistura de surpresa e esperança. "Tu dá comida, eu conta segredo. Sim?"
+046F|18|Ele devora a comida rapidamente.~~"Eu agradece. Tu quer segredo?"
+046F|19|segredo
+046F|20|"Tu provoca eu. Eu não gostar de ti."*
+046F|21|"Vai embora."*
+046F|22|"Trolls ter aliado poderoso. Ele avisa nós na cabeça quando encrenca perto."
+046F|23|Ele grunhe e se vira.*

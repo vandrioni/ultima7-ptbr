@@ -1,0 +1,642 @@
+0489|2|adeus
+0489|3|ofício
+0489|4|nome
+0489|5|forasteiros
+0489|6|relicário
+0489|10|Vês um homem barbudo de expressão satisfeita, com rugas profundas de riso no rosto e olhos gentis.
+0489|11|"Olá, como vão as coisas contigo?", diz Sam.
+0489|12|"Meu nome é Sam. Sou o Homem das Flores. E qual é o teu nome?"
+0489|13|"É um prazer conhecer-te."
+0489|14|"Tudo bem. Se desejas ser o Avatar, não vou discutir. Podes ser o Avatar se quiseres."
+0489|15|"Do jeito que vejo, não tenho bem um ofício. Vendo flores para o povo de New Magincia. Embora me paguem por isso, é algo que gosto muito de fazer. Pergunto-me: isso ainda conta como um ofício?" Ele coça o queixo, pensativo.
+0489|17|flores
+0489|18|"Cultivo todas as flores que vendo em uma estufa que também é minha casa. Vendo muitas rosas vermelhas, mas tenho várias espécies. Se estiveres interessado em comprar algumas, por favor, diz!"
+0489|19|comprar
+0489|20|estufa
+0489|21|"Construí minha estufa com as próprias mãos. Quando não estou vendendo flores, dedico-me a vários estudos sobre plantas e a natureza lá dentro. Acho fascinante. Como deves ter notado, prefiro cultivá-las bem grandes!"
+0489|22|grandes
+0489|23|estudos
+0489|24|"Atualmente estou estudando possíveis usos e aplicações do broto de trigo. Muito em breve começarei a compilar minhas anotações, mas exigirá um longo esforço, pois há muito que aprendi. É principalmente para sustentar meu trabalho que mantenho minha carroça de flores."
+0489|25|carroça
+0489|26|"É graças ao que aprendo em meus estudos que consigo cultivar minhas flores tão grandes e saudáveis."
+0489|27|"Na verdade, meu negócio vai muito bem, e gosto de como minhas flores alegram todo o lugar. Mas quem realmente se importa com negócios, afinal? Por que perguntarias? Basta dizer que a vida é doce!"
+0489|28|vida
+0489|29|"Tens dinheiro suficiente desde que tenhas onde morar e possas pagar pela comida, então me considero um homem rico. Aprecio uma boa bebida e uma rodada de canções na Donzela Modesta todas as noites. Tenho um negócio próspero e um trabalho estimulante. Considero cada morador desta ilha um bom amigo. Não sinto raiva de ninguém e não desejo mais nada. Nunca tive motivo para me sentir solitário, preocupado ou entediado. O que mais há? A vida é boa!"
+0489|30|"Há muitas damas belas nesta ilha e elas têm o hábito de receber flores dos cavalheiros que conhecem. Causaria um constrangimento terrível se não tivesses nenhuma!
+0489|31|"Os cavalheiros desta ilha têm uma peculiaridade em seu gosto por mulheres. Não conseguem recusar nada a uma mulher que use flores. Se não usares nenhuma, eles simplesmente te ignorarão!
+0489|32|"Certamente desejas comprar algumas?"
+0489|33|"Um buquê custa 12 moedas de ouro. Ainda estás interessado?"
+0489|34|"O buquê é teu!"
+0489|35|"Tuas mãos estão ocupadas demais para pegar o buquê!"
+0489|36|"Não tens dinheiro para comprar flores. Mas anima-te: sempre que puderes pagar por elas, ainda estarei vendendo."
+0489|37|"Talvez na próxima vez,
+0489|38|", responde ele, sorrindo.
+0489|39|"Talvez em outra ocasião, então."
+0489|40|"Receio que minha loja esteja fechada agora, mas se voltares durante o horário comercial, darei solução à tua aparente emergência floral."
+0489|41|"Há três forasteiros nesta ilha que deram à praia após um naufrágio. Talvez os conheças."
+0489|42|"Sim, vi Henry passando pela minha loja com aquele relicário, procurando por Constance. Deve ter sido pouco depois de tê-lo recebido de Katrina. Lembro-me disso porque lhe dei uma flor para entregar a Constance. Pobre rapaz, quando a encontrou, era tudo o que tinha para lhe dar."
+0489|43|"Ora, ele parece ser um daqueles três forasteiros! Eu o conheci. Falou como se quisesse comprar flores, mas apenas foi embora. Mais tarde notei que faltava um buquê de flores na minha carroça. O patife deve tê-las furtado!"
+0489|44|"Ele deve ser um daqueles visitantes náufragos que temos em nossa ilha. Sim, quando os três vieram até minha carroça, ele me lançou um olhar que me gelou o sangue. Fiz o possível para ignorá-lo. Abomino completamente a violência."
+0489|45|"Então esse é o nome de um de nossos hóspedes não convidados! Quando os três vieram até minha carroça mais cedo, ele foi muito amigável enquanto conversava comigo, mas vi através dele. Ele mencionou ter notado Constance, mas os outros fizeram gesto para que ficasse quieto."
+0489|46|"Não nasci aqui. Vim para cá quando era jovem. Meu pai era um nobre mais interessado em que eu contasse ouro do que em que me dedicasse aos meus estudos. Por um tempo viajei pelo mundo até aportar aqui. É um lugar especial, diferente de qualquer outro em toda Britannia. Portanto, enquanto estiveres aqui, por favor ajuda-nos a cuidar bem dele."
+0489|47|"Aproveita tua vida, amigo."*
+0489|48|@Lindas flores!@
+0489|49|@Tenho belas flores!@
+0489|50|@Quem vai comprar estas adoráveis flores?@
+0489|51|@Precisas de lindas flores!@
+048A|2|Vês um rosto familiar, um guerreiro barbudo de expressão severa que conheceste em uma de tuas jornadas anteriores a Britannia.
+048A|3|"Oh, Avatar!", diz Gorn. "Desejas falar comigo?"
+048A|4|"A voz de Brom disse-me para não confiar em ti, Avatar", diz Gorn. "Pensei que fôssemos amigos e não desejo causar-te mal. Mas eu te aviso, não fales mais comigo!"*
+048A|5|adeus
+048A|6|ofício
+048A|7|nome
+048A|8|Os olhos do guerreiro se estreitam. "Sou Gorn, como se não te lembrasses! É bom ver-te novamente." Ele ri e dá um tapa no teu ombro.
+048A|9|"Meu ofício é uma busca interminável por grandes aventuras. Desde que eu era criança e fui levado de minha terra natal, Balema, passei a vida em busca de feitos heroicos para realizar."
+048A|10|feitos heroicos
+048A|12|"Sim, Balema é onde nasci. Fui criança lá. É uma terra maravilhosa de montanhas cobertas de neve e florestas escuras. Não era uma vida fácil, mas era um lugar que transformava meninos em homens fortes e heroicos. Isso foi muito antes de eu vir para Britannia."
+048A|14|"Sim! Vim para Britannia através de um dos Portais Lunares, assim como tu. Isso foi há muitos, muitos anos."
+048A|15|"Realizo feitos heroicos em honra a Brom. Tudo o que faço é a serviço dele."
+048A|17|"Ele é meu mestre, e o mestre de todo o povo de Balema. Brom é todo-poderoso e, se eu for forte, ele me ajudará. Às vezes ouço a voz de Brom dentro da minha cabeça."
+048A|18|voz
+048A|19|mestre
+048A|20|"Sim! Brom é meu mestre. Se ele deseja que eu faça algo, devo fazer! Se não quer que eu faça algo, não devo fazer!"
+048A|21|"Sim! Só recentemente comecei a ouvir a voz dele na minha cabeça. A voz dele me diz o que fazer! Conforme me aproximei desta caverna, a voz de Brom ficou mais clara."
+048A|22|mais clara
+048A|23|caverna
+048A|24|o que fazer
+048A|25|"Quando ouvi a voz de Brom pela primeira vez, ele me disse que eu devia tentar seguir sua direção. Mas como se pode seguir a voz de alguém que não podes ver quando a voz vem de dentro da tua cabeça?"
+048A|26|seguir
+048A|27|"Isso foi muito, muito difícil para mim, mas depois de um tempo consegui descobrir como fazer. Quando me aproximava do acampamento ao redor desta caverna, a voz ficava mais alta. Quando me afastava, a voz ficava mais baixa."
+048A|28|acampamento
+048A|29|"Foi muito simples para um guerreiro treinado como eu infiltrar-se no acampamento daqueles que mantêm Brom prisioneiro. Eles não representaram ameaça alguma. Então isso significa que o perigo deve estar esperando aqui embaixo. Mas não consigo encontrá-lo!"
+048A|30|"Posso ver por esse medalhão que usas que entraste furtivamente neste lugar disfarçando-te como um deles. Muito esperto, Avatar!"
+048A|31|Iolo sussurra para ti: "Este sujeito é bem perspicaz, não é?"*
+048A|32|perigo
+048A|33|"Até agora, o único perigo que encontrei aqui embaixo foi uma guerreira. Ela era linda. Quando fui falar com ela, golpeou-me na cabeça com a espada. Quando acordei, ela tinha sumido. Aposto que pensou que tinha me matado, mas minha cabeça é mais dura que isso. Nem sequer fiquei ferido."
+048A|34|Shamino sussurra para ti: "Por sorte, Gorn foi atingido no único ponto onde não tem sensibilidade alguma -- a cabeça!"*
+048A|35|"Ei, o que estais cochichando aí?"*
+048A|36|"Oh, nada. Nada mesmo."*
+048A|37|"Sei que Brom está em algum lugar aqui nesta caverna, e não deixarei este lugar até encontrar Brom!"
+048A|38|encontrar Brom
+048A|39|"Quanto mais perto cheguei desta caverna, mais vezes ouvi a voz de Brom. Mas ultimamente ele tem me dito coisas muito, muito estranhas!"
+048A|40|estranhas
+048A|41|"A primeira coisa estranha que ele me diz é "Busca a Unidade". Eu digo, sim, é por isso que estou realizando meus feitos heroicos. Então Brom diz algo mais estranho."
+048A|42|algo mais estranho
+048A|43|"Depois a voz de Brom me diz "Confia em Meus Irmãos". Isso é estranho porque todos os meus irmãos estão lá em Balema, e eu nunca confiaria neles de jeito nenhum. Eram todos maiores do que eu e viviam me batendo. Mas nem isso foi tão estranho quanto a próxima coisa."
+048A|44|próxima coisa
+048A|45|"A voz de Brom me diz que "A Mundanidade Recebe Prêmio". Tenho pensado nessa frase há muito tempo e ainda não a decifrei. Mas não desistirei até encontrar Brom."
+048A|46|"Uma voz misteriosa falando dentro da cabeça de alguém, sugerindo a filosofia da Irmandade. Isso te soa familiar,
+048A|47|?"*
+048A|48|"Ajudar-me-ias a encontrar Brom?"
+048A|49|Gorn parece distraído por um momento. Ele leva a mão ao ouvido como se estivesse escutando algo. Olha de volta para ti com uma expressão chocada no rosto. "Acabei de ouvir a voz de Brom e ele me disse para não confiar em ti! Afasta-te de mim, Avatar! Pensei que fosses meu amigo! Não desejo mais falar contigo!"*
+048A|50|Gorn tem uma expressão confusa no rosto. "Por que não queres ajudar-me a encontrar Brom? Achas que tudo isso é um truque, ou devo continuar a procurar Brom sozinho?"
+048A|51|é um truque
+048A|52|procurar Brom
+048A|53|"Se é assim que queres. Então continuarei procurando por Brom sem mais ninguém além de mim mesmo. Boa sorte em qualquer missão em que estejas, Avatar. Adeus!"*
+048A|54|Gorn parece distraído por um momento. Ele leva a mão ao ouvido como se estivesse escutando algo. Olha de volta para ti com uma expressão chocada no rosto. "Acabei de ouvir a voz de Brom e ele diz que não devo confiar em ti! Pensei que fosses meu amigo, Avatar! Vai embora! Não desejo falar contigo novamente!"*
+048A|55|"Esse é o nome da guerreira que tem guardado este lugar. Já lutei com ela uma vez. Ela é uma lutadora forte! Tenho de encontrá-la para fazê-la me dizer onde está Brom!"
+048A|56|"Até nos encontrarmos novamente, Avatar."*
+048C|1|Este morto-vivo olha através de ti. Embora esteja obviamente ciente do que o cerca, tens plena certeza de que ele nem sequer te vê.*
+048C|3|taberneira
+048C|4|não seja tudo culpa dele;
+048C|5|sacrifício
+048C|6|Tentas iniciar uma conversa com o fantasma corpulento, mas ele parece alheio a ti e a tudo o mais.*
+048C|7|O fantasma corpulento parece um pouco abalado e sua fala sai meio arrastada quando diz: "Perdoa-me, vossa honra. Mas estou com uma dor de cabeça de rachar. Importas-te se continuarmos esta conversinha mais tarde?"~~Ele começa a esfregar as têmporas com ambas as mãos.*
+048C|8|"Oh, olá, dama Rowena. É bom ver-te novamente. Traz um raio de sol ao coração deste velho ver teu belo rosto", diz ele, sorrindo.*
+048C|9|Ela faz uma reverência delicada e sorri de volta.~~"Olá, Markham. É bom, de fato, ver que nada deste assunto horrível te impede de fazer um elogio a uma dama."*
+048C|10|"Oh, hã, olá, Prefeito. Pensei que estivesses enfurnado na Prefeitura. Bem, hã, é bom ver-te de novo."*
+048C|11|"Sim, bem, é bom ver-te novamente também."*
+048C|12|O corpulento taberneiro morto-vivo cumprimenta-te com um sorriso largo e medonho. "Vem, forasteiro. Senta-te perto do velho Markham e conta-me sobre tuas viagens. Já não recebo muitos visitantes aqui."
+048C|13|Markham te saúda e vira um caneco da bebida da casa. "Bem-vindo, meu amigo. Senta-te comigo um pouco e anima minha eternidade com tua maravilhosa espirituosidade." Ele sorri daquele jeito charmoso que só os meio apodrecidos conseguem.
+048C|14|adeus
+048C|15|ofício
+048C|16|nome
+048C|17|O zumbi corpulento limpa a boca nas costas da mão. "Sou Markham. Markham do Barril." Ele dá tapinhas no grande barril de vinho que carrega.
+048C|18|A bela
+048C|19|aproxima-se caminhando e dá tapinhas na imensa barriga de Markham. "Sim, ele é Markham do Barril, sem dúvida." Ela sorri docemente para o homem mais velho.*
+048C|20|"Chega disso!" Markham dá uma palmada no traseiro fantasmagórico da bela jovem.~~ "Torna-te útil e traz-me um pernil de cervo." Ela se afasta, rindo. Ele olha para ti com uma expressão divertida: "Só não sei o que vou fazer com essa garota."
+048C|21|"Ora, administro este belo estabelecimento, o Barril de Espíritos." Por um momento ele fica sério. "Este lugar já atraiu gente de toda Britannia, tanto gárgulas quanto humanos. Até o incêndio, quero dizer."
+048C|22|incêndio
+048C|23|Barril de Espíritos
+048C|24|Ele parece desconfortável: "Caine pelos ares mandou a cidade aos quatro ventos, e agora estamos todos presos aqui, escravos daquele bastardo do Horance." Pequenas chamas azuis surgem nas pupilas de seus olhos vidrados, depois se apagam conforme ele recupera a compostura.
+048C|27|"Por favor, Markham. Tem um pouco de piedade de Caine. Ele estava tentando criar algo para salvar a cidade quando cometeu seu erro fatal." O fantasma pálido parece profundamente angustiado.
+048C|28|tenhas razão, Quen,
+048C|29|"Oh, suponho que
+048C|30|ele estava tentando nos ajudar quando invocou os proverbiais fogos do Inferno sobre nós. Só me irrita ter morrido no meu auge." Seu sorriso maroto mais uma vez ilumina seu semblante fantasmagórico.
+048C|31|Uma expressão de repulsa surge em suas feições desfiguradas. "Aquela alma torturada assombra a cratera aberta por seu erro tolo. Eu não chegaria perto dele, porém; ele é meio biruta, sabes." Ele enche a caneca de novo no tonel ao seu lado e engole a maior parte do vinho de um só gole.
+048C|32|alma torturada
+048C|33|"Esse é só o nome pelo qual o resto de nós em Skara Brae o chama -- o Torturado", ele sorri, sem graça.
+048C|35|"Esse é o nome da ilha onde estás." Ele balança a cabeça.
+048C|36|"Durante todos os anos em que estive em Skara Brae, ele foi um lunático delirante. Com todas aquelas rimas bobas e aquela risada maluca.~~"Então, certa noite, todos ouvimos um trovão quando não havia uma nuvem no céu estrelado, e parece-me lembrar de uma lua cheia..." Ele fica com uma expressão pensativa. "Mas, como eu ia dizendo, houve esse trovão, e depois uma risada profunda e sombria vinda da torre na ponta norte -- a Torre Negra de Horance." Depois disso, ele fica em silêncio por um momento.
+048C|37|O fantasma pálido aproxima-se e sussurra: "Eu já vivia no meio-mundo dos mortos quando esses eventos aconteceram e, desde então, sinto uma estranha atração vinda da torre."*
+048C|38|Após um breve gole, ele continua: "Então, pior ainda... Estou lá fora olhando as vacas quando ouço um som parecido com gemidos. Vem do leste, então olho para aquele lado, para o cemitério, sabes, e o que vejo?~~"Vou te dizer o que vi. As covas se abrindo como se os defuntos lá dentro tivessem algum lugar para ir." De olhos arregalados, ele toma mais um gole.
+048C|39|Ele parece genuinamente triste ao dizer: "Este lugar já foi meu orgulho e minha alegria. O Barril era conhecido por toda Britannia, e em mais alguns lugares também. Bem, agora não parece grande coisa, mas em seu apogeu viu gente como nobres, cavaleiros, menestréis e mercadores. E, claro, um bocado de ralé, com certeza." Ele pisca para ti. Seu espírito parece indomável.
+048C|40|Relatas a necessidade de um sacrifício para entrar no Poço das Almas. Depois disso, Markham parece pensar longa e seriamente.~~"Então queres que eu enlouqueça de vez e pule direto nesse... Poço das Almas?" Ele olha para ti, incrédulo.~~"Escuta aqui. Não tenho uma coragem dessas desde que era um rapazinho. De lá para cá também criei algum juízo. Terás de procurar teu sacrifício em outro lugar."
+048C|41|"Certo, vamos lá. Já te disse. Não estou interessado." Ele parece um pouco irritado com tua insistência.*
+048C|42|"Oh, já estás de saída, então? Bem, cuida-te. E toma cuidado com aqueles mortos-vivos. Alguns deles não estão nada felizes com seu estado, e tampouco são exigentes quanto a com quem reclamam."*
+048D|1|Tentas falar com a criatura morta-viva, mas ela não responde, ou não consegue responder.*
+048D|2|O Lich praticamente brilha, com poder correndo visivelmente por suas veias mortas-vivas.
+048D|3|Dás um passo à frente para confrontar esta criatura de aparência vil e ele se vira lentamente para encarar-te. Quando seu olhar intenso se fixa em tua forma, quase desejas não ter sido tão ousado.~~ "
+048D|4|." Uma expressão sardônica surge em suas feições mortas-vivas. "Como posso ajudar-te?" Tens a nítida impressão de que ajuda é a última coisa que obterás do Lich.
+048D|5|Shamino aproxima-se de ti e fala num tom sussurrado.~~"Não confies neste aqui,
+048D|6|. Parece-me que não causará nada além do mal."
+048D|7|Iolo aproxima-se de ti e fala num tom sussurrado.~~"Não confies neste aqui,
+048D|8|"Hã,
+048D|9|? Estou pronto para ir agora", diz ele para ti, encolhendo-se diante da criatura morta-viva.*
+048D|10|O Lich esboça algo semelhante a um sorriso e fala com um ar sarcástico.~~"Ah, o maravilhoso Avatar retornou. O que fiz para merecer tamanha honra?" A palavra "honra" azeda na língua desta criatura.
+048D|11|adeus
+048D|12|ofício
+048D|13|nome
+048D|14|As feições ressecadas do Lich assumem um ar altivo. "Podes chamar-me de Lorde Horance. Seria apenas prudente, já que um dia governarei toda Britannia.~~ "Surpreso, Avatar? Ora vamos. Certamente não pensas que Lord British ficará em meu caminho. Sei como lidar com a laia dele."
+048D|16|Lorde Horance
+048D|17|"Ah, é bom ouvir tal reverência da parte do Avatar. Talvez tenhas um lugar em minha Nova Ordem." O Lich olha para ti com uma expressão entre a malícia e o humor.
+048D|18|Nova Ordem
+048D|19|reverência
+048D|20|"Ora, de que mais chamarias isso? Certamente estás verdadeiramente humilhado por minha 'majestosa' presença."
+048D|21|Uma expressão de fervor ilumina o rosto morto do Lich.~~"Sim,
+048D|22|. Os mortos governarão! Serei o líder deles e poderás tornar-te um Avatar... para MIM!"
+048D|23|Está bem!
+048D|24|Sobre meu cadáver!
+048D|25|"Ora,
+048D|26|. Pensei que isso estivesse subentendido. Será um prazer ajudar-te a entrar no reino dos mortos."
+048D|27|"Sim, pensei que verias a sabedoria de minha visão." Ele olha para ti como um gato brincando com um rato.
+048D|28|'Maligno' é uma palavra branda para o escárnio que surge nos lábios rachados do Lich. "Chegou recentemente ao meu conhecimento que certo minério encontrado na superfície de Britannia pode, se forjado adequadamente, tornar-se a ruína do tão gabado Lord British.~~"Conheço esse minério e já o usei antes para outros propósitos. Eu o usarei mais uma vez para destruir esse suposto Lorde."
+048D|29|outros propósitos
+048D|30|minério
+048D|31|Ele aponta para as paredes da torre. "De que outra forma esperavas que minha torre resistisse ao efeito devastador que o éter está causando em minha magia?"
+048D|32|Ele aponta para as paredes da torre. "Serviu como uma barreira eficaz contra os efeitos devastadores do éter perturbado."
+048D|33|Uma gargalhada áspera escapa de sua garganta seca. "Sou o ilustre Senhor dos Mortos, em breve Senhor de toda Britannia. Tens alguma ideia da quantidade de pessoas e criaturas mortas que existem? Pensei que não.~~"Os mortos das eras são meus para conjurar e controlar. Os túmulos de ancestrais amados vomitarão seu conteúdo para formar um exército. Um mimo especial para os vivos serão os meus monstros mortos-vivos. Imagina um dragão esquelético que não pode ser morto. Considera uma cabala de magos imortais eternamente escravizados por mim.~~"E a parte mais bela da minha trama é que, à medida que os vivos morrerem nessas batalhas, e eles morrerão, engrossarão as fileiras da hoste morta-viva. Governarei supremo -- um mundo dos mortos!" Um vislumbre aterrorizante de seu futuro doentio e distorcido faz-te estremecer levemente.~~"E terei uma rainha, a adorável Rowena."
+048D|35|"Sim, meu Senhor. Devo ser a Dama mais feliz de toda a terra." O olhar dela nunca se desvia do rosto horrendo do Lich.
+048D|36|"Não é ela a dama mais bela que já viste? ~~"Ela terá beleza eterna ao meu lado, e governaremos juntos."
+048D|37|"Ela é a dama mais bela que já testemunhei. Ela terá beleza eterna ao meu lado, e governaremos juntos." Depois de ouvi-lo falar de seus planos para o futuro, achas essa afirmação muito improvável.
+048D|38|"Ora, ora, Avatar, isso seria revelar demais. Então eu não teria segredo algum de ti, teria?"
+048D|39|"É realmente triste ver-te partir." Diz ele com um sorriso sardônico.*
+048D|40|"Sei, claro."*
+048D|41|"Sente-te à vontade para explorar minha humilde morada. Mas toma cuidado. Meus guardiões não são muito inteligentes e muito provavelmente atacarão qualquer coisa viva." Ele sorri com seu esgar de caveira.*
+048E|1|Trent lança um olhar feroz, dando a seus olhos uma intensidade que não deixa dúvidas em tua mente sobre sua atitude. "Se eu pensasse que irias sair correndo a qualquer instante, não te teria pedido para ajudar-me a libertar meu amor.~~"Agora, por favor, leva a jaula e vai até Mordra. Ela te instruirá sobre o uso dela." Seu modo de agir se suaviza: "Coloquei minha única chance de reencontrar Rowena em tuas mãos capazes."*
+048E|2|"Por favor, não me perturbes enquanto construo esta jaula, pois meus pensamentos não estão em nada além da destruição daquele sórdido Horance!" Ele continua a construção da Jaula das Almas.*
+048E|3|O fantasma grande e de expressão furiosa ignora tua presença e continua a martelar uma estranha jaula de ferro.*
+048E|4|O fantasma grande e de expressão furiosa ignora tua presença, enquanto obviamente procura por algum item.*
+048E|5|anel
+048E|6|sacrifício
+048E|7|Vês no fogo da forja fantasmagórica um fantasma grande e muito musculoso, de barba e bigode cheios. Ele não nota tua aproximação.
+048E|8|Trent continua seu trabalho na jaula de ferro de formato estranho.
+048E|9|jaula de ferro
+048E|10|Trent parece estar procurando algo.
+048E|11|algo
+048E|12|adeus
+048E|13|ofício
+048E|14|nome
+048E|15|Um sulco profundo, acentuado por sobrancelhas grossas, vinca a fronte cansada do fantasma. Ele não desvia o olhar do trabalho. "Sou Trent. Agora, por favor, deixa-me com meu trabalho."
+048E|16|Ele continua martelando uma jaula de ferro de formato estranho.
+048E|17|"Não consigo encontrar a jaula de ferro!", grita ele. "Algum tolo deve tê-la pegado! Quando eu descobrir quem fez isso e onde ela está, esse tolo se arrependerá amargamente de tê-la tirado de minha oficina!"*
+048E|18|"Estás cego?! Não vês que sou um ferreiro?" Ele não parece do tipo dado a conversas fiadas.
+048E|19|A raiva irradia do grande fantasma em ondas quase palpáveis. Ele ergue os olhos da jaula e vês que o brilho do fogo não vem da forja, vem dos olhos dele. "Construo esta jaula para destruir aquele bastardo, Horance, que tirou minha esposa de mim."~~Por um momento, pensas que ele vai te atacar, mas então ele descruza os punhos com um suspiro pesado e volta ao trabalho.
+048E|20|esposa
+048E|22|Todo o corpo dele fica tenso quando falas.~~"Horance..." A palavra sai como uma maldição. "Verei o espírito imundo dele queimar diante de meus olhos. Então rirei enquanto ele implora pateticamente por misericórdia." Por algum motivo, achas que preferirias evitar ouvir essa risada.
+048E|23|Uma lágrima quente escorre do olho do fantasma e cai sobre uma peça aquecida da jaula de ferro. Ela chia e depois desaparece.~~"Rowena era minha vida, minha única alegria neste mundo." Sua voz é quase terna, mas logo volta aos tons guturais. "Ele a matou e tirou essa alegria de mim. Agora sou apenas uma casca vazia de homem, ardendo em ódio."
+048E|24|matou
+048E|26|"Numa tentativa de roubá-la do meu lado, o demônio maligno enviou seus lacaios mortos-vivos para levá-la à torre negra. As criaturas irracionais a mataram enquanto ela lutava." O fantasma vira-se para ti em angústia: "Não pude fazer nada para salvá-la... a mera quantidade de guerreiros esqueléticos derrubou-me ao chão enquanto a vida lhe era tirada."~~Uma determinação insana cintila nos olhos do grande fantasma: "Por isso nunca perdoarei e nunca esquecerei.
+048E|27|Ele ergue uma das mãos quando dizes o nome de sua falecida esposa. "Por favor, não digas esse nome. Isso tira de mim um pouco do meu Ódio, que é tudo o que tenho agora. Roubarias de mim a única coisa que me mantém vivo?" Parece que ele não tem consciência do fato de que, na verdade, já não está vivo. Uma expressão estranha cruza seu rosto.~~"Dei a ela uma caixa de música em nosso casamento, e agora é tudo o que me resta para lembrar dela." O tom dele muda.~~"Vês o que fizeste?! Não consigo trabalhar quando penso nela!" Ele volta ao trabalho com paixão renovada.
+048E|28|Notas a caixa de música de que ele falou pousada ali perto.
+048E|29|Estendes o anel para Trent. A princípio ele te ignora. Então, reconhecendo o anel, pega-o de ti e o segura diante de si. Algo dentro dele se rompe e seu corpo imenso se curva para a frente.~~Deixas o fantasma chorar por um tempo e, quando ele termina, vês uma mudança notável em sua aparência.
+048E|30|As chamas que antes ardiam em seus olhos desapareceram, substituídas por um tom profundo de azul. Ele parece um novo homem, ou melhor, fantasma, por assim dizer.~ "Perdoa meu comportamento,
+048E|31|. Não sei o que deu em mim. Lembro-me de chamas, mas não ardiam mais quentes do que meu próprio Ódio." Ele parece sofrer com a lembrança.~~ "Tu a viste? Viste Rowena? E ela ainda se importa comigo. Bem, mais um motivo para terminar esta Jaula das Almas. Devemos tentar libertar Rowena da feitiçaria vil de Horance."
+048E|32|Se ele te ouviu, ignora o fato enquanto te despedes. Sentes verdadeira piedade por este espírito profundamente ferido.*
+048F|1|A velha mulher fantasmagórica cantarola a melodia de uma antiga balada e sorri para ti. Esta idosa traz à mente todas as avós que já viste.~~Aparentemente, ela não está de todo alheia à tua presença. Contudo, quando falas com ela, parece que tuas palavras caem em ouvidos moucos. Ela parece intrigada por um momento, depois move os braços em gestos mágicos. Reconheces as palavras como uma variante do feitiço Sessão Espírita.
+048F|2|A velha mulher fantasmagórica parece muito estranha. Seus olhos estão abertos, mas ela não parece estar acordada, ou pelo menos não ciente do que a cerca.*
+048F|3|"Sinto muito,
+048F|4|. Não te ofendas, mas devo descansar antes de conversarmos mais. Agradeço-te por tua paciência, jovem." Ela parece muito cansada ao se afastar.*
+048F|5|ingredientes
+048F|6|sacrifício
+048F|7|"Olá,
+048F|8|. Podes chamar-me de Mestra Mordra." Ela te observa atentamente.~~"E tu deves ser
+048F|9|, o Avatar." Ela te examina de cima a baixo.
+048F|10|"Saudações mais uma vez,
+048F|12|Ela ergue os braços e em um deles vês uma ankh. Palavras que reconheces vagamente fluem de seus lábios e a ankh brilha intensamente. Ela para de entoar e a ankh escurece. Após concluir a análise de tua condição: "Ah, é bom ver que o mundo tem te tratado bem. Como posso servir-te, ó Virtuoso?"
+048F|13|adeus
+048F|14|ofício
+048F|15|nome
+048F|16|jaula pronta
+048F|17|Ela sorri para ti. "És bastante esquecido,
+048F|18|. Como já te disse, sou conhecida como Mordra."
+048F|19|"Eu era a curandeira desta cidade antes de irromper o incêndio que despedaçou as vidas dos que aqui moravam. Também me aventurei em artes mágicas secretas por um tempo." Ela pisca para ti com astúcia.
+048F|20|artes mágicas
+048F|21|incêndio
+048F|22|vidas
+048F|23|"Se eu te contar, tens de garantir que os usarás corretamente. Caso contrário, o que aconteceu quando contei àquele maldito prefeito acontecerá de novo. E, embora nós aqui em Skara Brae não tenhamos mais vidas a perder, tu tens uma bastante valiosa! ~~"Os ingredientes necessários para a mistura que dissolve o lich são uma poção de invisibilidade, uma dose de poção de cura e um frasco de essência de mandrágora -- tenho um guardado em algum lugar de minha casa. Lembra-te, apenas -um- frasco de mandrágora!"
+048F|24|"A Jaula das Almas deve ser energizada com o poder dos mortos. A maneira de realizar isso é ir aos fundos da Torre Negra, até o Poço das Almas. Deves baixar a jaula no poço, onde as almas lá aprisionadas perderão um pouco de si mesmas para imbuí-la com o poder necessário.~~"Sei que isso soa cruel, mas é um mal necessário se quiseres vê-las libertadas." Ela olha para ti com firmeza.~~"O próximo passo é esperar até a meia-noite e então fechar a jaula sobre a forma reclinada do Lich. Esse é o período em que ele drena os espíritos dos moradores em seu Culto Negro."~~Após um breve momento, ela continua. "Por fim, deves derramar uma fórmula mágica sobre o Lich dentro da jaula. Essa fórmula é a mesma substância que destruiu a cidade.~~"Tem muito cuidado ao obtê-la com o alquimista, Caine."
+048F|25|Culto Negro
+048F|26|Poço das Almas
+048F|27|Torre Negra
+048F|28|fórmula
+048F|29|"Precisarás da ajuda de Caine para criar a fórmula, mas posso dar-te os ingredientes."
+048F|30|"A Torre Negra fica na ponta noroeste de Skara Brae. Há algo de estranho em sua construção, pois acho muito difícil penetrá-la com meus sentidos mágicos.~Dentro dela", diz ela, "encontrarás o Poço das Almas."
+048F|31|"O Poço das Almas é um artefato poderoso, localizado sob a Torre Negra, do qual o Lich extrai seu poder. As almas dos mortos estão encarceradas lá, condenadas ao tormento do apetite voraz de Horance." Uma expressão de dor surge em suas feições.
+048F|32|Com raiva, Mordra diz: "Todas as noites, às badaladas da meia-noite, os espíritos de Skara Brae viajam até a Torre Negra e são usados para infundir Horance com poder para continuar sua existência sombria. Nenhum dos outros tem consciência de quando isso acontece, mas eu sinto sem conseguir me impedir."
+048F|33|"Mesmo que o Lich tenha partido, ainda somos atraídos ao local de seu Culto Negro. Ele deve ter nos prendido com um encanto e o atado ao poder do Poço das Almas. Oh, que vilão astuto ele era." Um respeito relutante por um mago habilidoso mistura-se ao desgosto na expressão de Mordra.
+048F|34|"Gostarias de saber sobre os moradores de Skara Brae?"
+048F|35|"Posso ter algumas informações novas sobre meus concidadãos que podem ser úteis para ti", diz ela, acrescentando um sorriso.
+048F|36|"Muito bem,
+048F|37|. Sobre o que gostarias de saber?"
+048F|38|"Foi a ruína desta cidade, embora eu não culpe o alquimista, Caine. Pois fui eu quem lhe deu a receita que tenho certeza de que nos livrará de Horance, o Lich."
+048F|40|receita
+048F|41|"Era apenas uma mistura simples de alguns ingredientes. Deveria ter funcionado." Os olhos dela se estreitam.~~"Imagino que aquele nosso prefeito, Forsythe, tenha estragado tudo!"
+048F|42|prefeito
+048F|43|"Aquele homem é um idiota atrapalhado. É culpa dele que a ilha tenha sido destruída. Dei-lhe as porções exatas dos reagentes a serem usados na fórmula mágica, e ele as parafraseou para o alquimista, Caine. Pelo tamanho do incêndio, tenho certeza de que ele errou a quantidade de raiz de mandrágora em dez vezes. Maldito seja aquele homem tolo!"~~A testa dela se franze e podes ver que este é um assunto que ela prefere evitar.
+048F|44|"Agora os que residem aqui o chamam de 'o Torturado'. Isso porque ele está em dor eterna, causada por chamas ardentes que lambem sua carne.~~A dor é imaginária, mas para ele é tão real quanto tu ou eu... ou, pelo menos, tão real quanto tu és!"
+048F|45|Os olhos dela brilham maliciosamente. "Se eu as revelasse a ti, já não seriam secretas, não é mesmo?"
+048F|46|Ela sorri a princípio, depois fica séria. "Atei meu espírito a poderes além do reino deste mundo mortal. Se eu entrasse no Poço das Almas, toda esta ilha e uma boa parte do continente seriam destruídas numa descarga mágica. Perderias a cidade de Skara Brae por toda a eternidade?"
+048F|47|"Sabes muito bem que não posso. Se quiseres ver destruição em massa, terás de causá-la tu mesmo." Ela se vira rapidamente para uma mulher de sua idade.*
+048F|48|"Adeus, jovem
+048F|49|. Cuida-te, mas se algum mal te acontecer, espero que voltes aqui e me deixes cuidar de tuas enfermidades." Ela sorri bondosamente enquanto partes.*
+0490|1|A bela fantasma olha através de ti com uma expressão vazia. Nada do que fazes parece atrair a atenção dela.*
+0490|2|sacrifício
+0490|3|Vês uma dama fantasmagórica usando um longo vestido preto. Há algo um pouco estranho na aparência dela, mas não consegues identificar exatamente o quê. Após uma pausa, ela diz: "Saudações,
+0490|4|. Sou Rowena, senhora desta maravilhosa torre." Ela gesticula pelo salão, indicando as paredes mofadas e as vigas cobertas de teias de aranha.
+0490|5|Rowena sorri de maneira abstrata quando te aproximas. "Ah, retornaste,
+0490|6|. Como pode a senhora da torre ser útil a ti?"
+0490|7|adeus
+0490|8|torre
+0490|9|ofício
+0490|10|nome
+0490|11|"Chamo-me... Rowena"
+0490|12|Ela olha para o nada por um segundo e então, como se seguisse uma deixa: "Sou a Senhora da Torre. Atendo às necessidades de meu Lorde Horance e mantenho nosso lar com aparência respeitável." Ao que parece, ela tem se atrasado nessa última tarefa.
+0490|14|Após um momento: "Esta é uma linda torre, não concordas?" Antes que possas responder, ela continua.~~ "Vês os belos raios de luz brincando sobre as lajes do chão? A água cintila na fonte. Este é verdadeiramente um belo lugar para se viver." Os olhos dela fixam-se no chão.
+0490|15|Ela pisca uma vez, e então: "Horance... Que nome maravilhoso. Ele me encontrou perdida e solitária e trouxe-me aqui para ser uma dama. Não é ele verdadeiramente o mais magnífico dos Lordes?"
+0490|16|Ela faz uma pausa. "Adeus,
+0490|17|. Espero que tenhas apreciado tua visita à nossa gloriosa torre. Por favor, retorna sempre que desejares." Sentes como se estivesses falando com uma estátua.*
+0491|1|adeus
+0491|2|ofício
+0491|3|nome
+0491|4|Torturado
+0491|5|A bela aparição segue com suas tarefas sem oferecer qualquer resposta.*
+0491|6|A bela taberneira olha fixamente para o nada, completamente alheia ao local e à sua condição.*
+0491|7|A bonita taberneira parece prestes a cair por um momento, mas logo se recompõe. "Oh, sinto-me um pouco... tonta." Ela se afasta, distraída.*
+0491|8|"Vai embora! És cruel e sem coração." Ela se vira, mas não antes de veres as lágrimas nos olhos dela.*
+0491|9|Paulette se anima ao ver Rowena.~~"Olá, milady. É bom ver-te novamente. Como estás?"*
+0491|10|"Estou bem, Paulette. Agradeço-te por tua preocupação."*
+0491|11|"São ótimas notícias de fato, milady."
+0491|12|"Olá, Prefeito. Faz bastante tempo que não te vemos em nossa taberna. Houve um tempo, lembro-me bem, em que não conseguíamos manter-te longe."*
+0491|13|O prefeito fica rapidamente sem graça enquanto tenta acalmar a bastante amigável Paulette.~~"Eu, hã, costumava ser um apreciador de vinhos, por assim dizer", diz ele para ti.*
+0491|14|"Não era só disso que eras um apreciador", acrescenta Paulette, com os olhos brilhando. "Parece-me lembrar que tinhas uma bela queda por ruivas."
+0491|15|sacrifício
+0491|16|Vês uma bela jovem fantasmagórica de longos cabelos negros. "Olá,
+0491|17|. Chamo-me Paulette. Como posso ajudar-te?"
+0491|18|Diante de ti, com a mão no quadril, está uma bela jovem de longos cabelos negros. "Ooooh... És bem forte,
+0491|19|." Ela traça a linha do teu bíceps.~~"Aposto que conseguirias levantar-me acima da tua cabeça." Ela sorri de forma sedutora. Contudo, duvidas que pudesses sequer tocá-la em seu estado fantasmagórico.~~"Podes chamar-me de Paulette, bonitão. O que posso fazer por ti?" Ela pisca para ti.
+0491|20|"Sim,
+0491|21|?", pergunta ela docemente.
+0491|22|Paulette vira-se para encarar-te e sorri de forma faceira: "Imaginei que poderias voltar." Os olhos dela brilham para ti maliciosamente.
+0491|23|"Ora,
+0491|24|, já te esqueceste? Sou Paulette."
+0491|25|"Bem,
+0491|26|, antes do incêndio", ela estremece, "eu costumava ser a taberneira aqui."
+0491|27|. Eu costumava limpar as mesas aqui..." Ao dizer isso, ela se inclina e finge limpar uma mesa. Notas o quão profundo é o decote de seu corpete.~~"...e servir pessoas como tu. Claro, ninguém tão bonito." Suas feições fantasmagóricas coram graciosamente.~~"Mas isso foi antes", ela estremece, "do incêndio."
+0491|28|comprar
+0491|29|aqui
+0491|30|incêndio
+0491|31|"Desejas comprar alguma coisa?"
+0491|32|"Sinto muito,
+0491|33|", ela dá uma risadinha, "mas tudo o que servimos aqui são... espíritos!"*
+0491|34|"Essa foi boa, moça", ri o fantasma corpulento.*
+0491|35|"Muito bem,
+0491|37|Ela parece intrigada por um instante, mas depois assente com a cabeça.~~"Oh, deves estar te referindo a Caine. Ele era o alquimista responsável pelo incêndio."
+0491|38|"Oh, sim. Foi horrível! A taberna pegou fogo. Corri para o meu quarto, esperando escapar das chamas. Mas então comecei a tossir. Não conseguia respirar." O peito dela sobe e desce rapidamente como se estivesse revivendo a experiência.~~"Finalmente, não aguentei mais." Ela leva as costas da mão à testa, dramaticamente. "Desmaiei. Depois estava aqui de novo, exatamente como me vês agora." O sorriso dela é como o de uma criança.
+0491|39|aqui de novo
+0491|40|taberna
+0491|41|"Sim, foi bem estranho. Quando acordei, era como se eu nunca tivesse saído quando o fogo começou. Na verdade, se não fossem as marcas de queimadura por toda parte, eu duvidaria que o incêndio tivesse acontecido."
+0491|42|timidamente
+0491|43|"Ora, chama-se Barril de Espíritos. É um belo nome para uma taberna, não concordas?" Ela sorri
+0491|45|"Queres que eu... pule em um poço?" Os olhos dela se arregalam de espanto.
+0491|46|"Bem, podes ir pular num lago!" Ela cruza os braços sobre o busto farto e dá-te as costas com raiva.*
+0491|47|Ela recupera a compostura: "Oh. Por um momento pensei que querias que eu fosse o teu... sacrifício."
+0491|48|"Por favor, deixa-me em paz!" Ela parece prestes a chorar.*
+0491|49|"Adeus,
+0491|50|." A bela fantasma se afasta.*
+0491|51|Paulette corre até ti quando dizes adeus e dá-te um beijinho na bochecha. Ela recua lentamente: "Adeus, bonitão."*
+0492|1|O fantasma pálido parece ver-te, mas não consegue falar contigo por algum motivo. Frustrado, o fantasma se afasta.*
+0492|3|O taberneiro
+0492|4|sacrifício
+0492|5|Quando começas a falar com o fantasma pálido, notas que ele parece olhar através de ti, como se não existisses. Acenas com a mão diante do rosto dele, mas não há resposta.*
+0492|6|"Por favor, por favor. Eu... não posso falar contigo agora. Não tenho certeza do que deu em mim. Por favor, perdoa-me,
+0492|7|." O fantasma abatido parece mais pálido do que o normal.*
+0492|8|"Olá, Quenton. Espero que estejas bem." Rowena dá ao fantasma pálido um sorriso encantador.*
+0492|9|"Sim, milady. Estou tão bem quanto se pode esperar. Alegra meu coração ver que estás livre mais uma vez. Já foste ver Trent?"*
+0492|10|"Infelizmente, não. Esta bondosa pessoa está me levando até ele." Ela aponta para ti.*
+0492|11|"São boas novas, pois ele sente muita falta de ti."*
+0492|12|"Bem-vindo, Quenton." O bigode do Prefeito se abre quando ele sorri.*
+0492|13|"Olá, Prefeito. Como passas, milorde?"*
+0492|14|Forsythe parece surpreso com a pergunta sincera de Quenton. "Ora, passo bem, Quenton. Agradeço-te por tua preocupação."*
+0492|15|Ele sorri em reconhecimento ao agradecimento do Prefeito.*
+0492|16|O fantasma de aparência pálida vira-se na tua direção e dá-te um sorriso abatido. "Olá, será que já nos encontramos em algum lugar antes,
+0492|17|?" Vês reconhecimento nos olhos dele, que logo se apaga.~~"Perdoa-me." Ele balança a cabeça e sorri. "Sou a sombra de Quenton."
+0492|18|Quenton vira-se na tua direção. "Saudações,
+0492|19|. Vem, descansa de tuas viagens e senta-te um pouco comigo. Sou apenas uma simples sombra, mas posso ter informações úteis para ti."
+0492|20|informações
+0492|21|adeus
+0492|22|sombra
+0492|23|ofício
+0492|24|nome
+0492|25|Torturado
+0492|26|"Chamo-me Quenton,
+0492|28|Ele sorri com tua pergunta: "Outrora vaguei pelo mar, por dias a fio, recolhendo minha colheita de peixes."
+0492|29|"Estou por aqui há muitos, muitos anos. E", ele sorri, "vi muitas, muitas coisas nesse tempo."
+0492|30|"Caine? Ele era um alquimista aqui em Skara Brae. Agora passa seus dias em dor eterna, causada pela culpa de ter provocado o incêndio que destruiu esta cidade."
+0492|31|"Minha história é longa e triste. Espero que tenhas algum tempo." Ele parece pensativo por um momento, e então começa.~~ ["Quando eu era jovem, conheci uma bela mulher chamada Gwen. Fiz dela minha esposa, e vivemos por um tempo felizes e despreocupados. Ela trouxe uma luz ao mundo e nós a chamamos de Marney, que significa a brisa fresca após uma tempestade." Ele sorri para si mesmo com alguma lembrança, depois continua com a testa franzida.
+0492|32|"Então, um dia, minha esposa foi tirada de mim. Não sei para onde, nem por quem, exceto que eram homens maus. Pouco depois, minha doce Marney adoeceu de tristeza e temi pela saúde dela. Eu não podia tirar tempo da pesca para cuidar dela, mas precisava de ouro. Então fiz um acordo com um homem com quem não se devia brincar. Essa foi minha ruína, pois quando não consegui pagar seu empréstimo, ele veio até mim certa noite e me matou. Não tive chance de reagir ou pedir ajuda." Ele cala-se.~~"Mas isso foi muito antes do incêndio que transformou toda esta ilha na terra dos mortos."
+0492|33|incêndio
+0492|35|"Depois que fui assassinado, meu bom amigo, Yorl, cuidou dela como se fosse sua própria filha. Ele fez o melhor que pôde, mas a doença dela só piorou. Após vários meses ela enfraqueceu e morreu." Ele para aqui, com lágrimas enchendo seus olhos fantasmagóricos, e então, com raiva, diz: "E agora o espírito dela é mantido prisioneiro por Horance, o Lich. Tens de resgatá-la daquela besta imunda!" Ele tenta agarrar-te, mas suas mãos passam direto sem resistência.*
+0492|36|"Ora, ora, Quen. Acalma-te."
+0492|37|aproxima-se de ti e sussurra: "Perdoa-o,
+0492|38|.~~"Ele às vezes perde o controle assim quando fala da filha. Certamente podes entender, porém."*
+0492|39|Quenton recupera o controle de si mesmo. "Perdoa-me,
+0492|40|. Não tenho o direito de infligir minhas mágoas a ti. Dói pensar em minha doce Marney em poder daquela... criatura."
+0492|41|"Parece que a Mestra Mordra, a curandeira da cidade, achou que tinha um plano para deter o Lich, Horance, o qual contou ao Prefeito. Não tenho certeza exatamente do que ela planejou, mas envolvia Trent, o ferreiro da cidade, e Caine, o alquimista. Pouco depois de Caine começar seu trabalho, um turbilhão de fogo varreu a ilha, destruindo tudo. Skara Brae queimou por dias."
+0492|44|Prefeito
+0492|45|Lich
+0492|46|Mestra Mordra
+0492|47|"Certa vez, há mais de dois séculos, conheci um mago talentoso chamado Horance. Seus dois amores na vida eram o estudo da magia e escrever belas poesias. O povo de Skara Brae sentia-se seguro sabendo que esse tipo de mago protegia a cidade. Então ele começou a mudar.~~"Primeiro, seus belos sonetos tornaram-se versos rimados de mau gosto. Passou a ser a única maneira pela qual ele falava. Seus feitiços, que exibia diante dos moradores, tornaram-se destrutivos e violentos. As pessoas começaram a temê-lo. Minha morte ocorreu mais ou menos nessa época. Pouco depois disso, ele se tornou recluso. Mandou construir uma torre na ponta norte e nunca mais saiu de lá.~~ "Então, certa noite, as covas do cemitério se abriram e os mortos começaram a andar."*
+0492|48|assente com a cabeça enfaticamente: "Isso mesmo, eu vi, vi sim."*
+0492|49|"Eles marcharam até a torre dele, e agora vagam por toda a ilha, cumprindo suas ordens."*
+0492|50|"As coisas estão ficando de um jeito que um fantasma já não consegue ganhar a vida honestamente. Hmph."
+0492|51|parece um pouco descontente.*
+0492|52|Quenton parece esperançoso: "Se quiseres nos ajudar, ela é a melhor pessoa com quem falar. Ao menos parece saber a maneira de nos livrar do Lich."
+0492|53|"O prefeito...", Quenton escolhe as palavras com cuidado. "...bem, ele acredita que a discrição é a melhor parte da Bravura. Então, ele pode ser capaz de oferecer-te alguma ajuda, mas provavelmente precisarás primeiro convencê-lo de que não estás aqui para machucá-lo."
+0492|54|"Ah, o pobre homem conhece o sentimento dilacerante da perda quase tão bem quanto eu. Sua esposa, Rowena, foi morta pelos mortos-vivos. E a Mestra Mordra afirma que a viu sentada em um trono ao lado do próprio trono do Lich. Acredito que isso deixou Trent um tanto louco. Ele trabalha dia e noite em uma jaula de formato estranho. Curioso, porém, é que nunca parece terminá-la. Ele tampouco parece lembrar que morreu no incêndio, mas um grande ódio por Horance ainda arde em seu coração."
+0492|55|Ele parece já esperar tua pergunta. "Infelizmente, Caine, em sua tentativa de nos libertar do Lich, acabou nos condenando a nos tornarmos escravos do próprio Lich."
+0492|56|escravos
+0492|57|"Sim, somos escravos dele. Todas as noites, à meia-noite, temos de ir à Torre Negra e tornar-nos servos de sua Missa Negra. Só sei disso porque Mordra nos diz que é assim. Não tenho lembrança alguma de jamais ter estado na Torre Negra." A expressão dele trai seu medo.
+0492|58|Explicas que precisas de um espírito voluntário para entrar livremente no Poço das Almas a fim de provocar sua destruição. Quenton reflete por um tempo e depois responde: "Por favor, compreende,
+0492|59|. Eu realmente gostaria de ter esse tipo de Coragem. Mas não posso arriscar fazer nada que possa destruir Marney. Lembra-te, o espírito dela é mantido naquele poço, junto com todos os mortos do cemitério."
+0492|60|"Não, sinto muito. Não posso arriscar." Ele parece muito cansado.
+0492|61|"Adeus,
+0492|63|Ele volta à sua conversa com
+0493|1|Vês um homem fantasmagórico encolhido no canto. Erguendo uma ankh de modo protetor, ele olha freneticamente pelo cômodo, mas não te nota.*
+0493|2|sair
+0493|3|Ele olha para dentro do poço, para o turbilhão de almas aprisionadas, e sua recém-descoberta determinação parece diminuir. "Talvez esta não tenha sido uma boa ideia. Tens certeza de que devo levar isto adiante?"~~Assentes com a cabeça. A determinação dele se firma mais uma vez.~~"Sim, tens toda a razão. Sem tempo para discursos. Sem tempo para hesitações. Sem tempo para..." Ele vê que não estás caindo na tentativa dele de ganhar tempo.~~"Bem, então é isso." Ele se move em direção ao poço. "Suponho que não fui um Prefeito muito bom em vida." As bochechas de Forsythe caem.~~"Bem, pelo menos na morte farei meu nome e farei o trabalho direito." Com isso, ele se vai.~~As almas do poço jorram para fora de seu confinamento, deixando os restos enegrecidos do poderoso artefato.*
+0493|4|"Basta conduzir-me ao poço, e cumprirei meu dever." Ele parece bastante resignado ao seu destino.*
+0493|5|sacrifício
+0493|9|Mestra Mordra
+0493|11|a taberneira, Paulette
+0493|13|Markham do Barril
+0493|15|o Barqueiro
+0493|16|Barqueiro
+0493|17|O homem parece estranhamente relaxado, quase relaxado demais. Ele também ignora tua tentativa de conversar com ele. Ao que parece, não está no controle de suas ações.*
+0493|18|"Não! Para trás! Por favor, deixa-me em paz!" O Prefeito parece aterrorizado. Parece que deves desistir de tentar tirar qualquer coisa útil dele por enquanto.*
+0493|19|Vês um fantasma de meia-idade encolhido no canto deste cômodo incendiado. Ele treme da cabeça aos pés e, quando te aproximas, salta para a frente, agitando uma ankh na tua cara.~~ "Não me terás, besta imunda! Para trás, para trás, eu digo! Em nome das Virtudes, para trás!" Aos poucos ele percebe que isso não está surtindo outro efeito além de te surpreender e olha mais de perto em tua direção. Ele olha de ti para um retrato teu na parede. Olha de um para o outro, semicerrando os olhos até que se arregalam de alívio.~~"Oh, obrigado por vires. Lord British finalmente te chamou para nos ajudar." Ele obviamente sofre de algum delírio. "Sou o Prefeito Forsythe. Achas que levará muito tempo para derrotares o Lich?"
+0493|20|"Ah, olá,
+0493|21|. Posso ser útil a ti?"
+0493|22|"Saudações,
+0493|23|." O prefeito sorri para ti sem muito entusiasmo.
+0493|24|Aquele Lich já se foi?
+0493|25|"Ah, sim, bom Avatar. É bom ver-te novamente.
+0493|26|Em que posso ser útil a alguém tão grandioso quanto tu?" Ele se curva.
+0493|27|adeus
+0493|28|ofício
+0493|29|nome
+0493|30|Lich
+0493|31|"Como já te disse, meu nome é Forsythe."
+0493|32|Ele parece confuso com tua pergunta. "Já não revelei isso? Sou o prefeito."
+0493|33|Torturado
+0493|34|"Ora, sim, o Lich tem sido um flagelo horrível para minha pobre cidade. Primeiro afugenta todos os visitantes erguendo os mortos. Depois, numa tentativa de detê-lo, a cidade é destruída em um terrível incêndio. Bem, suponho que não seja estritamente culpa dele, mas, bem, algo precisava ser feito a respeito dele." Forsythe parece um pouco desconcertado.
+0493|35|culpa dele
+0493|36|incêndio
+0493|37|"Bem, foi o alquimista quem começou o incêndio!"
+0493|38|"É assim que chamamos Caine. Ele é o alquimista que provocou o incêndio."
+0493|39|Ele passa o braço pelos teus ombros e sussurra: "A Mestra Mordra, nossa curandeira, achou que havia encontrado uma maneira de se livrar de Horance de uma vez por todas. Tudo o que temos de fazer é criar uma jaula de ouro, ou seria uma jaula velha? Bem, não importa.~~"Fazemos essa jaula, e alguém..." Ele sorri para ti, "...baixa-a no Poço das Almas para fazer alguma coisa nela. Quando isso estiver feito, pegarás o Lich desprevenido tarde da noite e a fecharás bem ao redor dele. Parece fácil até aqui, sim?~~ "Bem, agora. Depois disso, só precisas derramar sobre ele o líquido mágico que o alquimista estava fazendo." Ele faz uma pausa aqui, como se estivesse um pouco sem graça.~~
+0493|40|"Aparentemente errei um pouquinho nas proporções quando falei ao alquimista sobre a fórmula. De qualquer forma, deve ser facílimo para ti. Acho que é melhor ires andando agora; a Mestra Mordra pode contar-te muito mais sobre isso do que eu. Mas tem cuidado, ela é uma velha perigosa."
+0493|41|"Claro, agora já cuidaste de tudo isso!" Ele sorri graciosamente.
+0493|42|proporções
+0493|44|"Foi há tanto tempo que mal me lembro. Um punhado de cura, uma pitada de poção de invisibilidade e... isso mesmo, uma -tonelada- de essência de raiz de mandrágora!"
+0493|45|"Bem, se entendi direito toda essa história sobre o Lich, então Horance, que costumava ser um mago bom e gentil, tornou-se um mago morto-vivo asqueroso e horrível." Ele sorri com condescendência. "Agora vai andando. Podes perguntar a Mordra se precisares de mais informações."
+0493|46|"Ela mora logo do outro lado da rua e pode ajudar-te com tudo o que possas precisar para nos livrar do Lich. Muitíssimo obrigado. Foi bom conversar contigo. Adeus." Ele corre de volta para o canto e segura sua ankh de modo protetor.*
+0493|47|"Oh, céus, não. Não acho que eu seja a pessoa que queres para essa tarefa. Não, acho que não. Talvez devesses perguntar a todos os moradores primeiro. Se nenhum deles quiser fazer isso, eu até poderia pensar no assunto. Sim, isso mesmo, pergunta apenas aos outros e depois volta aqui para me dizer quem é a pobre alma." Ele sorri da própria esperteza.
+0493|48|Os olhos do Prefeito correm de um lado para o outro quando lhe pedes que se sacrifique pelo bem de seu povo. "Ainda há alguém a quem deixaste de perguntar. Vai procurar
+0493|49|. Depois volta aqui e veremos." Suor espectral escorre de sua testa fantasmagórica.
+0493|50|"Basta procurar a cratera perto da costa nordeste. Tu o encontrarás lá."
+0493|51|"A curandeira da cidade disse algo sobre Rowena estar sentada em um trono na Torre Negra, na ponta noroeste."
+0493|52|"Como desejares!"
+0493|53|"Trent está na ferraria, não muito longe daqui, do outro lado da rua."
+0493|54|"Ela pode ser encontrada em sua casa, bem do outro lado da rua."
+0493|55|"Quen passa quase todo o tempo na taberna Barril de Espíritos, perto do cais da balsa."
+0493|56|"Ah, aquela linda jovem é a taberneira da taberna Barril de Espíritos, lá embaixo, perto do cais da balsa."
+0493|57|"Aquele homem rabugento administra a taberna Barril de Espíritos. Podes encontrá-la perto do cais da balsa."
+0493|58|"Bem, ora. Como foi mesmo que vieste para esta ilha? Isso mesmo. -Aquele- barqueiro. Ele fica na balsa de Skara Brae, a sudeste."
+0493|59|"Oh, sim, certo. Se esqueci de te contar alguma coisa, podes voltar e perguntar, está bem?" Ele suspira pesadamente quando começas a sair, depois retorna à sua vigília no canto.*
+0495|1|adeus
+0495|2|ofício
+0495|3|nome
+0495|4|Vês uma hidra de três cabeças. A cabeça da esquerda fala.~~ "Acordai, há algo aqui."
+0495|5|A cabeça da direita ergue os olhos e olha para ti.~~"Pergunto-me se é bom de comer."*
+0495|6|A cabeça do meio acorda assustada, vê-te, alarma-se e começa a bufar animadamente.*
+0495|7|"Não temas, irmão; sabemos que está aí."*
+0495|8|"Será que fala?"*
+0495|9|"Não estamos falando contigo! Estamos tentando comer-te!"*
+0495|10|"Meu nome é Shandu. Meu irmão ao meu lado é Shanda. Meu irmão ao lado dele é Shando."*
+0495|11|"Não importa quais são os nossos nomes!"*
+0495|12|Shanda balança a cabeça e te fuzila com o olhar.*
+0495|16|"Sou eu."~~Shandu sorri e lambe os lábios.~~ "Gosto quando minha comida diz meu nome!"
+0495|17|Shanda revira os olhos e sopra uma baforada de fumaça pelas narinas.*
+0495|18|"Shanda diz que deves abster-te de dizer o nome dele. Ele não gosta quando a comida dele diz o nome dele."*
+0495|19|"Sou eu. Sou o irmão mais velho."*
+0495|20|"Estamos todos conectados, Shando! Não podes ser mais velho!"*
+0495|21|"Minha cabeça foi a primeira a respirar o ar."*
+0495|22|Shandu cospe.~~"Que importa isso? Nossa comida não se importa com qual de nós é o mais velho!"*
+0495|23|"Ofício?"
+0495|24|Shanda escancara a boca e solta uma rajada de chamas.*
+0495|25|"Ele acha que isso é uma piada. Ofício! Ha! Acho engraçado também. Nunca ouvi minha comida contar piadas."*
+0495|26|"Ah, mas irmãos, nós -temos- um ofício."*
+0495|27|"Temos?"*
+0495|28|"Nós guardamos a Caddellite, não guardamos? Nosso propósito na vida é guardar a Caddellite!"
+0495|29|Caddellite
+0495|30|Shanda fica agitado e bufa como se estivesse dizendo várias frases.
+0495|31|O que ele disse?
+0495|32|"Queres saber sobre a Caddellite? Muito bem, vou contar-te sobre a Caddellite."~~A hidra muda o peso de lugar por um momento, depois abre um sorriso perverso.~~"Estamos guardando-a."
+0495|33|guardando
+0495|34|"Ele não estava falando contigo!"
+0495|35|"A criatura parece repetir tudo o que dizemos, Shandu."*
+0495|36|Shanda faz um ruído horrendo de rosnado.*
+0495|37|"Shanda diz que está com fome!"*
+0495|38|"Eu também!"*
+0495|39|"Agora que mencionas, estou sentindo umas pontadas de fome também. Se não tivéssemos de proteger a Caddellite, eu comeria esta criatura de uma só bocada!"
+0495|40|proteger
+0495|41|repetir
+0495|42|"Ouvir esta criatura repetir tudo o que dizemos está me dando fome!"*
+0495|43|"Isso me diverte! Obviamente é uma criatura de inteligência severamente limitada!"*
+0495|44|Shanda solta um rosnado baixo.*
+0495|45|"Shanda diz que quer algo para comer!"
+0495|46|"Suponho que devamos proteger a Caddellite de criaturas como tu, que aparecem uma vez a cada 1000 anos mais ou menos querendo levá-la."*
+0495|47|Shanda rosna mais alto que antes e depois cospe um pouco de fogo.*
+0495|48|"Criatura! Estás deixando Shanda irritado! Ele acha que estás tentando roubar a Caddellite! Cuidado!"*
+0495|49|roubar
+0495|50|Shandu fica enfurecido.~~"Eu sabia! Está tentando roubar nossa Caddellite!"~~Shandu dirige-se aos irmãos.~~"Não devemos demorar mais."*
+0495|51|Shanda ruge furiosamente!*
+0495|52|"Essa é uma boa ideia, meu irmão!"~~Shandu vira-se para ti.~~ "Esta criatura lembra vagamente um troll, só que cheira um pouco melhor. Achas que pode ter um gosto melhor do que um troll, Shando?"*
+0495|53|"Não saberemos até provar!"*
+0495|54|Shanda assente com a cabeça furiosamente, lambendo os lábios.*
+0495|55|"Muito bem! Vamos comê-la!"*
+0495|56|"Não podes dizer 'adeus' para nós! Que grosseria!"
+0495|57|"Indo embora tão cedo?"*
+0617|1|"Pronto. Está feito. Agora leva essa maldita coisa até Mordra. Ela te instruirá sobre como usá-la."
+088A|1|Após descobrir que nenhum dos moradores está disposto a sacrificar-se por um bem maior, uma luz estranha surge nos olhos de Forsythe. Seu queixo se firma e seus ombros se endireitam.~~"Bem, então. Isso tem de ser feito! E já que nenhuma outra alma corajosa o fará, talvez eu tenha de mostrar a todos o que é coragem de verdade." Ele avança como um lorde e firma os pés. "Por favor, tem a bondade de conduzir-me ao poço,
+088A|3|sacrifício
+088A|4|Ele entra na fila e faz um gesto para que sigas na frente.*
+088A|5|"Tens tantos companheiros que não posso seguir-te neste momento."
+08AD|1|"Agradeço-te,
+08AD|2|. Aquele espírito sombrio havia suprimido minha vontade por tanto tempo que eu já não tinha certeza se ainda me restava alguma. Fizeste um grande feito por Skara Brae, por mim e, de fato, por toda Britannia, mas suponho que isso seja algo corriqueiro para alguém como tu. Tens a minha gratidão." Ele se curva profundamente diante de ti.
+08AD|3|"Mas agora, receio que nem tudo esteja certo com o mundo. O éter agita-se caoticamente fora desta Torre Negra. Não fosse por alguma propriedade dentro das paredes, temo que minha mente sofreria a devastação de sua força."
+08AD|4|Reconsideraste meu pedido?
+08AD|5|"É bom ver-te novamente,
+08AD|8|Ah, entendo. Não importa
+08AD|9|"Agora,
+08AD|10|. Devo pedir-te este favor. O Poço das Almas, no fundo desta torre, mantém muitas almas atormentadas em seu interior e prende os espíritos de Skara Brae a esta ilha. Ele deve ser destruído." Horance olha para ti intensamente.~ "Só posso esperar que tentes libertá-los."
+08AD|11|"Bem, tu o farás?" Ele olha para ti com expectativa.
+08AD|12|Compreendo. Não temas
+08AD|13|Horance pensa por um momento e diz: "Quando o poço for destruído, as almas lá dentro serão libertadas para flutuar sem rumo pelo éter por um tempo. Causei um grande mal à Dama Rowena e ao marido dela; gostaria de ver esse erro reparado. Por favor, tira-a deste lugar sombrio e garante que ela se reúna com Trent. Assim permanecerão juntos quando forem libertados. Saberei quando tiveres cumprido essa tarefa, e então poderemos prosseguir com a destruição do poço."
+08AD|14|"Mas por favor,
+08AD|15|, imploro-te que te apresses. Leva Rowena até Trent! O tempo é curto! Fala com ela e leva-a ao marido! As almas no poço estão em dor constante, e algumas ficam tão exauridas que se apagam da existência como a chama de uma vela." Ele parece sentir a própria dor.
+08AD|16|"Ótimo, agora podemos prosseguir com a libertação do restante de Skara Brae. A destruição do Poço das Almas só pode ser alcançada pelo sacrifício altruísta de um espírito. Um ser vivo não servirá, porque a alma está ligada ao corpo.~~"Vai até a cidade e encontra um espírito disposto a fazer o sacrifício pelo bem de toda Skara Brae. Sugiro que peças primeiro ao Prefeito Forsythe, pois é direito dele ser considerado antes dos outros." Ele acaricia o queixo, pensativo, enquanto partes.
+08AE|2|, tenho certeza de que alguma alma corajosa acabará passando por aqui. Afinal, a maioria dos espíritos pode esperar por toda a eternidade se for preciso, mesmo que estejam em dor excruciante." Ele parece um pouco desapontado ao se despedir. Contudo, a gratidão ainda é visível em seus olhos.*
+08AE|3|Horance parece já esperar tua resposta. "Eu sabia que alguém tão virtuoso quanto tu jamais daria as costas enquanto outros sofrem. Tua generosidade parece não ter limites."
+08AF|1|"Há algum problema? Estás confuso com tua tarefa?"
+08AF|2|"Bem, então sugiro que te apresses para concluir tua tarefa, antes que as almas do poço pereçam antes de terminares.*"
+08AF|3|"Não consegues encontrar os espíritos da cidade?"
+08AF|4|"Bem, então sugiro que te apresses, antes que as almas do poço pereçam."*
+08AF|5|"Ah, então é bom que tenhas retornado. O Prefeito conhece a maioria dos moradores e pode falar-te sobre eles."*
+08AF|6|"Muito bem, agora levarás o Prefeito até o poço e ele deverá entrar por livre e espontânea vontade. Quando fizer isso, as almas da ilha e do poço estarão livres para seguir seu destino. Infelizmente, o Prefeito Forsythe estará perdido para todo o sempre."
+08AF|7|Ele olha com tristeza para o cavalheiro fantasmagórico.
+08B0|1|Diante de ti está a forma vil de um lich. Ele permanece imóvel e seus olhos fitam diretamente à frente.*
+08B0|2|O Lich permanece imóvel e aparentemente alheio à tua presença.*
+08B1|1|"Mais uma vez, Avatar, provaste que és sempre o defensor de Britannia e dos inocentes. Não consigo expressar adequadamente minha gratidão; contudo, por favor, aceita esta pequena lembrança de meu agradecimento. Espero que te ajude em tua missão."
+08B1|2|Ele te entrega seu cajado pessoal. Parece ser mágico.
+08B1|3|Ele coloca seu cajado pessoal no chão. Parece ser mágico.~"Tenho algo para ti, Avatar, mas vejo que não podes carregá-lo agora. Vou deixá-lo aqui no chão para ti."
+08B1|4|Por um momento Horance parece abatido. "Sinto que parte da responsabilidade pelo que aconteceu nesta cidade recai sobre meus ombros. Pois, em minha busca para desvendar as verdades do universo, libertei inadvertidamente aquele espírito imundo que destruiu esta cidade. Passarei o resto de meus dias tentando restaurar esta cidade outrora tão bela.~~"Farei dela um exemplo reluzente de Espiritualidade, um santuário onde pessoas de bom coração possam viver em paz e harmonia. E, mais uma vez, agradeço-te por me dares esta chance. Adeus,
+08B2|1|Horance olha para ti com curiosidade: "Tua tarefa aqui em Skara Brae está cumprida. Tens meu respeito e minha eterna gratidão."
+08B2|2|Mas...", ele hesita aqui como se não soubesse como prosseguir, "...não deverias retornar à missão que te trouxe até aqui?"
+08B2|3|missão
+08B2|4|adeus
+08B2|6|"Ora, sim. Sinto que o espírito de Caine ainda não deixou a ilha. Ele não está aguardando teu retorno?"
+08B2|7|"Foste trazido a Britannia por uma razão, presumo. Se não sabes qual é, não deverias buscá-la?"
+08B2|8|"Pretendo restaurar esta cidade e, além disso, torná-la um lugar de beleza e renome. Convido-te a retornar no futuro para ver se minha promessa se concretiza."
+08B2|9|"Adeus,
+08B2|10|. Espero que te saias bem em tua missão." Ele se afasta.*
+08C0|2|Barqueiro
+08C0|7|ninguém
+08C0|8|"Muito bem, então. De quem gostarias de falar?"
+08C0|9|Ela olha feio para ti por um momento. "Não tenho nada a dizer sobre -aquele- pateta atrapalhado!"
+08C0|10|"Sei muito pouco sobre esse aí. Ele está aqui desde que o Lich ergueu os mortos furiosos de seus túmulos. Mas sei de uma coisa: mesmo que derrotes Horance, ele permanecerá aqui sob o encanto a que serve." Ela parece um pouco triste ao te contar isso.
+08C0|11|mortos furiosos
+08C0|12|"Os túmulos de nossos ancestrais despejaram os mortos de Skara Brae. Suas mentes e corações estão apodrecidos e eles não se importam com os vivos. Daí o nome 'Mortos Furiosos'."
+08C0|13|Ela te dá um sorriso torto. "Aquele patife abriu uma das melhores tabernas deste lado de Buccaneer's Den, ou pelo menos é o que ele gostaria que acreditasses. Ele é meio rude nos modos, mas sabe comprar bom vinho, isso é certo. E o gosto dele para taberneiras tampouco é nada mau", ela pisca. "Se já conheceste Paulette, sabes do que estou falando."
+08C0|15|"Esse pobre homem teve uma vida repleta de dor, o único mal sobre o qual nenhuma de minhas magias parece capaz de fazer muita coisa.~~"Sua esposa, Gwen, foi levada por um bando de homens bastante cruéis vários anos após o nascimento da filha deles, Marney. Sei o que aconteceu com ela, mas poupei Quenton desse conhecimento por piedade.~~"Os homens pensaram que ela fosse uma dama nobre devido à sua beleza inigualável. Quando descobriram que era a esposa de um humilde pescador, violentaram-na brutalmente e a venderam para um bordel de má fama. Felizmente ela morreu pouco depois de chegar lá." Mordra parece profundamente entristecida.
+08C0|17|"Sim, sim, uma história contada pela metade não é história nenhuma." Ela continua seu relato sobre a triste vida de Quenton.~~"Marney adoeceu após o rapto da mãe e viveu com um pé na cova por mais vários anos. Finalmente, Quenton não aguentou mais. Pediu dinheiro emprestado a um homem violento chamado Michael, conhecido pelo apelido de Blade. Quando não pôde pagar o empréstimo, Blade o matou.~~"Contudo, este não é o fim de meu triste relato, pois mesmo após sua morte, a sombra de Quenton foi forçada a permanecer na cidade da Espiritualidade, onde teve de assistir à sua amada Marney ficar mais doente e acabar morrendo.~~"Yorl, o homem que cuidou de Marney após a morte do pai, construiu um santuário para o corpo terreno dela." Ela fica em silêncio por um tempo, de olhos baixos. ~~"É minha sincera esperança que nos livres de Horance para que Quenton possa reunir-se aos seus entes queridos, onde quer que estejam."
+08C0|19|O rosto dela fica sem emoção pela primeira vez desde que a conheceste.~~"A razão pela qual conheço essa história é que meu falecido irmão, Rinaldo, foi juiz no Alto Tribunal em Yew. Ele me escreveu sobre a captura não apenas de Blade, mas também dos piratas que raptaram a esposa de Quenton. Os piratas passaram o resto de seus dias nas celas mais profundas de uma masmorra, e Blade encontrou seu destino sob a lâmina de uma guilhotina.~~"Uma morte adequada, não achas?"
+08C0|20|"Ela é uma garota adorável, embora um tanto infantil em seu modo de ver as coisas. O pai dela não era deste mundo, acredito. Falava com uma inflexão estranha e sua aparência era muito diferente da maioria das pessoas de Britannia.~~"Mas bem sabes que muitas pessoas de outros mundos vêm para esta terra. Até ouvi rumores de que o próprio Lord British vem de outro mundo. Imagina só." Uma expressão astuta cruza o rosto dela.
+08C0|21|"É maravilhoso que esses dois tenham se reunido novamente. Só espero que Quenton compartilhe do mesmo destino." A voz dela está cheia de esperança.
+08C0|22|"Agora que Trent voltou a si, acredito que é hora de fazê-lo construir a Jaula das Almas que se tornará o caixão do Lich." Ela sorri sem humor.~~"Vai até ele e ajuda-o se desejas libertar esta cidade das garras de Horance."
+08C0|23|Horance, o Lich
+08C0|24|"Sinto como se um grande peso tivesse sido tirado de mim. Não consigo agradecer-te o bastante pelo que fizeste. Contudo, não estaremos livres do poder do Lich até que o Poço das Almas tenha sido destruído."
+08C0|25|Poço das Almas
+08C0|26|"Deves usar bem a jaula dele para deter o lich."
+08C0|27|"Infelizmente, receio que a mente dele tenha se partido com a perda da esposa, Rowena. Ele não consegue livrar-se do ódio que o consome. Um dia, ele se exaurirá e seu espírito estará perdido para sempre. Talvez Rowena soubesse de algo que pudesse ajudar... mas não, ela mesma precisa de ajuda." Mordra balança a cabeça.
+08C0|29|"Deves encontrar uma maneira de tirá-la do encantamento do Lich, mesmo que apenas por um breve momento. Tenho certeza de que ela guarda a chave para fazer Trent voltar a ser quem era. Talvez, se pudesses encontrar um objeto pessoal dela -- algo de Trent, quem sabe -- e levá-lo até ela. Isso poderia quebrar o encantamento sob o qual ela está."
+08C0|30|A Mestra Mordra franze um pouco a testa. "Espero que aquela pobre garota consiga aguentar mais um pouco, até que possa ser tirada daquele lugar horrível."
+08C0|31|"Ele é um espírito torturado. Culpa-se pela destruição da cidade. Em seu delírio, sente constantemente as chamas de sua morte. Contudo, acredito que seu estado lhe confere certa purificação e sabedoria. Dizem que ele até conhece as respostas para a vida e a morte."~~Ela parece pensativa. "Independentemente desse fato, é dele que deves obter a mistura mágica para destruir o Lich. Entretanto, posso dar-te a lista de ingredientes."
+08C0|32|ingredientes
+08C0|33|"É bom que tenhas conseguido criar a fórmula mágica; agora deves usá-la com a Jaula das Almas para destruir Horance."
+08C0|34|O sorriso dela se alarga. "Fizeste excelente uso da fórmula. Agora, devemos encontrar uma maneira de destruir o Poço das Almas, para libertar Skara Brae."
+08C0|35|"Se eu te contar, tens de garantir que os usarás corretamente. Caso contrário, o que aconteceu quando contei àquele maldito prefeito acontecerá de novo. E, embora nós aqui em Skara Brae não tenhamos mais vidas a perder, tu tens uma bastante valiosa! ~~"Os ingredientes necessários para dissolver o lich são: uma poção de invisibilidade, uma poção de cura e um frasco de essência de mandrágora -- tenho um em algum lugar de minha casa. Lembra-te, apenas -um- frasco!"
+08C0|36|"Ele é o maldito lich que eu estava tentando destruir quando o incêndio aconteceu. Horance, o mago, aparentemente decidiu um dia que a mortalidade não era para ele. Então, começou a pesquisar maneiras de evitar a morte. Finalmente, descobriu a fórmula necessária para tornar-se um morto-vivo -- um morto-vivo imortal --, um lich. Infelizmente, essa transformação, somada ao seu comportamento já obsessivo, mudou-o na coisa maligna que é hoje!~~"E é o seu maligno Culto Negro que nos comanda a todos!"
+08C0|37|Culto Negro
+08C0|38|Torre Negra
+08C0|39|"A Torre Negra fica na ponta noroeste de Skara Brae. Há algo de estranho em sua construção, pois acho muito difícil penetrá-la com meus sentidos mágicos.~Dentro dela", diz ela, "encontrarás o Poço das Almas."
+08C0|40|"O Poço das Almas é um artefato poderoso, localizado nos fundos da Torre Negra, do qual o Lich extrai seu poder. As almas dos mortos estão encarceradas lá, condenadas ao tormento do apetite voraz de Horance." Uma expressão de dor surge em suas feições.
+08C0|41|Com raiva, Mordra diz: "Todas as noites, às badaladas da meia-noite, os espíritos de Skara Brae viajam até a Torre Negra e são usados para infundir Horance com poder para continuar sua existência sombria. Nenhum dos outros tem consciência de quando isso acontece, mas eu sinto sem conseguir me impedir."
+08C0|42|"Mesmo que o Lich tenha partido, ainda somos atraídos ao local de seu Culto Negro. Ele deve ter nos prendido com um encanto e o atado ao poder do Poço das Almas. Oh, que vilão astuto ele era." Um respeito relutante por um mago habilidoso mistura-se ao desgosto na expressão de Mordra.
+08C0|43|"Entendo. De que gostarias de falar, então?"*
+08C1|1|"Doce Rowena, estou tão feliz em ver-te fora daquela torre horrenda." Os olhos de Mordra começam a encher-se de lágrimas de alegria.*
+08C1|2|"Foi terrível, mas a pior parte foi ficar longe de meu marido. Durante todo o tempo em que estive lá com Horance, senti-me como uma casca vazia de pessoa. Preciso estar com Trent para voltar a ser inteira novamente."*
+08C1|3|"Sim, tens toda a razão.
+08C1|4|, ela precisa ser levada ao marido, rapidamente. Confio que farás isso." Ela deixa a frase no ar e despede-se de Rowena.*
+08C2|1|"Ora, olá, Prefeito Forsythe. Finalmente decidiste ajudar na salvação de nossa cidade." Ela lhe lança um olhar incisivo.*
+08C2|2|"Olha aqui, não fui eu quem deu aquela receita tola para Caine, fui?"*
+08C2|3|"Aquela receita tola acabou de nos livrar de Horance." A Mestra Mordra fala entre dentes.*
+08C2|4|"Hmmph. Levaste teu belo tempo, madame. E agora estou indo pular em um poço."*
+08C2|5|"Tolo ignorante!"*
+08C2|6|"Velha coroca!"*
+08C2|7|"Vais te arrepender disso, Sapo." Fogo brilha no fundo dos olhos dela e eletricidade crepita em seus cabelos. Ela ergue os braços como se fosse lançar algum feitiço terrível, mas Forsythe choraminga e se esconde atrás de ti. Ela vê a expressão em teu rosto e baixa lentamente os braços. As chamas e os raios bruxuleiam e se apagam.~~"Perdoa meu comportamento,
+08C2|8|. O que foi aquilo sobre um poço?" Explicas que Forsythe se ofereceu para sacrificar-se pelos espíritos dos outros. Ela o olha nos olhos. Ele sacode a poeira e endireita a postura. "Eu não achava que tivesses isso dentro de ti, Prefeito. Estou em dívida contigo."*
+08C2|9|"Sim, bem. De nada, acho eu." Ele parece ter recuperado um pouco de sua dignidade.*
+08C2|10|"Suponho que seja melhor partires logo, então. Adeus, Forsythe. Não é tão ruim assim vagar pelo éter. Ao menos não depois que te acostumas."~~Ela se vira para ti. "Adeus,
+08C2|11|. Se tiveres sucesso, não voltarei a ver-te. Que tua sorte seja boa.*"
+08D6|1|"Onde, oh, para onde foi meu querido marido? Não suporto ficar longe dele!"*
+08D6|2|Pelo que podes perceber, o casal não desfez o abraço desde que se reencontrou, e não dá sinais de fazê-lo num futuro próximo.
+08D6|3|adeus
+08D6|4|sacrifício
+08D6|5|"Não,
+08D6|6|. Ela é minha vida. Se a tirares de mim, levas meu coração." Trent segura firme sua esposa.
+08D6|7|"Não posso deixar meu senhor assim. Certamente podes compreender,
+08D6|9|O casal continua olhando nos olhos um do outro como se quisesse compensar todos os anos perdidos.*
+08D7|1|Os amantes desafortunados correm para o abraço fantasmagórico um do outro. Por um tempo é difícil ver onde termina um espírito e começa o outro; depois, os dois viram-se lentamente para encarar-te. "Fizeste tanto por nós; espero que, ao nos ajudar, tenhas sido ajudado em tua própria missão." Rowena faz uma reverência e depois vira-se para contemplar seu belo marido.*
+08D7|2|"Como posso ajudar-te,
+08D7|3|? Preciso chegar até Trent rapidamente." Ela parece impaciente para estar com o marido.
+08D7|4|adeus
+08D7|6|O rosto dela se ilumina quando dizes o nome do marido. "Ele é o ferreiro da cidade. Fez à mão aquela caixa de música que usaste para despertar-me do poder sombrio de Horance."
+08D7|7|sacrifício
+08D7|8|"Não posso fazer isso com meu pobre Trent, pelo menos não sem vê-lo mais uma vez." Ela balança a cabeça em negação.
+08D7|9|"Sim, temos de ir até a ferraria. Trent estará preocupado comigo."*
+08D7|10|"Este lugar é horrível. Serias tão gentil a ponto de levar-me até meu marido, Trent? Ele costuma se preocupar comigo."
+08D7|11|Rowena sorri radiante: "Obrigada,
+08D7|12|. Teu espírito é deveras generoso."*
+08D7|13|Ela entra na fila e faz um gesto para que sigas na frente.*
+08D7|14|"Tens gente demais em teu grupo no momento para que eu possa viajar contigo."
+08D7|15|"Então esperarei aqui por alguém virtuoso que proteja meu bem-estar e me ajude a retornar ao meu marido." Ela parece distante ao se afastar de ti.*
+08D8|1|A bela fantasma olha através de ti com uma expressão vazia. Nada do que fazes parece atrair a atenção dela.*
+08D8|2|A música da pequena caixa faz Rowena virar a cabeça em tua direção. Ela pisca várias vezes como se acordasse de um sonho ou, neste caso, de um pesadelo. Quando vê o Lich, finge estar enfeitiçada, mas assim que ele já não está olhando na direção dela, faz sinal para que te aproximes.
+08D8|3|A música da pequena caixa faz Rowena virar a cabeça em tua direção. Ela pisca várias vezes como se acordasse de um sonho ou, neste caso, de um pesadelo.
+08D8|4|"Estou no controle de minha mente por enquanto, mas não sei por quanto tempo. Conta-me o que aconteceu na cidade lá fora." Relatas a ela o que sabes dos acontecimentos que ouviste na cidade.
+08D8|5|"Meu pobre Trent. Não suporto pensar que ele tenha ficado tão ferido a ponto de esquecer nosso amor." Ela torce as mãos em pesar e nota algo em uma delas.
+08D8|6|"E quanto ao meu pobre Trent? Ele deve estar com o coração partido. Preciso encontrar uma maneira de mandar-lhe uma mensagem." Algo na mão dela brilha intensamente.
+08D8|7|"Por favor,
+08D8|8|, levarias este anel para ele e lhe dirias que ainda o amo? Talvez isso o faça voltar a ser o amado Trent que eu conhecia."
+08D8|9|Ela tira um anel de seu dedo delgado e o coloca em tua mão. Esperas que ele atravesse direto, mas ele pousa perfeitamente em tua palma.
+08D8|10|Ela tira um anel de seu dedo delgado e o coloca em tua mão. Esperas que ele atravesse direto, e é o que acontece. Felizmente, cai no chão, tilintando suavemente ao atingir as pedras.
+08D8|11|"Agradeço-te, bondosa dama. Não sei como retribuir-te."
+08D8|12|"Agradeço-te, bondoso senhor. Não sei como retribuir-te."
+08D8|13|Os olhos de Rowena começam a ficar um pouco vidrados e ela pisca lentamente como se entrasse em um transe profundo.
+08D8|14|Ela pisca lentamente. "Que música linda. Meu Lorde... Horance, deu-me certa vez uma caixa de música como essa." Rowena se afasta, distraída.*
+08D9|1|A bela fantasma parece incapaz de responder-te no momento, ou a qualquer outra pessoa, aliás.*
+08D9|2|Rowena parece incapaz de responder-te no momento, ou a qualquer outra pessoa, aliás.*
+08DA|1|A adorável fantasma ergue a mão quando começas a falar: "Por favor,
+08DA|2|, perdoa-me, não estou me sentindo muito bem agora. Volta mais tarde e talvez eu me sinta mais disposta a conversar."*
+08EF|1|Trent anda de um lado para o outro pelos restos queimados de sua oficina. Quando te vê retornar, corre para a frente, procurando por seu amor, Rowena.
+08EF|2|Os amantes desafortunados correm para o abraço fantasmagórico um do outro. Por um tempo é difícil ver onde começa um espírito e termina o outro. Mal consegues distinguir a imagem de Trent recolocando o anel de Rowena no dedo dela.~~Então os dois viram-se lentamente para encarar-te. "Fizeste tanto por nós; espero que, ao nos ajudar, tenhas sido ajudado em tua própria missão." Trent curva-se diante de ti e depois vira-se para contemplar sua adorável esposa.*
+08EF|3|"Como posso ajudar-te,
+08EF|4|? Há algo que esqueci?" Ele olha para ti, perplexo.
+08EF|5|O grande fantasma continua a trabalhar, mas agora assobia uma melodia doce e triste enquanto martela as barras de ferro da jaula.
+08EF|6|"Ora, para onde foi a jaula? Estava aqui há um instante, tenho certeza. Não posso progredir até encontrar a jaula!"*
+08EF|7|adeus
+08EF|8|E agora?
+08EF|9|libertar
+08EF|10|Jaula das Almas
+08EF|11|"Esta é uma jaula especial, feita no formato de um homem. A Mestra Mordra diz que ela conterá o Lich, Horance, depois que for baixada no Poço das Almas dele." A voz dele parece muito mais suave do que antes.
+08EF|12|"Sim, tu me ajudarás a libertar Rowena, não ajudarás?" Um toque de aspereza volta à voz dele.
+08EF|13|O aperto dele no cabo do martelo relaxa e ele sorri com gratidão.~~"Não podes saber o quanto isso significa para mim. Agradeço-te."
+08EF|14|O aperto dele no cabo do martelo se intensifica. "Trata de ser rápido em tua partida! Se demorares, presumirei que mudaste de ideia!"*
+08EF|15|"Ora, imploro-te que por favor ajudes a trazer minha adorável Rowena de volta para mim", suplica ele.
+08EF|16|"Precisarei de uma barra de ferro para terminar a jaula. Várias podem ser encontradas no cemitério da cidade."
+08EF|17|"Ah, precisarei da barra de ferro que carregas." Ele estende a mão e pega a barra de ferro de ti.
+08EF|18|"Com isto, terminarei em breve. Espera aqui enquanto cuido da jaula."
+08EF|19|"Leva a jaula até a Mestra Mordra e ela te dirá mais sobre ela e seu uso."
+08EF|20|sacrifício
+08EF|21|"Não posso sequer considerar isso até estar reunido com meu amor." Ele parece muito irredutível quanto a isso.
+08EF|22|"Por favor, apressa-te. Cada segundo que meu amor precisa suportar a presença imunda de Horance é como uma faca em meu peito." Ele começa a andar de um lado para o outro pela oficina.*
+08F0|1|O casal não desfez o abraço desde que se reencontrou, pelo que podes perceber, e não dá sinais de fazê-lo num futuro próximo.
+08F0|2|adeus
+08F0|3|sacrifício
+08F0|4|"Não,
+08F0|5|. Tirarias meu amado de mim tão pouco tempo após nosso reencontro? Outro terá de cumprir essa terrível tarefa." Rowena segura firme seu marido.
+08F0|6|"Não posso deixar minha dama assim. Certamente compreendes,
+08F0|8|O casal continua olhando nos olhos um do outro como se quisesse compensar todos os anos perdidos.*
+08F0|9|"Ora, preciso encontrar novamente minha querida Rowena! Para onde ela poderia ter ido?*

@@ -1,0 +1,616 @@
+0432|1|adeus
+0432|2|ofício
+0432|3|nome
+0432|4|Vês um fazendeiro simpático, que acena ao te ver chegar.
+0432|5|"Olá de novo,
+0432|6|.", diz Fred.
+0432|7|"Meu nome é Fred."
+0432|8|"Vendo carnes aqui na Feira dos Fazendeiros de Britain."
+0432|9|Feira
+0432|10|carnes
+0432|11|"São as carnes mais saborosas que podes comprar. Faz um favor a ti mesmo e prova."
+0432|12|comprar
+0432|13|"Aqui na Feira vendemos legumes comprados dos fazendeiros logo fora da cidade, além de carnes do matadouro de Paws."
+0432|15|matadouro
+0432|16|"É administrado por um homem chamado Morfin, um comerciante muito bem-sucedido de Buccaneer's Den."
+0432|19|"Morfin é uma figura incomum. Se eu não soubesse das coisas, diria que está envolvido em vários negócios escusos."
+0432|20|"Morfin deixou aquele lugar porque viu todo o comércio que crescia lá como concorrência aos seus negócios, e se mudou para Paws."
+0432|21|"Paws é um bom lugar para comprar coisas a preços baixos. Muita gente lá é bem pobre, infelizmente. Mas há pouco comércio ativo. Em Paws é preciso tratar com as pessoas de modo mais pessoal."
+0432|22|"Volta quando a Feira dos Fazendeiros estiver aberta."
+0432|23|"Gostarias de comprar carne?"
+0432|24|"Temos uma bela seleção de carnes para ti hoje,
+0432|26|"Volta quando estiveres com fome, e serviremos."
+0432|27|"Adeus,
+0432|29|@Compra teus legumes aqui!@
+0432|30|@Compra tuas carnes aqui!@
+0432|31|@Ovos à venda!@
+0432|32|@Os melhores preços de Britannia!@
+0433|1|adeus
+0433|2|ofício
+0433|3|nome
+0433|4|Vês a esposa robusta de um fazendeiro. Ela te dá um sorriso hospitaleiro e volta às tarefas.
+0433|5|"O que nos traz o prazer de te ver de novo hoje,
+0433|6|?", diz Kelly.
+0433|7|"Eu me chamo Kelly,
+0433|9|"Meu marido Fred e eu cuidamos da Feira dos Fazendeiros."
+0433|10|comprar
+0433|11|Feira
+0433|13|"Meu Fred é um dos comerciantes mais respeitados de Britain. Ele vende os ovos e os legumes de Brownie e Mack, além de frutas exóticas importadas."
+0433|16|frutas e legumes
+0433|17|ovos
+0433|18|"A Feira dos Fazendeiros é onde quase toda Britain compra comida. Ora, até o povo de Paws vem aqui comprar ovos e legumes. Fred nunca aumentou o preço de nada desde que abriu esta feira, há muitos anos."
+0433|21|"As galinhas do fazendeiro Mack põem muitos ovos. Ainda bem que o povo aqui tem tanto apetite!"
+0433|22|"Vendemos mais para gente mais velha. Com certeza sabes que as crianças não gostam de comer legumes. E tem gente que não quer muita fruta em casa, com medo de atrair moscas."
+0433|23|"Brownie é um bom homem. Espero que se candidate a prefeito de novo. Se ele o fizer, não deixes de votar nele."
+0433|24|"Acho que o pobre Mack passou tempo demais trancado com as galinhas. É uma boa pessoa. Não te assustes com as histórias estranhas que ele conta. Ele quase não dorme, pois passa quase toda a noite olhando para o céu. E é claro que o galo canta de madrugada, e nenhum fazendeiro pode dormir depois do amanhecer. Então a cabeça dele anda meio desgastada."
+0433|25|"Ah, em Britain procuram produtos de qualidade. Vejo quem compra aqui examinar cada ovo em busca de rachaduras e cada legume em busca de sinais de estrago."
+0433|26|"O povo de Paws anda sempre sem dinheiro. Meu coração se aperta por eles. Sempre procuram comprar o mais barato, pois é tudo o que podem pagar."
+0433|27|"A feira está fechada agora. Volta quando estivermos abertos."
+0433|28|"Gostarias de comprar ovos, frutas ou legumes? Temos muitos ovos frescos e deliciosos para ti. E nossos legumes certamente vão te manter com boa saúde."
+0433|29|"Tenho certeza de que temos algo a teu gosto."
+0433|30|"Talvez em outra ocasião, então."
+0433|31|"Bom dia para ti,
+0433|33|@Vem à Feira dos Fazendeiros!@
+0433|34|@A Feira está aberta!@
+0433|35|@Legumes! Carnes!@
+0433|36|@Venham todos!@
+0434|1|adeus
+0434|2|ofício
+0434|3|nome
+0434|5|fez pão
+0434|6|vender farinha
+0434|7|Vês um jovem rechonchudo e muito limpo, que acena freneticamente para ti.
+0434|8|"Ah, olá! Que bom te ver de novo!", diz Willy.
+0434|9|"Meu nome de batismo é Wilhelm, embora ninguém me chame assim. Prefiro ser chamado de Willy. Muito obrigado."
+0434|10|"Sou o padeiro aqui de Britain, e faço o pão mais doce que já provaste!
+0434|11|"Já tiveste a chance de provar algum dos meus pães?"
+0434|12|"Ah, então concordas que é o mais doce, não é?"
+0434|13|"Rá! Estás vendo? Todos concordam! Isso deve bastar como prova!"
+0434|14|"Eu quero um pouco!"*
+0434|15|"Toma aqui, rapazinho." Willy entrega um doce a Spark, e o menino o devora de uma só vez.*
+0434|16|"Hummmm! Digo,
+0434|17|, acho que precisamos de muito disto para a estrada. É melhor comprarmos um pouco, certo?"*
+0434|18|"Não concordas?! Ora, não sejas ridículo! Claro que concordas!"
+0434|19|"Então toma, precisas provar!" Ele arranca um pedaço de um dos vários pães que carrega e o enfia na tua boca. "Pronto! Não é o pão mais doce que já provaste? É, não é?!" Mastigas o mais rápido que podes para responder.
+0434|20|Ele agarra teu rosto pelas bochechas e te dá um beijo estalado na testa. "És mesmo uma pessoa de bom paladar e gosto refinado!"
+0434|21|Desanimado, Willy olha para o pão que carrega. Ele o cheira duas vezes e o joga longe.
+0434|22|pão
+0434|23|padeiro
+0434|24|"Por favor, vem à padaria quando estiver aberta durante o dia, e provarás um pouco!"
+0434|25|Ele assente. "Sim, sou padeiro e tenho muitas receitas secretas que herdei do meu pai e da minha mãe. Ora, há até quem diga que sou um mestre padeiro!
+0434|26|"E há quem me chame de... rosquinha", diz ele, franzindo a testa.
+0434|27|rosquinha
+0434|28|mestre padeiro
+0434|29|pai e mãe
+0434|30|receitas secretas
+0434|31|"Ah, querido. Não me digas que és mais uma pessoa tentando arrancar de mim uma receita secreta! Se é isso que queres, vais te decepcionar!"
+0434|32|Willy enxuga uma lágrima. "Foram-se. Os dois. Foram se juntar aos meus antepassados naquela grande cozinha no céu. Nunca conseguirei cozinhar como eles. Ainda assim sigo em frente, tentando manter vivo o nome da família, e é por isso que sou padeiro. Mas suponho que não seja o único motivo."
+0434|33|por quê
+0434|34|"Sim, muita gente me diz isso. Agora tu dizes também. Se assim dizes, deve ser verdade!"
+0434|35|Willy morde o próprio pão. "Hummm. -Sou- um mestre padeiro!"
+0434|36|Ele te olha longamente, intrigado. Depois de um momento, pega um dos pães e te dá uma pancada na cabeça com ele.
+0434|37|"Na verdade, há um ótimo motivo para eu ser padeiro."
+0434|38|motivo
+0434|39|"Porque o caminho para o coração de uma mulher passa pelo estômago. Ora, há duas mulheres apaixonadas por mim agora, e nem precisei correr atrás de nenhuma."
+0434|40|duas mulheres
+0434|41|Ele suspira. "Se queres saber, elas se chamam Jeanette e Gaye."
+0434|43|"Jeanette é uma moça bem agradável, mas, para ser sincero, não me vejo com uma taverneira. Ela acha que não notei o que sente por mim. Francamente, eu queria que me deixasse em paz."
+0434|44|"Gaye, que cuida da loja de roupas, me interessa mais. Mas ela é da Irmandade, e não quero entrar. Espero que isso não nos impeça de namorar."
+0434|45|"Meu pão é o melhor de Britannia. É famoso pelo sabor agradável e pelo preço muito razoável. Mas dá muito trabalho fazer o bastante para a demanda constante. Preciso contratar alguém para me ajudar."
+0434|46|contratar
+0434|47|comprar
+0434|48|"Vendo não só pão, mas também doces, bolos e pãezinhos. As delícias mais gostosas que podes querer pôr na boca! Gostarias de comprar?"
+0434|49|"Se fosses mesmo uma pessoa de gosto refinado, comprarias um pouco!"
+0434|50|"Receio que a padaria esteja fechada. Por favor, volta no horário comercial."
+0434|51|"Podes trabalhar para mim aqui na loja, fazendo pão. Ou compro sacos de farinha de ti. Podes comprá-los no atacado em Paws, e pago 4 moedas de ouro por saco."
+0434|52|"Queres trabalhar aqui na loja para mim?", pergunta Willy, esperançoso.
+0434|53|"Excelente! Podes começar agora mesmo! Pago 5 moedas de ouro a cada cinco pães que fizeres. Certo?"
+0434|54|"Primeiro precisas fazer massa com a farinha. Basta espalhar um pouco de farinha na mesa e acrescentar água até ficar espessa e, bem, com cara de massa. Depois leva a massa ao forno para assar. Espera um pouco e... voilà! Tens pão!"
+0434|55|"Muito bem. Mas aviso que está difícil arrumar emprego nestes tempos!"
+0434|56|"É uma pena que não possas. Tens cara de quem sabe se virar na cozinha."
+0434|57|"Terei prazer em falar contigo sobre emprego na minha loja, no horário comercial."
+0434|58|"Bom dia para ti,
+0434|59|, e bon appétit!"*
+0434|60|@Pão delicioso!@
+0434|61|@Doces deliciosos!@
+0434|62|@Pão digno de um rei!@
+0434|63|@Doces fresquinhos!@
+0435|1|Gaye assiste à reunião da Irmandade. Ela se vira para ti, ríspida, e leva um dedo aos lábios, pedindo silêncio.*
+0435|2|"Não imagino onde Batlin esteja. Estou preocupada com ele..."
+0435|3|"Não posso falar agora! Estou indo à reunião da Irmandade no Salão!"*
+0435|4|adeus
+0435|5|ofício
+0435|6|nome
+0435|8|Vês uma mulher que transborda uma simpatia parcialmente sincera.
+0435|9|"Olá de novo. O que posso fazer por ti hoje?", pergunta Gaye.
+0435|10|"Meu nome é Gaye."
+0435|11|"Cuido da loja de roupas aqui em Britain quando não estou seguindo os ensinamentos da Irmandade."
+0435|12|Irmandade
+0435|13|comprar
+0435|14|loja de roupas
+0435|15|"Em nossa loja temos as sedas e roupas mais finas que já viste, importadas de todos os cantos de Britannia para atender a todos os gostos."
+0435|16|"Sinto muito, a loja de roupas está fechada. Por favor, volta no horário normal. Abrimos das nove às seis, todos os dias."
+0435|17|"Não me digas! Raymundo te mandou buscar uma fantasia de Avatar! Custam trinta moedas de ouro. Queres uma?"
+0435|18|Ela te olha de cima a baixo. "Sim, acho que conseguimos achar algo para ti."~~Depois de vários minutos remexendo a loja, Gaye volta. "Aqui está! Não restam muitas, tem saído bastante!"
+0435|19|"Hum. Talvez possas voltar quando tiveres ouro suficiente." Ela deixa a fantasia de lado e sorri.
+0435|20|"Ah. Não consegues levar isto com o que já estás carregando. Talvez possas te livrar de algo e voltar para buscar a fantasia."
+0435|21|"É de fato um prazer fazer negócios contigo, ó grande Avatar!" Ela sorri e te entrega a fantasia.
+0435|22|"Que estranho! Eu tinha certeza de que eras do tipo teatral!"
+0435|23|"Gostarias de comprar roupas hoje?"
+0435|24|"Temos muitas roupas bonitas para escolher."
+0435|25|"Podes olhar à vontade. Se mudares de ideia, não deixes de me avisar."
+0435|26|"Vais querer ir à reunião da Irmandade hoje às nove da noite. É sempre uma experiência comovente ouvir as palavras de Batlin, nosso fundador."
+0435|27|filosofia
+0435|28|"Sim, é um sujeito muito divertido. Estou bem encantada com ele e o vejo contra o meu bom senso. Mas ele não parece do tipo que entraria para a Irmandade. Como a Irmandade é toda a minha vida, não sei se há lugar nela para ele. Ainda não decidi."
+0435|29|"Bom dia,
+0435|31|@Roupas? Botas?@
+0435|32|@Botas do pântano?@
+0435|33|@Túnica? Vestido?@
+0435|34|@Roupas finas aqui!@
+0436|1|Coop está no palco com Os Avatares. Ele te vê e diz: "Hã, há alguém especial nos ouvindo hoje, e a próxima música é dedicada a essa pessoa."
+0436|2|Ele faz sinal aos parceiros, e eles começam a tocar. Ele canta a seguinte letra:
+0436|3|"Pelo país vamos voar ~É bom nosso grito escutar!
+0436|4|"Pelas virtudes, por todo lado, ~A donzela solta um suspiro apaixonado."
+0436|5|Então Neno e Judith se juntam no refrão:
+0436|6|"Ah, somos Avatares ~E virtuosos sem pares!
+0436|7|"Cuidado, ogro e fera sem fim, ~Ou irás para o nosso festim!
+0436|8|"Salvamos donzelas, tão belas e puras, ~E por desafio enfrentamos piratas às escuras!
+0436|9|"Nenhum lich maligno nos abala! ~Contra todos, nossa força não se cala!
+0436|10|"Somos os A-va-ta-res! ~Somos os A-va-ta-res! ~Somos os Aaaa-Vaaa-Taaa-res!"
+0436|11|Os aplausos são estrondosos.*
+0436|12|"Hmmm. Devem ter te visto chegar,
+0436|13|."*
+0436|14|"Não posso parar para falar agora! Estou atrasado para um show d'Os Avatares! Vem nos ouvir no Javali Azul!"*
+0436|15|adeus
+0436|16|ofício
+0436|17|nome
+0436|19|Vês um adolescente jovem e magro.
+0436|20|"Olá, rapaz! Este é
+0436|21|, o Avatar! Este é meu jovem aprendiz, Coop. Como vão as coisas, Coop?"*
+0436|22|"Nada mal, milorde. Vendi uma besta tripla hoje de manhã."*
+0436|23|"Ótimo! Ótimo! Continua trazendo o ouro, é o que sempre digo!"*
+0436|24|"Olá!", diz Coop.
+0436|25|"Meu nome é Coop."
+0436|26|"Sou o gerente dos Arcos de Iolo! Mestre Iolo me confiou esta responsabilidade!
+0436|27|"Se quiseres algo em matéria de arcos e flechas, é só dizer!"
+0436|28|comprar
+0436|29|arcos e flechas
+0436|30|"Vem à loja quando estiver aberta!"
+0436|31|responsabilidade
+0436|32|Arcos de Iolo
+0436|33|"Iolo abriu esta loja há muitos e muitos anos. Mais recentemente abriu o Iolo do Sul, em Serpent's Hold. Ele está se tornando um belo empreendedor!"
+0436|34|"Vendo muitas mercadorias, mas também pretendo honrar o bom nome de Iolo me tornando um mestre arqueiro! Iolo me ensinou bem!"*
+0436|35|"Sim, o rapaz é bom! Já era bom antes da primeira lição."*
+0436|36|"O que eu não daria para me juntar ao teu grupo e sair em aventuras! Mas aí não haveria quem cuidasse da loja. Então não posso ir. Mas um dia... Enfim, à noite me divirto cantando em um grupo musical."
+0436|37|cantando
+0436|38|"Olá, chefe!"*
+0436|39|"Saudações, rapaz. Estás com boa cara."*
+0436|40|"Igualmente, milorde!"*
+0436|41|"Meu grupo se chama... bem, se chama 'Os Avatares'. Espero que isso não te ofenda."
+0436|42|Os Avatares
+0436|43|"A banda sou eu e dois músicos do Salão de Música. Tocamos no Javali Azul toda noite. Eu canto e escrevo as letras. Os outros dois tocam os instrumentos. Vem nos ouvir, por favor!"
+0436|44|"Vendemos todo tipo de arco, além de flechas e virotes. Se quiseres comprar algo, é só dizer!"
+0436|45|"Adeus!"*
+0436|46|@Flechas? Arcos?@
+0436|47|@O Iolo está aberto!@
+0436|48|@Virotes? Flechas?@
+0436|49|@Material de arqueria!@
+0437|1|Grayson te manda fazer silêncio, pois estás atrapalhando a reunião da Irmandade.*
+0437|2|"Onde estará esse Batlin? Acho que teremos de fazer a reunião sem ele!"
+0437|3|"Preciso correr! Preciso correr! Preciso! Preciso! Estou atrasado para a reunião da Irmandade!"*
+0437|4|adeus
+0437|5|ofício
+0437|6|nome
+0437|7|Vês um homem de ar astuto, que sorri como se acabasse de ver o próximo cliente.
+0437|8|"Olá de novo, meu bom amigo", diz Grayson.
+0437|9|"Sou Grayson,
+0437|10|. Um homem humilde e honesto."
+0437|11|"Ora, aqui em Britain vendo as melhores armaduras e armas que o dinheiro pode comprar. Nas horas vagas, faço boas ações para a Irmandade."
+0437|12|Irmandade
+0437|13|comprar
+0437|14|armaduras
+0437|15|Grayson te olha de cima a baixo. "Acreditas mesmo que estás bem protegido com o que usas? Na verdade, temo por tua segurança se entrares em combate. Tens interesse em comprar algo hoje?"
+0437|16|"Em outra ocasião, então."
+0437|17|armas
+0437|18|Depois de te olhar, Grayson diz: "Vejo que estás muito necessitado de armas. Queres comprar algo hoje?"
+0437|19|"Vendo uma linha completa de armaduras e armas."
+0437|20|"O que gostarias de examinar?"
+0437|21|"Por favor, vem à loja quando estiver aberta."
+0437|22|"Vejo que és membro da Irmandade!"
+0437|23|"Foi muito benéfica para minha vida. Eu estava à beira da falência antes de entrar, e agora estou mais próspero do que nunca."
+0437|24|falência
+0437|25|benéfica
+0437|26|"Nunca fui ousado nem agressivo o bastante para ter sucesso como comerciante, mas a Irmandade mudou tudo isso para mim."
+0437|27|mudou
+0437|28|"Aplicando à minha vida os valores da Tríade da Força Interior, alcancei o que me propus. Minha loja de armaduras e armas é um sucesso, e tenho um lugar ao qual pertenço na Irmandade."
+0437|29|"Vê bem, estou convencido de que meus fracassos se deviam à minha má atitude. Foram precisos os ensinamentos da Irmandade para mudar meu modo de pensar e me pôr na direção certa."
+0437|30|"Adeus e boa sorte,
+0437|32|@Armas?@
+0437|33|@Armaduras?@
+0437|34|@Algo para te equipar?@
+0437|35|@Precisas de uma arma?@
+0438|1|adeus
+0438|2|ofício
+0438|3|nome
+0438|4|Irmandade
+0438|5|Vês uma jovem camponesa de aparência agradável.
+0438|6|"Saudações,
+0438|7|", diz Diane.
+0438|8|"Meu nome é Diane."
+0438|9|"Meu trabalho é cuidar dos estábulos aqui em Britain e te vender um cavalo com carruagem, se quiseres."
+0438|10|carruagem
+0438|12|estábulos
+0438|13|"Aqui encontrarás uma seleção dos melhores cavalos do criador pessoal de Lord British. Se quiseres comprar um, tenho certeza de que chegaremos a um acordo. Eles vêm com carruagem, é claro."
+0438|14|"Britain é uma cidade grandiosa, mas pode ser meio desconcertante se não conheces ninguém. Felizmente, conheço muita gente aqui."
+0438|15|gente
+0438|16|"O cavalo com carruagem sai por 120 moedas de ouro. Encontrarás em um pequeno abrigo logo ao sul dos estábulos, do outro lado da rua. Queres um título de posse?"
+0438|17|"Muito bem. Aqui está teu título."
+0438|18|"Ah, minha nossa. Tuas mãos estão cheias demais para pegar o título!"
+0438|19|"Ah. Não tens ouro suficiente para comprar o título."
+0438|20|"Fica para outra vez, então."
+0438|21|"Tenho muitos amigos em Britannia. Entre eles, Greg, James, Brownie e Mack."
+0438|26|"Greg cuida de uma loja de provisões. Se estás planejando alguma expedição, é ele quem deves procurar. Ele parece ter sorte. Talvez um pouco passe para ti."
+0438|27|"James, que cuida de uma estalagem perto daqui, queria uma vida de aventuras. A família quis que ele cuidasse da estalagem depois da morte do pai, e desde então anda descontente. Ainda assim, acho que gosta de Cynthia, que trabalha na Casa da Moeda."
+0438|28|"Brownie é um homem decente e honesto, que teria sido um prefeito muito melhor que Patterson, se queres minha opinião. Ele usa nossos cavalos para arar os campos na primavera."
+0438|29|"Só um aviso sobre Mack. Não o deixes começar a falar do céu. Tirando isso, ele está perfeitamente bem, posso garantir."
+0438|30|Diane nota teu medalhão da Irmandade. "É estranho. Se me permites dizer, não pareces membro da Irmandade. Há algo em ti. Não sei dizer o quê."
+0438|31|"Bom dia para ti,
+0439|1|adeus
+0439|2|ofício
+0439|3|nome
+0439|4|Joia da Coroa
+0439|5|Diante de ti está um velho marinheiro, cujo rosto determinado parece ter enfrentado muitas tempestades.
+0439|6|"E o que queres comigo desta vez,
+0439|7|?", diz Clint.
+0439|8|"Eu sou Clint."
+0439|9|"Na juventude fui marinheiro e cruzei os mares em grandes navios. Agora preciso me contentar em vender navios e sextantes aos outros."
+0439|10|comprar
+0439|11|marinheiro
+0439|12|"É claro, isso foi no tempo em que só homens fortes eram marinheiros. Quem sai ao mar hoje não duraria um dia. Mas suponho que seja da natureza do universo que tudo se torne aos poucos mais manso."
+0439|13|manso
+0439|14|"Logo todos os monstros vão morrer, e o mundo inteiro vai se unir em confiança, mérito e unidade, como diz esse pessoal da Irmandade. Bah! O mundo era melhor quando todos brigavam com todos, é o que digo."
+0439|15|Irmandade
+0439|16|"Sem ofensa, é claro. Não sabia que eras membro." Clint reage como se tivesse acabado de tocar em um leproso.
+0439|17|"O melhor é sempre abrir o próprio caminho no mundo, sem ouvir o que te mandam acreditar. É bom lembrares disso!"
+0439|18|"Se precisas de um navio, tenho a escritura de um belo exemplar. Também vais precisar de um sextante para manter o rumo."
+0439|19|comprar sextante
+0439|20|comprar escritura
+0439|21|"Estou fechado agora. Volta em outra hora, e terei prazer em te atender,
+0439|23|"Creio que te vendi a escritura do 'A Besta'! O que aconteceu com ele? Perdeste o navio? Se foi isso, precisas procurar outro construtor naval!"
+0439|24|"A escritura do navio 'A Besta' custa oitocentas moedas de ouro. Queres comprá-la?"
+0439|25|"Aqui está tua escritura,
+0439|26|"Eu te daria a escritura, mas estás carregando coisas demais para pegá-la!"
+0439|27|"Não tens ouro suficiente para comprar um navio!"
+0439|28|"Se precisares de um navio, não deixes de voltar aqui."
+0439|29|"Um sextante custa cem moedas de ouro. Queres comprar um?"
+0439|30|"Aqui está teu sextante. Ele vai te guiar direito, pode ter certeza."
+0439|31|"Eu te daria o sextante, mas estás carregando coisas demais para pegá-lo."
+0439|32|"Não tens dinheiro suficiente para comprar um sextante!"
+0439|33|"Se algum dia precisares de um sextante, não deixes de voltar."
+0439|34|"O Joia da Coroa veio a Britain? Não recentemente. Com certeza não. Lembro do Joia da Coroa, e faz muito tempo que não vem a Britain."
+0439|35|"Como já te disse, o Joia da Coroa não vem aqui há muito tempo."
+0439|36|"Que tuas viagens corram bem." *
+0439|37|@Cadê aquela chave inglesa?@
+0439|38|@Cadê meu martelo?@
+0439|39|@Ahh, sente esta brisa do mar...@
+0439|40|@Precisas de navio ou sextante?@
+043A|1|Gordon está envolvido demais na reunião da Irmandade para te ouvir.*
+043A|2|"Onde, ah, onde está Batlin? Ele está atrasado para a reunião!"
+043A|3|"Ah, minha nossa! Preciso sair agora! Estou atrasado para a reunião da Irmandade!"*
+043A|4|adeus
+043A|5|ofício
+043A|6|nome
+043A|7|Vês um rosto simpático olhando de volta para ti.
+043A|8|"Como vais neste belo dia,
+043A|9|?", pergunta Gordon.
+043A|10|"Meu nome é Gordon."
+043A|11|"Vendo peixe com batatas na minha carroça."
+043A|12|carroça
+043A|13|peixe com batatas
+043A|14|"Volta mais tarde, quando eu estiver aberto."*
+043A|15|"Tenho o melhor peixe com batatas que vais provar em toda Britannia. Meu preço é de só 8 moedas de ouro por porção. Gostarias de um pouco?"
+043A|16|Ele te entrega um prato.
+043A|17|"É mesmo o melhor peixe com batatas de toda Britannia."
+043A|18|"Estás carregando coisas demais para pegar teu peixe com batatas!"
+043A|19|"Não tens ouro suficiente para peixe com batatas. Sinto muito!"
+043A|20|"Volta quando estiveres com fome, e com certeza vais mudar de ideia."
+043A|21|"Pintei minha carroça há pouco. Ela chama mais atenção. Os negócios vão bem melhor agora. Estou juntando dinheiro para viajar a Buccaneer's Den."
+043A|23|negócios
+043A|24|"Desde que entrei para a Irmandade, os negócios só crescem. Refinei e melhorei a receita da massa do peixe, e virou a refeição favorita de quase todos em Britain. Já servi meu peixe com batatas até ao próprio Lord British."
+043A|26|Irmandade
+043A|27|"Tu sabes: aquele sujeito que usa coroa e age como rei."
+043A|28|"Fico feliz em ver que és membro. Vou te ver na próxima reunião?"
+043A|29|"Então te vejo às nove em ponto!"
+043A|30|"Devias te dedicar com mais rigor aos caminhos da Irmandade! Nossa reunião é às nove. Vejo que precisas mesmo ir."
+043A|31|filosofia
+043A|32|"Quero ganhar um dinheiro em Buccaneer's Den. É um balneário de piratas, com uma fabulosa Casa de Jogos."
+043A|33|Casa de Jogos
+043A|34|balneário de piratas
+043A|35|"Como certamente sabes, Buccaneer's Den já foi um antro de ladrões e vilões. Por isso tinha um apelo romântico para quem sonhava provar uma vida tão aventureira. Confesso que sou uma dessas pessoas. Quando se passa a vida vendendo peixe em uma carroça, precisa-se de emoção. Os piratas enfim perceberam o quanto são invejados em segredo, e transformaram sua ilha em um lugar de diversões empolgantes."
+043A|36|"Dizem que há vários jogos de azar lá! Dá para ganhar ouro apostando em corridas de belos garanhões."
+043A|37|"Vi quando recebeste teu medalhão. Posso dizer com certeza que a Irmandade fez maravilhas pela minha vida, e sei que será o mesmo contigo." Ele te dá um sorriso de quem sabe das coisas.
+043A|38|"Tenha um dia agradável,
+043A|39|." *
+043A|40|@Peixe com batatas!@
+043A|41|@Peixe com batatas quentinho!@
+043A|42|@Olha o peixinho com batatinha!@
+043A|43|@Peixe com batatas aqui!@
+043B|1|Sean está em profunda concentração, ouvindo a reunião da Irmandade.*
+043B|2|"Não imagino onde Batlin esteja. Ele nunca perde uma reunião da Irmandade!"
+043B|3|"Não posso parar para falar agora! Estou atrasado para a reunião da Irmandade!"*
+043B|4|adeus
+043B|5|ofício
+043B|6|nome
+043B|7|Vês um homem de rosto juvenil e olhos perscrutadores, que parecem ter visto muita coisa.
+043B|8|"E o que posso fazer por ti,
+043B|9|?", pergunta Sean.
+043B|10|"Meu nome é Sean."
+043B|11|"Quando não estou cuidando de assuntos da Irmandade, sou joalheiro aqui em Britain. Se quiseres comprar algo, é só dizer!"
+043B|12|comprar
+043B|14|joalheiro
+043B|15|Irmandade
+043B|16|"É um trabalho muito delicado. Exige um toque especial que poucos têm. É preciso saber exatamente como lidar com materiais preciosos. Só os melhores artesãos se tornam joalheiros, e recebem a maior remuneração."
+043B|17|melhores artesãos
+043B|18|materiais preciosos
+043B|19|"Preciso sempre de novos materiais para criar minhas joias muito especiais. Estou sempre comprando gemas. Se encontrares alguma, sou o homem certo para vendê-las e ganhar dinheiro."
+043B|20|gemas
+043B|21|"Como te disse, só os melhores artesãos se tornam joalheiros, e sou o melhor dos joalheiros. Isso não te diz alguma coisa?" Sean funga. "Meu negócio dá mais dinheiro que a Casa da Moeda!" Ele ri, forçado.
+043B|22|"A joalheria está fechada no momento. Volta mais tarde!"
+043B|23|"Tens alguma gema para vender?"
+043B|24|"Pago 30 moedas de ouro por gema. Esse preço te agrada?"
+043B|25|"Achas que sou tolo?! Esta bugiganga azul não vale nada!"
+043B|26|O rosto de Sean se contrai. "Esta gema é pequena e escura como o coração de um lich profano. Fora com ela!"
+043B|27|"Não tens gema nenhuma! És um mentiroso! Não faço negócio contigo!"
+043B|28|"Vejo que tens uma gema."
+043B|29|"Vejo que tens
+043B|30| gemas."
+043B|31|"Aqui está teu pagamento."
+043B|32|"Estás carregando coisas demais para pegar teu pagamento!"
+043B|33|"Parece que temos pouco mais a discutir, então."
+043B|34|"Se não tens gemas para vender, nem desperdices meu tempo falando nisso!"
+043B|35|"Vejo que és membro!" De repente, Sean te olha com um pouco mais de respeito. "Tenho certeza de que a Irmandade te fará muito bem no futuro." Ele sorri com condescendência.
+043B|36|"Até tu podes entrar para a Irmandade, e posso te contar mais a respeito."
+043B|37|"Posso te falar da filosofia da Irmandade, se quiseres."
+043B|38|filosofia
+043B|39|"Tens mesmo interesse em ouvir mais?"
+043B|40|"Achei que estava gastando saliva à toa contigo."
+043B|41|"Mudei todo o meu negócio para Britain, para ficar perto da filial principal da Irmandade. Não fazes ideia de como meu negócio melhorou depois que entrei."
+043B|42|"Gostarias de comprar algo?"
+043B|43|"Então podes olhar à vontade."
+043B|44|"Por favor, vem à loja no horário comercial."
+043B|45|"Tenho certeza de que deves seguir teu caminho." Sean sorri.*
+043B|46|@Joias finas!@
+043B|47|@Precisas de enfeites de ouro?@
+043B|48|@Gemas finas!@
+043B|49|@Joias bem trabalhadas!@
+043C|1|adeus
+043C|2|ofício
+043C|3|nome
+043C|4|abóboras
+043C|5|Vês um fazendeiro que, apesar do desgaste do trabalho duro, parece cheio de energia, alegre e simpático.
+043C|6|"Olá de novo,
+043C|7|", te cumprimenta Brownie.
+043C|8|"Eu sou Brownie."
+043C|9|"Bem, já me candidatei a Prefeito de Britain, mas perdi. Agora voltei a fazer o que faço desde menino. Trabalhar na fazenda."
+043C|10|fazenda
+043C|11|Prefeito
+043C|12|"Patterson venceu a eleição. Gastou muito dinheiro na campanha, a maior parte comprando votos. Mas não guardo mágoa. Eu simplesmente não nasci para ser Prefeito."
+043C|13|eleição
+043C|15|"Patterson buscou o apoio da Irmandade. Eles impuseram o voto de todos os membros. Quando a notícia se espalhou, meu apoio sumiu. Ninguém quer ficar do lado perdedor." Brownie suspira.
+043C|16|perdedor
+043C|17|Irmandade
+043C|18|"Não tenho muita vontade de vencer na política. Só me dava nojo ver os ricos maltratando os pobres, e depois ter de ouvi-los falar que o sistema de classes foi abolido."
+043C|19|Brownie aponta para teu medalhão. "Francamente, não sei o que vês naquele grupo."
+043C|20|"Quem não está com a Irmandade está contra ela. Acho que me viram como um inimigo em potencial que precisava ser detido."
+043C|21|"É claro, eu poderia ter vencido a eleição se quisesse. Eu tinha informações sobre Patterson que teriam arruinado as chances dele."
+043C|22|informações
+043C|23|"Eu poderia ter revelado um segredo sobre Patterson, mas isso machucaria muito alguém próximo a ele. Eu não queria ser prefeito a esse ponto."
+043C|24|segredo
+043C|25|"Patterson pouco faz para esconder o segredo. Se ficares de olho nele, com certeza vais descobrir mais cedo ou mais tarde."
+043C|26|"Sinto-me mais em casa na fazenda, plantando legumes. Há outro fazendeiro chamado Mack, que tem uma fazenda perto de Britain. Ele cria galinhas."
+043C|28|legumes
+043C|29|"Gosto dele. Ele até votou em mim. Mas, para dizer a verdade sobre Mack, ele é um lunático."
+043C|30|"Planto abóboras. Mas estou em apuros no momento e preciso de ajuda."
+043C|31|ajuda
+043C|32|apuros
+043C|33|"Machuquei as costas outro dia levantando abóboras pesadas. Hoje não consigo levantar nem uma pequena! E preciso de ajuda na colheita para levá-las à feira."
+043C|34|"Há pilhas de abóboras na ponta norte do campo. Preciso que sejam trazidas para perto da minha casa. Se me ajudares a trazê-las, pagarei com prazer pelo trabalho. Que tal uma moeda de ouro por abóbora?"
+043C|35|"Que bom! Um ajudante! Por favor, fica à vontade para começar quando quiseres!"
+043C|36|"Talvez em outra ocasião, então."
+043C|37|"Basta ir à ponta norte do campo e trazer quantas abóboras conseguires carregar!"
+043C|38|"Bom dia,
+043D|1|adeus
+043D|2|ofício
+043D|3|nome
+043D|4|prova
+043D|5|peguei ovos
+043D|6|Vês um fazendeiro de olhos arregalados de empolgação.
+043D|7|"Avatar! Voltaste!", exclama Mack.
+043D|8|"Eu sou Mack."
+043D|9|"Sou fazendeiro, embora quase todos me chamem de lunático."
+043D|10|lunático
+043D|11|fazendeiro
+043D|12|"Na minha fazenda crio galinhas e planto legumes. Se precisares de trabalho, fala comigo!"
+043D|13|trabalho
+043D|14|"Também achas isso, é? Mas eu te digo que é verdade! Há criaturas nos visitando de outro lugar nas estrelas! Eu as vi!"
+043D|15|as vi
+043D|16|outro lugar
+043D|17|criaturas
+043D|18|"São grandes tigreleões malvados e feios! Ou seriam leõestigres? São ferozes e querem nos devorar!"
+043D|19|"Só posso dizer que com certeza não existem criaturas assim neste mundo! Nem a nave delas se parece com nada já visto em Britannia."
+043D|20|"Com meus próprios olhos vi uma criatura das estrelas e o veículo inexplicável que a trouxe a Britannia! Eu te juro! Estou completamente são! Tenho provas!"
+043D|21|"Vai olhar atrás da minha fazenda, no meio do campo. Olha com teus próprios olhos e verás a prova."
+043D|22|"Eu te disse que não sou doido! Viste a prova?"
+043D|23|"Precisas ir ver o que há no meu campo! Depois volta aqui, pois preciso falar disso com alguém que saiba que não sou doido!"
+043D|24|"Eu não te disse que não sou doido? Ainda assim, a história de como encontrei isso é inacreditável."
+043D|25|história
+043D|26|"Gosto de ficar acordado até tarde. Às vezes vejo luzes fortes cruzando o céu. Ninguém mais presta atenção. Mas uma noite vi uma luz forte cair e pousar no meu campo."
+043D|27|pousar
+043D|28|luzes fortes
+043D|29|"Tenho procurado toda noite outro sinal dessas coisas, mas não vi mais nenhum desde a última vez que te contei."
+043D|30|"Sempre procuro luzes em movimento no céu noturno. É parte do motivo de o povo da cidade dizer que sou doido. Mas o que faço é tão diferente do que fazem no planetário?"
+043D|31|"Depois da explosão e da queda, corri para o campo. Lá vi a máquina estranha que viste, só que estava em brasa. Fiquei apavorado. Mas então o topo da máquina começou a abrir."
+043D|32|abrir
+043D|33|máquina
+043D|34|"Parecia um pássaro, mas não era um pássaro!"
+043D|35|"Não consegui sair do lugar ao ver a nave estranha abrir. Do topo saiu o feroz tigreleão. Havia uma fome selvagem nos olhos dele."
+043D|36|fome
+043D|37|tigreleão
+043D|38|"Em outras palavras, parecia que ia me comer!"
+043D|39|"Ele veio para cima de mim como um predador atrás da presa. Foi tão rápido que nem consegui me mexer. Achei que ia morrer na certa. Ele me alcançou em um segundo. Olhou nos meus olhos e então morreu."
+043D|40|morreu
+043D|41|"O que nem ele nem eu percebemos é que eu segurava minha enxada. Ela foi encantada por acidente por um mago de passagem, e funciona maravilhosamente no campo. Uso para tudo! O tigreleão se atravessou nela. Ao morrer, a coisa falou."
+043D|42|enxada
+043D|43|falou
+043D|44|"Disse duas palavras. "Matar Wrathy." Não sei quem é esse tal de Wrathy, nem por que o tigreleão queria que eu o matasse. Mas agora fico preocupado sempre que vejo luzes em movimento no céu noturno."
+043D|45|Matar Wrathy
+043D|46|"Com certeza sabes da praga de loucura que aflige todos os magos do mundo. Há vários anos, levei minha enxada quebrada a um mago chamado Mumb. Só para consertar coisas ele ainda servia. Também havia um lutador que queria que Mumb encantasse sua espada, transformando-a na "Espada da Morte". Parece que o pobre Mumb se confundiu, e o lutador voltou e o matou, pois ficou com uma espada que só servia para cortar mato. Nunca descobri exatamente o que aconteceu. Parece que o velho Mumb transformou minha enxada na Enxada da Destruição! Infelizmente, a enxada está perdida."
+043D|47|perdida
+043D|48|"Bem, não está exatamente perdida. Está trancada no meu galpão. A chave do galpão é que está perdida! Acho que posso ter usado sem querer como anzol, quando pescava às margens do Lago Lock. Então agora não consigo entrar no galpão. Até parece que -sou- doido!"
+043D|49|"Tenho certeza de que foi isso, ou algo assim. Enfim, o tigreleão se mostrou bem delicioso."
+043D|50|"Preciso de alguém para trabalhar para mim e ajudar a recolher todos os ovos das galinhas! Quando aquela coisa grande caiu, elas se assustaram tanto que não param de botar! Trabalhas para mim? Pago 1 moeda de ouro por ovo."
+043D|51|"Ótimo! Vais encontrar as galinhas lá atrás. Precisas apalpar o ninho para achar os ovos. Mas há um limite de quantos elas botam por dia, é claro."
+043D|52|"Pergunta de novo se mudares de ideia."
+043D|53|"Agradeço pela tua decência e consideração."
+043E|1|adeus
+043E|2|ofício
+043E|3|nome
+043E|4|Vês um mendigo imundo, que te dá um sorriso como se fosses seu melhor amigo no mundo inteiro.
+043E|5|"Olá de novo,
+043E|6|", diz Snaz.
+043E|7|"Eu me chamo Snaz."
+043E|8|"Não tenho ofício, pois sou mendigo. Por uma moeda de ouro te conto uma piada."
+043E|9|contar piada
+043E|10|mendigo
+043E|11|"Quando eu era pequeno, fiquei órfão, sem casa e sem dinheiro. Foi uma piada que a vida me pregou. Piada engraçada, hein?~~"Mas por essa eu não cobraria uma moeda de ouro."
+043E|12|"Queres ouvir uma?"
+043E|13|"Muito bem, lá vai..."
+043E|14|piada da Irmandade
+043E|15|"Se queres ouvir uma piada, precisas me pagar,
+043E|16|. Volta quando estiveres com os bolsos cheios. Quanto mais rico és, mais engraçado eu fico!"
+043E|17|"Tem coração, eu te peço! Tenho esposa e seis filhos famintos para alimentar." Ele sente teu olhar sobre ele. "Ah, está bem. Acreditas se eu disser que tenho uma gata que acabou de ter filhotes?"
+043E|18|"Eu discutia filosofia com um membro da Irmandade outro dia, e ele me perguntou: 'Na tua opinião, qual é o auge da estupidez?'~~"Então eu disse: 'Não sei. Qual é a tua altura?'~~"Não, de verdade, faço piada da Irmandade, mas falo com sinceridade..."
+043E|19|piada do rei
+043E|20|Irmandade
+043E|21|"É o que adoro na Irmandade. Eles sempre aguentam uma piada!~~"E pelo que ouço, também fazem umas piadas engraçadas! Como a que fizeram em Trinsic!"
+043E|22|"Por uma moeda de ouro te conto outra. Queres ouvir?"
+043E|23|"Vejo que cheguei ao limite do teu senso de humor."
+043E|24|"Estive no castelo de Lord British outro dia e notei que ele tem três piscinas grandes. Então perguntei por que tinha três.~~"Ele apontou para a primeira e disse que era para nadar em água fria. ~~"A segunda era para os amigos nadarem em água morna.~~"Notei que a terceira estava vazia e perguntei por quê.~~"Ele disse que era para quem não sabe nadar!"
+043E|25|piada de Weston
+043E|27|"Estás mais na miséria do que eu! Se eu contar mais piadas agora, ainda vais roubar meu número!"
+043E|28|"Pobre Lord British! Diante de uma ameaça gigantesca a todo o reino, é um soberano extremamente capaz.~~"Mas o que acontece quando uma infinidade de coisinhas ameaça indiretamente o bem-estar do povo?~~"Eis um enigma para resolveres!"
+043E|29|"Muito bem. Se não entendeste as duas primeiras, não há bom motivo para eu continuar."
+043E|30|"Um homem chamado Weston me procurou, profundamente perplexo.~~"Disse que queria roubar umas maçãs dos Pomares Reais, mas que se sentiria mal de manhã.~~"Então lhe dei este conselho: dorme até o meio-dia!"
+043E|31|piada de mago
+043E|33|"Teus bolsos estão vazios,
+043E|34|. Talvez seja hora de parar de rir e começar a se preocupar!"
+043E|35|"Weston agora está na prisão do castelo, onde certamente vai apodrecer pelo resto da vida. He-he-he! ~~"Por mais que eu tente, não consigo superar essa piadinha!"
+043E|36|"És sábio. É melhor guardares teu ouro para pagar um curandeiro e curar essa dor de tanto rir."
+043E|37|"Viajando pela estrada, encontrei um mago.~~"Ele parecia não comer há dias e se queixava de uma dor terrível no estômago.~~"Então eu disse que o estômago estava vazio. Se pusesse algo nele, se sentiria melhor.~~"Mais tarde ele se queixou de dor de cabeça. Eu disse que era um problema parecido com o do estômago.~~"Sem dúvida doía tanto porque, sendo ele um mago, não havia nada lá dentro!"
+043E|38|piada de Sullivan
+043E|39|magos
+043E|40|"Agora tu é que estás me pregando uma peça. Estás sem dinheiro!"
+043E|41|"Todos os magos ficaram tolos ou loucos! Que outra resposta adequada existe, em um mundo tão terrivelmente engraçado?!"
+043E|42|"És um Avatar corajoso! Queres ouvir outra?"
+043E|43|"Rá! Não tão corajoso quanto pensei!"
+043E|44|piada cinco
+043E|45|"Sabias que o notório Sullivan, o Trapaceiro, foi pai recentemente?~~"É verdade! Dizem que o bebê tem os olhos do pai e o nariz da mãe, mas fizeram o bebê devolver."
+043E|46|piada do ouro
+043E|48|"Podes estar rindo, mas tua bolsa certamente não está, pois está vazia."
+043E|49|"Sim, conheço o homem chamado Sullivan, o Trapaceiro! Na verdade, tu me lembras dele!~~"Ou será que ele me lembra de ti?~~"Ele é tão trapaceiro que só de falar dele acabei me trapaceando! He-Hi-Rá!"
+043E|50|"Até agora te diverti! Gostarias de ouvir outra? É uma piada sobre ouro!"
+043E|51|"Muito obrigado! Agora, adeus!"
+043E|52|"Entendeste? Há! Há! Há! Há! Se não, terei prazer em repetir."
+043E|53|"Gostarias de ouvir a piada do ouro de novo?"
+043E|54|"Agora, escuta bem..."
+043E|55|"Ah, sinto muito. Não posso contar a piada de novo, pois estás sem dinheiro."
+043E|56|"Vejo que estás entendendo como funciona o mundo do espetáculo,
+043E|57|. Bom dia para ti!"
+043E|58|"Vejo que estás tão pobre que nem senso de humor podes pagar!"
+043E|59|"Ah, é uma pena que não queiras ouvir! É a mais engraçada de todas e a minha favorita!"
+043E|60|"Espero ter te divertido."*
+043E|61|@Uma moedinha?@
+043E|62|@Tens uma moeda para mim?@
+043E|63|@Piadas à venda!@
+043E|64|@Aceito esmolas!@
+043F|1|Millie ignora tuas tentativas de chamar a atenção e volta a assistir atentamente à cerimônia da Irmandade.*
+043F|2|Millie parece perturbada. "Batlin nunca perdeu uma reunião. O que ele espera? Quer que -eu- conduza a reunião?"
+043F|3|"Sinto muito, não posso falar contigo agora! Estou atrasada para a reunião da Irmandade!"*
+043F|4|adeus
+043F|5|ofício
+043F|6|nome
+043F|8|Vês uma mulher graciosa, que abre um enorme sorriso ao notar que olhas para ela.
+043F|9|"É bom falar contigo de novo", diz Millie.
+043F|10|"Meu nome é Millie", diz ela, com uma risadinha tímida.
+043F|11|"Acho que não tenho ofício, mas isso é mesmo tão ruim? Sou membro da Irmandade e passo o dia todo falando deles com as pessoas."
+043F|12|falando
+043F|13|Irmandade
+043F|14|"Vejo que temos o mesmo ofício!" Ela ri da própria piada. "Passas o tempo todo falando da Irmandade com as pessoas? Pois, se é isso que fazes, arruma outra esquina!" O rosto de Millie se franze de desagrado.
+043F|15|"Sabes o que é a Irmandade?"
+043F|16|"Ah, acho que não sabes de verdade!"
+043F|17|filosofia
+043F|18|"Se quiseres, podes ir à reunião de hoje no Salão da Irmandade. Começa às nove em ponto. É só dizer que és meu convidado. Espero te ver lá." Millie dá uma risadinha e desvia o olhar, tímida.
+043F|19|"Passo todo o tempo tentando recrutar, hã... espalhar a palavra da Irmandade. É melhor que ter um emprego! Aprendi a fazer isso no Retiro de Meditação."
+043F|20|Retiro de Meditação
+043F|21|"Fica em uma ilha no sul de Britannia, perto de Serpent's Hold. A maioria dos novos membros passa um tempo lá aprendendo os preceitos do grupo. No retiro também se pode aprender a ouvir 'a voz'."
+043F|22|a voz
+043F|23|"Os membros da Irmandade têm uma voz interior que fala com eles. Ainda não a ouvi, mas estou me esforçando. Talvez precise passar mais alguns dias no Retiro de Meditação para conseguir. Mas Batlin me diz para não desanimar. Diz que vou ouvi-la quando me fizer digna."
+043F|24|Millie revira os olhos. "Conheceste meu irmão? Coitado de ti! Ele é um forte candidato ao hospício, eu diria! Acredita que a Irmandade me sequestrou e me enfeitiçou para segui-los. Ora, entrei por livre e espontânea vontade, sem pensar duas vezes, e foi pura brincadeira! Ninguém me obrigou! Thad que vá se enforcar! Mamãe sempre disse que ele era o impulsivo da família!"
+043F|25|"Até mais! Talvez até na reunião da Irmandade de hoje!"*
+043F|26|Reunião da Irmandade hoje!@
+043F|27|@Busca a Unidade!@
+043F|28|@Confia em Teu Irmão!@
+043F|29|@O Mérito Precede a Recompensa!@
+0440|1|adeus
+0440|2|ofício
+0440|3|nome
+0440|5|Vês teu antigo companheiro e amigo, Geoffrey, Capitão da Guarda.
+0440|6|"Sim,
+0440|7|?", pergunta Geoffrey.
+0440|8|Geoffrey dá uma risadinha. "Estás brincando? Sou Geoffrey!"
+0440|9|"Hoje continuo no posto de Capitão da Guarda. Sou o guarda-costas pessoal de Lord British e cuido da segurança do castelo. Não tenho muito tempo nem vontade de sair em aventuras agora."
+0440|10|aventuras
+0440|11|"Envelheci um pouco nestes 200 anos. Receio não poder te acompanhar desta vez. Mas meus pensamentos estão contigo e, se eu puder oferecer alguma ajuda, será um prazer."
+0440|12|ajuda
+0440|13|envelheci
+0440|14|"Sim, faz muito tempo, pela contagem britaniana, que não vejo minha terra natal. Quando terminares teus assuntos, volta para me contar as novidades do nosso mundo."
+0440|15|"Meu conselho é que desenvolvas tua experiência e tuas habilidades o quanto antes. Estiveste longe de Britannia por muito tempo. Talvez não estejas na mesma forma do fim da tua última aventura aqui."
+0440|16|forma
+0440|17|experiência
+0440|18|"Pelo visto é mais uma diferença entre nossos dois mundos. Sempre que voltas, é como se teu corpo físico chegasse aqui pela primeira vez. É o motivo de muitos dos teus companheiros terem escolhido ficar, mesmo envelhecendo no tempo britaniano."
+0440|19|"Vai caçar monstros. Derrota-os. Pega o ouro deles! Ganha experiência! Usa essa experiência ao visitar treinadores. Aumenta tua força, destreza e inteligência, além da habilidade de combate e da capacidade de fazer magia. Estarás perdido sem essa evolução necessária da experiência!"
+0440|20|"Ele está bem doido. Se queres saber, acho que todos os magos destas terras foram afligidos. Vai ver com teus próprios olhos."
+0440|21|"Agora ele está bem melhor!"
+0440|22|"Tem coragem. Tem fé. Sê forte. Sê sábio."*
+0442|1|adeus
+0442|2|ofício
+0442|3|nome
+0442|4|Vês uma rata muito grande, com ar de inteligência superior.~~"Avatar!", exclama ela. "Não acredito que estás aqui,
+0442|6|"Olá,
+0442|7|!", exclama Sherry, a Ratinha.
+0442|8|"Ora, não te lembras de Sherry,
+0442|10|"Estou tentando acompanhar estas crianças! Estamos brincando de pega-pega pelo castelo! Preciso correr! Fala comigo depois no berçário!"*
+0442|11|"Ajudo principalmente Nanna no Berçário Real durante o dia. Cuido das crianças sozinha à noite, enquanto Nanna janta e vai à reunião da Irmandade. No resto do tempo corro pelo castelo procurando comida de rata!"
+0442|12|comida de rata
+0442|13|castelo
+0442|14|Berçário Real
+0442|15|"As crianças são muito divertidas. Gosto de ler para elas sua história favorita. Por acaso, é também a história infantil favorita de Lord British! Ele a leu para mim, ah, há tantos anos."
+0442|16|história
+0442|17|crianças
+0442|18|"Se ainda não tiveste a chance, olha ao redor e conhece as crianças. São muito maravilhosas e divertidas."
+0442|19|"Está bem parecido com o que era quando estiveste aqui. Houve uma pequena reforma. Afinal, já se passaram 200 anos desde tua última vinda! Creio que Lord British tem um depósito com bastante equipamento."
+0442|20|"Bem, queijo é meu favorito. Se algum dia tiveres queijo sobrando, comerei com prazer. Mas costumo comer quase tudo. Tens queijo para mim?"
+0442|21|"Queres me dar um pouco?"
+0442|22|"Obrigada,
+0442|23|"Não posso pegar teu queijo no momento,
+0442|25|"Ora! Pensei que fosses meu amigo!"
+0442|26|"Mas não tens queijo nenhum!"
+0442|27|"Que pena! Se encontrares algum, lembra de mim!"
+0442|28|"Queres ouvir a história? Chama-se 'A Arrepiante Aventura de Hubert'."
+0442|29|Sherry fica de pé nas patas traseiras, respira fundo e então recita, de memória, muito, muito rápido:
+0442|30|"Em outra ocasião, então!"
+0442|31|"Adeus,
+0442|33|@Peguei! É contigo!@
+0442|34|@Não me pegas!@
+0442|35|@Nhé nhé! É contigo!@
+0442|36|@Pega-me se puderes!@

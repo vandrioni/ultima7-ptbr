@@ -1,0 +1,181 @@
+0417|1|"Tolo!! O que te levou a lançar aquele maldito feitiço do Armagedom? Eu sabia que era perigoso! Tu sabias que era perigoso!! Agora olha para nós! Estamos sozinhos no planeta inteiro! Britannia está arruinada! Que tipo de Avatar és tu!?! Agora, sem Portais Lunares funcionando, estamos os dois condenados a passar a eternidade neste maldito deserto!~~"É claro, pode ser visto como uma solução esperta para todos os nossos problemas. Afinal, nem esse tal Guardião ia querer Britannia agora!"*
+0417|2|"Senti a passagem dos restos de Exodus para fora deste reino. Isso tirou um grande peso dos meus ombros. E assim, Avatar, não posso deixar este feito sem recompensa. Ajoelha-te, por favor, meu amigo." Lord British estende as mãos enquanto obedeces à sua ordem.
+0417|3|tremor
+0417|4|Irmandade
+0417|5|adeus
+0417|6|ofício
+0417|7|nome
+0417|8|Orbe das Luas
+0417|10|curar
+0417|11|O Guardião
+0417|12|Vês teu velho amigo Lord British, um pouco mais velho do que da última vez que o viste. Os olhos dele brilham ao te ver.~~"Bem-vindo, meu amigo", diz ele, abraçando-te. "Por favor. Conta-me o que te traz a Britannia! Ou, mais importante, o que te 'trouxe' aqui?"
+0417|13|Portal vermelho
+0417|14|"Sim,
+0417|15|?", pergunta Lord British.
+0417|16|Lord British ri. "O quê, estás brincando, Avatar? Não reconheces teu velho amigo?"
+0417|17|Lord British revira os olhos. "Precisamos mesmo dessa formalidade?" Ele ri, balançando a cabeça.
+0417|18|"Muito bem. Como bem sabes, sou o soberano de Britannia há algum tempo. Embora venha da tua terra natal, escolhi viver aqui."
+0417|19|terra natal
+0417|21|"Sei que faz muitos anos que não visito nossa Terra, mas decerto lembras que nós dois somos do mesmo tempo e lugar. E, como irmãos de origem, também deves lembrar que podes me pedir ajuda quando precisares."
+0417|22|ajuda
+0417|23|"Não te esqueças, Avatar, de que tenho o poder de te curar. Essa é uma magia que ainda parece funcionar para mim. E provavelmente poderia te dar algum equipamento e um grimório."
+0417|24|grimório
+0417|25|equipamento
+0417|26|"A situação do reino não poderia ser mais próspera. Percebes que estiveste longe por 200 anos britanianos?" Lord British balança um dedo para ti.~~ "Tenho certeza de que teus amigos lamentaram tua ausência. É uma pena que tenhas ficado longe tanto tempo! Mas... estou muito feliz em te ver. Britannia é próspera e abundante. Olha ao redor. Explora o castelo recém-reformado. Viaja pelas terras. A paz reina em toda parte.~~"Sim, Britannia nunca esteve melhor. Bem, quase nunca."
+0417|27|quase nunca
+0417|28|castelo
+0417|29|amigos
+0417|30|magia
+0417|31|"Bem, as 'coisas' vão de fato bem. São as 'pessoas' que me preocupam.~~"Há algo errado em Britannia, mas não sei o que é. Algo paira sobre a cabeça do povo britaniano. Eles estão infelizes. Dá para ver nos olhos deles. Nada une a população, pois há paz há muito tempo.~~"Talvez possas descobrir o que está acontecendo. Imploro que andes entre o povo. Observa-os nas tarefas do dia a dia. Fala com eles. Trabalha com eles. Parte o pão com eles. Talvez precisem de alguém como o Avatar para se interessar por suas vidas."
+0417|32|Contas como um Portal Lunar vermelho apareceu atrás da tua casa e misteriosamente te levou a Trinsic.~~A testa de Lord British se franze enquanto falas. Por fim, ele diz: "Não enviei o Portal Lunar vermelho para te buscar. Alguém ou algo deve ter ativado aquele Portal. E isso é realmente estranho, pois temos tido problemas com os Portais Lunares ultimamente. Na verdade, temos tido problemas com a magia em geral!"
+0417|33|Portais Lunares
+0417|34|"O meu não funciona desde que começaram os problemas com a magia. Na verdade, nenhum Portal Lunar funciona de forma confiável há um bom tempo!
+0417|35|"Trouxeste teu Orbe das Luas?"
+0417|36|"É mesmo? Onde está? Não o tens contigo!
+0417|37|"Entendo.
+0417|38|"Hmmm. Talvez estejas preso em Britannia. Toma. Por que não tentas o meu? Vou emprestá-lo a ti. Talvez funcione contigo. Mas toma cuidado. Os Portais Lunares se tornaram perigosos."
+0417|39|Lord British te entrega seu Orbe das Luas.
+0417|40|"Tuas mãos estão cheias demais para pegar o Orbe!"
+0417|41|"Sim, foi redecorado desde tua última visita. Os arquitetos e operários fizeram um trabalho esplêndido."~~O soberano se inclina para ti com cara azeda.~~ "O único defeito em todo o complexo é aquele maldito berçário!"
+0417|42|berçário
+0417|43|"Não chego perto daquele lugar! Reis e fraldas sujas não combinam. O Grande Conselho me convenceu a criar o berçário depois que vários funcionários começaram a ter família. Embora provavelmente fosse necessário, vou fingir que não existe!"
+0417|45|"Não vou lá há muitos anos. Aconteceu alguma coisa?"
+0417|46|nada de mais
+0417|47|um assassinato
+0417|48|"Pois é. Então parece que Trinsic não mudou muito desde que a vi pela última vez." Os olhos dele brilham.
+0417|49|"Assassinato? Em Trinsic?" O soberano parece preocupado.~~"Não ouvi nada a respeito. Estás investigando?"
+0417|50|"Muito bem. Agrada-me que te preocupes com meu povo."
+0417|51|"Ah, mas talvez devesses!"
+0417|52|O rei faz uma pausa. "Agora que falaste nisso, recebi relatos de outros assassinatos parecidos nos últimos meses. Na verdade, houve um aqui em Britain, há três ou quatro anos. O corpo foi mutilado de forma ritual. Ao que parece, há um assassino enlouquecido à solta. Mas não tenho dúvida de que alguém como tu, Avatar, pode encontrá-lo!"
+0417|53|assassino
+0417|54|ritual
+0417|55|"Não me lembro de muitos detalhes. Deves perguntar a Patterson, o prefeito da cidade. Ele talvez se lembre de mais."
+0417|56|"Isso, é claro, é apenas uma suposição minha. Mas é tudo o que temos. A menos que já tenhas descoberto alguma informação útil?"
+0417|57|Gancho
+0417|58|Joia da Coroa
+0417|59|"É um grupo de cidadãos extremamente útil e produtivo. Com certeza deves visitar a Sede da Irmandade aqui em Britain e falar com Batlin. A Irmandade fez muitas boas ações por toda Britannia, como alimentar os pobres, educar e ajudar os necessitados e promover a boa vontade e a paz."
+0417|60|Sede
+0417|62|"Sim, fica perto do castelo, a sudoeste. Logo ao sul do teatro."
+0417|63|"É um druida que fundou a Irmandade há cerca de vinte anos. É muito inteligente, um ser humano caloroso e gentil."
+0417|64|"Um homem com um gancho?" O rei coça o queixo.~~"Não, não me lembro de ter conhecido um homem com um gancho."
+0417|65|"Receio não poder saber de cada navio que passa pelos nossos portos. Deves consultar Clint, o Construtor Naval, se ainda não o fizeste."
+0417|66|"Deves estar falando de Iolo, Shamino e Dupre, é claro."
+0417|70|"Tenho visto nosso amigo raramente ao longo dos anos. Pelo que sei, ele tem passado a maior parte do tempo em Trinsic."
+0417|71|"Olá, Iolo! Como vais?"*
+0417|72|"Vou bem, meu soberano! É bom te ver!"*
+0417|73|"Aquele patife não aparece com frequência, embora eu saiba que passa a maior parte do tempo em Britain ultimamente!"
+0417|74|"O que tens a dizer em tua defesa, Shamino?"*
+0417|75|"Minhas desculpas, milorde", diz Shamino.*
+0417|76|"Que história é essa de uma mulher? Uma atriz? Hmmmm?"*
+0417|77|Shamino enrubesce e arrasta os pés.*
+0417|78|"Eu bem que desconfiava!", diz o soberano, rindo.
+0417|79|"Não vejo aquele desde que o sagrei cavaleiro. Típico: faço um favor ao homem e ele desaparece! Ouvi dizer que talvez esteja em Jhelom."
+0417|80|"Por onde andaste, Sir Dupre?"*
+0417|81|"Ah, por aqui e por ali, milorde", responde o lutador.*
+0417|82|"Tenho pouquíssimos amigos da nossa terra natal aqui em Britannia. Deves fazer questão de me visitar mais vezes! Principalmente agora que és cavaleiro!"*
+0417|83|"Se assim desejas, milorde", diz Dupre, com uma mesura.*
+0417|85|"Um lugar bem violento, pelo que dizem. Faz tempo que não tenho o prazer de visitá-lo."
+0417|86|"Algo está errado. A magia não funciona há muito tempo. Até para criar comida com magia tenho dificuldade! Deve ter algo a ver com o éter mágico.~~"Há quem diga que a magia está morrendo, com o problema dos Portais Lunares e a situação de Nystul. Começo a suspeitar que tenham razão!"
+0417|87|Lord British te estuda por um momento.
+0417|88|"Talvez a magia funcione muito melhor contigo. Não estás há muito tempo em Britannia. Pode ser que o que afetou a magia ainda não tenha te atingido. Por favor, tenta. Há um grimório guardado com o resto do teu equipamento."
+0417|90|"Hã... tenta falar com ele."
+0417|91|O rei abaixa a voz.~~"Ele anda agindo de modo estranho, não é? Algo aconteceu com a mente dele. Parece que não consegue mais se concentrar na magia."
+0417|92|"Ele está começando a agir de modo bem mais normal."
+0417|93|"Os Portais Lunares não estão funcionando! Não podemos usá-los como antes. Além de defeituosos, são de fato perigosos! Um dos meus sábios de confiança usou meu próprio Orbe das Luas para viajar ao Santuário da Humildade, e seu corpo se despedaçou ao entrar no portal! Se ao menos aquele mago de Cove não tivesse enlouquecido!"
+0417|95|mago louco
+0417|96|O soberano se inclina e fala baixinho.~~"Há um mago louco em Cove chamado Rudyom. Lembras dele? Rudyom trabalhava com uma substância mágica chamada 'pedra-negra'. Antes de enlouquecer, afirmou que esse mineral poderia resolver os problemas dos Portais Lunares. Sugiro que vás a Cove e o encontres. Tenta descobrir o que ele fazia com essa pedra-negra. Pode ser nossa única esperança."
+0417|98|"Era um mago brilhante e respeitado. Mas algo aconteceu com ele nos últimos anos. Parece que ficou completamente senil."
+0417|99|De repente, algo desperta a memória de Lord British. "Será que há ligação entre o que houve com Rudyom e o que acometeu Nystul?"
+0417|100|"Decerto lembras de Cove. É uma cidade muito agradável a leste de Britain. Bem tranquila."
+0417|101|"Não sei de nenhum 'Guardião'. Tens certeza de que ele existe mesmo? Deves investigar mais."
+0417|102|"Sim, tenho um grimório guardado com o resto do equipamento."
+0417|103|"Podes usar qualquer equipamento meu. Eu o guardo em um depósito trancado aqui no castelo. Encontrarás a chave no meu gabinete."
+0417|104|gabinete
+0417|105|depósito
+0417|106|"Tenho certeza de que consegues encontrá-la."~~O soberano sorri com astúcia. "Considera isso uma espécie de jogo!"
+0417|107|"Fica na ala oeste do castelo."
+0417|108|Lord British ouve tua história sobre Weston e parece preocupado.~~"Não me lembro deste caso. Deixa-me verificar... Hmmm..." Ele examina depressa um grande pergaminho.~~"Preso pelo roubo de uma maçã dos Pomares Reais... Absurdo! Alguém deve ter usurpado minha autoridade. Considera este homem perdoado. Uma investigação começará imediatamente sobre as circunstâncias da prisão e sobre esse tal Figg. Meus agradecimentos, Avatar."
+0417|109|Lord British te olha com gravidade. "Os alicerces de Britannia foram abalados com o surgimento de uma ilha. Esse evento não foi um desastre ao acaso, teve intenção feiticeira."
+0417|110|ilha
+0417|111|. Senti uma grande perturbação no éter quando esta ilha emergiu do mar. A ilha é nada menos que a Ilha do Fogo, onde derrotaste o Exodus, a Cria do Inferno."
+0417|113|Ilha do Fogo
+0417|115|, deves saber que, quando criei os santuários das Virtudes, também pus nesta ilha três grandes santuários, dedicados aos Princípios da Verdade, do Amor e da Coragem.
+0417|116|Eles ficam dentro das muralhas do Castelo do Fogo. Nunca te revelei isso porque achei que estivessem perdidos para sempre quando a Ilha do Fogo misteriosamente afundou sob as ondas.
+0417|117|Os santuários são para uso exclusivo de um Avatar, e por isso será necessário um talismã para usá-los.
+0417|118|Os talismãs são guardados por provas que não devem ser problema para ti, se desejares buscar o conselho deles."
+0417|119|"Tua batalha com aquela estranha mistura de máquina e espírito agora é lendária. Toma cuidado se fores à ilha, pois os restos daquele ser agora estão em uma das câmaras do Castelo do Fogo."
+0417|120|"Adeus,
+0417|121|. Volta logo."*
+0417|122|"Eu te felicito e agradeço,
+0417|123|. Teus feitos continuam falando bem de ti."
+0418|1|adeus
+0418|2|ofício
+0418|3|nome
+0418|4|Vês teu velho amigo Nystul, agora um velho decrépito em trajes de mago. Ele parece perdido em pensamentos, muito longe dali.
+0418|5|"Eu te conheço?", pergunta Nystul.
+0418|6|"Sim, Avatar?", pergunta Nystul.
+0418|7|O mago parece confuso por um instante. "Meu nome é Nystul? Sim, é isso!"
+0418|8|"Ora, é Nystul!"
+0418|9|"Bem, eu costumava fazer bastante magia", diz ele, como quem se desculpa. "Pelo menos... -acho- que costumava. Há um homem chamado Lord British, eu acho. Trabalho para ele."
+0418|10|"Sou o mago pessoal de Lord British!"
+0418|12|magia
+0418|13|"Às vezes a magia funciona, às vezes não." Ele acena com a mão e deixa cair a varinha. "Opa!", exclama, abaixando-se para pegá-la.
+0418|14|"Tens certeza de que este homem não é o bobo da corte?"
+0418|15|"Enfim, como eu ia dizendo, hã, o que eu ia dizendo? Ah, sim. Magia. Ainda posso te vender alguns feitiços ou reagentes, se quiseres."
+0418|16|"A magia está bem melhor agora. Meus feitiços funcionam muito bem. Agradeço, Avatar, por purificares o éter. Tens interesse em feitiços ou reagentes?"
+0418|17|reagentes
+0418|18|feitiços
+0418|19|"Queres comprar alguns feitiços?"
+0418|20|"Ah. Deixa para lá, então."
+0418|21|"Queres comprar alguns reagentes?"
+0418|22|"Lorde quem? Estás falando daquele velho que às vezes senta no trono?"
+0418|23|"É o maior soberano que estas terras já conheceram, e tenho orgulho de servi-lo."
+0418|24|"Vamos a algum lugar?"*
+0418|25|"Adeus, Avatar. Volta logo para nos ver."*
+0419|1|Tens receio de conversar com aquele trapaceiro, Chuckles, mas decides falar mesmo assim.
+0419|2|adeus
+0419|3|ofício
+0419|4|nome
+0419|5|"Só falo se fores jogar O Jogo, meu bom", diz Chuckles.
+0419|6|Jogo
+0419|7|"Não dá para dar meu nome, ou vou contra a lei do Jogo!"
+0419|8|"Fui, sou e vou ser o Bobo da Corte! Dou pista a ti, se bem quis, mas por ora só jogo O Jogo."
+0419|9|pista
+0419|10|"Tens fé que vais jogar O Jogo?"
+0419|11|"Tens de jogar O Jogo para ter a pista!"
+0419|12|"Ops. Já dei uma a ti!"
+0419|13|"Tens de jogar O Jogo se vais falar a mim."
+0419|14|Explica
+0419|15|Sei o Jogo
+0419|16|Qual a lei?
+0419|17|Não sei
+0419|18|"Tens só que ver como é O Jogo e, já, pular nele!"
+0419|19|"Então só joga!"
+0419|20|Sei o Jogo
+0419|21|De que vão falar?
+0419|22|Sobre o que falar?
+0419|23|Vão falar de quê?
+0419|24|"Do que tu quer."
+0419|25|uma piada
+0419|26|tu
+0419|28|o tempo
+0419|29|tempo
+0419|30|"Por que falar de mim? Não há coisa mais boa para falar?"
+0419|31|janta
+0419|32|comida
+0419|33|moças
+0419|34|mulheres
+0419|35|"Não sei se dá para dar boa piada e jogar O Jogo! Vai ser duro! Hum. Ah! Tem uma! Por que a ave foi ao lado de lá da rua? Para ir ao lado em que não está!"
+0419|36|"Há tantas moças boas na bela vila! Ou é 'moças belas na boa vila'?" Chuckles dá de ombros.
+0419|37|"Há boa comida no bar! Já eu, como no chão do meu quarto!"
+0419|38|Tem bebida?
+0419|39|Tem carne no bar?
+0419|40|Cadê o Javali Azul?
+0419|41|Cadê a taberna?
+0419|42|"Lá dá para ter boa comida! Mas eu dou a ti boa -pista-!"
+0419|43|"Até mais, meu bom! Não vá esque... quer dizer, não vá perder o jeito de jogar O Jogo!"*
+0419|44|"Até já!"*
+0419|45|@Oi!@
+0419|46|@Vamos ao Jogo?@
+0419|47|@Vamos jogar O Jogo!@
+0419|48|Vamos dançar?@

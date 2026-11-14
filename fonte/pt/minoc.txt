@@ -1,0 +1,813 @@
+0408|1|adeus
+0408|2|ofício
+0408|3|nome
+0408|4|plantas
+0408|6|sair do grupo
+0408|7|entrar no grupo
+0408|8|Vês Julia, integrante do teu grupo de aventureiros em uma das tuas visitas anteriores a Britannia.
+0408|9|"É bom falar contigo novamente,
+0408|10|", saúda-te Julia.
+0408|11|"Já faz tanto tempo assim,
+0408|12|? Sou eu, Julia!"
+0408|13|"Desde que te acompanhei em tuas aventuras na última vez em que estiveste em Britannia, tornei-me a funileira de Minoc. Conserto coisas para o povo da cidade. Mas meus deveres e obrigações não são tão urgentes a ponto de me impedir de entrar no grupo contigo de novo, se assim desejares. Afinal, quando estás em Britannia, geralmente vens consertar coisas muito importantes e ajudar a pôr o mundo em ordem."
+0408|15|funileira
+0408|16|"Agora não é a hora apropriada para um reencontro alegre,
+0408|17|. Esta cidade foi tocada por um mal misterioso. Houve assassinatos em Minoc."
+0408|18|assassinatos
+0408|19|"Não é bem o que desejo fazer pelo resto da vida. Não tenho paciência para ser uma funileira de verdade. Se me perguntasses, eu diria que já me sacrifiquei o bastante!"
+0408|20|"Bem... Está certo. Mas não gostei de me mandares embora!"
+0408|21|"Sim! Será um prazer!"
+0408|25|"Acho que já tens viajantes suficientes para um só grupo."
+0408|26|"Tens certeza de que queres que eu saia do grupo?"
+0408|27|"Queres que eu espere aqui ou devo ir para casa?"
+0408|28|ir para casa
+0408|29|esperar aqui
+0408|30|"Muito bem. Esperarei aqui até que voltes."*
+0408|31|"Ora! Pois bem, se é o teu desejo, eu vou embora!"*
+0408|32|"Então ficarei."
+0408|33|"É terrível o que está acontecendo em nossa cidade, estes assassinatos. Minoc já foi um lugar seguro e tranquilo."
+0408|34|seguro e tranquilo
+0408|35|"Bem, ao menos seguro, se não necessariamente tranquilo. Principalmente com todo o alvoroço causado por Owen e seu monumento."
+0408|36|monumento
+0408|38|"Owen é o nosso construtor naval local. Francamente, acho que ele tem algo de tolo."
+0408|39|"A Irmandade queria erguer uma estátua de Owen. Assim poderiam usá-lo como exemplo do sucesso da filosofia da Irmandade. Isso também aumentaria os negócios de Owen a ponto de desequilibrar a economia local e levar a Guilda dos Artistas à falência!"
+0408|40|"E teria funcionado se não tivesses posto um fim aos planos deles."
+0408|41|"Frederico e Tania foram mortos na serraria de Minoc de maneira muito macabra."
+0408|42|macabra
+0408|43|Frederico e Tania
+0408|44|"Frederico era o líder dos ciganos, e Tania era sua esposa. Viviam fora da cidade. Não sei mais nada sobre eles."
+0408|45|"A maneira como Frederico e Tania foram assassinados sugere um assassinato ritual. Pelo que tenho ouvido, é semelhante a um com que te deparaste em Trinsic e a outro que ocorreu em Britain há algum tempo. É um mistério muito intrigante."
+0408|46|"Posso vê-las?" Ela examina cada linha das plantas com cuidado. "Estes projetos são defeituosos. Navios construídos com estas especificações vão virar e afundar com facilidade. Devias mostrar estas plantas ao Prefeito."
+0408|47|"Karl tem as plantas dos navios que Owen construiu e que afundaram?! Eu gostaria muito de vê-las. Talvez eu pudesse ajudar a descobrir por que essas tragédias ocorreram."
+0408|48|"Talvez devêssemos procurar Iolo e chamá-lo para se juntar a nós também."
+0408|49|"Olá, Iolo."*
+0408|50|"É um prazer ver-te novamente, Julia."*
+0408|51|"Talvez devêssemos procurar Shamino e chamá-lo para se juntar a nós também."
+0408|52|"Olá, Shamino!"*
+0408|53|"Oh, Julia! Que bom que vais te juntar a nós de novo!"*
+0408|54|"Talvez devêssemos procurar Sir Dupre e chamá-lo para se juntar a nós também."
+0408|55|"Mais uma vez nossos caminhos se cruzam, Sir Dupre!"*
+0408|56|"Julia! Eu estava mesmo me perguntando se tornaríamos a ver-te!"*
+0408|57|"Bem, já não precisas mais te perguntar, Dupre."*
+0408|59|, só entre ti, eu e o poste, é melhor tomares cuidado com Julia. Ela tem um gênio forte."*
+0408|60|"E quem é este belo rapazinho?"
+0408|61|"Meu nome é Spark, milady."*
+0408|62|"Ele é uma graça! E tão bem-educado!"
+0408|63|Spark fica vermelho como um pimentão.
+0408|64|"Adeus,
+0451|1|"Está na hora de a cerimônia começar", diz Elynor.
+0451|2|adeus
+0451|3|ofício
+0451|4|nome
+0451|5|Elizabeth e Abraham
+0451|7|candelabro
+0451|8|Vês uma mulher cujos modos cultos trazem um toque de arrogância.
+0451|9|"Estás falando comigo,
+0451|10|?", pergunta Elynor.
+0451|11|Ela endireita os ombros e te olha nos olhos.~~"Sou Elynor."
+0451|12|"Sou a conselheira-chefe da filial da Irmandade aqui em Minoc. Somos uma sociedade de buscadores espirituais, dedicados a alcançar nosso potencial mais elevado, promovendo o mérito, a unidade e a confiança em nossos irmãos.
+0451|13|"Talvez desejes te juntar à nossa Irmandade?"
+0451|14|"Este é de fato um grande dia para a Irmandade! Procura Batlin em Britain. Ele é o nosso fundador. Uma honra tão grande quanto a aceitação do Avatar na Irmandade deve ser reservada exclusivamente a ele."
+0451|15|"Vejo pelo olhar em teus olhos que te falta coragem para dar este passo vital em tua vida. Talvez um dia em breve estejas pronto."~~Ela te olha de cima a baixo. "Veremos..."
+0451|16|"Ah... mas já sabes de tudo isso."
+0451|17|"Agora me lembro de uma mensagem que Batlin me enviou. Eu estava te esperando. Foste enviado para entregar nosso pacote. Podes entregá-lo agora."
+0451|18|entregar
+0451|19|Elynor nota teu medalhão. "Não acho que já devesses usar o medalhão. Ainda não foste devidamente iniciado na Irmandade! Receio que terei de informar Batlin da tua falsidade!"
+0451|20|Irmandade
+0451|22|"Escolheste um momento muito impróprio para puxar conversa fiada. Talvez te interesse saber que dois assassinatos foram descobertos nesta serraria!"
+0451|23|assassinatos
+0451|24|"Devemos nos esforçar para deixar essa história dos assassinatos para trás. Minoc logo será conhecida em toda Britannia como uma cidade onde se constroem navios majestosos. Até mesmo uma estátua será erguida no centro da cidade em honra ao nosso construtor naval, Owen. Ele é um membro habilidoso e estimado de nossa comunidade e, claro, membro da Irmandade."
+0451|26|"A nossa não é uma cidade grande como Britain, mas é amplamente conhecida como centro de comércio e por sua mina. O leve constrangimento do legado de Owen desaparecerá com o tempo."
+0451|27|"Entristece-me a perda de vidas, mas não posso dizer que estou surpresa. Frederico e Tania eram pessoas hostis. O mesmo se pode dizer da maioria dos ciganos. Não tenho nada contra eles pessoalmente, é claro."
+0451|28|ciganos
+0451|29|hostis
+0451|30|Joia da Coroa
+0451|31|Gancho
+0451|32|Mostras o pacote e o estendes diante de Elynor. Os olhos dela vão de ti para o pacote e voltam para ti.~~"Certamente recebeste instruções para não abrir o pacote. Abriste-o mesmo assim?"
+0451|33|"Sabes muito bem que foste instruído a entregar o pacote fechado. Como membro da Irmandade, compreendes que devemos ser dignos das recompensas que buscamos. Como violaste a confiança de Batlin, perdeste o direito a qualquer pagamento. Ele será informado desta indiscrição e não ficará contente."~~Ela tira a caixa das tuas mãos.
+0451|34|"Bobagem. O pacote ainda está perfeitamente lacrado." Ela te encara, desconfiada.~~"Não sei por que escolheste dizer que foi aberto, mas precisas aprender melhor a confiar em teu irmão. Como a caixa ainda está intacta, receberás tua recompensa, mas tuas ações serão relatadas. Tem cuidado, meu irmão."
+0451|35|Ela te entrega 50 moedas de ouro.
+0451|36|"Não consegues carregar tua recompensa! Ora, tuas viagens têm sido mesmo proveitosas. Pois bem, terás de passar por mais uma prova. Devolve-me a caixa lacrada quando puderes carregar o ouro extra, e receberás o que mereces."
+0451|37|Ela inspeciona o interior da caixa.~~"Ah, ótimo. O conteúdo, ao menos, ainda está intacto. O culpado foi apenas vítima da própria curiosidade, e não um verdadeiro ladrão."~~Ela te olha de cima a baixo. "É bem possível que ainda aprendas a ser um membro digno de nossa ilustre Irmandade. Veremos."
+0451|38|Ela inspeciona o interior da caixa.~~"Vejo que o conteúdo da caixa sumiu. Ou és um ladrão ou, no mínimo, pouco diligente em teu dever de mensageiro. De um jeito ou de outro,
+0451|39|, a caixa foi roubada!"~~Ela te olha de cima a baixo. "Batlin será informado deste... desdobramento."
+0451|40|Elynor pega o pacote das tuas mãos.~~"Fizeste muito bem. Agora, como prometido, aqui está teu pagamento."
+0451|41|Elynor pega o pacote de ti. Ao examiná-lo, percebe imediatamente que foi aberto.~~"^
+0451|42|! A caixa está aberta! Certamente alguém tão diligente quanto tu não teria sido roubado?"
+0451|43|Ela inspeciona o interior da caixa.~~"Ah, ótimo. O conteúdo, ao menos, ainda está intacto. O culpado foi apenas vítima da própria curiosidade, e não um verdadeiro ladrão."~~Ela te olha de cima a baixo. "É bem possível que ainda aprendas a ser um membro digno de nossa ilustre Irmandade. Veremos."~~Ela funga. "Isto, é claro, será relatado a Batlin."
+0451|44|Olhando lá dentro, ela é tomada por um acesso de raiva. "Parece que foste roubado. Obviamente, como falhaste na responsabilidade que Batlin te confiou, não receberás pagamento algum."~~"Batlin será informado desta indiscrição."
+0451|45|"Não o tens contigo neste momento? Não serás pago até que o entregues em minhas próprias mãos. Espero que o tenhas escondido em um lugar seguro."
+0451|46|"Ele é um exemplo clássico de como a Irmandade faz uma enorme diferença na vida de uma pessoa. Antes de entrar para a Irmandade, não tinha confiança e estava prestes a largar seu ofício. Agora está prestes a ser reconhecido como o melhor em sua arte no mundo inteiro."
+0451|47|Elynor revira os olhos. "Ah, por favor!", diz ela, exasperada. "Não me preocupo com gente como ele hoje em dia."
+0451|48|"Frederico e Tania tratavam todos os membros de nossa Irmandade como se fôssemos leprosos. Frederico, em particular, costumava intimidar nossos membros. Sabes que é de conhecimento geral que somos pacifistas. Ele tinha fama de cruel, até entre o próprio povo. Não surpreende que tenha tido um fim violento."
+0451|49|"A Irmandade é muito respeitada em Minoc. Ora, até o próprio Prefeito é membro. Eu mesma o trouxe para a Irmandade. Foi o primeiro novo membro de nossa filial local. Gregor, o líder da Irmandade aqui, dirige a Companhia Britaniana de Mineração. Muitos membros da Irmandade passam por Minoc."
+0451|50|"Acabaste de te desencontrar deles! Estavam aqui arrecadando fundos. Seguiram para Paws a fim de visitar nosso Abrigo lá."
+0451|51|"Não vi Elizabeth nem Abraham desde a última vez que estiveram aqui."
+0451|52|O Cubo vibra. "Gancho mora em algum lugar de Buccaneer's Den. Não sei onde."
+0451|53|"Um homem com um gancho? Tenho certeza de que me lembraria de ter visto alguém assim, e tenho absoluta certeza de que isso não corresponde à descrição de nenhum membro da Irmandade com quem esta filial já tenha tido contato."
+0451|54|O Cubo vibra. "Esse é o navio do Gancho. Faz algum tempo que não o vejo."
+0451|55|"Muitos navios vêm e vão em nosso porto movimentado. Não sei de nenhum navio específico. Talvez devas perguntar a Owen."
+0451|56|"Ousas espionar a mim e a Gregor enquanto compartilhamos nossos momentos juntos?! Não tens decência?! Gregor e eu temos direito à privacidade tanto quanto quaisquer amantes!"
+0451|57|O Cubo vibra. "O candelabro foi deixado no local do assassinato por engano. Gancho e Forskis estão ficando descuidados."
+0451|58|"Sim, a Irmandade encomendou a Xanthia a criação de um candelabro como o que descreves. O desenho incorpora nossos três preceitos: 'U' de Unidade, 'C' de Confiança e 'M' de Mérito."
+0451|59|Contas a Elynor que ele foi encontrado no local do assassinato. Elynor demonstra surpresa.
+0451|60|"Não consigo imaginar por que estava lá. Alguém deve estar tentando incriminar a Irmandade!"
+0451|61|Ela pensa por um momento.
+0451|62|"Se me perguntasses, eu apostaria que Frederico e Tania foram assassinados pelo próprio povo, e que outro cigano pôs o candelabro no local para nos incriminar. Esses ciganos matariam a própria mãe se isso lhes rendesse um pouco de ouro!"
+0451|63|"Montaram acampamento a sudeste da cidade. Perto da serraria. Isso é suspeito, não achas?"
+0451|64|"Tenho a sensação de que nos veremos de novo."*
+0452|1|Gregor está ocupado concentrando-se na reunião da Irmandade e não pode falar agora.*
+0452|2|"Não tenho tempo para conversa fiada! Preciso ir à reunião da Irmandade! Estou atrasado!"*
+0452|3|adeus
+0452|4|ofício
+0452|5|nome
+0452|7|Vês um velho cuja índole dominadora combina com o físico calejado de seu corpo idoso.
+0452|8|"Estás falando comigo?", Gregor franze a testa.
+0452|9|"Meu nome é Gregor."
+0452|10|"Estou no comando da filial de Minoc da Companhia Britaniana de Mineração."
+0452|11|Mineração
+0452|13|"Estás com febre,
+0452|14|? Não percebes por que nos reunimos neste lugar? É vergonhosa a tua indiferença diante de tamanha tragédia!"
+0452|15|assassinatos
+0452|16|"Nossa cidade é um grande centro de comércio em Britannia e um lugar de mudança social."
+0452|17|mudança social
+0452|18|comércio
+0452|19|"A Companhia Britaniana de Mineração produz uma grande variedade de minerais essenciais para a continuidade do progresso em Britannia."
+0452|20|"Aqui em Minoc temos uma das maiores operações de mineração de Britannia, uma serraria, uma estalagem, a Guilda dos Artistas e um construtor naval."
+0452|21|construtor naval
+0452|22|Guilda dos Artistas
+0452|23|estalagem
+0452|24|serraria
+0452|25|"Aqui em Minoc estamos erguendo um monumento ao nosso bom construtor naval Owen, um mestre artesão cujo nome logo será conhecido em toda Britannia. Também temos uma filial muito ativa da Irmandade."
+0452|26|Irmandade
+0452|27|monumento
+0452|28|"Um negócio antigo e lucrativo. Uma pena que vá ficar mais conhecido pelos assassinatos cometidos lá do que pelo belo trabalho que realiza."
+0452|29|"A Rolha Xadrez é famosa por seu caráter rústico e sua atmosfera. É um ótimo lugar. Não te deixes afastar por sua aparente sujeira."
+0452|30|"A Guilda dos Artistas é um pequeno grupo de artesãos que se juntaram para vender suas quinquilharias. Orgulham-se de ser os dissidentes locais de tudo."
+0452|31|"Talvez eu já tenha mencionado Owen, o construtor naval. Ele constrói os melhores navios que já navegaram."
+0452|32|"Ajudei a organizar as coisas com o Prefeito Burnside para que o monumento fosse construído."
+0452|33|"Será imenso e feito com o melhor minério da nossa mina."
+0452|34|"Eles fizeram um bem imensurável a Minoc, ajudando a combater a desunião que pode assolar uma cidade como a nossa, onde tanta gente é obcecada pelo ganho financeiro."
+0452|35|"É terrível! Os ciganos Frederico e Tania foram encontrados assassinados na serraria de William!"
+0452|36|"Deixa-nos em paz, maldito sejas! Elynor e eu nos amamos e queremos ficar a sós! Vai procurar tuas emoções baratas em outro lugar!"
+0452|37|"Segue teu caminho, então."*
+0453|1|adeus
+0453|2|ofício
+0453|3|nome
+0453|6|assassinatos
+0453|8|Vês uma jovem e fascinante cigana com olhos sábios que parecem enxergar a alma.
+0453|9|"Desejas falar comigo novamente?", pergunta Margareta.
+0453|10|"Muito bem."
+0453|11|"Muito bem."*
+0453|12|"Margareta, ao teu dispor", diz ela lentamente.
+0453|13|A cigana abre um leve sorriso. "Ler o teu destino."
+0453|14|destino
+0453|15|"Eu sabia que isso ia acontecer. Eu avisei Frederico. Ele não quis ouvir."
+0453|16|"Ele era meu cunhado. A morte dele me deixa muito triste."
+0453|17|marido
+0453|18|"Ela era a esposa de Frederico, mas já sabes disso, não? Era uma boa mulher."
+0453|19|Margareta fica em silêncio por um momento.~~"Ele foi desencaminhado. É uma infelicidade que só vá perceber seu erro como resultado da morte dos pais."
+0453|20|erro
+0453|21|desencaminhado
+0453|22|"Há muitos, muitos outros como Sasha que foram desencaminhados. Para eles, não vejo futuro."
+0453|23|"Sabes o que quero dizer.
+0453|24|"Tu mesmo és membro."
+0453|25|"A Irmandade."
+0453|26|Irmandade
+0453|27|Margareta vê teu medalhão e ergue os olhos.
+0453|28|"Vejo que estás usando um dos medalhões deles, mas não és realmente um membro, és? Cuidado - há aqueles na Irmandade que verão através do teu disfarce."
+0453|29|"Logo serás esclarecido sobre a verdadeira natureza deles."
+0453|30|"Aprenderás mais sobre eles no devido tempo."
+0453|31|"Jergi é meu marido, é claro. Agora ele carrega o peso de guiar o povo cigano nestes tempos difíceis."
+0453|32|"Adeus. Vai em paz."*
+0454|1|adeus
+0454|2|ofício
+0454|3|nome
+0454|4|Vês um jovem rapaz cigano. Ele usa um medalhão da Irmandade. Seus olhos estão baixos e sua expressão é de profunda tristeza.
+0454|5|Sasha ergue os olhos. "Bom dia para ti,
+0454|7|"Meu nome é Sasha."
+0454|8|"Sou jovem demais para ter um ofício. Sou cigano, assim como meus pais eram ciganos. Também sou membro da Irmandade."
+0454|9|Irmandade
+0454|10|ciganos
+0454|11|pais
+0454|12|"Meus pais - Frederico e Tania - foram assassinados. Não sei por que alguém iria querer fazer mal a eles." As palavras saem embargadas da garganta do rapaz. De repente, ele é dominado pelo luto e não consegue mais falar.
+0454|13|assassinatos
+0454|14|"Aconteceu na serraria de Minoc."
+0454|15|"Na última semana estive longe de casa trabalhando para a Irmandade."
+0454|16|filosofia
+0454|17|"Voltei para ficar com Margareta e Jergi e chorar a morte dos meus pais. Eles não aprovaram minha entrada na Irmandade, mas sei que se preocupavam por amor a mim, assim como eu os amava."
+0454|20|"Ela é muito sábia e sabe de muitas coisas, mas quando lhe perguntei se eu devia voltar para a Irmandade ou ficar com eles, ela não me respondeu."
+0454|21|"Ele era irmão do meu pai. É um homem bom e sábio. Agora é o líder do nosso povo. Ele fará o que for certo para nós."
+0454|22|"Talvez devesses falar com ele."
+0454|23|O rapaz assente estoicamente e se vira.*
+0455|1|adeus
+0455|2|ofício
+0455|3|nome
+0455|4|Vês um belo artesão de olhar intenso e penetrante.
+0455|5|Gladstone aperta tua mão, e sentes um leve vestígio de argila de escultor grudado na palma dele. Embora mal te conheça, trata-te como um velho amigo.
+0455|6|"Meu nome é Gladstone,
+0455|7|. Ao teu dispor."
+0455|8|"Sou soprador de vidro e escultor. Faço principalmente garrafas e tigelas. Mas ao longo da vida também construí todo tipo de estatuária em vidro."
+0455|10|Guilda dos Artistas
+0455|11|vidro
+0455|12|Os olhos do homem te estudam por um momento. "Não sabes o que aconteceu? William, nosso serrador local, encontrou dois ciganos assassinados em sua serraria."
+0455|13|assassinatos
+0455|14|"Há um comércio ativo aqui em Minoc, suficiente para manter a Guilda dos Artistas financeiramente solvente. Mas nas últimas semanas passei a temer que não consigamos mantê-la por muito mais tempo. Ao contrário da Irmandade ou do monumento de Owen, não temos muito poder político. Agora, outros acontecimentos fazem nossos problemas parecerem menos importantes."
+0455|15|acontecimentos
+0455|16|poder
+0455|17|monumento
+0455|18|Irmandade
+0455|19|"A Guilda dos Artistas é taxada sem piedade pelo Conselho Tributário Britaniano. Mesmo em nosso melhor ano é uma luta fechar as contas. Parece que não somos considerados importantes o bastante para termos uma chance justa."
+0455|20|"Certamente ouviste falar dos assassinatos de Frederico e Tania?!"
+0455|21|"A Guilda dos Artistas é um grupo de artesãos locais. Vendemos nossas mercadorias aqui em Minoc. Embora sejamos organizados como uma guilda de membros iguais, sou provisoriamente o líder da Guilda."
+0455|22|"Estremeço só de pensar que atos tão vis sejam cometidos tão livremente em nossa bela cidade. Estás investigando o caso? Desejo-te todo o sucesso para rastrear o culpado. Mal conhecia Frederico ou Tania, mas conheci o filho deles, Sasha, uma vez."
+0455|24|"Ele fez amizade com Seara e passou a noite conosco uma vez. Parecia um bom rapaz, mas mal orientado."
+0455|25|"Não nos damos muito bem com essa gente. Acredito que fomos extraoficialmente marcados como inimigos da Irmandade desde que todos os membros da Guilda dos Artistas recusaram o convite de Elynor para entrar. Eles não gostam de nós porque nos consideram avessos à Unidade."
+0455|26|"Tu nos consideras teus inimigos?"
+0455|27|"Então sai da minha frente! Não desejo falar contigo!"
+0455|28|"Então te darei o benefício da dúvida por enquanto. Mas sabe que faço o que for preciso para proteger nossa Guilda."
+0455|29|"Owen, o construtor naval, encomendou uma estátua de si mesmo para ser erguida no centro da cidade. A Guilda dos Artistas decidiu não ter nada a ver com essa tolice, é claro. Mas só a notícia dessa estátua já se espalhou, e agora chegam encomendas de toda Britannia. Mercadores querem ter um navio construído pelo 'famoso' Owen, mestre construtor naval de Minoc."
+0455|30|estátua
+0455|31|"Ah, sim, isso me lembra! Receio não poder conversar por muito tempo. Há, afinal, aquela laje vazia no centro da cidade sem nada em cima agora. O Prefeito nos encomendou a criação de algo para preencher o espaço vazio. Não quero adiantar nada sobre isso, exceto que vai ser maravilhoso. Vai demorar um bom tempo para ficar pronto, mas quando estiver, espero que possas voltar a Minoc para vê-lo. Em tempos melhores, quem sabe. Adeus, então."*
+0455|32|"Receio que tenhamos calculado terrivelmente mal ao pensar que, se boicotássemos a estátua, ela não seria construída. Parece que toda a falação em torno dela transformou Owen numa espécie de lenda bizarra por estas bandas, e a maldita estátua nem sequer foi erguida ainda! Mas isso, receio, não é o pior da situação."
+0455|33|pior
+0455|34|"Assim que a estátua for erguida, as encomendas de construção naval certamente aumentarão ainda mais! Não vai demorar muito até que todo o comércio local seja afetado por isso. Owen comprará mais dos recursos locais, o que fará os preços subirem, principalmente na serraria, e isso certamente levará a Guilda dos Artistas à falência."
+0455|35|"Lamento não ter nenhuma obra minha à venda no momento. Como nossos outros artistas, tenho um acúmulo de encomendas que me manterá ocupado no futuro próximo. Mas há vários exemplos do meu trabalho, dos quais muito me orgulho, em exposição no Salão da Guilda. Se tiveres interesse, por favor, dá uma olhada neles."
+0455|36|"Boa viagem, meu amigo."*
+0456|1|Vês uma mulher alegre, de olhos brilhantes e cabelos loiros.
+0456|2|"Olá novamente,
+0456|3|", diz Xanthia.
+0456|4|adeus
+0456|5|ofício
+0456|6|nome
+0456|7|"Olá, meu nome é Xanthia."
+0456|8|"Sou membro da Guilda dos Artistas em Minoc. Faço e vendo candelabros."
+0456|9|candelabros
+0456|11|Guilda dos Artistas
+0456|12|"Se não te importares, talvez possamos nos conhecer melhor em uma ocasião mais sociável! Duas pessoas foram assassinadas recentemente lá na serraria de William! Esta dificilmente é a hora para conhecer alguém!"
+0456|13|assassinatos
+0456|14|"Somos uma guilda de artistas e artesãos unidos pelo bem comum e dedicados ao avanço das artes, bem como a mostrar a outros artistas que é possível viver exclusivamente do próprio esforço sem sacrificar a criatividade."
+0456|15|"Faço candelabros simples, mas às vezes aceito encomendas, fazendo peças mais específicas. Fui contratada pela Irmandade para fazer os candelabros de todos os salões da Irmandade."
+0456|16|Irmandade
+0456|17|"Elynor, a líder da filial local da Irmandade, mostrou-me um desenho do símbolo da Irmandade, e baseei o projeto do meu candelabro nisso."
+0456|19|candelabro no local
+0456|20|"Sim, ela é uma ótima recrutadora. Ora, conseguiu fazer Burnside, nosso Prefeito, entrar, assim como Gregor, o diretor local da Companhia Britaniana de Mineração, e Owen, nosso construtor naval. Ele logo ficará famoso, lamento dizer. Ela nunca me convidou para entrar, graças aos céus."
+0456|22|Descreves a Xanthia o candelabro encontrado na cena do crime. Os olhos dela se arregalam ao reconhecê-lo. "Sim, esse é um dos candelabros que fiz. Estava na serraria, no local do assassinato?"
+0456|23|Xanthia parece chocada. "Que horror! Juro que não sei como pode ter ido parar lá! Certamente devias perguntar a Elynor sobre isso!"
+0456|24|Ela te lança um olhar levemente irritado. "Bem, espero que não o tenhas roubado de Elynor."
+0456|25|"Com o sucesso da mina, Minoc é uma cidade próspera. Não é um lugar onde se esteja acostumado a ver assassinatos acontecerem. Um bom lugar para a nossa Guilda dos Artistas prosperar. Mas as coisas sempre foram difíceis para nós aqui. Agora temo que possam ficar piores."
+0456|26|piores
+0456|27|"É o que Gladstone diz. É melhor perguntares a ele sobre isso."
+0456|28|"É tão terrível! Nunca conheci Frederico nem Tania pessoalmente, mas conheci o filho deles, Sasha, uma vez. Era um bom menino, embora um tanto mal orientado. Passou a noite conosco uma vez na Guilda dos Artistas, como convidado de Seara."
+0456|29|"Vão construir um monumento a Owen por um motivo qualquer. Owen e Elynor se recusam a contratar qualquer pessoa da Guilda para ajudar a construí-lo! Bastante grosseiro da parte deles, não achas?"
+0456|30|"Adeus,
+0456|31|. Espero ter-te sido de alguma ajuda."*
+0457|1|adeus
+0457|2|ofício
+0457|3|nome
+0457|5|Vês um homem cujas longas horas de trabalho árduo e escaldante congelaram o rosto numa expressão rígida, com olhos como brasas vivas.
+0457|6|"Como posso te servir?", diz Zorn.
+0457|7|"Sou Zorn."
+0457|8|"Sou o ferreiro de Minoc."
+0457|10|ferreiro
+0457|11|"Não tens respeito pelos mortos? Ora essa, tentar negociar num momento terrível como este! Quando pessoas foram encontradas assassinadas lá na serraria de William!"
+0457|12|assassinatos
+0457|13|"Faço armas e armaduras."
+0457|14|armas e armaduras
+0457|15|"Minoc é uma bela cidade. O dinheiro corre aqui. Mas isso não mantém as pessoas felizes. Sempre encontram algo pelo que brigar. E agora estes assassinatos terríveis deixaram todos com medo."
+0457|16|brigar
+0457|17|"Todas as armas e armaduras que vendo são feitas por minhas próprias mãos. Elas te serviriam muito bem."
+0457|18|comprar armaduras
+0457|19|comprar armas
+0457|20|"Talvez possamos falar mais sobre essas coisas em outra hora. Quem sabe durante o horário de funcionamento da minha oficina?"
+0457|21|"A ferraria está fechada para atendimento no momento. Terás de voltar em outra ocasião."
+0457|22|"Tenho uma variedade de armas muito letais para te mostrar."
+0457|23|"Podes comprar ótimas armaduras comigo."
+0457|24|"Esse barulho todo por causa do monumento de Owen, por exemplo. As pessoas deviam cuidar da própria vida e deixar que os outros cuidem da deles, sendo tolos ou não."
+0457|25|monumento
+0457|27|"Ele é o construtor naval da nossa cidade. É um homem que tem uma opinião extremamente elevada de si mesmo."
+0457|28|"Owen está construindo um monumento a si mesmo. Tem doze metros de altura e o retrata erguendo um rolo de plantas. Os pombos terão onde pousar para todo o sempre. Por que discutir por algo tão sem importância quanto isso?"
+0457|29|"Ninguém nesta cidade jamais odiou de verdade os ciganos, pelo menos não que eu soubesse. Quem poderia ter feito uma coisa dessas?"
+0457|30|Apresentas o Caddellite a Zorn. "Isto é incrível! Ora, eu pensava que o único lugar onde se encontrava Caddellite era a ilha perdida de Ambrosia. O que devo fazer com isto?"
+0457|31|elmo
+0457|32|Descreves o tipo de elmo de que precisas, um que bloqueie o som perigoso do gerador do cubo. Zorn assente. "Sim, posso fazer alguns para ti. Começarei o trabalho imediatamente."
+0457|33|"Mas não tens nenhum pedaço de Caddellite com que fazer elmos!"
+0457|34|"Tens
+0457|35| em teu grupo. Receio que não tenhas Caddellite suficiente para eu fazer tantos elmos."
+0457|36|Zorn pega o Caddellite de ti e começa o trabalho.
+0457|37| pedaços de Caddellite. Essa é a quantidade de elmos que posso fazer para ti."
+0457|38|Zorn pega o Caddellite de ti e começa o trabalho. Observas fascinado enquanto o mestre ferreiro amolece o minério no fogo e depois o molda. Zorn tira rapidamente as medidas necessárias e faz alguns ajustes no material quente. Por fim, está pronto.
+0457|39|Zorn mergulha o elmo na água para esfriá-lo.
+0457|40|Zorn mergulha os elmos na água para esfriá-los.
+0457|41|"Aqui está, atendi ao teu pedido segundo tuas especificações exatas."
+0457|42|Ele te entrega o elmo.
+0457|43|Ele te entrega os elmos.
+0457|44|"Estás sobrecarregado demais!"
+0457|45|"Adeus,
+0457|47|@Armas?@
+0457|48|@Armaduras?@
+0457|49|@Elmos? Escudos?@
+0457|50|@Precisas de armaduras ou armas?@
+0458|1|adeus
+0458|2|ofício
+0458|3|nome
+0458|4|Vês um jovem bonito e de aparência criativa.
+0458|5|"Saudações,
+0458|6|", diz Seara.
+0458|7|"Chamo-me Seara,
+0458|8|. É um prazer conhecer-te."
+0458|9|"Sou membro da nossa Guilda dos Artistas local aqui em Minoc."
+0458|11|Guilda dos Artistas
+0458|12|"Por favor,
+0458|13|, agora não é hora de conversar de modo tão casual! Ora, não muito longe deste exato lugar foram cometidos não um, mas dois assassinatos!"
+0458|14|assassinatos
+0458|15|"Sim, temos uma Guilda dos Artistas aqui em Minoc. Eu sou membro. Os outros membros são Xanthia e Gladstone. Lá podes comprar alguns dos melhores trabalhos artesanais disponíveis em toda Britannia. Eu, por exemplo, faço relógios."
+0458|16|relógios
+0458|19|"Xanthia é uma jovem muito talentosa. Faz candelabros muito elaborados e distintos."
+0458|20|"Gladstone é escultor e soprador de vidro. Também é responsável pela maioria das decisões comerciais da Guilda."
+0458|21|"Faço todo tipo de relógios de parede e de bolso que marcam a hora com precisão de segundos. Eu ficaria feliz em te vender um, mas no momento tenho dois anos de encomendas atrasadas para atender."
+0458|22|"Até surgir a história de construir o monumento e agora estes assassinatos, eu acreditava que esta cidade era um bom lugar para viver."
+0458|23|monumento
+0458|24|"É horrível. Frederico e Tania estavam procurando o filho, Sasha. Ele havia fugido para entrar na Irmandade. Como isso pôde acontecer com eles?" Seara balança a cabeça lentamente.
+0458|26|"Eu o conheci há algumas semanas, quando veio à cidade procurando a filial local da Irmandade. Uma vez deixei que passasse a noite no Salão da Guilda. Ele disse que o pai lhe bateria se soubesse que estava pensando em entrar para a Irmandade, e acreditei nele. O pai de Sasha podia ser um homem cruel. No fundo, ele é um bom rapaz, apenas procurando a verdade como muitos de nós. Infelizmente, está procurando no lugar errado."
+0458|27|Irmandade
+0458|28|ciganos
+0458|29|"Não vi nem ouvi falar de Sasha desde a última vez que falamos dele. Não sei se chegou a entrar para a Irmandade."
+0458|30|"O acampamento deles fica logo fora da cidade. Não restam muitos deles. Sei que a tia de Sasha, Margareta, é uma cartomante e vidente incrível. Por algumas moedas de ouro, ela pode te dizer muitas coisas que talvez te sejam muito úteis."
+0458|31|"Sem intenção de te ofender, mas não compartilho das tuas crenças. Na verdade, acho que poucos membros da tua Irmandade são sinceros em toda aquela conversa de unidade, confiança e mérito. Mas Sasha tem idade suficiente para decidir por si mesmo, embora eu me arrependa de não o ter mandado para casa naquela noite."
+0458|32|"Não, não sou membro nem nada assim, mas ouvi o discurso básico da boca de Sasha tantas vezes que já o decorei. Nunca tentei dissuadi-lo de entrar para a Irmandade, embora não acredite nela. Acho que Sasha tem idade suficiente para começar a tomar as próprias decisões. Agora me arrependo de verdade de não o ter mandado para casa no instante em que o vi."
+0458|33|filosofia
+0458|34|"Aquele construtor naval Owen é um tolo presunçoso. A estátua dele não passará de um monumento a todos os ressentimentos dolorosos que ele causou nesta cidade. Não consigo acreditar que uma farsa tão vazia e óbvia possa pôr em risco o futuro da nossa Guilda."
+0458|35|futuro
+0458|36|"É melhor perguntares a Gladstone sobre isso."
+0458|37|"Um bom dia para ti,
+0458|38|. Volta a nos visitar."*
+0459|1|adeus
+0459|2|ofício
+0459|3|nome
+0459|4|irmão
+0459|5|Vês um montanhês que parece viver na natureza selvagem há muito tempo. Ele te olha demoradamente, depois bufa e desvia o olhar.
+0459|6|"O que queres? Deixa-me em paz!"
+0459|7|"Não tenho o hábito de falar com estranhos, mas vendo que não pareces ser muito inteligente, vou te dar corda por ora. Meu nome é Karl, ex-morador de Minoc."
+0459|9|"Ofício?! Estás louco,
+0459|10|?! Primeiro, se desejas me oferecer emprego, não tenho interesse. Segundo, se desejas contratar meus serviços para qualquer coisa e por qualquer motivo, rejeito tua oferta com o maior entusiasmo. Terceiro, se te perguntas qual é o meu ofício, não te perguntes mais, pois não tenho nenhum. Quarto e último, se te perguntas por que não tenho ofício, para já com isso porque não é da tua conta!"*
+0459|11|"Não me perguntes sobre Minoc, a cidadezinha imunda de tolos da Irmandade, assassinatos casuais e monumentos à incompetência. Eu nem sequer moro aqui, e não moraria nem que me pagasses!"
+0459|12|Irmandade
+0459|13|monumento
+0459|14|assassinatos
+0459|15|"Hunf. Por que isso seria da minha conta? As pessoas se matam todos os dias. Ah, estás investigando o crime! Bem, não deixes que eu te atrapalhe. Depois que pegares o assassino, podes erguer uma estátua para ele."
+0459|16|"Pelos deuses! Queres que eu entre! Sai de perto de mim, seu idiota!"*
+0459|17|"Por acaso pareço membro da Irmandade para ti? Nem sei o que é a Irmandade! E não me importo!"*
+0459|18|"Owen, o construtor naval, merece mesmo que lhe construam um monumento. Devia ter a forma de uma forca, com ele pendurado nela."*
+0459|19|"Meu irmão - minha única família no mundo - servia a bordo de um navio construído por Owen. O navio foi um dos vários que afundaram há três anos, durante a primeira tempestade que enfrentou. Meu irmão afundou com ele e nunca mais foi visto."
+0459|20|vários navios
+0459|22|"Confrontei Owen com isso e ele negou que tivesse qualquer relação com o trabalho dele. Voltei naquela noite e roubei as plantas que ele havia desenhado, para que ao menos nenhum outro navio voltasse a ser construído daquele jeito. Mas aquilo me deixou com tanta raiva do mundo que soube que nunca mais poderia viver entre as pessoas. Fui embora viver nas montanhas. As únicas vezes em que volto são para buscar alguns mantimentos e talvez tomar um gole da boa cerveja de Rutherford de vez em quando."
+0459|23|boa cerveja
+0459|24|plantas
+0459|25|"Três outros navios construídos a partir dos projetos básicos de Owen afundaram todos no primeiro ano após o lançamento. Mais de uma dúzia de vidas se perderam por causa daquele desgraçado vaidoso!"
+0459|26|"Se não fosse pela boa cerveja de Rutherford, não haveria razão para a existência da civilização."
+0459|27|"Ainda tenho aquelas plantas lá na minha cabana. De vez em quando tento entendê-las. Suspeito que ninguém na cidade, salvo o próprio Owen, conseguiria compreendê-las. Talvez Julia, a funileira, pudesse lançar alguma luz sobre elas. Mas ela jamais daria ouvidos a um velho montanhês como eu."
+0459|28|"Eu daria sim, Karl! Tens uma opinião baixa demais sobre ti mesmo! Anima-te, por favor!"
+0459|29|montanhês
+0459|31|"Bem longe do lamaçal da sociedade atual é o meu lugar. Na natureza selvagem dá para saber o que é o quê."
+0459|32|"Se queres mostrar as plantas a Julia, eu as darei a ti. Estão na minha cabana, a sudeste do escritório da Companhia de Mineração."
+0459|33|seguir
+0459|34|"Decide-te! Estás me seguindo ou não?! Se estás me seguindo, fecha a boca, mexe os pés e vamos andando."
+0459|35|"Sei que às vezes sou um urso de tão difícil de lidar. Acho que é da minha natureza ser um desgraçado rabugento. Mas dou valor aos poucos amigos que tenho, e sei que tens sido um para mim. Cuida-te bem, Avatar."*
+0459|36|"Pára com essa barulheira, então, antes que eu perca a paciência!"*
+045A|1|Owen não interromperá sua participação na reunião da Irmandade para falar contigo.*
+045A|2|"Estou atrasado para a reunião da Irmandade! Não posso falar contigo agora!"*
+045A|3|adeus
+045A|4|ofício
+045A|5|nome
+045A|6|Gancho
+045A|7|Joia da Coroa
+045A|8|navio
+045A|9|estátua cancelada
+045A|10|Vês um jovem vestido com uma túnica cara. Ele é muito sério.
+045A|11|Owen olha para ti e funga. "Parece que desejas falar comigo novamente."
+045A|12|"Meu nome,
+045A|13|, é Owen. É um nome do qual suspeito que ouvirás falar muito mais no futuro."
+045A|14|Ele te olha nos olhos e fala sem o menor traço de modéstia. "Eu sou", diz ele, "o maior construtor naval da história de Minoc. Sou o maior construtor naval que já viveu!"
+045A|15|comprar
+045A|17|o maior
+045A|18|"Depois de anos dando duro para tentar fazer algo desta cidadezinha ingrata, estou desistindo. Juro que nunca mais construirei outro navio enquanto eu viver. Isso lhes ensinará uma lição! Não importa o quanto implorem ou supliquem, não o farei."
+045A|19|ingrata
+045A|20|"Bem, certamente perdoarei teus maus modos, pois sei quão privilegiado deves te sentir por me conhecer, mas precisas saber que duas pessoas acabam de ser descobertas na serraria, assassinadas!"
+045A|21|assassinatos
+045A|22|"E sabes como me tornei assim? Vou te contar! Comecei a ouvir uma voz na minha cabeça! Oh, sei que me julgarás louco..."
+045A|23|vozes
+045A|24|louco
+045A|25|"Não eram as vozes de ninguém que eu jamais tivesse conhecido. Mas ainda assim tiveram um efeito profundo sobre mim..."
+045A|26|"Depois de procurar um sentido para essa voz - o que se mostrou difícil, pois como se diz a alguém, principalmente a um estranho, que se está ouvindo uma voz na cabeça -, deparei-me com a Irmandade. Eles me ensinaram o que era a voz."
+045A|27|Irmandade
+045A|28|voz
+045A|29|"Era a voz da razão dentro da minha própria mente, buscando guiar minha vida na direção certa. A Irmandade me ensinou a confiar nessa voz e dar ouvidos ao que ela diz. E podes ver os resultados em minha própria vida! Dominei minha arte e avancei as técnicas de construção naval por meio dos métodos que criei."
+045A|30|métodos
+045A|31|Owen olha para ti e de repente parece desconcertado. "Ahn, não tenho navios à venda no momento. Tenho trabalhado em algumas melhorias. Mas, se quiseres, podes me encomendar a construção de um para ti. A escritura de um dos navios que construo custa 1000 moedas de ouro. Desejas comprar um?"
+045A|32|"É dinheiro muito bem gasto, verás! Começarei o trabalho imediatamente. Construirei com base em alguns dos meus projetos mais recentes. Eu te darei a escritura do teu navio adiantado."
+045A|33|"Ele se chamará Excellencia."
+045A|34|"Eu te daria tua escritura, mas estás carregando peso demais."
+045A|35|"Pega teu ouro de volta! Em sã consciência, não posso ficar com ele!"
+045A|36|"Eu te devolveria teu ouro, mas parece que o perdi."
+045A|37|"Sinto muitíssimo", funga ele, "mas não tens ouro suficiente."
+045A|38|"Tens certeza? Não encontrarás navios melhores em toda Britannia! Muito bem, então!"
+045A|39|"Terias talvez interesse em comprar um belo sextante? Tenho um do qual estaria disposto a me desfazer por uma ótima pechincha. O preço é 150 moedas de ouro. Tens interesse?"
+045A|40|"Excelente! Eu sabia que apreciarias possuir o sextante de Owen, o construtor naval. És uma pessoa fina, capaz de discernir os itens de qualidade que valem umas moedas a mais."
+045A|41|"Patife! Alimentar minhas esperanças desse jeito só para destruí-las cruelmente. Não possuis ouro suficiente para comprar meu tesouro. Se voltares com mais moedas, TALVEZ eu permita que dês um lance novamente."
+045A|42|"Não tens força suficiente para acrescentar meu tesouro à tua mochila. Precisas te livrar de parte das tuas quinquilharias sem valor para abrir espaço para esta beleza. Aguardarei teu retorno para comprares o sextante por este ótimo e baixo preço."
+045A|43|"Hunf. Bem, que fique sabido que deixaste passar a chance de comprar o sextante do famoso Owen, o construtor naval, e serás conhecido pelo patife e simplório que és."
+045A|44|"Meu estabelecimento está fechado no momento. Não desejo tratar de negócios a esta hora."
+045A|45|"Cheguei até a escrever um livro descrevendo os avanços que fiz nos métodos de construção naval. É muito avançado, mas tentei escrevê-lo de modo que fosse acessível ao leigo. Terias interesse em comprar um exemplar?"
+045A|46|"Sim, claro que terias."
+045A|47|"Aqui está."
+045A|48|"Estás carregando peso demais para levar teu livro."
+045A|49|"Devolverei teu dinheiro."
+045A|50|"Eu te devolveria teu ouro, mas não consegues carregá-lo."
+045A|51|"Não tens dinheiro suficiente!"
+045A|52|"Hunf! Suponho que estaria além da tua compreensão, de qualquer maneira."
+045A|53|"Compreendo bem tua impaciência, mas acabei de começar a trabalhar nele. Ficará pronto quando eu o terminar. Agora, até lá, eu agradeceria se não desperdiçasses meu valioso tempo."*
+045A|54|"Não posso construir um navio para ti, como suspeito que ambos sabemos."
+045A|55|"Tampouco posso aceitar teu dinheiro por um. Toma, vou devolvê-lo a ti."
+045A|56|"Ora essa, estás sobrecarregado demais para pegar de volta tuas 1000 moedas de ouro! Volta quando tuas mãos estiverem menos cheias!"
+045A|57|"Não posso te ajudar com isso."
+045A|58|"Apesar de toda essa história de assassinatos, devo confessar que adoro este lugar. Foi aqui que nasci. Eles me amam. Vão construir um monumento aqui em minha honra. Suponho que eu tenha feito por merecer, mas ainda assim não posso deixar de me sentir lisonjeado."
+045A|59|monumento
+045A|60|"Aparentemente, construir os maiores navios que já navegaram na história e tudo o que isso fez por Minoc já não bastam! Não! Graças àquele idiota pomposo daquele prefeito, negam-me o justo tributo do qual provei ser mais do que digno. Falhas de projeto, bah! Quantos navios o Prefeito Burnside construiu em sua vidinha miserável?!"
+045A|61|houve mortes
+045A|62|"Isso mesmo. A serraria fica a sudeste da cidade. Quase todo mundo da cidade está lá embaixo. Provavelmente devias ir até lá se queres descobrir mais. Eu abomino a violência."
+045A|63|Ele balança a cabeça lentamente. "Vão inaugurar meu monumento em um futuro próximo. Achas que os comentários sobre esses acontecimentos vão afastar as pessoas da cerimônia? Isso seria uma tragédia!"
+045A|64|Contas a ele sobre os muitos civis inocentes que perderam a vida no navio que ele construiu. Owen balança a cabeça lentamente. "Não sei. Não faço ideia de como isso pôde acontecer. É difícil conceber a dor que tamanha perda de vidas traz a este mundo. Mas dei o meu melhor quando construí aqueles navios. Eu não queria que aqueles homens morressem. Precisas acreditar em mim."
+045A|65|Owen parece angustiado. "O tributo a mim agora não passa de uma lápide."
+045A|66|tributo
+045A|67|"As mudanças que ela trouxe à minha vida pessoal me ajudaram imensamente."
+045A|68|vida pessoal
+045A|69|"Podes perguntar tudo sobre isso a Elynor, a menos que ela também não esteja falando contigo. Talvez os detalhes da tua vida pessoal a divirtam mais do que os da minha."
+045A|70|filosofia
+045A|71|"Meu amigo, houve um tempo em que pensei que minha vida estava no fim. Sentia como se tivesse sido engolido por um buraco frio e profundo de escuridão."
+045A|72|escuridão
+045A|73|"Minha própria alma parecia ter afundado em um lugar onde nenhuma luz podia entrar... Pouco depois, descobri a Irmandade. A diferença que ela fez na minha vida foi milagrosa."
+045A|74|"Tenho tido dificuldade ultimamente para falar com Elynor. Parece que ela não tem tempo para mim. Na época em que eu fazia os preparativos para o monumento, ela estava sempre passando por aqui, disposta a conversar comigo."
+045A|75|"Oh, podes perguntar a qualquer um na cidade sobre isso. Todos sabem."
+045A|76|"Já sei! Minha obra permanecerá como meu monumento! Meu nome perdurará muito depois que qualquer estátua tiver virado pó! As pessoas vão se lembrar de -mim-, eu te prometo!"
+045A|77|E, com um gesto dramático, Owen saca uma adaga. Antes que possas impedi-lo, ele a crava no próprio peito. Tosse alto enquanto o sangue jorra de sua boca, encharcando sua fina túnica de linho numa culpa cor de vinho. Após um momento, tudo está acabado. Owen, o maior construtor naval que já viveu, está morto.*
+045A|78|"O Joia da Coroa esteve na cidade e partiu hoje bem cedo. Estava programado para navegar rumo a Paws."
+045A|79|"Não ouvi mais nada sobre o Joia da Coroa desde a última vez que falamos dele,
+045A|81|"Vi um homem com um gancho no lugar da mão vagando pela cidade ontem à noite."
+045A|82|"Não ouvi mais nada sobre esse tal de Gancho desde a última vez que falamos dele,
+045A|83|"Cansado de te beneficiares da minha presença? Muito bem. Espero ver-te novamente!"*
+045A|84|"Segue teu caminho, então. O tempo é fugaz, assim como a fama."*
+045B|1|A reunião da Irmandade está em andamento, e Burnside não falará contigo agora.*
+045B|2|"Não posso falar agora! Estou atrasado para a reunião da Irmandade!"*
+045B|3|adeus
+045B|4|ofício
+045B|5|nome
+045B|6|plantas
+045B|7|Vês um homem idoso esforçando-se para manter uma postura majestosa.
+045B|8|Os olhos dele se arregalam ao te ver.
+045B|9|"Ouvi dizer que estavas viajando por Britannia novamente, mas precisei ver com meus próprios olhos para acreditar! Bem-vindo, Avatar!"
+045B|10|"Ahh, Avatar. É bom ver-te novamente", diz Burnside.
+045B|11|"Burnside é o meu nome."
+045B|12|"Sou o Prefeito de Minoc, e tenho sido há mais de vinte anos."
+045B|14|"Eu te suplico,
+045B|15|, mostra algum respeito pelas duas pobres almas que foram encontradas assassinadas lá na serraria de William."
+045B|16|assassinatos
+045B|17|"Tirando essa história dos assassinatos, somos uma cidade movida pelo comércio. O ouro move esta cidade. Para onde vai o dinheiro, vai Minoc. Veja esse caso do monumento, por exemplo."
+045B|18|monumento
+045B|19|"Como Frederico e Tania não eram de fato moradores de Minoc, há pouco que eu possa fazer como Prefeito além de reforçar a guarda da cidade. A investigação foge um pouco da minha jurisdição. Ao que parece, o assassino ou assassinos eram de fora da cidade e provavelmente já estão bem longe a esta hora. Graças aos céus."
+045B|20|"Tenho certeza de que estás ciente dos planos para um monumento a Owen, o construtor naval. Ele mesmo está pagando por isso. Costumo ser contra tal vaidade pública, mas a Irmandade é muito a favor."
+045B|21|Irmandade
+045B|22|vaidade
+045B|23|"Esta cidade teria sido arruinada se eu tivesse permitido a construção daquele monumento, por isso o proibi imediatamente, é claro."
+045B|24|"Mas neste caso especial isso faz um bem imensurável à cidade. Aumenta nosso prestígio. Virá gente de toda Britannia para a inauguração."
+045B|25|inauguração
+045B|26|"Ora, até o próprio Lord British estará presente! É uma oportunidade especial conseguir uma audiência particular."
+045B|27|"Ah, vejo que estás usando teu medalhão da Irmandade. Recebi o meu de Elynor quando a filial da Irmandade foi aberta aqui, há alguns anos."
+045B|28|"Sim, uso o medalhão da Irmandade, dado a mim por Elynor. Não te preocupes. Não tentarei obrigar-te a entrar!" Ele ri, nervoso, da própria piadinha.
+045B|30|"Elynor me diz que a Irmandade fará boas obras aqui no futuro. Tenho orgulho de ser membro da tua sociedade, embora deva confessar que sou bastante ignorante quanto à tua, hã, nossa filosofia."
+045B|31|membro
+045B|32|"Elynor diz que a Irmandade poderia trazer muito dinheiro para Minoc. Seria maravilhoso para o comércio. Eu jamais deixaria meus sentimentos pessoais atrapalharem o bem desta cidade."
+045B|33|sentimentos
+045B|34|"Recebi o título de membro honorário quando a filial da Irmandade foi aberta em Minoc. Não frequento as reuniões regulares. Espero que não estejas decepcionado comigo?"
+045B|35|"Sinto muito, Avatar. Tentarei agir bem e ser um membro mais valioso da Irmandade. Eu te imploro, não fales disso a Elynor."
+045B|36|"Graças aos céus! Uso este medalhão principalmente para fins cerimoniais, como suspeito que faças. Ambos vemos que apoiar a Irmandade é atualmente o rumo mais sábio politicamente, não importam nossos sentimentos pessoais."
+045B|37|"Avatar, posso te contar um segredo?"
+045B|38|"Avatar, devo confessar-te que sinto que a Irmandade promove uma filosofia no mínimo duvidosa, e que seus membros parecem compor-se principalmente de tolos e fracos emocionais."
+045B|39|"Hunf! Pois bem, então faz o favor de esquecer minhas palavras impensadas!"
+045B|40|Mostras ao Prefeito as plantas que Owen havia desenhado, fazendo questão de apontar cuidadosamente as falhas descobertas por Julia. O Prefeito fica estarrecido.~~"Isto é terrível! Ninguém pode ver isto! Arruinaria Owen e causaria danos irreparáveis à nossa cidade se ficasse sabido que nosso construtor naval causou aquelas mortes!"
+045B|41|mortes
+045B|42|danos
+045B|43|"Mas pouquíssimos suspeitam que as mortes possam ser atribuídas aos navios construídos por Owen! Podemos destruir as plantas e a verdade jamais virá à tona! Isso salvaria a cidade da desonra e de uma possível ruína!"
+045B|44|"Por outro lado, os navios que Owen constrói continuarão afundando. Prejudicaria Minoc ainda mais se ela ficasse conhecida como o lugar onde se fazem os "navios da morte". Uma cidade que ergueu um monumento a um incompetente."
+045B|45|estátua
+045B|46|"Não há outra saída. A estátua precisa ser impedida. Cancelo neste ato a construção da estátua."
+045B|47|"Ah, e... hã, Avatar... poderias por gentileza ir informar Owen desta má notícia por mim? Estou um pouco ocupado no momento. Além do mais, acho que ele aceitará muito melhor ouvindo isso de ti."
+045B|48|"Um prazer, amigo Avatar. Um prazer."*
+045C|1|adeus
+045C|2|ofício
+045C|3|nome
+045C|4|assassinatos
+045C|5|Joia da Coroa
+045C|6|Gancho
+045C|7|Vês um homem de aparência cansada a quem falta o braço direito. Com a única mão, coça a cabeça e semicerra os olhos na tua direção.
+045C|8|"Ei, como tens passado,
+045C|9|?", pergunta Rutherford em voz alta.
+045C|10|Ele dá uma tosse seca para limpar a garganta. "Rutherford é o meu nome. Prazer em te conhecer."~~ Ele estende a mão engordurada para que a apertes e não a recolhe até que o faças.
+045C|11|"Ora, sou o taverneiro d'A Rolha Xadrez. Não há lugar melhor em Minoc para discutir os acontecimentos do dia."
+045C|12|Ele tosse no pano que acabara de usar para lustrar o balcão.
+045C|13|"Olá novamente, Sir Dupre! Gostaste tanto do meu estabelecimento que voltaste?"*
+045C|14|"Meu caro Rutherford, isto não desmerece A Rolha Xadrez, mas eu simplesmente gosto de uma boa bebida!"*
+045C|15|quarto
+045C|16|comprar
+045C|17|acontecimentos
+045C|19|"Não é hora para conversa fiada! Duas pessoas foram assassinadas lá na serraria de William!"
+045C|20|"Temos uma variedade farta de elixires para saciar tua língua e pratos finos para agradar teu paladar."
+045C|21|"Como já encerrei meu expediente, peço-te que voltes em outra hora. Tens o meu agradecimento."
+045C|22|"Um quarto para passar a noite tem um preço bem razoável. Apenas 8 moedas de ouro por pessoa. Queres um?"
+045C|23|"Estás carregando peso demais para pegar a chave do quarto,
+045C|25|"Aqui está a chave do teu quarto. Só vale até quando fores embora."
+045C|26|"Não tens ouro suficiente, hein? Isso é bem ruim."
+045C|27|"Quem sabe em outra noite, então."
+045C|28|"Se puderes fazer teu pedido durante meu horário normal de funcionamento, eu ficaria muito grato."
+045C|29|"É, esta cidade costuma ser quietíssima. Isso até recentemente!" O olho semicerrado dele de repente se arregala e te encara diretamente.
+045C|30|"Diga lá, quando exatamente disseste mesmo que chegaste à cidade, forasteiro?"~~Depois de te observar com cuidado por um momento, ele dá de ombros e volta a limpar o balcão.
+045C|31|"Antes de toda essa maldade na serraria, o falatório era todo sobre o monumento."
+045C|32|serraria
+045C|33|monumento
+045C|34|"Bem, suponho que isso te tire da lista de possíveis assassinos. Se fosses o assassino, não precisarias sair fazendo perguntas às pessoas sobre o que aconteceu nos assassinatos. Já saberias, por ter estado lá."
+045C|35|"Escuta, tu não és daqui, né?" Ele te olha com ceticismo. "Não és da Irmandade por acaso, és?"
+045C|36|"Bem que eu achei!"
+045C|37|Irmandade
+045C|38|"Só estava perguntando! Não precisas te ofender!"
+045C|39|"Eu o conheço! É um pirata que mora em Buccaneer's Den. Dizem que Gancho é tão ruim que mataria a própria mãe pelo preço certo, e eu apostaria que têm razão.~~"Ora, já entrei numa briga com esse Gancho uma vez. Tive sorte e escapei perdendo só o braço direito e ainda com um olho bom. Foi mais ou menos nessa época que comecei a repensar minha carreira de pirata, e cá estou eu agora.
+045C|40|"Não o vi recentemente, mas a descrição da cena do crime certamente parece obra dele!"
+045C|41|"Esse navio esteve mesmo aqui há pouco tempo. Aliás, foi na noite dos assassinatos! Será que há alguma ligação? Hmmm..."
+045C|42|"Graças aos céus que, com a cidade inteira se engalfinhando nas últimas semanas, temos a Irmandade tentando manter a cidade unida. Não sou membro nem nada, mas ouvi falar de todas as coisas boas que fizeram. Alimentar os pobres e coisas assim."
+045C|43|"Ah, deves estar falando daquela estátua que vão construir do nosso construtor naval. O nome dele é Owen, um rapaz daqui. Pelo que entendi, vai ser alta como um homem a cavalo e mostra Owen olhando por uma luneta ou alguma coisa assim."
+045C|44|"Vejo-te mais tarde... Pelo menos verei se ficares na frente do meu olho bom."*
+045D|1|William não quer desviar a atenção da reunião da Irmandade.*
+045D|2|"Não posso parar para falar contigo agora! Estou atrasado para a reunião da Irmandade no salão!"*
+045D|3|adeus
+045D|4|ofício
+045D|5|nome
+045D|6|Vês um homem com uma expressão muito preocupada no rosto.
+045D|7|"Avatar! O que houve? Por que queres falar comigo de novo? O que há de errado agora?!", diz William.
+045D|8|"Chamo-me William,
+045D|10|"Trabalho na serraria aqui em Minoc."
+045D|12|serraria
+045D|13|"Que pergunta absurda numa hora como esta! Ora, acabo de levar o maior susto da minha vida quando entrei na minha serraria e vi aqueles dois que não só foram mortos, bem mortos, como também despedaçados quase até ficarem irreconhecíveis!"
+045D|14|assassinatos
+045D|15|"Pego as toras feitas de todas as árvores derrubadas pelo lenhador de Yew e as corto em tábuas na serraria local. Depois vendo as tábuas - a maior parte para Owen, o construtor naval, e algumas para a Guilda dos Artistas também."
+045D|16|"Era uma cidade tão tranquila até acontecerem esses assassinatos. Não consigo acreditar."
+045D|17|"Encontrei os corpos logo cedo esta manhã, quando fui abrir a serraria. Foi preciso toda a disciplina que adquiri com a Tríade da Força Interior e com os ensinamentos da Irmandade para não enlouquecer ao ver aquilo. Deve ter acontecido em algum momento da noite passada, mas juro-te que não ouvi absolutamente nada!"
+045D|18|"Juro pela Irmandade que já te contei tudo o que sei sobre os assassinatos!"
+045D|19|Irmandade
+045D|20|"Sou membro da Irmandade há pouco tempo. Só recentemente comecei a frequentar as reuniões de Elynor. Só depois que anunciaram que o monumento seria construído."
+045D|21|"Fico tão feliz que sejas meu irmão na Irmandade; sei que posso confiar em ti. São todos os outros nesta cidade que me preocupam."
+045D|22|"Gostarias de saber mais sobre a Irmandade?"
+045D|23|"Acredita em mim, não podes imaginar quão cruel e terrível a vida pode ser! Precisas da Irmandade! Tenho sorte de tê-la encontrado a tempo de enfrentar meu próprio momento da verdade! Espero que percebas que precisas da Irmandade antes que seja tarde demais!"
+045D|24|monumento
+045D|25|filosofia
+045D|26|"Tu sabes! O monumento de Owen, o construtor naval, de pé na proa de um grande navio. Todo mundo na cidade sabe disso!"
+045D|27|Assim que se despede de ti, o transtornado William esconde o rosto nas mãos.*
+045E|1|assassinatos
+045E|2|adeus
+045E|3|ofício
+045E|4|nome
+045E|5|ciganos
+045E|6|atraente
+045E|7|Vês uma mulher de aspecto furtivo, toda vestida de verde. Há um sorriso malicioso em seu rosto.
+045E|8|"Que bom ver-te novamente", diz Karenna.
+045E|9|"Atendo por Karenna, e por mais nada."
+045E|10|"Sou instrutora em Minoc, junto com Jakher."
+045E|13|instrutora
+045E|14|"Uma pergunta estranha para se fazer num momento como este,
+045E|15|. Sabes que duas pessoas jazem mortas naquela serraria, mortas pelas mãos de um autor ou autores desconhecidos?"
+045E|16|"Minoc costumava ser movimentada, porém tranquila. Então nossa cidade foi perturbada por essa bobagem do monumento de Owen, e agora por estes assassinatos."
+045E|17|monumento
+045E|18|"Chocante! Coisas assim normalmente não acontecem aqui. Isso prova bem o valor de saber se defender."
+045E|19|"Ele é um treinador bastante competente por mérito próprio. Não tão habilidoso quanto eu, obviamente. Mas acho que ele é engraçadinho, embora te peça que não lhe contes que falei disso. Só iria encorajá-lo."
+045E|20|"Estás falando de mim? Minhas orelhas estão queimando!"*
+045E|21|"Nada com que devas te preocupar, Jakher." Ela pisca para ti.*
+045E|22|"Ensino aquela habilidade singular que permite aprender todas as lições da vida sem perdê-la no processo. Combate!~~"Eu te cobraria 20 moedas de ouro por cada sessão de treino. Ainda tens interesse?"
+045E|23|"Muito bem. Se tiveres sorte, não terás motivo para te arrepender."
+045E|24|"Nosso estabelecimento está fechado agora. Por favor, passa aqui durante o horário de funcionamento."
+045E|25|"Pelo que sei, terá nove metros de altura e mostrará nosso construtor naval local erguendo um sextante. Não acreditarias que algo tão inofensivo quanto isso pudesse criar tanta confusão."
+045E|26|confusão
+045E|27|"Parece que o aumento das hostilidades entre os bons cidadãos por causa do monumento do nosso construtor naval encheu boa parte da população local de um desejo ardente de adquirir habilidades de combate. Os negócios nunca estiveram melhores!"
+045E|28|hostilidades
+045E|29|"Todo mundo na cidade está em pé de guerra por causa disto e daquilo. Mas certamente outros saberiam mais sobre essa política local. Eu não me importo."
+045E|30|"Jakher te disse que me acha atraente? Ele nega, é claro, mas sei há anos que sente algo por mim."
+045E|31|"O quê? O que foi que disseste?"*
+045E|32|"Nada, Jakher. Vai embora." Ela dá uma risadinha cúmplice para ti.*
+045E|33|"Frederico, o líder dos ciganos, e sua esposa, Tania, eram boas pessoas. Ora, a pior coisa que já soube que um deles fez foi uma simples travessura."
+045E|34|travessura
+045E|35|"Uma vez Frederico atirou uma pedra pela janela da filial local da Irmandade... Ah, bem, eu achei engraçado!"
+045E|36|"Adeus. Que todas as tuas jornadas sejam interessantes."*
+045F|1|adeus
+045F|2|ofício
+045F|3|nome
+045F|4|engraçadinho
+045F|5|Vês um homem severo, mas de aparência amigável, vestido ao estilo militar. Enquanto o observas, tens a sensação de que ele também te está avaliando.
+045F|6|"Como posso te ser útil?", diz Jakher.
+045F|7|"Sou Jakher, batizado em homenagem a um grande general dos tempos antigos de Sosaria. Bem-vindo a Minoc."
+045F|9|"Junto com Karenna, sou treinador nas artes de luta. Minha especialidade é força e estratégia. No campo de batalha, se alguém não usa a cabeça enquanto usa os músculos, corre o risco de perdê-la."
+045F|10|treinador
+045F|12|"Talvez isso seja algo sobre o qual devêssemos falar em um momento mais apropriado. Agora nossa preocupação deveria ser descobrir quem pode ter sido responsável pelos dois assassinatos que acabam de ser descobertos na serraria de William."
+045F|13|assassinatos
+045F|14|"Meu preço é 20 moedas de ouro por cada sessão de treino. Ainda tens interesse?"
+045F|15|"O verdadeiro valor do que ensino é incomensurável. Meu tempo é precioso para mim e, portanto, valioso. Se me pagasses uma quantia irrisória e eu te treinasse mesmo assim, seria um insulto para nós dois.
+045F|16|"É uma pena que poucos compreendam de fato o valor da estratégia e da tática. Podes golpear e cortar com tua espada o quanto quiseres, mas ela não pode pensar por ti."
+045F|17|"Não tenho o hábito de dar sessões de treino a esta hora em particular."
+045F|18|"A nossa é uma cidade de comércio, embora ultimamente seu principal negócio pareça ser a fofoca e a inveja. Antes destes assassinatos, o último escândalo local havia sido a estátua que seria erguida para Owen, o construtor naval."
+045F|20|"Suspeito que o assassino - ou assassinos - sejam de fora da cidade e provavelmente já estejam longe a esta hora. Fazia algum tempo que não ocorria um assassinato local antes de hoje. Nossa boa dose de prosperidade tornou as pessoas daqui bastante tolerantes umas com as outras. Foi por isso que os ciganos se estabeleceram aqui. A aparente falta de motivo é intrigante."
+045F|21|ciganos
+045F|22|longe
+045F|23|"Duvido que alguém de nossa comunidade seja o assassino. Se o forasteiro, ou forasteiros, envolvidos permanecessem por muito tempo após o crime, logo seriam descobertos. Portanto, os assassinos já não estão na cidade."
+045F|24|"Uma combatente habilidosa e feroz, mas um tanto míope quando se trata de tática, receio. Ainda assim, uma mulher atraente como ela é uma distração e tanto quando a encontramos. Mas não menciones a ela que eu disse isso. Só a encorajaria. Já é desconfortável o bastante dividir o mesmo teto com ela."
+045F|25|"O que estás cochichando aí?"*
+045F|26|"Nada! Absolutamente nada!" Jakher pisca para ti.*
+045F|27|teto
+045F|28|míope
+045F|29|"Ela é do tipo de pessoa que vive na crença de que todos os problemas podem ser resolvidos de uma de três maneiras. Bater com mais força. Bater mais rápido. Ou bater mais um pouco."
+045F|30|"Estás falando de mim? Sinto minhas orelhas queimando!"*
+045F|31|"Estás sonhando, Karenna. Por que eu falaria de ti?" Ele dá uma risadinha cúmplice para ti.*
+045F|32|"Costumava haver dois salões de treinamento em Minoc, mas um deles pegou fogo depois de ser atingido por um raio. Agora nós dois somos obrigados a dividir este aqui."
+045F|33|"Ah, então Karenna disse que sou engraçadinho, foi? Sim, sei há anos que ela está de olho em mim."
+045F|34|"Conheço Owen há tanto tempo quanto qualquer um nesta cidade. Há vários anos, três navios que ele construiu afundaram. O irmão de Karl, um dos nossos moradores locais mais pitorescos, morreu. Nenhuma investigação jamais foi feita sobre a causa dos naufrágios, mas Owen me confidenciou certa vez que, em segredo, culpava a si mesmo. Começou a beber pesadamente e acabou se juntando à Irmandade."
+045F|35|"Farias melhor em perguntar a Karenna. Ela é boa amiga dos ciganos e saberia mais sobre eles do que eu."
+045F|36|"Foi um prazer falar contigo."*
+0460|1|adeus
+0460|2|ofício
+0460|3|nome
+0460|5|ampulheta
+0460|6|Vês um cigano moreno de olhos expressivos, vestido com roupas coloridas. Ele parece carregar o peso do mundo nos ombros.
+0460|7|"Saudações mais uma vez", diz Jergi enquanto se curva, fazendo um gesto circular com a mão.
+0460|8|"Sou Jergi. Prazer em conhecer-te."
+0460|9|"Sou o Rei dos Ciganos."
+0460|10|ciganos
+0460|11|"Meu povo quase desapareceu por completo neste mundo. Agora que sou o líder deles, fiz do bem-estar deles minha única responsabilidade. Em breve decidirei se deixaremos Minoc."
+0460|13|desapareceu
+0460|14|"Nós, ciganos, somos um povo que vive para vagar. Mas há cada vez menos lugares onde somos bem-vindos. Somos vítimas dos ódios antigos que assolam nossa gente desde os dias da antiga Sosaria."
+0460|15|"Nosso povo veio para cá porque pensamos que seríamos aceitos. Pareceu, por muito tempo, que éramos. Mas depois destes assassinatos selvagens, parece que chegou a hora de partirmos novamente."
+0460|16|assassinatos
+0460|17|aceitos
+0460|18|"Sempre estivemos sujeitos aos preconceitos dos outros! Chamam-nos de ladrões e coisas piores! Mas somos um povo que só deseja tocar nossa música, dançar e viver em paz. Pensei que as pessoas daqui compreendessem isso."
+0460|19|"Frederico era meu único irmão, e ninguém amava Tania mais do que eu, salvo o próprio Frederico. O que aconteceu com eles foi indizível. Quem me dera poder te contar mais. Se desejares, podes falar com Sasha, mas apenas brevemente. Agora é hora de ele viver seu luto."
+0460|23|"Alguns consideravam meu irmão Frederico um homem duro, mas nós, que o conhecíamos, víamos que ele era simplesmente regido pelos mesmos orgulhos e paixões que governam todos os ciganos."
+0460|24|"Ela era a mulher mais bela que já vi. Tanto meu irmão quanto eu éramos apaixonados por ela. Ambos tentamos conquistar seu coração. Eu fracassei e pensei que passaria o resto da vida sozinho. Só no ano passado minha esposa Margareta e eu nos casamos, e meu coração secretamente partido foi curado."
+0460|25|"Ele é filho de Frederico e Tania. Deixou-nos para aprender mais sobre a Irmandade. É claro que se sente responsável pelo que aconteceu..."
+0460|26|Irmandade
+0460|27|responsável
+0460|28|"Não culpamos Sasha pelo que aconteceu. Não o castigaremos."
+0460|29|"Sasha terá de decidir se quer ficar com seu povo ou voltar para a Irmandade. Acredito que fará a escolha certa."
+0460|30|"Minha esposa é uma mulher sábia que possui alguns dos dons necessários para ver o futuro. Devias falar com ela."
+0460|31|"Não sei do que estás falando. Não sei nada sobre um mago chamado Nicodemus, nem sobre sua ampulheta. Tem cuidado - os magos andam completamente loucos hoje em dia!"
+0460|32|"Que tenhas muita sorte em teus empreendimentos."*
+0461|1|Mikos está absorto em meditação na reunião da Irmandade e não te ouve.*
+0461|2|"Preciso correr para a reunião da Irmandade! Falarei contigo em outra hora!"*
+0461|3|adeus
+0461|4|ofício
+0461|5|nome
+0461|6|fluido prateado
+0461|7|Um homem de sorriso escarninho observa enquanto te aproximas. Seus olhos correm de um lado para o outro, desconfiados.
+0461|8|Mikos encolhe os ombros e suspira. "O que queres desta vez?"
+0461|9|"Sou Mikos."
+0461|10|"Sou o capataz da mina de Minoc."
+0461|11|mina
+0461|13|Ele cospe no chão. "Peste os leve! Aqui embaixo estou a salvo de todas as discussões deles. Daqui a pouco vão estar matando uns aos outros."
+0461|14|"Esta mina é administrada pela Companhia Britaniana de Mineração. Fica dentro do que já foi a masmorra Covetous. Extraem minério de ferro, chumbo e outros minerais com mineradores altamente treinados e maquinário especial de mineração."
+0461|15|maquinário
+0461|16|mineradores
+0461|17|"Atualmente, a maioria dos mineradores está fora enquanto as máquinas estão sendo consertadas. No momento, temos dois engenheiros, Owings e Malloy, lá embaixo num ramal do túnel principal. Não os perturbes, pois estão envolvidos em um projeto especial. Também temos um gárgula, Fodus, que está ajudando a manter uma aparência das operações habituais da mina."
+0461|18|Owings e Malloy
+0461|19|"Este lugar está cheio de maquinário muito perigoso se não souberes o que estás fazendo. Não vais querer ver o que uma daquelas geringonças de escavação pode fazer a um homem se ele chegar perto demais!"
+0461|20|Mikos balança a cabeça lentamente. "Não tenho certeza de onde a Companhia Britaniana de Mineração os encontrou."
+0461|21|Repetes para Mikos as palavras que ouviste Fodus dizer. Mikos te lança um olhar chocado. "Não faço ideia do que ele está falando, mas eu diria que é típico de um gárgula. Só tentando fugir do serviço. Escuta, é melhor saíres deste lugar se estás passando o tempo todo atrapalhando o trabalho da mina!"*
+0461|22|"Não fiques perambulando aqui embaixo,
+0461|23|. Devias sair imediatamente."*
+087B|1|Com Elynor de pé diante dos membros reunidos da Irmandade, a cerimônia começa. "Meus irmãos na Irmandade, saúdo-vos nesta ocasião e agradeço a vossa presença. Os acontecimentos que tiveram lugar nesta cidade ameaçam nos separar. Não preciso lembrar-vos de que o primeiro valor da Tríade da Força Interior afirma que devemos Buscar a Unidade. Agora é o momento em que todos aqueles que nos odeiam e temem podem estar conspirando contra nós."
+087B|2|"Há aqueles que temem a consciência porque ela ilumina suas próprias limitações. Há aqueles que desprezam a mudança para melhor porque passaram a vida inteira ensinando a si mesmos a amar a mediocridade com que se cercaram. Essas são as pessoas que veem nossa Irmandade como uma ameaça."
+087B|3|"E há aqueles que estão muito incertos quanto aos méritos de nossa Irmandade. Aqueles que ouviram as palavras dos que estão contra nós, mas que veem com os próprios olhos o bem substancial que a Irmandade faz e a diferença que realiza na vida de seus membros todos os dias. Esses indecisos ainda podem ser trazidos para a nossa família. Devemos Confiar em Nossos Futuros Irmãos. Mas, acima de tudo, devemos impedir que nossos inimigos espalhem seus preconceitos contra nós. Para isso, devemos mostrar que as crenças deles são falsas."
+087B|4|"Devemos provar que somos dignos da confiança que gostaríamos que nossos concidadãos depositassem em nós. Uma vez que tenhamos demonstrado suficientemente esse mérito, será apenas questão de tempo até recebermos nossa recompensa de confiança. É tão inevitável quanto a noite seguir o dia. Assim como nossos inimigos receberão um dia a própria recompensa inevitável da qual se fizeram dignos."
+087B|5|"Agora eu gostaria de ouvir nossos membros que se reuniram aqui esta noite. Compartilhai conosco como a Irmandade vos ajudou!"
+087B|6|"A Irmandade melhorou minha capacidade de administrar meus negócios", diz Gregor.*
+087B|7|"A Irmandade me ensinou a encarar sem questionar meu próprio potencial para a grandeza", diz Owen.*
+087B|8|"Obrigada por compartilhar, irmão!"*
+087B|9|Notas que Burnside aparentemente cochilou. Após um cutucão da pessoa ao lado, os olhos dele se abrem de repente. "Hã... qual era mesmo a pergunta...?", pergunta ele, sem graça.*
+087B|10|"A Irmandade me ajudou a ter mais coragem para lidar com os terrores inesperados da vida", diz William.*
+087B|11|"A Irmandade me ajudou a ter o pulso firme necessário como supervisor da mina", diz Mikos.*
+087B|12|"Tudo nesta Irmandade me dá arrepios!", diz Spark.*
+087B|13|"Elynor certamente está se esforçando ao máximo para fazê-los se sentirem perseguidos", diz Iolo.*
+087B|14|"Estes membros da Irmandade parecem obcecados pelo próprio ganho pessoal e por quase nada além disso", diz Shamino.*
+087B|15|"Por que essas pessoas são tão fascinadas pela Irmandade, afinal? Não consigo entender."*
+087B|16|Com isso, Elynor volta a ser o centro das atenções da reunião. "Comecemos agora as meditações desta noite." Após alguns minutos de silêncio, começas a perceber que a meditação vai continuar por um bom tempo e que agora talvez seja uma boa hora para sair discretamente.*
+089F|1|você
+089F|2|Jakher te olha nos olhos, avaliando-te intelectualmente. "Precisas aprender mais no campo de batalha. Se conversássemos agora, eu estaria gastando fôlego à toa. Não entenderias uma palavra do que eu dissesse."
+089F|3|Reúnes teu ouro e o contas, descobrindo que tens
+089F|4| moedas de ouro ao todo.
+089F|5|"Parece que não tens a quantia de ouro que exijo para treinar aqui. Quem sabe em outra hora, quando tua sorte for mais próspera..."
+089F|6|"Já és bem versado nas táticas do campo de batalha. Receio não poder te treinar mais nisto."
+089F|7|Pagas
+089F|8| moedas de ouro, e a sessão de treinamento começa.
+089F|9|Os olhos de Jakher brilham intensamente enquanto ele começa a explicar algumas das estratégias usadas por grandes líderes militares em batalhas grandiosas travadas em eras passadas. Ele sussurra para
+089F|10| em tom de conspiração enquanto desenha mapas na terra. Depois de algum tempo,
+089F|11| pode praticamente sentir um pouco da astúcia dele começando a ser absorvida.
+089F|12|"Aguardo teu retorno."
+08A6|1|você
+08A6|2|seus
+08A6|3|nota que
+08A6|4|nota que
+08A6|5|ela
+08A6|6|seus
+08A6|7|ele
+08A6|8|seus
+08A6|9|Karenna olha para
+08A6|10| e dá uma risadinha. "Não te falta habilidade, mas ainda não estás pronto."
+08A6|11|Reúnes teu ouro e o contas, descobrindo que tens
+08A6|12| moedas de ouro ao todo.
+08A6|13|Karenna te lança um olhar irritado. "Não estou administrando uma instituição de caridade. Volta quando tiveres mais dinheiro!"
+08A6|14|Karenna fuzila
+08A6|15| com o olhar. "Só desperdiças meu tempo. És tão veloz e astuto quanto eu, e eu apostaria que já sabias disso. Não tenho tempo para gente como tu."
+08A6|16|Pagas
+08A6|17| moedas de ouro, e a sessão de treinamento começa.
+08A6|18|Karenna salta como uma pantera pelo tatame acolchoado da arena de treino. Seus movimentos são tão rápidos que parecem um borrão. Ela ataca. No começo, acerta os golpes como quer, causando ferroadas de dor que fazem
+08A6|19| cambalear, mas à medida que a sessão avança,
+08A6|21| reflexos ficaram visivelmente mais aguçados.
+08A6|22|"Agradeço-te por uma ótima sessão de prática. Tu voltarás." Ela sorri, confiante.
+08BA|1|"A leitura da sorte te custará 20 moedas de ouro. Está bem?"
+08BA|2|Margareta pega teu dinheiro.
+08BA|3|"Não tens ouro suficiente."
+08BA|4|Margareta se afasta de ti.*
+08BA|5|"Deixa para lá, então."
+08BA|6|A cigana olha fixamente para sua bola de cristal.
+08BA|7|"Vejo uma mulher de pé junto a um santuário. Ela está apaixonada por ti. Não vejo mais nada sobre este assunto.
+08BA|8|"Vejo uma mulher de pé junto a um santuário. Ela terá um papel importante em tua vida.
+08BA|9|"Hmmm... A bola de cristal está muito turva...
+08BA|10|"Vejo que precisas entrar para a Irmandade se queres aprender mais sobre eles e descobrir sua verdadeira natureza.
+08BA|11|"Agora que és membro da Irmandade, aprenderás mais sobre eles e descobrirás sua verdadeira natureza no devido tempo.
+08BA|12|"Não está muito claro... ah, sim... há um novo mal que ameaça Britannia. Vejo que terás de enfrentá-lo no futuro.
+08BA|13|"A bola de cristal me diz que o éter do mundo - a substância que controla a magia - foi afetado por essa nova presença maligna.
+08BA|14|"Vejo ainda que essa presença maligna ganhará maior poder durante um evento no futuro próximo. Esse evento tem algo a ver com os planetas. Procura um homem no observatório de Moonglow para saber mais sobre isso. Vejo que ele tem um aparelho que te será muito útil. Vai vê-lo logo, pois esse evento está se aproximando."
+08BA|15|"O que é isto? Eu vejo... eu vejo... procuras um Homem com um Gancho. Ele não é teu verdadeiro adversário, mas encontrá-lo será necessário para concluir tua missão final.
+08BA|16|"Espera! Vejo que deves buscar audiência com o Senhor do Tempo. Ele está em apuros, embora eu não consiga ver que apuros são esses. O Senhor do Tempo sabe muito sobre esse novo mal, portanto não deixes de procurá-lo.
+08BA|17|"Para encontrar o Senhor do Tempo, precisas primeiro encontrar os Fogos-Fátuos que vivem na floresta de Yew. Eles são teu melhor elo com ele. Os monges da Abadia da Empatia talvez saibam como contatar os Fogos-Fátuos.
+08BA|18|"A bola escureceu. Não vejo mais nada."
+08BA|19|Margareta ergue os olhos para ti e diz: "Enfrentas muitos perigos pela frente. Tem cuidado."
+08BA|20|Com essas palavras, Margareta se abate e fecha os olhos para descansar. Ela está visivelmente exausta.*
+08DE|1|vinho
+08DE|2|cerveja
+08DE|3|pão
+08DE|4|Folha-de-Prata
+08DE|5|uvas
+08DE|6|hidromel
+08DE|7|queijo
+08DE|8|nada
+08DE|9| a garrafa
+08DE|10| o pão
+08DE|11| a porção
+08DE|12| o cacho
+08DE|13| a peça
+08DE|14|"O que gostarias de comprar?"
+08DE|15|"Certo."
+08DE|16|"Acabou toda a minha Folha-de-Prata,
+08DE|17|. Por algum motivo, há uma escassez, e não consigo mais nada."
+08DE|19| Ainda vais querer?"
+08DE|20|"Quantos gostarias de levar?"
+08DE|21|"Feito! Bom apetite!"
+08DE|22|"Ninguém conseguiria carregar tanto assim!"
+08DE|23|"Não tens ouro suficiente para isso!"
+08DE|24|"Gostarias de comprar mais alguma coisa?"
+0952|1|machado de duas mãos
+0952|2|espada de duas mãos
+0952|3|espada
+0952|4|maça
+0952|5|adaga
+0952|6|machado de arremesso
+0952|7|nada
+0952|8|"O que gostarias de comprar?"
+0952|9|"Certo."
+0952|10|cada
+0952|12| Vais comprar por esse preço?"
+0952|13|"Feito!"
+0952|14|"Não consegues carregar tudo isso!"
+0952|15|"Não tens ouro suficiente para isso!"
+0952|16|"Gostarias de mais alguma coisa?"
+0953|1|elmo com crista
+0953|2|perneiras de placas
+0953|3|armadura de placas
+0953|4|elmo grande
+0953|5|manoplas
+0953|6|perneiras de malha
+0953|7|armadura de malha
+0953|8|coifa de malha
+0953|9|nada
+0953|10|cada
+0953|11| o par
+0953|12|"O que gostarias de comprar?"
+0953|13|"Certo."
+0953|15| Isso é aceitável?"
+0953|16|"Feito!"
+0953|17|"Não consegues carregar tudo isso!"
+0953|18|"Não tens ouro suficiente para isso!"
+0953|19|"Gostarias de mais alguma coisa?"

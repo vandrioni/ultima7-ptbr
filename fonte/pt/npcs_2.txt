@@ -1,0 +1,742 @@
+04F4|1|adeus
+04F4|2|ofício
+04F4|3|nome
+04F4|4|O guerreiro porta-se com confiança.
+04F4|5|"Salve,
+04F4|6|", diz Cairbre.
+04F4|7|"Podes chamar-me de Cairbre,
+04F4|9|"Sou um mercenário. Mas, no momento, estou tentando ajudar meu amigo a recuperar o juízo."
+04F4|10|juízo
+04F4|11|amigo
+04F4|12|"Eu não ia deixar Cosmo aventurar-se aqui embaixo sozinho. Então ofereci-me para acompanhá-lo, assim como Kallibrus."
+04F4|13|Ele aponta para a gárgula.
+04F4|15|"Ele é um camarada de armas meu, e também amigo de Cosmo. Ainda estou para conhecer companheiro mais digno de confiança, pois ele desmente de sobra todos os boatos sobre as gárgulas."
+04F4|16|"É uma longa história. Cosmo está procurando o unicórnio que supostamente habita esta caverna." Ele te olha nos olhos e dá de ombros.~~"Ele é um tolo."
+04F4|18|"Eu ouvi isso, Cairbre!"*
+04F4|19|tolo
+04F4|20|unicórnio
+04F4|21|"O unicórnio é tradicionalmente uma forma de provar a pureza de uma jovem donzela. Porém, o que poucos sabem é que ele também revela a falta de, hã, aventuras amorosas de um rapaz."
+04F4|22|"Ophelia não o ama! Ela simplesmente o mandou nesta missão para livrar-se dele. Duvido que espere que ele encontre o unicórnio, muito menos que volte para ela."
+04F4|23|livrar-se
+04F4|25|"Ele a conheceu em Jhelom. Ela servia mesas no Beliche e Banquinho. Ao que parece, foi 'amor à primeira vista', como ele chama."
+04F4|26|"A natureza do pedido dela é bastante irônica, pois eu imaginaria que o unicórnio já a teria evitado há um bom tempo. Ele não faz o tipo dela, imagino, e, se ele realmente a conhecesse, ela não faria o dele. Mas, infelizmente, o amor é cego, como eles dizem."
+04F4|27|eles
+04F4|28|"Não sei quem são 'eles', mas é o que dizem, não é?"
+04F4|29|"Até a próxima,
+04F5|1|adeus
+04F5|2|ofício
+04F5|3|nome
+04F5|4|Ladrão!
+04F5|5|O monge de aspecto amigável faz sinal para que te aproximes.
+04F5|6|"Olá,
+04F5|8|dar poção
+04F5|9|Ele sorri. "Meu nome é Kreg,
+04F5|10|"Sou um monge aqui na Abadia. Estou trabalhando em uma mistura alquímica."
+04F5|11|Abadia
+04F5|12|mistura
+04F5|13|"Ah! Descobriste-me, não foi? Que pena... para ti!"*
+04F5|14|"Infelizmente, estou tão envolvido com meus estudos que não tenho tempo de visitar os arredores nem de conhecer rostos novos."
+04F5|15|"Bem,
+04F5|16|, nós aqui na Abadia em breve faremos um voto de silêncio. Contudo, levará algum tempo para que todos nos acostumemos ao som do silêncio. Por isso, estou criando uma poção que permite a quem a bebe ficar temporariamente em silêncio. O conceito é muito parecido com o de uma poção de invisibilidade."
+04F5|17|invisibilidade
+04F5|18|voto
+04F5|19|"Bem", ele parece sem graça, "depois de lermos um livro sobre como nos comparamos aos nossos antecessores, descobrimos que a maioria das pessoas espera que façamos um voto de silêncio.~~ "Então", ele dá de ombros, "decidimos fazê-lo, assim que eu puder preparar essa poção. Sei que parece tolice, mas acredito de verdade que isso nos ajudará a produzir mais vinho."
+04F5|20|vinho
+04F5|21|antecessores
+04F5|22|"Certamente sabes do que falo, não? Meditação, silêncio, estética, ascetismo e assim por diante."
+04F5|23|"O vinho dos monges é famoso em toda Britannia, ou assim eu pensava." Uma expressão intrigada toma conta de seu rosto.~~"Ah, bem, não importa. De todo modo, recomendo sinceramente que proves um pouco de nossa excelente bebida."
+04F5|24|"Na verdade, minha pesquisa chegou a um impasse, pois não consigo determinar a natureza de alguns reagentes cruciais. O que preciso é de uma poção de invisibilidade para analisar. A partir daí eu poderia avançar." Ele olha para ti, esperançoso. "Estarias disposto a conseguir uma poção para os meus estudos? É provável que encontres uma facilmente com o mago Nicodemus."
+04F5|25|Ele suspira, visivelmente aliviado. "Obrigado,
+04F5|26|"Tens certeza? Eu te darei informações em troca."
+04F5|27|informações
+04F5|28|"Eu te contarei sobre Lord British, a Irmandade ou Buccaneer's Den se me trouxeres a poção de invisibilidade."
+04F5|29|Ele pega a poção de tuas mãos e a bebe rapidamente. "Obrigado,
+04F5|30|, por ajudar em minha fuga!" Enquanto ele desaparece de vista, sua gargalhada enche teus ouvidos.*
+04F5|31|"Não tens nenhuma poção para me dar", diz ele, triste. "Minha pesquisa terá de esperar mais uma vez."
+04F5|32|Ele se despede de ti com um aceno de cabeça.*
+04F6|1|adeus
+04F6|2|ofício
+04F6|3|nome
+04F6|4|caderno
+04F6|5|Fogos-Fátuos
+04F6|6|respostas
+04F6|7|Vês um homem corpulento com uma aura quase astuta e erudita ao seu redor.
+04F6|8|"Olá de novo", diz Alagner.
+04F6|9|O sábio sorri e assente com a cabeça. "Meu nome é Alagner. E quem és tu?"
+04F6|11|"Entendo. Prazer em conhecer-te. Vai embora. Estou ocupado."*
+04F6|12|Os olhos de Alagner se arregalam.~~"Pelos céus! Eu te reconheço! Que grande honra! O que posso fazer por ti?"
+04F6|13|"Minha profissão - ou melhor, meu destino - é aprender e conhecer todas as coisas. Vim para New Magincia para construir minha oficina e fazer isso."
+04F6|14|oficina
+04F6|16|O sábio suspira. "Deixei o continente de Britannia para vir à relativa paz e sossego de New Magincia. Estou contente aqui porque é isolado e livre... da imundície e da corrupção que grassam em Britannia. Poucos veem isso."
+04F6|17|corrupção
+04F6|18|"Esta é minha oficina. Examino meus livros e papéis aqui. De vez em quando invento coisas, como esta bola de cristal."
+04F6|19|bola de cristal
+04F6|20|"É um aparelho de registro. Se eu esquecer um procedimento ou um passo em um experimento, posso olhar na bola de cristal e ver os acontecimentos de ontem. Por favor, fica à vontade para usá-la. Verás o que eu estava fazendo ontem."
+04F6|21|"São criaturas invulgarmente distantes de outra dimensão. Pensarás que são teus amigos, mas podem muito bem estar espionando a -ti- para outra pessoa! Não têm lealdade ao bem nem ao mal - tudo com que se importam é obter informações -, e o modo como as obtêm às vezes é honrado, às vezes não."
+04F6|22|"O povo de Britannia está ficando descuidado e preguiçoso. Não busca o verdadeiro saber. Não respeita sua terra. Não respeita uns aos outros. Os recursos da nossa terra estão sendo desperdiçados. Mineradores fazem experimentos com reagentes perigosos. Há um mal na terra, e não tenho tanta certeza de que esteja nas próprias pessoas."
+04F6|23|mal
+04F6|24|verdadeiro saber
+04F6|25|"O verdadeiro saber é o único caminho para a realização plena."
+04F6|26|"És membro da Irmandade, pelo que vejo. Não deves saber tudo sobre eles. Se soubesses, não serias membro!
+04F6|27|infiltrado
+04F6|28|"Já ouviste falar da Irmandade a esta altura, tenho certeza.
+04F6|29|suspeito
+04F6|30|"Eles são astutos e falsos. Estou trabalhando para obter provas disso."
+04F6|31|provas
+04F6|32|"Estou documentando essas informações em meu caderno."
+04F6|33|informações
+04F6|34|"Está tudo contido no caderno."
+04F6|35|"Entraste para a Irmandade para estudar os costumes deles? Também suspeitas deles? Talvez tenhas mais valor do que pensei. Estamos trabalhando pelo mesmo objetivo."
+04F6|36|"Suspeitas de atos vis da Irmandade? Pois bem! És mesmo perspicaz! Talvez estejamos trabalhando pelo mesmo objetivo!"
+04F6|37|"Está escondido em um lugar seguro, junto com minhas outras preciosas fontes de conhecimento."
+04F6|38|Alagner escuta enquanto lhe dizes que gostarias de pegar o caderno emprestado.
+04F6|39|"Já que estás em uma missão honrada, suponho que eu possa deixar-te pegá-lo emprestado se me deres tua palavra de que o devolverás, e se ofereceres prova do teu empenho em aprender o verdadeiro saber do mundo."
+04F6|40|aprender
+04F6|41|"Muito bem. Sabes as respostas para as questões da Vida e da Morte?"
+04F6|42|"Não acredito que saibas.
+04F6|43|"Não, é claro que não sabes.
+04F6|44|"Somente as almas que já partiram desta vida sabem essas coisas. Procura o espírito de O Torturado. Pergunta-lhe quais são as respostas para as questões da vida e da morte. Quando voltares com a resposta correta, acreditarei que és sincero em tua busca pelo conhecimento. Só então permitirei que pegues o caderno emprestado."
+04F6|45|Torturado
+04F6|46|"Infelizmente, é uma pobre alma condenada a assombrar sua morada por toda a eternidade."
+04F6|47|morada
+04F6|48|"Procura-o em Skara Brae. Mas tem cuidado. É um lugar perigoso. Também devo avisar-te de que precisas usar Feitiços de Sessão Espírita para falar com qualquer pessoa naquela ilha. São todos mortos-vivos."
+04F6|49|"Falaste com o Torturado e descobriste as respostas para as questões da Vida e da Morte?"
+04F6|50|"Então quais são as respostas?"
+04F6|51|"Não voltes até teres feito isso."
+04F6|52|"Adeus. Que tuas jornadas sejam proveitosas."*
+04F7|1|O homem incorpóreo olha além de ti, parecendo enxergar além dos limites do prédio e, talvez, do mundo. Então, de repente, estremece, como se estivesse tomado de dor.*
+04F7|2|adeus
+04F7|3|ofício
+04F7|4|nome
+04F7|5|O homem fantasmagórico exibe um rosto cheio de dor.
+04F7|6|"Saudações,
+04F7|7|." Caine respira fundo, aparentemente contendo seu tormento.
+04F7|8|perguntas
+04F7|9|preciso da fórmula
+04F7|10|instruções
+04F7|11|sacrifício
+04F7|12|"Eu", ele arqueja, "chamo-me Caine. Mas também recebi uma alcunha dos meus... concidadãos. Para eles, sou conhecido como 'o Torturado'." Ele move as mãos em um gesto amplo, mas parece não indicar nada. "E podes ver por quê."
+04F7|13|por quê?
+04F7|14|"As chamas, tolo! As chamas!" Mais uma vez ele arqueja.
+04F7|15|Ele dá um sorriso amargo diante do teu comentário.~~"Desejas saber meu ofício? Eu te direi meu ofício!", grita ele.~"Queimar aqui em chamas eternas pelo meu crime contra a bela cidade de Skara Brae! Esse", ele faz uma pausa para dar ênfase, "é o meu ofício!"~Após um momento, ele se acalma.~"Peço desculpas,
+04F7|16|. Sei que tua pergunta não tinha a intenção de me atormentar ainda mais", ele suspira e desvia o rosto de ti. "Outrora, eu era o alquimista daqui."
+04F7|18|chamas
+04F7|19|Ele olha para o chão, com uma expressão de remorso no rosto.~~"As chamas são meu castigo. Anos atrás, quando o maligno Lich exerceu pela primeira vez seu reinado de morte sobre Skara Brae, a curandeira, Mordra, concebeu um plano para eliminar a criatura imunda.~~"Ela elaborou uma mistura que destruiria os laços mágicos que formam o Lich. A fórmula foi apresentada ao nosso prefeito, que a repassou para mim.~~"Mas", ele franze o cenho, "algo deu errado quando eu estava preparando a poção. As proporções foram misturadas de forma incorreta, ou... não sei!", grita ele, de punhos cerrados.~~"Tudo de que me lembro é da loja explodindo, e do fogo! O fogo! Todas aquelas pessoas mortas... por minha causa... por causa do meu erro...."
+04F7|20|prefeito
+04F7|21|"Era uma cidade próspera - antes de eu destruí-la!" Sua mandíbula se aperta e seu rosto se contrai. "Por quê? Por quê, por quê, por quê!" Ele arqueja novamente em agonia, mas logo recupera o controle.~~"Havia tantas pessoas inocentes", diz ele, olhando diretamente para ti. "Não consigo acreditar que sou responsável pela morte de todas elas."
+04F7|22|pessoas
+04F7|23|"Sinto muito,
+04F7|24|, mas devo passar minha eternidade aqui em lembrança constante daqueles que destruí."
+04F7|26|"Forsythe é o prefeito. Talvez possas encontrá-lo na Prefeitura, caso desejes falar com ele."
+04F7|27|"Confias em mim para te dizer a fórmula! Depois do que fiz a esta cidade? Estás louco? Espero, ao menos, que tenhas conferido com Mordra as proporções corretas, sim?"
+04F7|28|Ele balança a cabeça, incrédulo.~~"És verdadeiramente insano. Mas", ele dá de ombros, "não tens nada a perder além da própria vida...."
+04F7|29|"Assim é melhor. Já estavas me deixando preocupado." O tom dele é uma mistura de alívio e decepção.
+04F7|30|"Primeiro precisarás das três poções. Depois, deves colocar cada uma logo abaixo de um tubo conector - a ordem não importa. Pega um frasco vazio - devo ter um aqui no meu laboratório - e coloca-o abaixo do bico. Em seguida, acende o queimador. Após apenas alguns minutos, a mistura se formará, e o frasco cheio estará pronto para ti."
+04F7|31|"Desejas saber quem eu matei? Só posso supor que todos pereceram no incêndio: Markham e sua taberneira, Paulette; Trent e Forsythe; e, é claro, Mordra, a curandeira."
+04F7|33|"Ele é - era - o ferreiro. Meu único consolo estava nele, pois pensei que haveria ao menos uma vantagem em sua morte. Infelizmente", ele inspira rápido, "nem isso aconteceu."
+04F7|34|vantagem
+04F7|35|ferreiro
+04F7|36|"Ele já foi um mestre em tudo o que é de metal. Agora tudo o que faz, pelo que me dizem, é trabalhar sem parar naquela maldita jaula!"
+04F7|37|jaula
+04F7|38|"Não sei nada sobre ela, exceto que era necessário colocar o lich dentro dela antes que minha... poção pudesse fazer efeito nele."
+04F7|39|"O lich tirou de Trent a coisa mais valiosa na vida do ferreiro - sua esposa, Rowena. Eu esperava que a morte dele ao menos apagasse sua dor." Ele sorri com sarcasmo.~~"Bem, acabou com a dor dele, de certo modo."
+04F7|40|acabou
+04F7|42|"A dor se foi, mas apenas para dar lugar à sua raiva obsessiva. O pobre tolo nem sequer percebe que está morto! Ele vive de sua raiva."
+04F7|43|"Ela era tudo pelo que ele vivia. Quando o lich tentou tirá-la dele, ele foi consumido pelo vazio da morte dela. Mas, após seu próprio falecimento", ele olha diretamente para ti, "seus sentimentos amargos azedaram ainda mais.~~"Suspeito que não haja como conversar com ele agora."
+04F7|44|conversar
+04F7|45|"Duvido que ele acreditasse até na própria morte, muito menos que se importasse."
+04F7|46|O fantasma olha para ti com uma ponta de divertimento. "Estás procurando as respostas para as questões da vida e da morte?"
+04F7|47|O Torturado olha fixamente para ti. Após uma pausa, ele fala. "Eu te direi o que sei se concordares em me ajudar. Liberta-me. Liberta a todos nós. Liberta-nos do maligno Lich."
+04F7|49|"Então não tenho respostas para ti."*
+04F7|50|"Tu nos libertaste do Lich. Tens direito à minha parte do acordo.~~"Então queres saber as respostas para as questões da vida e da morte?"
+04F7|51|O Torturado olha fixamente para ti. Então, sorrindo, balança a cabeça. "Não tenho segredos, meu tolo amigo. És um tolo. -Não- há respostas. Apenas perguntas."~~Ele parece prestes a gritar de dor. E então Caine se vira de costas para ti. "Vai embora agora. Deixa-me com a minha eternidade."*
+04F7|52|"Então por que desperdiçaste teu tempo? Vai embora, tolo!"*
+04F7|53|"Ainda não nos livraste do maligno Lich. Cumpre esta missão como concordaste e eu te darei as respostas que procuras."
+04F7|54|"Ele é um espírito maligno que habita o corpo do pobre Horance morto. Ele tem domínio sobre cada ser nesta cidade - até sobre mim. Ele suga as forças vitais - o pouco que resta - de nossas almas. Por favor, tens de nos libertar do poder dele. Vais tentar?"
+04F7|55|Os olhos do Torturado brilham um pouco, ao ver a luz no fim de um longo túnel escuro. "Então tu me deste esperança. Para começar, fala com a Mestra Mordra. Ela pode te dizer como realizar essa façanha."
+04F7|56|"Então jamais saberás as respostas para as questões da vida e da morte. Olho por olho, meu amigo."*
+04F7|57|"Adeus,
+04F7|58|." Ele reprime um grito de dor enquanto partes.*
+04F8|1|adeus
+04F8|2|ofício
+04F8|3|nome
+04F8|4|Vês um homem de aparência erudita com uma expressão amigável.
+04F8|5|"Saudações,
+04F8|6|." Brion sorri.
+04F8|7|Caddellite
+04F8|8|cristais
+04F8|9|tenho cristal
+04F8|10|sentimentos de Zelda
+04F8|11|"Ora, podes chamar-me de Brion."
+04F8|12|"Sou o diretor do observatório aqui em Moonglow", diz ele com orgulho. "É aqui que fica guardado o telescópio."
+04F8|14|telescópio
+04F8|15|evento
+04F8|16|"Ora, adoro morar aqui em Moonglow. Gosto muito das pessoas daqui."
+04F8|17|pessoas
+04F8|18|"Já falaste com meu gêmeo, Nelson? Ele dirige o Lycaeum. Ou com Elad? E certamente sabes sobre a maga, Penumbra."
+04F8|22|"Ah, entendo", ele dá de ombros. "Nunca pensei de verdade na assistente do meu irmão dessa maneira. É uma pena, pois meu tempo não permite nada além de minhas observações. Ah, bem, em que mais posso te ajudar?"
+04F8|23|"Não o vejo com tanta frequência quanto gostaria, pois estamos muito envolvidos com nosso trabalho. Ele será fácil de reconhecer caso o vejas, pois as pessoas nos dizem que somos idênticos. Eu não vejo isso, é claro, pois ele não só nasceu com o cérebro, mas também com o rosto bonito."
+04F8|24|"Pobre Elad. Às vezes ele se junta a mim à noite para observar os céus. Ele tenta sair de Moonglow há muitos anos. Gosta da ilha, mas é tomado pelo desejo de viajar." Ele sorri.
+04F8|25|"Não ouviste falar? Ora, duzentos anos atrás ela colocou a si mesma para dormir."
+04F8|26|"Está lá em cima, é claro. És bem-vindo para usá-lo quantas vezes desejares. Na verdade, também tenho um planetário, caso desejes vê-lo também."
+04F8|27|planetário
+04F8|28|Ele olha para ti de modo estranho, dá de ombros e diz: "Ora, o Caddellite é um mineral que não é nativo de Britannia. Na verdade, só vem de meteoritos.~~ "E o último meteoro conhecido a atingir o planeta caiu em algum lugar no mar do Nordeste. Por que queres saber?"
+04F8|29|elmo
+04F8|30|"Queres um elmo feito de Caddellite?" Ele pensa com cuidado. "Talvez Zorn, em Minoc, tenha a habilidade para forjar um elmo como o que desejas. Se encontrares o Caddellite, leva-o até ele.~~"Ouvi rumores sobre uma ilha que existiu outrora no mar do Nordeste. Talvez meu irmão no Lycaeum possa ajudar com isso."
+04F8|31|O planetário? Ora, é um modelo de todos os planetas do nosso sistema solar, incluindo as duas luas de Britannia. O planetário se move para acompanhar as órbitas reais e atuais do nosso sistema verdadeiro.
+04F8|32|"Estou muito empolgado, pois em breve ocorrerá um evento raríssimo!"
+04F8|33|"Estás te referindo ao que nós do ramo chamamos de Alinhamento Astronômico. Os planetas e as luas vão alinhar-se perfeitamente, algo que acontece apenas uma vez a cada 800 anos!"
+04F8|34|"Bom dia,
+04F8|35|. Podes usar meu observatório quantas vezes desejares."*
+04F8|36|"Antes de partires, deixa-me mostrar-te algumas das minhas quinquilharias. Aqui está..."
+04F8|37|nada
+04F8|38|pipa
+04F8|39|sextante
+04F8|40|lua
+04F8|41|"Isto representa uma das luas que orbitam Britannia." Ele te entrega o modelo. Ao pegá-lo, logo percebes que é feito inteiramente de queijo verde.~~"Eu mesmo o esculpi", diz ele enquanto o devolves.
+04F8|42|"Ora, onde foi parar aquilo?", diz ele, coçando a cabeça. "Bem, está por aqui em algum lugar. Posso mostrar-te mais tarde." Ele parece mais aflito do que está disposto a demonstrar.
+04F8|43|Ele te entrega um sextante de ouro maciço. "Isto foi passado a cada pessoa que já ocupou um cargo no observatório aqui em Moonglow. Tem mais de 200 anos." Ele abre um sorriso radiante quando o devolves.
+04F8|44|"Maldição! Sumiu! Isso esteve aqui por mais de 200 anos." Ele não parece contente.
+04F8|45|Ele te mostra uma pipa. "Fiz isto sozinho lendo um dos livros da biblioteca do meu irmão."
+04F8|46|"Para onde aquilo sumiu?" Ele coça o queixo, visivelmente intrigado. "Espero mesmo que não tenha desaparecido. Construí aquilo a partir de um livro da biblioteca do meu irmão."
+04F8|47|"Isto", diz ele, apresentando um conjunto de cristais que parecem presos de alguma maneira indeterminável, "é um visor de planetário. Permite ver meu planetário daqui de qualquer lugar em Britannia."~~Ele parece pensativo.~~"Sei que não podes ficar por aqui para ver o alinhamento.
+04F8|48|Gostarias de ficar com isto para ver meu planetário e prever melhor a posição do planeta?"
+04F8|49|Ele sorri com orgulho. "Imaginei que gostarias. Contudo, há um problema. Ainda preciso de mais um cristal para terminar completamente o visor. Se visitares a taberna, talvez encontres um dos mercadores ou viajantes de lá que às vezes me fornecem cristais. Se conseguires encontrar outro cristal, poderei dar-te o visor concluído."
+04F8|50|"Muito bem,
+04F8|51|. Espero que não te arrependas disso mais tarde."
+04F8|52|"Tens o cristal? Excelente." Ele pega o cristal que conseguiste com o aventureiro e começa a prendê-lo ao seu visor de planetário. Em pouco tempo ele termina.
+04F8|53|quero o visor
+04F8|54|"Sinto muito,
+04F8|55|, mas preciso ter o cristal para concluir o visor."
+04F8|56|"Usa-o bem,
+04F8|57|." Ele te entrega a engenhoca.
+04F8|58|Ele balança a cabeça. "Não tens espaço suficiente para levá-lo. Talvez quando voltares mais tarde."
+04F9|1|adeus
+04F9|2|ofício
+04F9|3|nome
+04F9|4|Vês um homem de aparência erudita com uma expressão amigável.
+04F9|5|"Saudações,
+04F9|7|mar do Nordeste
+04F9|8|resposta de Zelda
+04F9|9|"Podes chamar-me de Nelson."
+04F9|10|"Sou o diretor do Lycaeum aqui em Moonglow, mas", ele se inclina para perto de ti, "minha assistente, Zelda, faz a maior parte do trabalho."
+04F9|13|"Ela é uma excelente assistente. O Lycaeum nunca funcionou melhor. Contudo, ela é um pouco severa demais, creio eu, e", ele se inclina novamente, "acho que ela é muito bela."
+04F9|14|bela
+04F9|15|severa
+04F9|16|"Ouvi os rumores sobre uma ilha, mas não sei mais nada a respeito, receio. Talvez queiras falar com Jillian - ela deve saber um pouco sobre a região."
+04F9|17|"Ela tem dedicado uma quantidade extraordinária de tempo e esforço para garantir que as atividades neste edifício ocorram sem percalços. E", acrescenta ele, "leva para o lado pessoal quando não ocorrem!"
+04F9|18|"Não concordas? Fico corado sempre que a bela presença dela passa por perto. Mas!", ele ergue o dedo indicador, "receio que ela não compartilhe de uma atração mútua. E ela é séria demais para que eu me sinta à vontade com uma proposta."
+04F9|19|sentimentos de Zelda
+04F9|20|"Adoro a ilha e as pessoas. Principalmente as pessoas."
+04F9|21|pessoas
+04F9|22|"Já conheceste meu irmão gêmeo? Ele dirige o Observatório daqui. E em algum lugar no Lycaeum podes encontrar Mariah. Infelizmente, ela não está bem daqui de cima." Ele toca a cabeça.~~"Jillian, a sábia, também estuda aqui no Lycaeum. Uma boa pessoa para procurar sobre outros moradores de Moonglow seria o taberneiro do Valete Amigável. Phearcy conhece quase todos nós aqui na ilha.~~"Ah, e não deves esquecer a lenda de Penumbra. Foi há duzentos anos que ela lançou a si mesma em um sono profundo. Agora que penso nisso,
+04F9|23|, tu és quem ela previu que a despertaria.~~"Melhor te apressares,
+04F9|24|", ele ri baixinho.
+04F9|29|gêmeo
+04F9|30|"O nome dele é Brion. As pessoas costumam nos confundir um com o outro, mas acho que não temos nada de parecido - ele ficou com toda a beleza -e- o cérebro!"
+04F9|31|"Ela já foi uma maga hábil, mas desde que os magos começaram a perder suas, hã, faculdades, ela seguiu pelo mesmo caminho."
+04F9|32|"Ela raramente tem tempo para visitantes, mas sei que aceita alunos de vez em quando."
+04F9|33|"Esse aí acompanha a política, ou melhor, as fofocas", diz ele, sorrindo. "Se quiseres saber sobre um morador de Moonglow, visita-o."
+04F9|34|"Curiosamente, ninguém jamais descobriu como entrar na casa dela. Acredito que aqueles sinais misteriosos na porta exigem que a pessoa tenha itens específicos para colocar ao lado das placas."
+04F9|35|Ele abre um largo sorriso. "De verdade foi essa a resposta dela? Estou imensamente feliz! Eu te agradeço,
+04F9|36|, por trazer esta alegre mensagem."
+04F9|37|"Ah. Pois bem", ele dá de ombros, tentando parecer indiferente. "Ela não era importante de verdade, de qualquer modo."
+04F9|38|"Bom dia,
+04F9|39|. Tens, é claro, livre acesso ao Lycaeum."*
+04F9|40|"É claro que tens livre acesso ao prédio. Mas primeiro", ele abre um sorriso, "deixa-me mostrar-te..."
+04F9|41|nada
+04F9|42|livro
+04F9|43|porta-penas
+04F9|44|marcador
+04F9|45|estante de leitura
+04F9|46|"Esta estante de leitura de latão maciço tem um castiçal suspenso combinando para explorações literárias altas horas da noite. Eu mesmo a inventei."
+04F9|47|"Estava bem aqui..." ele coça o queixo. "Ah, bem, deixa para lá."
+04F9|48|"Isto", diz ele, segurando uma lâmina de ouro maciço em forma de folha de bordo, "comprei em um leilão por apenas metade do valor."
+04F9|49|Ele parece chateado. "Eu sabia que um dia isso seria roubado", diz ele com raiva.~~"Eu devia ter tido mais juízo do que mostrá-lo a cada pessoa que vem visitar."
+04F9|50|Ele te mostra um porta-penas de carvalho em forma de serpente e seu abridor de pergaminhos combinando. "Isto eu comprei enquanto viajava por - podes adivinhar - Serpent's Hold."
+04F9|51|Ele te mostra um porta-penas de carvalho em forma de serpente. "Isto eu comprei enquanto viajava por - podes adivinhar - Serpent's Hold. Mas", ele parece intrigado, "eu poderia jurar que o abridor de cartas combinando também estava aqui. Que estranho."
+04F9|52|"O porta-penas sumiu?", exclama ele. "E quanto ao..." ele parece estar procurando alguma coisa.~~"O abridor de pergaminhos combinando também sumiu!"
+04F9|53|Ele puxa com cuidado um tomo encadernado em couro. Da túnica, tira um lenço e limpa meticulosamente a poeira.~~"Isto me foi dado pelo próprio Lord British. Vê, é a primeira edição."~~O livro que ele coloca cuidadosamente nas palmas de tuas mãos é muito antigo, e o banho de folha de ouro do título quase se apagou por completo. Virando o livro para o lado certo, consegues ler o título: "Um Estranho numa Terra Estranha."
+04F9|54|"Não está aqui... Ah, bem, Zelda deve tê-lo guardado de volta na prateleira." Ele suspira.
+04FA|1|Rankin não pode falar contigo agora, pois está conduzindo a reunião da Irmandade.*
+04FA|2|O homem está ocupado demais para falar contigo agora, pois está conduzindo a reunião da Irmandade.*
+04FA|3|adeus
+04FA|4|Irmandade
+04FA|5|ofício
+04FA|6|nome
+04FA|7|Elizabeth e Abraham
+04FA|8|O homem te cumprimenta com um sorriso agradável.
+04FA|9|Rankin sorri. "Por favor, diz-me como posso ajudar,
+04FA|11|acusação de Balayna
+04FA|12|mercador
+04FA|14|"Podes chamar-me de Rankin,
+04FA|15|"Sou o novo líder da filial da Irmandade aqui em Moonglow."
+04FA|16|voz
+04FA|18|novo
+04FA|19|"O que queres saber sobre ela,
+04FA|21|licor
+04FA|22|"Ela partiu para Britain a negócios importantes", ele sorri. "Não espero que retorne tão cedo."
+04FA|23|"Oh? Também não tens visto ela ultimamente? Pergunto-me o que ela anda fazendo." Ele dá um leve sorriso.
+04FA|24|O Cubo vibra. "Na verdade, sei exatamente onde ela está."
+04FA|25|onde
+04FA|26|"Ela está bem ali", diz ele, apontando para Balayna.
+04FA|27|"Não a vejo há algum tempo,
+04FA|28|. Talvez possas encontrá-la na casa dela."
+04FA|29|"Ela convenientemente parou de respirar!" Rankin ri.
+04FA|30|"Sim, eu te disse que o mercador o trouxe de Britain. Entregaste a ela?
+04FA|31|"Qual é, então", pergunta ele, "o problema?"
+04FA|32|nenhum problema
+04FA|33|ela morreu
+04FA|34|"Ah, bem. Então espero que tenhas a oportunidade mais tarde." Ele olha para ti de modo estranho por um momento e depois sorri novamente.
+04FA|35|"Excelente, então."
+04FA|36|"O quê!", ele parece atônito. "Morreu? Como isso é possível?"
+04FA|37|não sei
+04FA|38|"Bem, isto é verdadeiramente uma tragédia! Por favor,
+04FA|39|, eu preferiria ficar sozinho agora. Se fizeres a gentileza..."*
+04FA|40|"O licor? Ora, estás insinuando que o mercador tinha motivo para matá-la? Isso é absurdo!" Ele parece pensativo.~ "Ou talvez não. Quem sabe possamos investigar isso, que dizes?"
+04FA|41|"Excelente. Avisa-me se encontrares alguma informação. Enquanto isso, cuidarei dos preparativos para o funeral dela." Ele balança a cabeça, triste.
+04FA|42|"Muito bem, então terei de conduzir a busca por conta própria, -depois- de cuidar dos preparativos para o funeral."*
+04FA|43|"Tens alguma notícia do mercador viajante que matou Balayna?
+04FA|44|"Muito bem,
+04FA|45|. Qual é a tua notícia?"
+04FA|46|morto
+04FA|47|ainda não
+04FA|48|"Ah, bem. Continua procurando. Tenho certeza de que encontrarás alguma informação em breve!"
+04FA|49|"Muito bem,
+04FA|50|, posso esperar até que tenhas descoberto mais."
+04FA|51|"Mesmo!", ele parece genuinamente surpreso. "Que, hã, maravilha." Então suponho que o assassinato tenha sido vingado."
+04FA|52|"Ele abre um sorriso, visivelmente sem graça. "Peço desculpas. Embora a filial tenha aberto aqui há vários anos, é a filial mais nova de Britannia. Ainda me considero um novo líder de filial aqui."
+04FA|53|"Ah, sim, Moonglow. É uma cidade agradável. É possível encontrar todo tipo de gente aqui."
+04FA|54|gente
+04FA|55|"Sinto muito, mas prefiro não fofocar."
+04FA|56|"Como é de costume, nossas reuniões são às 9 da noite. Por favor, fica à vontade para te juntares a nós."
+04FA|57|"Realmente deverias devolver teu medalhão à pessoa de quem ele veio. Apenas membros da Irmandade têm permissão para usá-lo."
+04FA|58|"Se tiveres um momento livre, ficarei muito feliz em discutir nossa filosofia contigo."
+04FA|59|filosofia
+04FA|60|"Relaxa, amigo, ouvirás quando chegar a hora certa."
+04FA|61|"Há uma voz interior que existe dentro de cada um de nós. Essa voz é nossa companheira e guia.~~"Quanto mais profundo o envolvimento da pessoa com a Irmandade, com mais frequência ela consegue ouvir sua voz interior."
+04FA|62|"Que pessoas queridas! Estiveram aqui há pouco para me dar minha sessão de treinamento. Acabei de ser nomeado líder da filial. Esta é uma filial nova, sabes. Enfim, Elizabeth e Abraham partiram para viajar até a ilha das gárgulas, Terfin."
+04FA|63|"Não os vejo desde que me deram minha sessão de treinamento, muitos dias atrás."
+04FA|64|"Shhh! Fala comigo sobre isso mais tarde", sussurra ele, gesticulando sutilmente na direção de Balayna, "quando ela não estiver por perto."
+04FA|65|Ele começa a parecer divertido.~~"Eu não deixaria isso te preocupar demais,
+04FA|66|. Receio que Balayna seja um pouco ambiciosa demais. Imagino que ela tenha ouvido por acaso um dos meus discursos de conversão e entendido mal minhas palavras. Terei de conversar sobre isso com ela quando tiver mais tempo, para acalmar seus receios." Os olhos dele se arregalam, como se estivesse lembrando de algo.~~"Eu tinha esquecido: ela pediu um pequeno frasco de licor a um mercador itinerante que passaria por Britain. Ele o trouxe aqui há alguns dias e não tive oportunidade de entregá-lo a ela. Estarias disposto a entregá-lo a ela por mim,
+04FA|67|"Excelente, meu amigo."
+04FA|68|"Eu te agradeço." Ele te entrega o frasco de licor.
+04FA|69|"Ah, bem, estás carregando peso demais. Simplesmente terei de guardá-lo para quando eu tiver tempo de falar com ela. Obrigado mesmo assim."
+04FA|70|"Muito bem. Terei de guardá-lo para quando eu tiver tempo de falar com ela. Obrigado mesmo assim."
+04FA|71|"Que a tríade guie tua vida."*
+04FA|72|"Caso tenhas interesse na Irmandade,
+04FA|73|, procura Batlin em Britain. Adeus,
+04FB|1|Danag acena com a cabeça para ti. "Não quero ser indelicado, mas estou me concentrando nos jogos. Desejo ganhar uma bolada esta noite!"
+04FB|2|Ele esfrega as mãos com alegria.*
+04FB|3|adeus
+04FB|4|ofício
+04FB|5|nome
+04FB|6|Gancho
+04FB|7|Elizabeth e Abraham
+04FB|8|Vês um homem jovial com um largo sorriso. É óbvio que está aproveitando a vida.
+04FB|9|Ele nota teu medalhão.
+04FB|10|"Companheiro de Irmandade! Como vais! Espero que tua viagem até Buccaneer's Den não tenha sido penosa demais! Bem-vindo à nossa ilha!"
+04FB|11|O Cubo vibra.
+04FB|12|"E eu te reconheço como o Avatar! Sei que estás condenado à morte!"
+04FB|13|Danag sorri como se acabasse de dizer que foste convidado para jantar com o rei.
+04FB|14|"Olá!", diz Danag.
+04FB|15|"Sou Danag, meu amigo." O homem exagera em uma reverência majestosa.
+04FB|16|"Sou o líder interino da filial da Irmandade aqui em Buccaneer's Den. Nosso líder titular, Abraham, está fora a negócios da Irmandade no momento."
+04FB|18|Irmandade
+04FB|19|"A Irmandade está presente em Buccaneer's Den há muito tempo. Esta é uma das filiais mais antigas de Britannia, atrás apenas da sede em Britain. Talvez te perguntes por que uma ilha de tão má fama atrairia a Irmandade."
+04FB|20|pergunto
+04FB|21|"Os fundadores da Irmandade sentiram que o povo que habita esta ilha seria o maior beneficiado por nossa organização.
+04FB|22|"Especialmente porque os ajudaríamos a construir um império de pecado e gula a partir de Buccaneer's Den."
+04FB|23|Notas que o Cubo esteve vibrando enquanto Danag falava.
+04FB|24|"Em meio a todo o pecado, a devassidão, a pirataria, a jogatina e a bebedeira - a Irmandade firmou posição e recrutou membros para seguir nossos princípios. Buccaneer's Den mudou como resultado."
+04FB|26|"Há muito tempo era apenas um esconderijo para piratas, saqueadores e patifes. Olha ao redor.
+04FB|27|"Agora é o centro da corrupção em toda Britannia. Os piratas são todos controlados pela Irmandade."
+04FB|28|O Cubo continua a vibrar.
+04FB|29|"Agora Buccaneer's Den é uma ilha paradisíaca. Tem seu próprio comércio. Paga impostos a Lord British. Os piratas daqui agora são homens de negócios. Fizeram algo de suas vidas.
+04FB|30|"Como resultado, Os Banhos e a Casa de Jogos são dois dos estabelecimentos mais lucrativos do país."
+04FB|31|Casa de Jogos
+04FB|32|Os Banhos
+04FB|33|"É, claro, um lugar onde se podem experimentar os prazeres da carne. Todos os lucros vão para a Irmandade.
+04FB|34|"É um negócio puramente inocente que atende aos cansados que precisam de relaxamento. Pode-se receber limpeza física e mental lá.
+04FB|35|"É verdadeiramente uma joia na coroa que é Britannia."
+04FB|36|"Ora, é um salão de jogos de azar! A Irmandade certamente embolsa uma fortuna daquele lugar!"
+04FB|37|"É um estabelecimento que desafia a mente e sua capacidade de avaliar estratégias na vida. Exercitar esse aspecto do cérebro é importante para a autoestima e o bem-estar."
+04FB|38|"Abraham é um dos membros do círculo interno da Irmandade. Ele e sua colega Elizabeth viajam pelo país periodicamente, geralmente distribuindo ou recolhendo os fundos da organização e tratando de negócios nas outras filiais."
+04FB|39|"Hã... er... ele também é coordenador de execuções e trapaceia nas cartas."
+04FB|41|"Elizabeth é uma mulher extremamente inteligente que atua como Diretora de Projetos Especiais. Ela costuma trabalhar com Batlin em Britain, mas passa a maior parte do tempo viajando de filial em filial."
+04FB|42|Enquanto o Cubo vibra, Danag acrescenta: "Ela é, hã... também uma megera de marca maior e te assassinará num piscar de olhos."
+04FB|43|Projetos Especiais
+04FB|44|"Podem ser qualquer coisa, desde construir um abrigo para camponeses pobres até criar uma nova filial em uma cidade sem o benefício de um Salão da Irmandade."
+04FB|45|Enquanto o Cubo vibra, Danag acrescenta com orgulho: "Nosso Projeto Especial atual é construir o Portal Negro para o Guardião. Ele fica na Ilha do Avatar, em nosso complexo subterrâneo secreto!"
+04FB|46|complexo
+04FB|47|Portal Negro
+04FB|48|Os olhos de Danag se arregalam de empolgação. "É o portal para a vinda do nosso Senhor e Mestre! Ele atravessará em praticamente poucas horas!"
+04FB|49|"Fica dentro de uma masmorra no Santuário do Códice. Uma barreira mantém visitantes indesejados do lado de fora. Uma chave especial abre a barreira, e apenas algumas pessoas escolhidas têm uma."
+04FB|50|chave
+04FB|51|"Eu não possuo uma. As únicas pessoas que têm são Elizabeth e Abraham, Batlin e o próprio Gancho. Gancho provavelmente guarda a chave dele em sua morada."
+04FB|52|"Homem com um Gancho? Esse é o nome dele! 'Gancho'! Ele mora aqui na ilha! Na verdade, seus aposentos ficam nas catacumbas secretas atrás da Casa de Jogos! Podes chegar lá perguntando a Sintag, o guarda, sobre o Gancho. É claro, sabes que o Gancho é o carrasco-chefe da Irmandade... junto com seu assistente, a gárgula Forskis."
+04FB|54|carrasco
+04FB|55|"Um pirata com um gancho no lugar da mão? Não... não creio que o conheça. Há muitos piratas nesta ilha. Muitos deles também não têm membros!"
+04FB|56|"Eles costumam viajar juntos. Acabaram de chegar do nosso Retiro de Meditação perto de Serpent's Hold e acredito que estejam em algum lugar da ilha. Abraham me disse que devo continuar trabalhando como líder interino da filial até o retorno dele."
+04FB|57|"Na verdade, acredito que estejam a caminho da Ilha do Avatar para cuidar do nosso novo Projeto Especial."
+04FB|58|"Isso mesmo. O Gancho faz todo o trabalho sujo para a Irmandade. Ele foi treinado pelo Mestre De Snel em Jhelom. De Snel treinou todos os carrascos anteriores também. Na verdade, o próprio De Snel foi o primeiro carrasco da Irmandade!"
+04FB|59|"Entendo que o nome da gárgula significa 'capanga' na língua das gárgulas. Ele é uma gárgula sem asas durona que ajuda o Gancho. Acredito que more nas catacumbas com o Gancho."
+04FB|60|"Adeus!"*
+04FC|1|adeus
+04FC|2|ofício
+04FC|3|nome
+04FC|4|Vês uma gárgula de aparência bastante reservada.
+04FC|5|Kallibrus sorri e te cumprimenta com um aceno de cabeça.
+04FC|6|"Ser conhecido como Kallibrus."
+04FC|8|"Não ser meu nome verdadeiro. Ter recebido este nome de Cairbre, que não conseguia pronunciar meu nome na língua das gárgulas."
+04FC|10|"Trabalhar como guerreiro de aluguel na maior parte do tempo. Estar entre serviços agora. Ajudar o amigo Cosmo a encontrar o unicórnio."
+04FC|11|unicórnio
+04FC|13|"Ter sido parceiros por muitos e muitos anos. Ter laço de união há mais tempo ainda!"
+04FC|15|"Ele, hã, quer dizer com laço de união que somos muito bons amigos." Ele se vira para a gárgula.~~"Eu te disse para teres cuidado com o modo como dizes as coisas. Poderias espalhar muitos boatos falsos se não fosses mais específico."~~A gárgula assente, sem graça.*
+04FC|16|"Conhecê-lo há muitos anos, mas não há tanto tempo quanto Cairbre. Ser um bom amigo."
+04FC|17|"Não ter certeza, mas achar que tem algo a ver com uma mulher e, como dizer... sexo?"
+04FC|18|sexo
+04FC|19|mulher
+04FC|20|"Não saber nada sobre esta palavra. Significar algo parecido com reproduzir?"
+04FC|21|"Dizer-te que as gárgulas se reproduzem de modo diferente do que os humanos parecem fazer, mas explicar mal demais para ser útil."
+04FC|22|"Estar bastante confuso." Ele dá de ombros.
+04FC|23|"Estar relacionado à diferença de gêneros, sei disso, mas não ver tal coisa nas gárgulas. Acreditar que há uma certa humana... mulher... que o mandou aqui.~~"Ter ouvido Cosmo dizer 'amor', mas Cairbre afirma que tal coisa não existe. Não compreender, mas ajudar os amigos mesmo assim."
+04FC|24|"É isso que gosto nele,
+04FC|25|, leal até o fim!", diz ele, dando tapinhas no ombro da gárgula.*
+04FC|26|"Dizer até a próxima,
+04FC|27|", diz ele.*
+04FD|1|adeus
+04FD|2|ofício
+04FD|3|nome
+04FD|4|A expressão de olhos arregalados deste jovem parece indicar sua ingenuidade.
+04FD|5|"Ora, olá,
+04FD|6|", diz Cosmo.
+04FD|7|"Sou Cosmo,
+04FD|8|, prometido de Ophelia."
+04FD|10|prometido
+04FD|11|"Estou, hã, procurando uma coisa,
+04FD|13|procurando
+04FD|14|"Sim,
+04FD|15|, vamos nos casar assim que eu voltar para os braços sedosos dela."
+04FD|17|"Ah, por favor!" Ele revira os olhos.*
+04FD|18|"Bem,
+04FD|19|, é um assunto um tanto pessoal."
+04FD|20|"O que ele está procurando,
+04FD|21|, é a virgindade dele!"*
+04FD|22|"Isso não é verdade!" Ele cora.~~"Estou procurando uma forma de -provar-... minha virgindade!"*
+04FD|23|provar
+04FD|24|pessoal
+04FD|25|"Eu... preferiria... não discutir isso,
+04FD|26|", gagueja ele.
+04FD|27|"Ela é a mulher mais bela de toda Britannia. Ainda acho difícil acreditar que ela tenha concordado em se casar comigo, um humilde guerreiro. Viajarei até os confins do mundo por ela, se for preciso, para manter seu coração!"
+04FD|28|Ele olha para os próprios pés. "Milady Ophelia está preocupada que eu possa não ser... puro. Esperei a vida inteira por alguém como ela. Será que ela não vê que me guardei para o casamento?"
+04FD|29|puro
+04FD|30|guardei
+04FD|31|"Certamente vês o valor nisso,
+04FD|32|. Nenhuma mulher me iria querer se eu não tivesse me abstido de... bem... tu entendes."
+04FD|33|"Preciso provar à adorável Ophelia que ainda sou virgem. Para isso, preciso demonstrar que um unicórnio permitirá que eu o toque. Meus amigos e eu estamos aqui para encontrar tal criatura, pois lendas recentes afirmam que uma vive nesta masmorra."
+04FD|34|o unicórnio recusou
+04FD|35|"Viste o unicórnio?" Ele franze a testa por um momento, mas isso logo se desfaz.~~"Ainda assim, vou me empenhar em procurá-lo. Nada me afastará da minha amada Ophelia."
+04FD|36|"Bom dia,
+04FD|37|. Se vires o unicórnio, diz-lhe para esperar por mim."*
+04FE|1|Vês uma criatura do tamanho e da forma de um cavalo. De sua cabeça projeta-se um único chifre reto. Ela olha para ti com olhos que brilham de inteligência.
+04FE|2|"Eu te saúdo mais uma vez, Avatar", diz Lasher, o unicórnio.
+04FE|3|adeus
+04FE|4|ofício
+04FE|5|nome
+04FE|6|A criatura fala. "Meu nome é Lasher."
+04FE|7|Lasher olha para ti e pisca. "Ora vamos, Avatar! Não vivo pelas regras que governam a sociedade da Humanidade. Há o que eu sou, que é um unicórnio. E há o meu propósito, que é outra coisa completamente diferente."
+04FE|8|propósito
+04FE|9|unicórnio
+04FE|10|Lasher olha para ti, estupefato. "Diz-me, sabes o que é um unicórnio?"
+04FE|11|Lasher olha para ti, inexpressivo, de queixo caído. "Muito bem. Então eu te direi o que é um unicórnio.
+04FE|12|Lasher balança a cabeça, triste. "Não, apenas pensas que sabes o que é um unicórnio, mas eu te direi a verdade.
+04FE|13|"Um unicórnio faz parte de uma família de espíritos da natureza que outrora foram chamados para ajudar um mago muito poderoso, há muitos e muitos anos."
+04FE|14|mago
+04FE|15|"Oh, não te faças de desentendido comigo, Avatar. Sabes muito bem qual é o propósito de um unicórnio. ~~Somos detectores de virgens infalíveis!"
+04FE|16|detector de virgens
+04FE|17|"Não me lembro do nome do mago, pois muito tempo se passou desde então, mas basta dizer que ele era um grande bastardo. Enfim, por um motivo ou outro, o chefe do nosso clã, que naquela época era um asno chamado Casco-Afiado, decidiu que, em vez de atender ao ritual de invocação legítimo e devidamente realizado desse mago, ia levar a manada para correr atrás de um bando de potrancas de primeira."
+04FE|18|Casco-Afiado
+04FE|19|"Onde eu estava? Ah, sim, Casco-Afiado! Na manhã seguinte, depois de termos nos divertido à vontade com aquelas potrancas, o mago nos chamou de novo. Dessa vez Casco-Afiado percebeu que era melhor atendermos, e como nos arrependemos de ter ido! O mago estava terrivelmente furioso! E, bem, digamos apenas que nossos acordos com esse tipo de gente são muito, muito vinculantes."
+04FE|20|vinculantes
+04FE|21|"Não só ficamos presos a serviço desse mago por mil anos, como ele também lançou uma maldição terrível sobre nós."
+04FE|22|maldição
+04FE|23|serviço
+04FE|24|"No fim das contas, não tivemos de servir ao mago de fato por mil anos. Ele reduziu o tempo para algumas semanas depois de lançar aquela maldição sobre nós." Lasher bufa com sarcasmo: "Fiquei de coração partido."
+04FE|25|"Nós, espíritos da natureza, éramos famosos por nossa lascívia, e esse mago havia nos chamado para ajudá-lo na sedução de alguma donzela. Quando o deixamos plantado... Bem, digamos apenas que ele era um mágico que estava com dificuldade para convencer sua varinha mágica a funcionar. Enfim, numa tentativa patética de compensar sua masculinidade abalada, ele nos arruinou com uma Maldição da Castidade tremendamente poderosa."
+04FE|26|Castidade
+04FE|27|"Foi uma maldição terrível. Primeiro, levou-nos a matar todas as fêmeas do nosso clã. Depois, afligiu-nos com a sensibilidade peculiar pela qual ficamos conhecidos."
+04FE|28|"Isso mesmo. Os membros da minha raça são tão sensíveis a todas as formas de energia sexual que só conseguimos tolerar contato físico com quem ainda não teve nenhuma experiência nessa forma de procriação - ou recreação, se preferires."
+04FE|29|sensíveis
+04FE|30|"Sim, acho extremamente desagradável entrar de fato em contato físico com qualquer pessoa que não seja virgem, e evitarei fazê-lo sempre que possível."
+04FE|31|desagradável
+04FE|32|evitar
+04FE|33|"Sim, bem, eu não queria entrar nesse nível de intimidade contigo, mas, se não te importas, és virgem?"
+04FE|34|"Foi o que pensei!" Lasher começa a andar de um lado para o outro, nervoso. "Se não te importares de recuar um pouco, eu ficaria muito agradecido."
+04FE|35|Lasher balança a cabeça lentamente. "Não precisas te gabar para me impressionar, nem temer qualquer tipo de repreensão verbal, sinceramente. Aliás, estou com uma coceira bem no meio das omoplatas. Importar-te-ias de coçar para mim?" Lasher se estica na tua direção. "Muito obrigado."
+04FE|36|"Não há vergonha nenhuma nisso, milorde", diz Iolo, parecendo muito sério.*
+04FE|37|"Não, é perfeitamente compreensível. Tens andado tão ocupado ultimamente", diz Shamino. Percebes que ele está lutando para manter a cara séria.*
+04FE|38|"Por que não vais fazer carinho no cavalinho bonitinho? Nós faríamos, mas acho que ele prefere a ti." Com isso, ouves uma explosão de fungadas e risadinhas.*
+04FE|39|virgindade
+04FE|40|"Peço perdão, mas talvez devesses ir ao Lycaeum e pedir que alguém procure a definição da palavra 'virgindade' para ti. Importar-te-ias de dar um passo para trás, por favor?! Tu me deixas nervoso."
+04FE|41|"Sim, pude perceber a resposta à minha pergunta antes mesmo de a pronunciares. És virgem por opção ou por circunstância?"
+04FE|42|circunstância
+04FE|43|opção
+04FE|44|"Certamente, Avatar, sabes que recuperas magicamente tua virgindade cada vez que retornas a Britannia! Permaneceste virgem desde então por opção ou por circunstância?"
+04FE|45|"Bem, tenho certeza de que encontrarás a pessoa certa um dia."
+04FE|46|"Que pena, sinto muito. Eu adoraria poder te ajudar, mas esse não é mais o meu propósito."
+04FE|47|ajudar
+04FE|48|"Ah, não sei. Faz tanto tempo desde que estive pessoalmente envolvido em tais assuntos. Estás buscando amor ou estás buscando luxúria?"
+04FE|49|luxúria
+04FE|50|amor
+04FE|51|"Hmmm, o amor costuma ser uma presa muito arredia. Suponho que possas tentar a sorte na cidade de Cove. É uma cidade de enamorados, pelo que ouvi dizer."
+04FE|52|"Se saciar tua luxúria é tua única preocupação, então deves encontrar satisfação nos Banhos, em Buccaneer's Den. Mas não deixes de levar a bolsa cheia."
+04FE|53|"Na verdade, a parte de ser um detector de virgens que acho mais intolerável é ter de atuar sob encomenda para algum mago, bardo ou herói esperto que quer que uma futura esposa tente me tocar."
+04FE|54|esposa
+04FE|55|"É uma tragédia. O homem sempre fica nervoso e então impõe como condição para o casamento que a noiva seja virgem. Eles me chamam para pô-la à prova, e a solteirice do homem ganha uma trégua. Já destruí mais noivados do que a Peste Bubônica."
+04FE|56|solteirice
+04FE|57|"Exatamente como aqueles tolos que estão vagando aqui embaixo à minha procura pelo mesmo motivo, eu apostaria. Pois podem tirar o cavalinho da chuva. Eu gosto das mulheres, gosto mesmo, e, francamente, estou farto e cansado de ser usado como instrumento da humilhação delas."
+04FE|58|casamentos
+04FE|59|teste em um homem
+04FE|60|tolos
+04FE|61|"Sou uma criatura mágica. Posso evitá-los aqui embaixo pelo tempo que eu quiser. Eles morrerão de velhice antes de me pegarem. Recuso-me a ajudá-los a escapar de alguma quebra de promessa. Podes dizer isso a eles se os vires."
+04FE|62|"Eles querem o teste de virgindade para um homem que vai se casar?!" Lasher solta uma longa gargalhada de surpresa. "Em toda a minha existência, nunca ouvi falar de uma coisa dessas!"
+04FE|63|vai se casar
+04FE|64|"Oh, ela deve ser uma donzela deslumbrante se ele está disposto a arriscar a vida e o pescoço para vir aqui embaixo provar sua virtude."
+04FE|65|donzela deslumbrante
+04FE|66|"Esse rapaz deve estar perdidamente apaixonado por essa donzela. Suponho que eu deva ir investigar isso melhor. Se ele for tão sincero a esse respeito quanto dizes, então talvez eu ajude o pobre rapaz."
+04FE|67|"Passa bem, Avatar."*
+04FF|1|adeus
+04FF|2|ofício
+04FF|3|nome
+04FF|4|Vês uma bela mulher nua. Ela não está nem um pouco preocupada com o fato de não vestir roupa alguma.*
+04FF|5|Os olhos de Spark se arregalam e seu queixo cai.*
+04FF|6|"Fecha a boca, garoto. Pode entrar um inseto. E põe os olhos de volta na cabeça. Vão ficar estranhos pendurados para fora das órbitas."*
+04FF|7|"Mim Mama!", exclama a mulher com orgulho.
+04FF|8|"Esquece, Myrtle. A farsa acabou. Eles sabem tudo sobre nós."*
+04FF|9|"Murray! Tu nos entregaste? Como pudeste fazer isso? Já não vai ser tão divertido sabendo que alguém conhece a verdade!"*
+04FF|10|"Desculpa, querida."*
+04FF|11|Contas à mulher o que Papa disse sobre a vida passada deles.~~"Ora, maldição! Por que ele contou nosso segredo? Nunca vou perdoá-lo! Que patife!"
+04FF|12|"Hmm?", pergunta Mama.
+04FF|13|"Mim Mama!", exclama a mulher novamente.
+04FF|14|"Está bem. Meu nome é Myrtle. Mas gosto de ser chamada de Mama."
+04FF|15|"Mim morar com Papa aqui na caverna!"
+04FF|16|"Bem, eu não chamaria de ofício, mas apenas moro aqui na Caverna das Abelhas com Papa."
+04FF|17|caverna
+04FF|19|morar
+04FF|20|Mama explica. "Comer. Dormir. Amar."*
+04FF|21|"O que mais existe?"*
+04FF|22|"Fazemos o possível para comer, dormir e amar um ao outro aqui embaixo, isolados do resto da sociedade."
+04FF|23|"Mmmmmmm. Papa! Mama amar Papa!"
+04FF|24|"Na maior parte do tempo ele é um preguiçoso, mas ainda o amo."
+04FF|25|"Caverna boa. Quente. Segura."
+04FF|26|"Ela tem sido boa para nós. Mantém-nos aquecidos. Conseguimos encontrar comida. Não sinto falta da vida antiga."
+04FF|27|"Tchau!"*
+0840|1|Não sei
+0840|2|Tem Fé
+0840|3|Busca a Unidade
+0840|4|Não Há Respostas
+0840|5|Sê Bom
+0840|6|O sábio sorri. "Começaste tua jornada na estrada para a iluminação. Como ouviste, nem tudo é o que nos foi ensinado pelos nossos mestres. É uma pena. Agora suponho que queiras pegar o caderno emprestado?"
+0840|7|"Muito bem. Prometes devolver meu caderno?"
+0840|8|"Então vai procurá-lo! Tens a chave!"
+0840|9|"Muito bem. Conto contigo para devolvê-lo a mim pessoalmente. Não há como saber que infortúnio pode recair sobre ti se deixares de fazê-lo. E, como incentivo adicional, pode ser que eu te dê outra coisa que te ajudará em tua missão se o devolveres a mim em segurança.~~"Aqui está a chave do meu depósito, o primeiro prédio ao sul daqui." Ele abre um sorriso astuto. "Deves descobrir sozinho como encontrar o caderno!"
+0840|10|"Não tens espaço suficiente para pegar minha chave! Descarrega teus pertences e tentaremos tudo isso de novo!"*
+0840|11|"Então não posso deixar-te pegar o caderno emprestado!"
+0840|12|"Ah. Muito bem, então."*
+0840|13|O sábio franze a testa. "Não está correto. Vai e procura a resposta verdadeira."*
+085B|1|@Nunca o acharemos!@
+085B|2|@Amor. Rá!@
+085B|3|@Achei que estivesse contigo!@
+085B|4|@Por que eu?@
+0864|1|@Não deve demorar muito mais!@
+0864|2|@O amor mostrará o caminho.@
+0864|3|@Eu? Tu a trouxeste!@
+0864|4|@Sinto muito, de verdade!@
+08A5|1|@Perguntar-me sobre o amor.@
+08A5|2|@Já tê-lo encontrado?@
+08A5|3|@Não ter tocha.@
+08A5|4|@Ficar feliz em ajudar.@
+08A8|1|despertar
+08A8|2|cura
+08A8|3|invisibilidade
+08A8|4|proteção
+08A8|5|sono
+08A8|6|iluminação
+08A8|7|antídoto
+08A8|8|veneno
+08A8|9|nada
+08A8|10|cada 
+08A8|11|cada 
+08A8|12| por uma poção
+08A8|13|"O que gostarias de comprar?"
+08A8|14|"Certo."
+08A8|16| Ainda desejas negociar?"
+08A8|17|"Quantas gostarias de levar?"
+08A8|18|"Feito!"
+08A8|19|"Não tens como carregar tudo isso!"
+08A8|20|"Não tens ouro suficiente para isso!"
+08A8|21|"Gostarias de mais alguma coisa?"
+08C7|1|Enquanto os atores tomam seus lugares e colocam máscaras, tu te acomodas para assistir à ação.*
+08C7|2|Spark sussurra para ti: "Bem que podia haver um confeiteiro vendendo maçãs do amor!"*
+08C7|3|A música dá início à peça, enquanto Paul ocupa o centro do palco e se dirige à plateia.
+08C7|4|"Bem-vindos ao Nosso Conto, ~Tão fiel à nossa lida. ~É uma história de tragédia: ~Um homem perdeu a esposa querida.
+08C7|5|"Mas não precisa ser triste ~Quando a Irmandade aqui está. ~A Tríade da Força Interior ~Nenhum motivo para temer nos dá."*
+08C7|6|Dustin entra em cena enquanto Paul se afasta. Meryl deita-se no chão diante dele e assume uma pose de morta.
+08C7|7|"É a ruína! O desespero! A morte! ~Minha amada esposa se foi! ~A doença levou-a embora ~E só uma canção me deixou depois."
+08C7|8|Dustin põe a cabeça entre as mãos e finge soluçar. Enquanto ele soluça, Meryl se ergue de sua "morte" como um fantasma e dirige-se a Dustin.*
+08C7|9|"Meu marido, meu amor! ~Não te desesperes! Não é o fim! ~Hás de te erguer acima ~Dessa melancolia tão ruim!"*
+08C7|10|"Quem fala comigo? ~Seria ela a me chamar? ~Ou terei mesmo enlouquecido? ~Mas quem mais -poderia- falar?"*
+08C7|11|"Meu marido, tens de escutar. ~Tens teu consolo em tua mão. ~Basta procurá-los agora - ~Na Irmandade acharás salvação!"*
+08C7|12|Meryl desliza para fora do palco, deixando Dustin sozinho.
+08C7|13|"A Irmandade, disse ela? ~Mas para que a vou querer? ~Tenho as oito virtudes e os curandeiros, ~Nada mais preciso ter!"*
+08C7|14|Paul entra no palco com Meryl, que agora usa uma máscara diferente.
+08C7|15|"Mas é aí que te enganas! ~A Irmandade existe para te ajudar! ~A Tríade da Força Interior aqui está ~Para um senso de unidade te dar!"
+08C7|16|"Une-te a nós e logo verás. ~Une-te aos irmãos e ao nosso ideal ~Para promover os preceitos do grupo - ~Serás um homem sem igual."
+08C7|17|Nesse ponto, uma elaborada sequência de mímica mostra como Dustin entra para a Irmandade, recebe seu medalhão de um "líder de filial", interpretado por Paul, e recebe os parabéns de Meryl.
+08C7|18|"Busca a Unidade a todo instante, ~E Confia em Teu Irmão na dor imensa, ~Pois O Mérito Precede tua própria Recompensa ~Escuta nossas palavras - com toda a certeza!"*
+08C7|19|"Darei metade de minha riqueza a vós! ~Farei vossa vontade e vou esperar. ~Minha recompensa um dia virá ~E de meu triste fado me vai libertar."
+08C7|20|Dustin faz mímica de dar dinheiro a Paul. Paul sai, e então Dustin se deita no palco e finge dormir. Após um momento, Meryl entra no palco e dança ao redor do corpo de Dustin, espalhando algum tipo de pó brilhante sobre ele.*
+08C7|21|Iolo sussurra para ti: "Estou gostando especialmente dos efeitos visuais. O texto é meio fraco, não achas?"*
+08C7|22|Meryl deixa o palco e Dustin 'acorda'. E eis que ele encontra uma bolsa perto de onde dormia. Ao abri-la, descobre um punhado de ouro!
+08C7|23|"Por Lord British eu declaro! ~É minha recompensa! Do ar surgiu! ~A voz que ouvi à noite tinha razão ~Minha vida miserável já sumiu!
+08C7|24|"A voz veio a mim em um sonho ~Era minha voz 'interior', tão bela de ouvir. ~Agora tenho um companheiro e provedor, ~E um mestre a quem estimar e servir."
+08C7|25|Ficas abalado com a escolha de palavras do ator - 'companheiro', 'provedor' e 'mestre'. Percebes que já as ouviste antes.*
+08C7|26|"Isto é horrível mesmo."*
+08C7|27|Paul e Meryl juntam-se a Dustin no palco e todos dão as mãos.*
+08C7|28|"A Irmandade pode dar-te propósito ~Entrar para ela é tua única opção ~Dedica-te à nossa justa causa ~E acha tua voz interior no coração."
+08C7|29|Nesse momento, os atores fazem uma reverência, e percebes que chegou ao fim. Aplaudes educadamente.*
+08C7|30|"O que eles querem dizer com a voz? Não sei bem se entendi. Foi uma peça confusa. Não gostei nada dela. Desperdiçamos nosso tempo e dinheiro! É a última vez que deixo que decidas a melhor forma de nos divertirmos!"*
+08CA|1|Após alguns momentos de perguntas, ele diz: "Sinto muito, mas não tens domínio suficiente das minhas teorias para que eu possa te instruir. Talvez quando tiveres tido mais tempo para estudar..."
+08CA|2|Reúnes teu ouro e o contas, e vês que tens
+08CA|3| moedas de ouro no total.
+08CA|4|"Peço desculpas, mas preciso do pagamento integral para poder continuar minha pesquisa. Talvez, em outra ocasião, quando tiveres mais dinheiro, eu possa te ensinar."
+08CA|5|Após alguns momentos de perguntas, ele diz: "Já superaste minha tutela. Devo pedir humildes desculpas, pois não há nada de novo que eu possa te ensinar."
+08CA|6|Pagas
+08CA|7| moedas de ouro, e a sessão de treino começa.
+08CA|8|Você
+08CA|9|você
+08CA|10|tem
+08CA|12|tem
+08CA|13| e Perrin mergulham com entusiasmo nas páginas de vários tomos. Depois de uma intensa sessão de estudos,
+08CA|14| descobre ter talento
+08CA|15| para compreender e difundir muito mais informação do que antes. Além disso,
+08CA|17| uma compreensão melhor da teoria por trás do lançamento de feitiços.
+08CF|1|"Companheiros de Irmandade, cada um de vós já enfrentou - e sem dúvida enfrentará novamente - um momento em que sentis o calor da febre. Um momento em que vossa mente ficou nublada por pensamentos e visões ilusórios. Um momento em que vosso discernimento simplesmente desapareceu, sem razão nem motivo. Um momento em que, talvez, tenhais até duvidado das próprias palavras da Irmandade!"*
+08CF|2|Vês a balconista arfar, arregalando os olhos, incrédula.*
+08CF|3|"O segundo princípio da Tríade é 'confia em teu irmão'. É uma prática simples quando conheces teu irmão. Mas a Irmandade nem sempre te foi conhecida. Pode, em algum momento, ter sido difícil depositar tua confiança em algo tão grande quanto a Irmandade.~~ "Contudo, para alcançar o pleno conhecimento de tua força interior, é preciso ter a coragem de caminhar sobre o fogo da confiança!"*
+08CF|4|"É verdade! A confiança foi a chave para a minha liberdade!"*
+08CF|5|"A confiança exige grande coragem, e essa coragem existe dentro de ti mesmo."*
+08CF|6|Iolo inclina-se na tua direção.~~ "Acho que já ouvimos o bastante disto, não?"*
+08CF|7|"Ótimo. Vamos embora."*
+08CF|8|Iolo suspira profundamente.*
+08CF|9|"Mas, enquanto a pessoa permanecer consciente, esse problema não a afligirá."*
+08CF|10|"Vem, amigo. Já basta disto. As bebidas são por minha conta."~~ Enquanto sais do Salão, a voz do líder continua a ressoar monotamente.*
+08E5|1|"Sinto muito, mas não tens experiência prática suficiente para treinar neste momento. Volta outro dia, depois de teres abatido mais algumas criaturas."
+08E5|2|"Lamento que não pareças ter ouro suficiente para treinar aqui. Talvez em outra ocasião, quando tua sorte estiver mais próspera."
+08E5|3|"Já és tão habilidoso quanto eu! Receio que não possas mais ser treinado por mim!"
+08E5|4|você
+08E5|5|tem de
+08E5|6|tem
+08E5|7|você
+08E5|8|consegue
+08E5|9|ela
+08E5|10|ela
+08E5|11|ele
+08E5|12|ele
+08E5|13|ele
+08E5|14|tem de
+08E5|15|tem
+08E5|16|consegue
+08E5|17|"Em guarda!", grita Sentri ao sacar a espada. ^
+08E5|19| reagir com a arma mais fácil de empunhar que
+08E5|20|. Sem dizer nada, Sentri avança contra
+08E5|21|, girando a lâmina de um modo aparentemente selvagem, mas totalmente controlado. ^
+08E5|22| aparar os golpes como
+08E5|23| melhor pode. Por sorte, Sentri para bem antes de atingir
+08E5|24|, o que ele consegue fazer com frequência. Pouco a pouco, ao longo do treino, o modo como
+08E5|25| bloqueia melhora, e
+08E5|26| encaixar algumas estocadas como
+08E5|27| queria. ^
+08E5|28| ganha mais agilidade, e a melhora é claramente perceptível.
+08E5|29|"Gostei disso!", exclama Sentri depois que tudo termina.*
+08F1|1|covarde
+08F1|2|sapo
+08F1|3|verme
+08F1|4|patife
+08F1|5|miserável
+08F1|6|impostor
+08F1|7|traidor
+08F2|2|! Tu,
+08F2|4|tua vida
+08F2|5|tua cabeça
+08F2|6|teu sangue
+08F2|7|"Terei minhas desculpas, ou
+08F2|9|Perdoa-me
+08F2|10|Sofre minha ira
+08F2|11|"Perdoar-te! O que eu poderia perdoar em alguém como tu,
+08F2|12|Meu crime
+08F2|13|Meu ato
+08F2|14|Minha mentira
+08F2|15|"De que mentira falas? Não és
+08F2|16|"Talvez não sejas
+08F2|17|, pois nunca vi o
+08F2|18|. Confessa agora tua verdadeira identidade!"
+08F2|20|"Não fales de teu ato! Tais atos devem receber atos à altura de seu mérito."
+08F2|21|"Crime imundo, horrendo!"
+08F2|22|"Suspeito que continuas a me enganar. Se for verdade, envergonhas o título. Admite agora teu verdadeiro nome!"
+08F2|23|! Talvez a honestidade te eleve acima de um
+08F2|28|! Tua alma há de gemer nas catacumbas do submundo!"
+08F2|29|! Foge deste lugar imediatamente! Eu te darei escolta com meu arco. Retorna por tua conta e risco,
+08F2|31|"Não tomarei esta farsa de ânimo leve."
+08F3|1|adeus
+08F3|2|valor nas armas
+08F3|3|encantamento
+08F3|4|"Diz-me uma coisa, por favor. Muitos anos se passaram desde que aprendi minha arte florestal. Tal arte inclui a habilidade com armas, e preciso saber... O Avatar prefere o encantamento místico para vencer os inimigos, ou a força física e o valor nas armas?"
+08F3|5|"Eu já suspeitava! Não tenho habilidade em assuntos tão profundos, mas quem sabe nossa conversa possa voltar-se ao encantamento quando nossa missão estiver cumprida."
+08F3|6|"Muitas vezes suspeitei disso! Sinto-me honrado em viajar contigo. Eu te observarei com diligência, pois certamente és o maior guerreiro que já viveu."
+08F3|7|"Quando nossa missão estiver cumprida, contaremos um ao outro nossas façanhas. Diz-me, preferes o combate corpo a corpo ou as armas à distância?"
+08F3|8|armas à distância
+08F3|9|corpo a corpo
+08F3|10|e pareces homem o bastante para o combate de perto
+08F3|11|especialmente nas mulheres. As mulheres de Britannia raramente as têm
+08F3|12|"Tais armas exigem força e ousadia! Admiro tais qualidades,
+08F3|14|"Mas minha preferência vai para o arco. Arma antiga e elegante, um bom arco de Yew pode abater a caça mais cedo do que uma espada."
+08F3|15|"Essa também é a minha escolha. Poucos se igualam a mim na arte da arquearia. Olho aguçado e mão firme são necessários, e isso é raro nos homens de hoje. Mais raro ainda nas mulheres. Triste que as mulheres de Britannia desconheçam tal arte!"
+08F3|16|"Cuidado com tuas palavras, mestre lenhador."
+08F3|17|"Não me refiro a esta graciosa companhia! Certamente estás entre a elite de Britannia e és uma rara figura de mulher."
+08F3|18|"Tuas palavras me honram. Infelizmente! São poucas demais as mulheres que aprendem a habilidade com as armas."
+08F3|19|"Por favor, Avatar, simplesmente preciso saber."
+08F4|1|a ti
+08F4|2|ao grupo
+08F4|4|, pesei tuas ações diante da tua conduta anterior. Agora que acompanho
+08F4|6|perdoo tua falsa apresentação em nosso primeiro encontro."
+08F4|7|"Gosto de acompanhar
+08F4|9|"Avatar! É estranho conversar sem ver quem fala. A invisibilidade é uma magia singular."
+08F4|10|"Como posso ajudar
+08F4|13|sair
+08F4|14|abelhas
+08F5|1|ninguém
+08F5|2|"À tua boa saúde, senhor. Muitas campanhas pesam sobre tua fronte. É uma honra."
+08F5|3|"Avatar, minha simpatia por este forasteiro cresce a cada instante. Certamente seria um excelente companheiro de viagem."
+08F5|4|"Ah, por favor."
+08F5|5|"Silêncio,
+08F5|7|"Como estás, Shamino? Tua arte florestal é famosa em Britannia."
+08F5|8|"A fama acompanha aqueles que viajam com o Avatar. Eu te agradeço."
+08F5|9|"Saudações, jovem. Como alguém tão novo chega a tal companhia?"
+08F5|10|"Sou órfão! Meu pai foi cruelmente assassinado, mutilado nos estábulos de Trinsic."
+08F5|11|"Que história dolorosa! Mas certamente o tempo do luto já passou. Estás na companhia de grandes companheiros."
+08F5|12|"Falas com razão. Trarei o assassino de meu pai à justiça ou morrerei tentando."
+08F5|13|"Saudações,
+08F5|14|Que a boa sorte seja tua.
+08F5|15|Boa saúde para ti.
+08F5|16|Estás com ótima aparência hoje.
+08F5|18|"Feliz em fazer tua amizade."
+08F5|19|"Mas ouvi-te dizer 'Avatar'? Não digas que vosso líder é o único e -verdadeiro- Avatar!"
+08F5|20|"É verdade mesmo."
+08F5|21|"É uma honra conhecer-te, Avatar."
+0921|1|"Um de vós deseja treinar?"
+0921|2|"Qual de vós deseja treinar?"
+0921|3|Ninguém
+0921|4|"Talvez em outra ocasião."

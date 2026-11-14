@@ -1,0 +1,552 @@
+084D|1|"Bem, certamente tentaste cumprir a missão. Não entendo por que o baú em Destard estava vazio. Mas vamos esquecer isso, sim?
+084D|2|"Agora que trabalhaste um pouco para a Irmandade e aprendeste o que defendemos, ainda desejas entrar?"
+084D|3|"Então és muito bem-vindo à Irmandade.
+084D|4|"Serás iniciado oficialmente durante nossa reunião de hoje à noite. Por favor, vem, e então receberás teu medalhão. Mais uma vez, nosso agradecimento, Avatar."*
+084D|5|"A Cerimônia vai começar."
+084D|6|entrar
+084D|7|"Vejo que ainda não estás pronto para dar um passo tão corajoso em teu pensamento e em tua vida. Mas lembra do que conversamos hoje, meu amigo! Talvez com o tempo fiques pronto."*
+084D|8|"Ah, mas primeiro o principal. Recomendo que faças nosso Exame, para determinar se realmente precisas dos ensinamentos da Irmandade. Queres fazer o teste?"
+084D|9|"Em outra ocasião, então."*
+084F|1|A cerimônia começa com Batlin diante dos membros da Irmandade reunidos em Britain. Ele inicia o sermão. "Meus amigos, criei a Irmandade para ajudar a preparar Britannia e seu povo para o futuro. Hoje, um dos maiores símbolos de seu passado veio juntar-se à nossa Irmandade. Este é um grande dia, pois, ao se entrelaçarem passado e presente, enviaremos uma mensagem que será ouvida em toda Britannia. Logo, todos os seus povos buscarão juntos a unidade." A multidão explode em aplausos. "Quando souberem que o Avatar se tornou membro da Irmandade, os que antes desconfiavam de nós verão a verdade do que defendemos. Então poderemos trazer o dia em que toda Britannia será digna das amplas recompensas que receberá."
+084F|2|Iolo sussurra para ti. "Tens certeza mesmo,
+084F|3|, de que queres te juntar a esta gente?"
+084F|4|"Não sei se és corajoso ou simplesmente tolo."*
+084F|5|"É um alívio ouvir que não tens certeza! Permite-me lembrar que não é tarde demais para recusar a oferta! Vamos embora, e depressa!"*
+084F|6|"Agora é a hora em que nossos membros dão seu testemunho de como têm aplicado a Tríade da Força Interior à própria vida. Quem será o primeiro?"
+084F|7|"A Irmandade me ensinou a conviver com os defeitos dos outros", diz Gaye.
+084F|8|"Eu tinha perdido todo o entusiasmo pela vida antes de entrar para a Irmandade", diz Candice.*
+084F|9|"Obrigado por compartilhar, Candice."*
+084F|10|"A Irmandade me ajuda a ser mais honesto com as pessoas", diz Patterson.*
+084F|11|"A Irmandade me ensinou a não deixar que os outros mandem em mim", diz Figg.*
+084F|12|"A Tríade da Força Interior me ajudou a melhorar minhas habilidades e fazer armas melhores", diz Grayson.*
+084F|13|"A Irmandade me pôs de volta no caminho da prosperidade", diz Gordon.*
+084F|14|"Sim! Obrigado por compartilhar, irmão!"*
+084F|15|"A Irmandade me ensinou a não ter medo do sucesso", diz Sean.*
+084F|16|"A Irmandade deu um propósito totalmente novo à minha vida. Só hoje recrutei mais dois membros em potencial!", diz Millie.*
+084F|17|"A Irmandade me ensinou sobre os males da divisão de classes", diz Nanna.*
+084F|18|Notas que Iolo cochicha com Shamino. "Não acho que
+084F|19| perceba a gravidade da situação.
+084F|20| não se deixa dissuadir. Talvez devas tentar."
+084F|21|"Está bem, vou tentar." Ele te cutuca e sussurra. "Talvez devêssemos sair daqui,
+084F|22|, antes que algum de nós faça algo de que se arrependa depois? Vamos embora daqui, certo?"
+084F|23|"Fico feliz que concordes. Podemos sair quando estiveres pronto."*
+084F|24|"Então acho que é tarde demais, pois já me arrependo de ter vindo."*
+084F|25|"Agora é hora de receber à nossa mesa o mais novo membro da Irmandade." Batlin te chama para junto dele no púlpito.
+084F|26|Ele serve vinho em uma taça de cristal e toma um gole.
+084F|27|A taça passa pelo salão, e cada membro toma um gole. Por fim, ela chega às tuas mãos. Tu a olhas, pensativo, sentindo todos os olhos do salão sobre ti.
+084F|28|ela
+084F|29|ele
+084F|30|Ouves Shamino sussurrar desesperado para Dupre, atrás de ti. "Dupre, não estamos conseguindo mostrar ao Avatar o erro que
+084F|31| com certeza está cometendo. Tu és nossa última esperança."
+084F|32|Sentes um toque no ombro e te viras para Dupre, que sussurra em teu ouvido. "Conheço um lugar muito melhor que este para beber. Talvez queiras te juntar aos teus companheiros lá?"
+084F|33|"Então vamos. Agora!"*
+084F|34|"Então espero que este jogo te divirta, pois deixa teus companheiros muito preocupados."*
+084F|35|"Agora resta apenas mais uma prova da tua lealdade à Irmandade. Presumo que já tenhas lido o Livro da Irmandade. Devo te fazer duas perguntas. As respostas estão no livro." Batlin sorri com modéstia. "Sou o autor, sabias? Bem, não importa. Vamos lá."
+084F|36|"Excelente, Avatar!"
+084F|37|Vencendo um tremor de hesitação, tomas um longo e profundo gole da taça. Batlin se aproxima de ti. "Que a notícia se espalhe por toda parte: nosso mais novo membro é ninguém menos que o Avatar!"
+084F|38|Os outros membros da Irmandade aclamam com prazer.
+084F|39|"Permite-me entregar teu medalhão da Irmandade." Batlin te dá o medalhão. "Por favor, usa teu medalhão o tempo todo, pois será um símbolo para todos que o virem de que caminhas com a Irmandade. Coloca-o no pescoço imediatamente! Ah, e... bem-vindo à Irmandade, Avatar."*
+084F|40|"Estás carregado demais para receber teu medalhão da Irmandade. Precisas aliviar tua carga."*
+084F|41|"Meu caro Avatar. Precisas compreender que deves saber tudo o que há para saber sobre a Irmandade antes que eu possa te iniciar. Por favor, estuda teu Livro da Irmandade e volta a mim."
+084F|42|Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
+0850|1|A cerimônia começa com Batlin diante dos membros reunidos da Irmandade. O salão se enche de aplausos estrondosos. Olham para ele com uma mistura de assombro e pura adoração. Batlin fica de pé, aproveitando a calorosa recepção por um momento, com um sorriso triunfante. Com um leve gesto da mão, a multidão se cala.
+0850|2|"É bom ver-vos aqui esta noite!", diz Batlin. "Vós me encheis de orgulho de fazer parte do que chamamos com amor de Irmandade." Há nova explosão de aplausos.
+0850|3|"Alegra teu coração, pois caminhas com a Irmandade! O povo de Britannia vive em um estado febril de pensamentos e emoções ilusórios. Mas aqueles que vejo aqui hoje buscam o que é bom e verdadeiro no mundo! Trilham o caminho que leva à verdadeira consciência. Mas como encontrar teu caminho? Pergunta a qualquer membro da Irmandade, e ele te dirá! O caminho para a consciência plena é fácil de achar. Basta aplicar à vida a Tríade da Força Interior.
+0850|4|"A Tríade da Força Interior é uma série de três valores que podem levar a mente a um estado perfeito de cognição sanguínea. O primeiro valor é Busca a Unidade. Quando todos os povos do mundo querem realizar algo, isso se realiza. Assim, quando todos buscam os mesmos fins, nada é impossível. Imagina só! Um mundo onde qualquer sonho pode se cumprir, qualquer bem pode ser alcançado. Mas, como vês claramente em nossa triste sociedade, quando os povos do mundo estão desunidos, é um milagre que algo se realize!
+0850|5|"O segundo valor é Confia em Teu Irmão. Precisas abandonar teu medo, teu preconceito e tua suspeita. Olha para ti mesmo! Antes de questionar qualquer coisa, questiona a ti! O mundo é um lugar onde os equilíbrios da natureza trabalham para te proteger a cada segundo, sem que percebas! O que podes realizar neste mundo se passas o tempo todo questionando teu irmão?! Será que ele trabalha tanto quanto eu? Quais são suas verdadeiras motivações? Enquanto gastas tuas energias pensando nisso, ele te vê e começa a pensar o mesmo de ti. Assim o mundo se diminui!
+0850|6|"O terceiro valor é O Mérito Precede a Recompensa. Não há um só entre nós sem desejos. Boa parte da miséria do mundo vem de desejos não realizados. Mas um momento! Por que mereces o que desejas? A maioria das pessoas recebe nesta vida aquilo de que é digna. Se não és digno do teu desejo, não te surpreendas se ele não se realizar. Só quando te tornas digno ficas aberto à realização dos teus desejos. O desejo é uma coisa estranha. Muitos anseiam por coisas que não querem de verdade. O que desejam, na verdade, é o próprio mérito!
+0850|7|"Acabei de te contar tudo de que precisas para seguir a Tríade da Força Interior. As lições são simples. A verdadeira medida do teu entendimento está em quão absolutamente as aplicarás à tua vida. Agora sabes tudo de que um dia precisarás. Não precisas do conhecimento arcano da moribunda arte da magia. Não precisas da mão incerta do curandeiro e de seu saber limitado. Tudo de que um dia precisarás é buscar sempre o melhor em ti e viver entre os que fazem o mesmo. Só então estarás realmente caminhando com a Irmandade.
+0850|8|"Agora creio que seja um bom momento para ouvir as palavras dos nossos companheiros. Para ouvi-los compartilhar como a Irmandade tem trazido mudanças positivas à vida deles."
+0850|9|"A Irmandade me mostrou que eu tinha medo de mim mesma e que precisava me abrir às experiências da vida", diz Candice.*
+0850|10|"A Irmandade me ajuda a ser mais honesto com as pessoas", diz Patterson.*
+0850|11|"Obrigado por compartilhar, Patterson."*
+0850|12|"A Irmandade me ensinou a cumprir melhor meus deveres de Zelador dos Pomares Reais", diz Figg.*
+0850|13|"A Irmandade me ensinou, antes de tudo, a tratar as pessoas com respeito", diz Gaye.*
+0850|14|"Depois de entrar para a Irmandade, aprendi a ser homem de verdade", diz Grayson.*
+0850|15|"A Irmandade está me tirando da beira da ruína pessoal e financeira", diz Gordon.*
+0850|16|"Tens razão, irmão!"*
+0850|17|"A Irmandade me libertou dos apelos ilusórios da mediocridade", diz Sean.*
+0850|18|"Na Irmandade estou aprendendo que preciso dedicar a vida a um propósito especial", diz Millie.*
+0850|19|"Esta cerimônia inteira e todos nela me dão arrepios!"*
+0850|20|"É triste ver tanta gente que não tem nada melhor na vida do que seguir cegamente este líder espiritual duvidoso."*
+0850|21|"É triste que Britannia tenha decaído tanto a ponto de ficar à mercê de um grupo como esta Irmandade."*
+0850|22|"É triste quando nem consigo manter os olhos abertos, de tanto tédio com esta cerimônia da Irmandade!"*
+0850|23|Observando Batlin e os outros, tens a impressão de que a cerimônia da Irmandade vai durar até tarde da noite. Agora seria um bom momento para sair sem chamar muita atenção...*
+0851|1|"Preciso que entregues este pacote lacrado, sem abrir, a Elynor, a líder da nossa filial da Irmandade em Minoc. Elynor te recompensará ao recebê-lo, dou minha palavra. Posso confiar em ti para isso?"
+0851|2|"Reconsideraste tua tarefa? Vais entregar o pacote a Elynor em Minoc?"
+0851|3|"Excelente! Aqui está. Agora deves seguir teu caminho!"*
+0851|4|"Pelos céus! Tuas mãos estão cheias demais para pegar a caixa. Por favor, livra-te de alguns dos teus pertences."*
+0851|5|"Avatar, sei que já fizeste muitas missões. A busca espiritual costuma ser a mais temível e fugidia de todas, como nós dois sabemos. Não tenhas medo de ti mesmo, Avatar, pois é isso que nos impede de fazer o que devemos. Falaremos disso de novo quando reconsiderares. Pergunta-me sobre o pacote novamente amanhã."*
+0852|1|Segundo o Livro do Conhecimento Arcaico, menos de quantas pérolas em 10.000 são negras?
+0852|2|Segundo o Companheiro do Viajante, quantas partes do corpo se deve proteger com armadura?
+0852|3|No Livro da Irmandade, quantos bandidos cercam o velho na ilustração da página três?
+0852|4|Segundo o Livro do Conhecimento Arcaico, em quantos lugares a Raiz de Mandrágora ocorre naturalmente?
+0852|5|Quantas runas há na escrita arcaica da antiga língua britaniana?
+0852|6|Segundo o Livro do Conhecimento Arcaico, quantas vezes o ginseng deve ser refervido para servir como reagente mágico?
+0857|1|"Excelente! Trouxeste abóboras para mim?"
+0857|2|"Muito bem! Deixa-me ver quantas tens..."
+0857|3|"Mas não tens uma sequer! Estás tão doido quanto Mack!"*
+0857|4|"Maravilha!
+0857|5|! Então te devo
+0857|6| moedas de ouro. Aqui está! Vou pegar as abóboras de ti agora!"
+0857|7|"Volta para trabalhar para mim quando quiseres!"*
+0857|8|"Se viajasses com menos peso, terias mãos para pegar meu ouro!"
+0857|9|"Não? O que estiveste fazendo no meu campo? És tão inútil quanto a maioria dos trabalhadores!"
+0861|1|"Quebraste a regra do Jogo! É melhor aprenderes!"*
+0862|1|"Então prova. Fala comigo."
+0862|2|Oi, Chuck
+0862|3|Oi, Chuckles
+0862|4|Olá, Bobo
+0862|5|Olá, Chuckles
+0862|6|"Oi! O que há em tua cabeça?"
+0862|7|Preciso de respostas
+0862|8|muitos problemas
+0862|9|sem paz
+0862|10|problemas
+0862|11|"Ah, sei bem o que queres dizer! Precisas de ajuda, não é?"
+0862|12|Com toda a certeza
+0862|13|Tu me dás?
+0862|14|Absolutamente
+0862|15|Sim, é sim
+0862|16|"Hmmm. Até dá para dar uma pista a ti."
+0862|17|"Eu gostaria de deixar Chuckles de olho roxo!"
+0862|18|Dá se quer
+0862|19|Valeria a pena
+0862|20|Preciso imediatamente
+0862|21|Vai ser bom
+0862|22|"O que me dás por uma pista?"
+0862|23|nada
+0862|24|um riso
+0862|25|minha amizade
+0862|26|ouro
+0862|27|Não vou te matar
+0862|28|Chuckles ergue a mão. "Não é justo. Dou a pista de graça. Está aqui neste pergaminho."
+0862|29|"Até mais, meu bom! Não vá esque... quer dizer, não vá perder o jeito de jogar O Jogo!"*
+0862|30|"Ah! Não tens espaço para o pergaminho! Deixa tuas coisas no chão, e te dou!"*
+0862|31|"Que bom! Muito bem! Vou te dar uma pista. Está aqui neste pergaminho."
+0862|32|"Ah! Não tens espaço para o pergaminho! Deixa algumas coisas no chão, e te dou!"*
+0863|1|virotes
+0863|2|flechas
+0863|3|besta tripla
+0863|4|besta
+0863|5|arco
+0863|6|nada
+0863|7|cada
+0863|8| a dúzia
+0863|9|"O que queres comprar?"
+0863|10|"Certo."
+0863|12| Ainda queres comprar?"
+0863|13|"Quantas dúzias queres?"
+0863|14|"Feito!"
+0863|15|"Não consegues carregar tudo isso!"
+0863|16|"Não tens ouro suficiente para isso!"
+0863|17|"Queres mais alguma coisa?"
+0870|1|"Estou habilitado a curar, tratar envenenamento e ressuscitar. Tens interesse em algum destes serviços?"
+0870|2|"De qual dos meus serviços precisas?"
+0870|3|ressuscitar
+0870|4|curar veneno
+0870|5|curar
+0870|6|curado
+0870|7|curado do veneno
+0870|8|"Quem desejas que seja
+0870|10|"Muito bem. Fico contente que estejas saudável."
+0870|11|"Não vejo ninguém que precise ser ressuscitado. Preciso ver o corpo para ressuscitar. Se estás carregando teu amigo, peço que o deites no chão para que eu possa cuidar dele."
+0870|12|"Teu amigo está muito ferido. Tentarei restaurá-lo."
+0870|13|"Meu preço é de
+0870|14| moedas de ouro. Este preço te agrada?"
+0870|15|"Ora, ora. Não tens ouro suficiente para o serviço. Espero poder te ajudar outro dia."
+0870|16|"Então deves procurar esse serviço em outro lugar."
+0870|17|"Se precisares dos meus serviços mais tarde, estarei aqui."
+0875|1|você
+0875|2|"Sinto muito, mas não tens experiência prática suficiente para treinar agora. Se puderes voltar mais tarde, terei muito prazer em te treinar."
+0875|3|Reúnes teu ouro e o contas, e vês que tens
+0875|4| moedas de ouro no total.
+0875|5|"Lamento, mas parece que não tens ouro suficiente para treinar aqui. Talvez em outra ocasião, quando tua sorte estiver mais próspera..."
+0875|6|"Já és tão habilidoso quanto eu! Receio que não possas treinar mais nisto."
+0875|7|Pagas
+0875|8| moedas de ouro, e o treino começa.
+0875|9|completa
+0875|10|sente
+0875|11|sua
+0875|12|passa
+0875|13|completa
+0875|14|sente
+0875|15|sua
+0875|16|passa
+0875|17|ele
+0875|18|Denby entrega a
+0875|19| uma tabela com runas impressas. "Estuda estas runas e memoriza", diz ele. Depois que
+0875|21| esta tarefa,
+0875|22| que há um pouco de conhecimento em
+0875|23| mente que não estava lá antes.~~"Agora vamos nos exercitar. Pratica o que te ensino pelo menos duas vezes por dia. Assim ficarás mais ágil e flexível." ^
+0875|24| um tempo imitando os movimentos que Denby mostra a
+0875|25|. Por fim, Denby ensina a
+0875|26| algumas palavras mágicas para entoar em meditação. Quando a sessão termina,
+0875|27| muito mais energia e disposição para o que vier pelo
+0875|28| caminho...*
+088C|1|carne-seca
+088C|2|carne no espeto
+088C|3|linguado
+088C|4|truta
+088C|5|presunto
+088C|6|ave
+088C|7|carne de boi
+088C|8|carneiro
+088C|9|nada
+088C|10| por dez porções
+088C|11| a porção
+088C|12| a unidade
+088C|13| a fatia
+088C|14|"O que queres comprar?"
+088C|15|"Certo."
+088C|17| Parece um preço justo?"
+088C|18|Quantos
+088C|19|conjuntos
+088C|20|queres?
+088C|22|"Feito!"
+088C|23|"Não consegues carregar tudo isso!"
+088C|24|"Não tens ouro suficiente para isso!"
+088C|25|"Queres mais alguma coisa?"
+088E|1|botas do pântano
+088E|2|calças
+088E|3|vestido
+088E|4|túnica
+088E|5|botas de couro
+088E|6|cinturão
+088E|7|sapatos
+088E|8|nada
+088E|9|cada
+088E|10| o par
+088E|11|"O que queres comprar?"
+088E|12|"Certo."
+088E|14| Isso é aceitável?"
+088E|15|"Feito!"
+088E|16|"Não consegues carregar tudo isso!"
+088E|17|"Não tens ouro suficiente para isso!"
+088E|18|"Queres mais alguma coisa?"
+0897|1|luvas de couro
+0897|2|armadura de placas
+0897|3|armadura de malha
+0897|4|armadura de couro
+0897|5|escudo com espigões
+0897|6|elmo com crista
+0897|7|nada
+0897|8|cada
+0897|9| o par
+0897|10|"O que queres comprar?"
+0897|11|"Certo."
+0897|13| Um preço justo, não?"
+0897|14|"Feito!"
+0897|15|"Não consegues carregar tudo isso!"
+0897|16|"Não tens ouro suficiente para isso!"
+0897|17|"Queres mais alguma coisa?"
+0898|1|espada de duas mãos
+0898|2|machado de duas mãos
+0898|3|machado de arremesso
+0898|4|espada
+0898|5|maça
+0898|6|lança
+0898|7|adaga
+0898|8|funda
+0898|9|nada
+0898|10|cada
+0898|11|"O que queres comprar?"
+0898|12|"Certo."
+0898|14| Um preço justo, não?"
+0898|15|"Quantas dúzias queres?"
+0898|16|"Feito!"
+0898|17|"Não consegues carregar tudo isso!"
+0898|18|"Não tens ouro suficiente para isso!"
+0898|19|"Queres mais alguma coisa?"
+0899|1|balde
+0899|2|enxada
+0899|3|gazua
+0899|4|barril de pólvora
+0899|5|pá
+0899|6|bolsa
+0899|7|mochila
+0899|8|frascos de óleo
+0899|9|tocha
+0899|10|nada
+0899|11|cada
+0899|12| a dúzia
+0899|13|"O que queres comprar?"
+0899|14|"Certo."
+0899|16| Um preço justo, não é?"
+0899|17|"Quantos conjuntos de doze queres?"
+0899|18|"Quantos queres?"
+0899|19|"Feito!"
+0899|20|"Não consegues carregar tudo isso!"
+0899|21|"Não tens ouro suficiente para isso!"
+0899|22|"Queres mais alguma coisa?"
+08A0|1|vinho
+08A0|2|cerveja
+08A0|3|bolo
+08A0|4|pão
+08A0|5|Folha-de-Prata
+08A0|6|presunto
+08A0|7|truta
+08A0|8|hidromel
+08A0|9|carne de boi
+08A0|10|carneiro
+08A0|11|nada
+08A0|12| a garrafa
+08A0|13| o pedaço
+08A0|14| o pão
+08A0|15| a porção
+08A0|16| a fatia
+08A0|17| o costelar
+08A0|18|"O que queres comprar?"
+08A0|19|"Certo."
+08A0|20|"Acabou tudo,
+08A0|21|. E o lenhador não vai mais cortar árvores de Folha-de-Prata. Imagino que vai ficar ainda mais rara e cara, se um dia eu conseguir mais para vender."
+08A0|23| Parece um preço justo?"
+08A0|24|"Quantos queres?"
+08A0|25|"Feito!"
+08A0|26|"Não consegues carregar tudo isso!"
+08A0|27|"Não tens ouro suficiente para isso!"
+08A0|28|"Queres mais alguma coisa?"
+08A7|1|uvas
+08A7|2|abóbora
+08A7|3|cenoura
+08A7|4|banana
+08A7|5|maçã
+08A7|6|ovos
+08A7|7|nada
+08A7|8|cada
+08A7|9|cada
+08A7|10| o cacho
+08A7|11| a dúzia
+08A7|12|"O que queres comprar?"
+08A7|13|"Certo."
+08A7|15| Pagas meu preço?"
+08A7|16|Quantas
+08A7|17|dúzias
+08A7|18|queres?
+08A7|20|"Ficarás muito satisfeito com tua compra. Só temos os melhores produtos."
+08A7|21|"Não consegues carregar tudo isso!"
+08A7|22|"Não tens moedas suficientes para pagar isso!"
+08A7|23|"Gostarias de comprar mais alguma coisa?"
+08B4|1|"Ainda posso curar, tratar envenenamento e às vezes ressuscitar. Precisas de algum destes?"
+08B4|2|"De qual serviço precisas?"
+08B4|3|ressuscitar
+08B4|4|curar veneno
+08B4|5|curar
+08B4|6|curado
+08B4|7|curado do veneno
+08B4|8|"Quem desejas que seja
+08B4|10|"É bom saber que estás bem. Não hesites em me procurar se precisares de qualquer tipo de cura."
+08B4|11|"Peço desculpas,
+08B4|12|, mas não vejo ninguém que precise ser ressuscitado. Preciso ver o corpo. Se estás carregando teu infeliz companheiro, peço que o deites no chão."
+08B4|13|"De fato, esta pessoa está muito ferida. Tentarei devolver-lhe a saúde."
+08B4|14|"É claro, usar meus serviços de cura nunca te custará nada."
+08B4|15|"Feito!"
+08B4|16|"Se precisares dos meus serviços mais tarde, estarei aqui."
+08B5|1|"Se desejas procurar essa ilha, podes usar meu navio. Ele está na costa sul de Vesper e se chama Ankh Dourado. Por favor, usa-o pelo tempo que precisares."
+08B5|2|Lord British te entrega a escritura do navio.
+08B5|3|Lord British te entrega a escritura do navio, mas ela escorrega das tuas mãos e cai no chão.
+08B5|4|"Também sintonizei um cristal mágico com a entrada do Castelo do Fogo, que reformei depois da tua batalha com Exodus. Toma, leva. Talvez te dê alguma compreensão. Mas fica avisado: não é nada estável e pode se despedaçar quanto mais perto estiveres do lugar a que está sintonizado."
+08B5|5|Lord British te entrega o cristal.
+08B5|6|Lord British te entrega o cristal, mas ele escorrega das tuas mãos e cai no chão. Por sorte, continua intacto.
+08B5|7|Lord British te entrega o cristal, e mais uma vez o excesso de carga te deixa desajeitado. Por sorte, ele continua intacto depois da pequena queda.
+08B7|1|vinho
+08B7|2|cerveja
+08B7|3|bolo
+08B7|4|pão
+08B7|5|Folha-de-Prata
+08B7|6|presunto
+08B7|7|truta
+08B7|8|hidromel
+08B7|9|carne de boi
+08B7|10|carneiro
+08B7|11|nada
+08B7|12| a garrafa
+08B7|13| o pedaço
+08B7|14| o pão
+08B7|15| a porção
+08B7|16| a fatia
+08B7|17| o costelar
+08B7|18|"O que queres comprar?"
+08B7|19|"Certo."
+08B7|20|"Ah, sinto muitíssimo,
+08B7|21|, mas não há mais. O lenhador de Yew se recusa a cortar mais árvores de Folha-de-Prata. Eu, pessoalmente, acho uma decisão terrível."
+08B7|23| Ainda queres?"
+08B7|24|"Quantos queres?"
+08B7|25|"Feito!"
+08B7|26|"Não consegues carregar tudo isso!"
+08B7|27|"Não tens ouro suficiente para isso!"
+08B7|28|"Queres mais alguma coisa?"
+08B8|1|"Excelente! Tens ovos para mim?"
+08B8|2|"Muito bem! Deixa-me ver quantos tens..."
+08B8|3|"Mas não tens um sequer! Estás desperdiçando meu tempo!"*
+08B8|4|"Maravilha!
+08B8|5|! Então te devo
+08B8|6| moedas de ouro. Aqui está! Vou pegar os ovos de ti agora!"
+08B8|7|"Volta para trabalhar para mim quando quiseres!"*
+08B8|8|"Se viajasses com menos peso, terias mãos para pegar meu ouro!"
+08B8|9|"Não? O que estiveste fazendo com minhas galinhas? És algum tipo de pervertido de aves?"
+08C5|1|"Em que círculo desejas estudar?"
+08C5|2|Oitavo
+08C5|3|Sétimo
+08C5|4|Sexto
+08C5|5|Quinto
+08C5|6|Quarto
+08C5|7|Terceiro
+08C5|8|Segundo
+08C5|9|Primeiro
+08C5|10|nenhum
+08C5|11|Localizar
+08C5|12|Luz
+08C5|13|Grande Apagar
+08C5|14|Criar Comida
+08C5|15|nada
+08C5|16|Telecinese
+08C5|17|Proteção
+08C5|18|Cura em Massa
+08C5|19|Encantar
+08C5|20|Sono
+08C5|21|Proteger Todos
+08C5|22|Enxame
+08C5|23|Curar
+08C5|24|Destrancar Magia
+08C5|25|Revelar
+08C5|26|Maldição em Massa
+08C5|27|Conjurar
+08C5|28|Campo de Fogo
+08C5|29|Invisibilidade
+08C5|30|Grande Cura
+08C5|31|Dissipar Campo
+08C5|32|Campo do Sono
+08C5|33|Golpe de Chamas
+08C5|34|Anel de Fogo
+08C5|35|Causar Medo
+08C5|36|Força em Massa
+08C5|37|Névoa de Energia
+08C5|38|Campo de Energia
+08C5|39|Raio Mortal
+08C5|40|Parar o Tempo
+08C5|41|Invisíveis Todos
+08C5|42|Morte em Massa
+08C5|43|Vórtice da Morte
+08C5|44|"Que feitiço queres comprar?"
+08C5|45|"Certo."
+08C5|46|"O feitiço
+08C5|47| custará
+08C5|48| moedas de ouro."
+08C5|49|"Feito!"
+08C5|50|"Não tens um grimório."
+08C5|51|"Não tens ouro suficiente para isso!"
+08C5|52|"Já tens esse feitiço!"
+08C5|53|"Queres outro feitiço?"
+08C6|1|Pérola Negra
+08C6|2|Raiz de Mandrágora
+08C6|3|Cinza Sulfurosa
+08C6|4|Musgo-Sangue
+08C6|6|nada
+08C6|7|"Que reagente queres comprar?"
+08C6|8|"Certo."
+08C6|10| Estás disposto a pagar isso?"
+08C6|11|"Quantos queres?"
+08C6|12|"Feito!"
+08C6|13|"Não consegues carregar tudo isso!"
+08C6|14|"Não tens ouro suficiente para isso!"
+08C6|15|"Queres mais alguma coisa?"
+08D1|1|Raymundo te entrega um roteiro, e vais para o centro do palco. As luzes queimam em teu rosto. Embora um pouco nervoso, limpas a garganta e começas a ler as falas da página.
+08D1|2|Eu sou o -Avatar-!
+08D1|3|Eu sou -o- Avatar!
+08D1|4|Eu -sou- o Avatar!
+08D1|5|-Eu- sou o Avatar!
+08D1|6|"Não, não, não! Está tudo errado! Tu és o 'Avatar'! Precisas te sentir como o Avatar! Precisas soar como o Avatar! Precisas -ser- o Avatar! Tenta de novo."
+08D1|7|"Melhor... melhor... mas acho que talvez precises de um objeto de cena."
+08D1|8|"Jesse, entrega teu cajado ao nosso amigo."*
+08D1|9|"Aqui está, milady."*
+08D1|10|"Aqui está, milorde."*
+08D1|11|Raymundo te entrega um cajado.
+08D1|12|Com o cajado na mão, tentas as falas mais uma vez. Agora te sentes um verdadeiro ator. As falas fluem dos teus lábios como se o próprio Avatar as dissesse. Sentes uma empolgação que nunca sentiste. Estás gostando dessa coisa de 'atuar'. Queres mais! Aguardas ansioso a crítica de Raymundo...
+08D1|13|Raymundo pega o cajado e diz: "Hmmmm. Sim, está bom. Agradeço. Bom. Entraremos em contato, sim? Obrigado por vir. Se tiveres currículo, deixa junto à porta, sim? Obrigado."*
+08E3|1|ankh
+08E3|2|aliança
+08E3|3|anel de ouro
+08E3|4|gema
+08E3|5|nada
+08E3|6|cada
+08E3|7|"O que queres comprar?"
+08E3|8|"Certo."
+08E3|10| Estás disposto a pagar meu preço?"
+08E3|11|"Feito!"
+08E3|12|"Não consegues carregar tudo isso!"
+08E3|13|"Não tens ouro suficiente para isso!"
+08E3|14|"Queres mais alguma coisa?"
+08EC|1|"Hubert, o Leão, era altivo e vaidoso ~E da juba elegante era muito orgulhoso. ~Mas tanta presunção não fica nada bem, ~E uma queda a Hubert viria também.
+08EC|2|Um dia, afiando as garras numa rocha, ~Levou um grande susto, feio como uma tocha. ~Uma faísca em brasa ao ar disparou, ~Caiu em sua cabeça e o pelo incendiou.
+08EC|3|Com um rugido de espanto, saiu feito um raio, ~Pela selva até o Riacho Zamboozi, sem desmaio. ~Pulou e tchibum! entre bolhas sem fim, ~E voltou à tona com a juba assim.
+08EC|4|Primeiro, ficou olhando de boca aberta ~A nuvem de fumaça rumo ao sul, deserta. ~Depois apalpou atrás das orelhas com a pata ~E viu que seu maior medo era coisa exata.
+08EC|5|'Estou arruinado', gritou, 'o que vou fazer! ~Preferia ir para um zoológico, ou morrer! ~E se alguém me vir, que vergonha terei, ~Um bom esconderijo eu buscarei!'
+0946|1|doce
+0946|2|pãezinhos
+0946|3|bolo
+0946|4|pão
+0946|5|nada
+0946|6| a unidade
+0946|7| a fornada
+0946|8| a fatia
+0946|9| o pão
+0946|10|"O que queres comprar?"
+0946|11|"Certo."
+0946|13| Um preço justo, não concordas?"
+0946|14|"Quantos queres?"
+0946|15|"Feito!"
+0946|16|"Não consegues carregar tudo isso!"
+0946|17|"Não tens ouro suficiente para isso!"
+0946|18|"Queres mais alguma coisa?"
+0947|1|"Excelente! Tens pães para mim?"
+0947|2|"Muito bem! Deixa-me ver quantos tens..."
+0947|3|"Não fizeste pão suficiente para merecer pagamento algum."
+0947|4|"Uma delícia!
+0947|5| pães! Então te devo
+0947|6| moedas de ouro. Aqui está! Vou pegar os pães de ti agora!"
+0947|7|"Volta para trabalhar para mim quando quiseres!"
+0947|8|"Se viajasses com menos peso, terias mãos para pegar meu ouro!"
+0947|9|"Não? O que estiveste fazendo? Enrolando como massa? Há há há!"
+0948|1|"Excelente! Tens farinha para mim?"
+0948|2|"Muito bem! Deixa-me ver quantos sacos tens..."
+0948|3|"Mas não tens um sequer! Estás tentando me enganar? Fora da minha loja!"*
+0948|4|"Bela farinha!
+0948|5|! Então te devo
+0948|6| moedas de ouro. Aqui está! Vou pegar a farinha de ti agora!"
+0948|7|"Volta para trabalhar para mim quando quiseres!"*
+0948|8|"Se viajasses com menos peso, terias mãos para pegar meu ouro!"
+0948|9|"Não? Então és um enrolador! Há há há!"
+0950|1|você
+0950|2|Você
+0950|3|imita
+0950|4|desenvolve
+0950|5|sente
+0950|6|tem
+0950|7|aprende
+0950|8|Ela
+0950|9|ela
+0950|10|Ele
+0950|11|ele
+0950|12|imita
+0950|13|desenvolve
+0950|14|ele
+0950|15|sente
+0950|16|tem
+0950|17|aprende
+0950|18|"Parece que não tens experiência prática suficiente para treinar agora. Se puderes voltar depois de ganhar mais experiência, posso ajudar."
+0950|19|Reúnes teu ouro e o contas, e vês que tens
+0950|20| moedas de ouro no total.
+0950|21|"Parece que não tens ouro suficiente para treinar aqui. Se puderes voltar quando estiveres com os bolsos cheios..."
+0950|22|"Parece que já és tão habilidoso quanto eu! Receio que não possas treinar mais aqui."
+0950|23|Pagas
+0950|24| moedas de ouro.
+0950|25|Zella começa a sessão mostrando a
+0950|26| a postura correta no 'boxe'.~~"Tudo depende do equilíbrio. Usa teu peso para controlar o movimento. Pisa leve. É quase como uma dança." Zella mostra a
+0950|27| alguns passos, golpeando o ar.
+0950|29| os movimentos e aos poucos
+0950|30| a técnica. Depois de um tempo, vira segunda natureza. Junto com
+0950|31|, Zella troca golpes de leve, e
+0950|32| manobras defensivas corretas. Quando a sessão termina,
+0950|33| uma compreensão melhor do 'boxe'.
+0923|1|"Combinado?"

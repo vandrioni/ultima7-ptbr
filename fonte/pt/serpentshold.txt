@@ -1,0 +1,597 @@
+04BF|1|adeus
+04BF|2|ofício
+04BF|3|nome
+04BF|4|Anel Etéreo
+04BF|5|Vês um nobre, completamente sozinho, com um brilho demente no olhar.~~"Quem diabos és tu?", pergunta o homem. Sua atitude é a de alguém que acabou de ser interrompido em algo terrivelmente importante.
+04BF|6|Eu sou o Avatar
+04BF|7|Martingo aperta tua mão, mas age com total desinteresse. "Estou encantado."
+04BF|8|Ele se vira para a direita e fala com ninguém.
+04BF|9|"O quê? Ora, essa! Não acho que
+04BF|10|pareça particularmente sem cérebro. Teremos de ver, não é?"
+04BF|11|Ele se volta para ti e abre um sorriso.
+04BF|12|"É claro que és! E eu sou o espírito maligno de Mondain, de volta para semear o caos por toda Britannia. Engraçado, não pareces um Avatar - pareces um tolo.
+04BF|13|"O que posso fazer por ti, Senhorita Tola?"
+04BF|14|"O que posso fazer por ti, Senhor Tolo?"
+04BF|15|"O quê? Ora, essa! Achas que este Avatar parece o verdadeiro? Duvido, Lucinda. Duvido muito."
+04BF|16|"Que é que tu queres?", pergunta Martingo, beligerante.
+04BF|17|O nobre olha para ti com impaciência. "Sou Martingo, o Sultão de Spektran. Está bom assim para ti?" Ele revira os olhos. Vira-se para a direita e sussurra de novo para uma pessoa imaginária: "Creio que temos um ignorante em nossas mãos."
+04BF|18|"Sou o Sultão de Spektran! O quê, teu cérebro é do tamanho de uma ervilha? Não respondas, foi uma pergunta retórica."
+04BF|19|Ele se vira para a esquerda e sussurra para ninguém: "Não achas que o cérebro dela é do tamanho de uma ervilha? Eu acho!" Ele dá risadinhas cúmplices com seu amigo invisível.
+04BF|20|Ele se vira para a esquerda e sussurra de novo para uma pessoa imaginária: "Não achas que o cérebro dele é do tamanho de uma ervilha? Eu acho!" Ele dá risadinhas cúmplices com seu amigo invisível.
+04BF|21|Martingo então tira uma banana e começa a descascá-la.
+04BF|24|Sultão
+04BF|25|"Ora, não insultes minha inteligência. Certamente sabes o que é um Sultão! Não consegues ver meu harém?"
+04BF|26|"Encantadoras, não são?
+04BF|27|Martingo parece perplexo. "Então precisas examinar teus olhos! Estou cercado por dez..." Ele olha ao redor rapidamente. "Não, -onze- belas mulheres!
+04BF|28|"A cada dia desfruto de uma diferente. Não podes imaginar como é divertido ser um Sultão!" Ele se inclina e beija um rosto invisível. "Hoje estou desfrutando da companhia de Lucinda." Ele abre um largo sorriso.
+04BF|30|Martingo te olha de cima a baixo com lascívia. "Hmmm. Gostarias de entrar para o meu harém?"
+04BF|31|Tua resposta pega Martingo de surpresa. "Gostarias?" Ele olha ao redor, nervoso. "Ah, hum, é melhor eu consultar meu astrólogo sobre esse assunto. Depois te dou retorno, está bem?"
+04BF|32|"Que pena."
+04BF|33|"É a ilha onde estás pisando!" Ele se vira para a pessoa invisível à sua esquerda e sussurra: "Tens razão - esta pessoa é mesmo um tolo!" ~~Martingo se volta para ti. "Como eu disse, sou o Sultão daqui. Sou o senhor de todos estes súditos." Ele gesticula pelo aposento.
+04BF|34|Iolo sussurra para ti. "Este sujeito é bem biruta. Toma cuidado."
+04BF|35|"Ela é linda, não é?" Martingo se inclina e enfia a língua em uma orelha que não está lá.
+04BF|36|"Ah, perdoa meus modos! Gostarias de uma banana?"
+04BF|37|"Bem, vai te custar 3 moedas de ouro. Ainda queres uma?"
+04BF|38|"Aqui tens." Martingo te entrega uma banana e pega teu ouro. Ele se vira para 'Lucinda' e sussurra: "Esse canalha levou minha última banana!"
+04BF|39|"Tens palha na cabeça! Não tens espaço nem para uma única banana!"
+04BF|40|"Sem dinheiro, é? Que pena." Martingo funga com desdém. "Bem, eu sou muito rico, diga-se de passagem."
+04BF|41|"Que alívio. Eu só tinha mais uma."
+04BF|42|"Já te vendi minha última banana!"
+04BF|43|Martingo parece desconfiado. "Estás querendo roubar meu Anel Etéreo?" Ele se vira para o amigo imaginário e sussurra: "Tinhas razão. Nosso hóspede tem cara de ladrão." Ele se volta para ti e sorri. "Sim, tenho um Anel Etéreo. Comprei-o do Rei das Gárgulas. Qual era mesmo o nome dele?" Ele se inclina para a companhia invisível à sua direita. "O quê? Ah, sim, Draxinusom. Eu sabia o tempo todo." Ele se volta para ti. "Está no meu cofre."
+04BF|44|cofre
+04BF|45|Os olhos de Martingo brilham. "Meu cofre é o cofre mais protegido de toda Britannia. Ninguém, e repito, -ninguém- consegue roubar nada do meu cofre. Tenho muitos belos tesouros lá." Ele se vira para 'Lucinda' e morde um lóbulo de orelha inexistente.
+04BF|46|protegido
+04BF|47|tesouros
+04BF|48|"Coleciono itens mágicos. O cofre está cheio deles. Inclusive esse anel que mencionas."
+04BF|49|"A segurança do cofre é meu segredo. Fica à vontade para tentar entrar. Aliás, eu te desafio! Se conseguires entrar, podes pegar o que quiseres!" Martingo ri. "Tudo de que precisas é da chave!" Ele ri com seu harém imaginário, como se todas rissem com ele. "Tenho certeza de que a encontrarás!" Ele cai na gargalhada, rindo tanto que lágrimas começam a escorrer pelo rosto.
+04BF|50|"Ótimo. Vai embora. Vai te fazer bem!"*
+04C0|1|adeus
+04C0|2|ofício
+04C0|3|nome
+04C0|4|O homem grande e musculoso sorri de modo agradável para ti.
+04C0|5|"Saudações,
+04C0|6|", diz Menion.
+04C0|7|"Eu sou Menion,
+04C0|8|." Ele aperta tua mão.
+04C0|9|"Sou treinador. Ajudo guerreiros a ficarem maiores, mais fortes e melhores lutadores. Também consigo forjar espadas à altura da força nos braços dos meus alunos."
+04C0|10|alunos
+04C0|11|forjar
+04C0|12|treinar
+04C0|13|"Ensinei muitos guerreiros a usar sua força - seja homem ou mulher - contra um oponente."
+04C0|14|força
+04C0|15|"Sim,
+04C0|16|. O segredo da luta eficaz é golpear forte e com precisão o inimigo."
+04C0|17|com precisão
+04C0|18|forte
+04C0|19|"A força física dá ao atacante uma chance melhor de penetrar a armadura do outro lutador. Obviamente, num combate letal, esse é um objetivo importante."
+04C0|20|"Nem é preciso dizer que alguns alvos no corpo são melhores que outros. É sempre melhor atingir algo que incapacite gravemente o inimigo ou cause dor suficiente para distraí-lo."
+04C0|21|"Vou te treinar por 45 moedas de ouro. Vais pagar?"
+04C0|22|"Certo."
+04C0|23|"Talvez este seja um assunto mais apropriado quando eu estiver trabalhando."
+04C0|24|"Desejas fazer uma espada?"
+04C0|25|"Talvez outra hora, quando tiveres mais tempo."
+04C0|26|Ele sorri. "Ficarei muito feliz em te mostrar os passos necessários para criar uma excelente lâmina." Ele anota rapidamente algumas coisas em um pergaminho e se vira para entregá-lo a ti.*
+04C0|27|"Que tua lâmina seja firme e afiada!"*
+04C0|28|"Talvez, quando tiveres menos coisas ocupando tua mochila, eu possa te entregar isto."
+04C0|29|"Posso te ajudar com isso quando estiver trabalhando."
+04C0|30|"Que a força em teus braços esteja sempre à altura da força da tua vontade."*
+04C1|1|adeus
+04C1|2|ofício
+04C1|3|nome
+04C1|4|És recebido por um olhar severo no rosto deste homem.
+04C1|6|." Ele acena com a cabeça para ti.
+04C1|7|estátua
+04C1|8|"Podes me chamar de Sir Pendaran."
+04C1|9|"Sou um cavaleiro aqui em Serpent's Hold. É meu dever ajudar a proteger os cidadãos de Britannia."
+04C1|11|proteger
+04C1|12|"Sim,
+04C1|13|. Britannia pode ser um lugar perigoso fora dos limites das cidades. Principalmente agora que a facção governante ficou frouxa!"
+04C1|14|frouxa
+04C1|15|facção governante
+04C1|16|"Bem, refiro-me a Lord British e seus conselheiros."
+04C1|17|inútil
+04C1|18|"Embora eu seguisse os ideais desta terra até os confins do mundo, acho difícil aceitar quão precárias estão as condições em Britannia. Bandidos infestam a terra, doenças assolam as cidades e a corrupção toma conta dos conselhos. Não fosse pela Irmandade, seria difícil evitar cair sobre minha própria espada, por mais desonroso que esse ato pareça."
+04C1|19|Irmandade
+04C1|20|"Um nobre grupo de pessoas que se esforça para incutir um maior senso de conhecimento espiritual por toda Britannia. Será apenas questão de tempo,
+04C1|21|, até que todos vejam a sabedoria."
+04C1|22|"Moro aqui no forte com minha dama."
+04C1|23|dama
+04C1|24|"O nome dela é Jehanne,
+04C1|25|", diz ele, desconfiado. "Ela é a fornecedora de provisões."
+04C1|26|"Uma terrível vergonha,
+04C1|27|." Ele te olha com frieza.
+04C1|28|Foste tu!
+04C1|29|"O quê! Estás me acusando! Absurdo. Não tive nada a ver com isso!"
+04C1|31|Ele balança a cabeça.~~"Aceitarias a palavra de uma mulher acima da de um cavaleiro do Forte? És mais baixo que um verme!" Ele te fuzila com os olhos por um momento, e então sua expressão muda.~~"Está bem", diz ele, "fui eu quem vandalizou a estátua, mas só porque o governo se tornou tão inútil e frouxo!" Ele se vira rapidamente, envergonhado.~~"Se achas melhor", suspira ele, "amanhã implorarei o perdão dos meus companheiros cavaleiros."
+04C1|32|não precisa
+04C1|33|é o melhor
+04C1|34|Assentindo em concordância, ele suspira de novo e se afasta.*
+04C1|35|"Não, não,
+04C1|36|. Mostraste-me o caminho. Devo me arrepender." Ele se afasta de ti para refletir sobre sua decisão.*
+04C1|37|"Bom dia para ti,
+04C2|1|adeus
+04C2|2|ofício
+04C2|3|nome
+04C2|4|A mulher te cumprimenta com uma reverência.
+04C2|5|"Bom dia,
+04C2|6|", diz Lady Jehanne.
+04C2|7|pátio central
+04C2|8|"Eu sou Lady Jehanne,
+04C2|10|"Sou a fornecedora de provisões de Serpent's Hold."
+04C2|11|"E", acrescenta ela, "também tenho um navio à venda, caso te interesses por isso."
+04C2|12|navio
+04C2|13|provisões
+04C2|15|"Bem, já foi o magnífico 'Constellation'. Porém, foi destruído pelo próprio capitão do navio para impedir que caísse nas mãos de piratas atacantes. O pouco que restou foi reconstruído em um navio ainda melhor, o 'Sopro do Dragão'. Tens interesse em comprá-lo por 600 moedas de ouro?"
+04C2|16|"Aqui está tua escritura."
+04C2|17|"Infelizmente,
+04C2|18|, não tens espaço para esta escritura."
+04C2|19|"Compreendo,
+04C2|20|, não tens os fundos neste momento."
+04C2|21|"Talvez em algum momento no futuro,
+04C2|22|"A maioria de nós aqui é de cavaleiros, nobres guerreiros jurados a proteger Britannia e Lord British. Meu próprio senhor", ela irradia orgulho, "é um desses cavaleiros - Sir Pendaran."
+04C2|23|cavaleiros
+04C2|25|"Conhecemo-nos há três anos. Ele é muito bravo e forte. Adoro vê-lo lutar." Ela sorri.~~"Mas não tenho muita certeza de que ele vá se misturar bem com o resto da Irmandade."
+04C2|26|Irmandade
+04C2|27|lutar
+04C2|28|"Ele e Menion costumavam treinar luta juntos após os exercícios. Era uma bela... visão,
+04C2|29|", diz ela, corando.
+04C2|30|costumavam
+04C2|31|"Na época, Pendaran era o único homem capaz de acompanhar Menion. Agora que Menion começou a instruir outros, não tem mais tempo para praticar com meu Senhor."
+04C2|32|"Bem, er, quero dizer, ele não teria se misturado bem -antes- de entrar, isto é", gagueja ela.
+04C2|33|"Não é nada, na verdade. Ele só era um pouco mais... individualista antes de entrar. Não acho que haja nada de errado com a Irmandade, necessariamente; mas eu não esperava que fosse algo que despertasse o interesse de Pendaran."
+04C2|34|Com poucas exceções, incluindo a mim mesma, todos os guerreiros aqui no Forte são cavaleiros. Talvez queiras falar com Lord John-Paul. Ele está no comando de Serpent's Hold e poderá te mostrar melhor o lugar.
+04C2|35|"Desejas comprar alguma coisa?"
+04C2|36|"Bem, talvez da próxima vez,
+04C2|37|"Uma hora melhor para comprar seria quando minha loja estiver aberta."
+04C2|38|Por um instante, vês indecisão na expressão dela, mas de repente ela cede, e suas palavras saem numa torrente de informações.~~"Tenho medo de falar, mas, sabendo que verias através de qualquer fachada, não posso mais calar a verdade. Meu Senhor, Sir Pendaran, não tem sido a mesma alma gentil desde que entrou para a Irmandade.~~"Não faz muito tempo que meu Pendaran era um nobre cavaleiro, de quem uma dama podia se orgulhar. Mas agora", ela balança a cabeça, "em protesto contra um erro que vê no governo de Britannia, ele vandalizou a estátua do nosso amado Lord British." Ela começa a soluçar.~~"E lutou e feriu um companheiro cavaleiro que por acaso o flagrou na hora do delito. Ele veio até mim", ela tenta conter as lágrimas, "com o sangue de outro na espada!"~~Depois de alguns instantes de teu consolo, ela recupera a compostura.~~"Por favor, não sejas duro demais com ele", implora ela.
+04C2|39|outro
+04C2|40|"Não sei quem,
+04C2|41|, e Pendaran não quis dizer!"
+04C2|42|"Que a sorte te acompanhe,
+04C2|44|@Provisões!@
+04C2|45|@Compra adiantado!@
+04C2|46|@As melhores provisões da cidade!@
+04C2|47|@Equipa-te bem!@
+04C2|48|@Comida fina e maravilhosa!@
+04C2|49|@Boa bebida!@
+04C2|51|@Estou satisfeita.@
+04C3|1|adeus
+04C3|2|ofício
+04C3|3|nome
+04C3|4|O homem muito sério abre um meio-sorriso ao te cumprimentar.
+04C3|5|Horffe está em sentido logo atrás dele.
+04C3|6|Em sentido logo atrás dele está uma gárgula alada.
+04C3|7|"Bom dia para ti", diz Lord John-Paul.
+04C3|8|Foi Sir Horffe
+04C3|9|Foi Sir Pendaran
+04C3|10|"Sou Lord John-Paul de Serpent's Hold. Tu és
+04C3|11|, o Avatar, correto?"
+04C3|12|"Eu me lembro de ti."
+04C3|13|"Excelente."
+04C3|14|"Tenho algo que pode te interessar."
+04C3|15|Tenho interesse
+04C3|16|Ele parece surpreso. "Perdoa-me,
+04C3|17|, eu podia jurar... Ah, bem, não importa."
+04C3|19|"Sou encarregado de supervisionar o Forte."
+04C3|20|supervisionar
+04C3|21|"Não é um ofício difícil. Sir Richter e Sir Horffe garantem que as coisas corram bem sempre que possível."
+04C3|24|"Ele fica no comando do Forte quando estou ocupado com outros assuntos. Ele parece um tanto mudado ultimamente, mas ainda assim confio nele."
+04C3|25|mudado
+04C3|26|"Começou quando ele entrou para a Irmandade. Ele ficou mais... qual é a palavra... ordeiro."~~Ele sorri. "Suponho que haja uma estrutura regrada dentro da Irmandade que lhe fez bem, não?"
+04C3|27|Irmandade
+04C3|28|ordeiro
+04C3|29|"Receio saber muito pouco sobre eles. Parecem ajudar muitas pessoas. Contudo, notei que Sir Horffe ficou bastante apreensivo desde que Richter entrou."
+04C3|30|"É difícil explicar. Ele parece mais disciplinado", ele dá uma risada curta, "o que, é claro, combina bastante com o Forte."
+04C3|31|"Ele é o capitão da guarda. Eu não quereria outro em seu posto. É o guerreiro mais honrado que já conheci."
+04C3|32|"Agradecer-te, Senhor!"
+04C3|33|"Porém, ele parece ter tomado antipatia pela Irmandade. Notei que ele reluta em mencionar isso perto de Sir Richter." Ele dá de ombros.
+04C3|34|"Mudou pouco desde tua última visita,
+04C3|35|. É claro, todas as pessoas são novas."
+04C3|36|pessoas
+04C3|37|"Receio ter de cuidar de outros assuntos em breve e não poder te mostrar o lugar. Mas recomendo que visites o Cais Sagrado. Muitos cavaleiros do Forte costumam ir lá à noite."
+04C3|38|Ele sorri com gratidão para ti e começa a andar de um lado para o outro.~~ "Muito recentemente, um crime terrível foi cometido. Parece que a estátua de Lord British, aquela no pátio central do Forte, foi vandalizada por um vândalo desconhecido.~~ "Talvez", ele olha para ti com esperança, "possas ajudar a rastrear o vilão?"
+04C3|39|"Muito bem. A melhor maneira de começar é falando com Sir Denton, o taverneiro do Cais Sagrado. Sua capacidade de resolver enigmas e problemas é notável. Quando tiveres resolvido este pequeno mistério, por favor, informa-me do que descobrires."
+04C3|40|"É claro. Eu compreendo. Tens assuntos muito mais importantes para resolver. Chamarei um oficial de Yew para cuidar desta questão."
+04C3|41|"Ah, sim, esqueci. Sinto muitíssimo por ter te incomodado duas vezes com este assunto. Por favor, perdoa meu esquecimento,
+04C3|42|. O assunto já está sendo resolvido."
+04C3|43|resolvido?
+04C3|44|"Mandei chamar um juiz do Alto Tribunal de Yew. Compreendo que não tenhas tempo para assuntos tão pequenos."
+04C3|45|Eu tenho tempo
+04C3|46|"Sim, sim, és muito gentil, mas tenho certeza de que há assuntos muito mais importantes de que precisas cuidar. Agradeço-te mesmo assim."
+04C3|47|-Quero- -fazer-!
+04C3|48|"Ah, entendo. Bem, nesse caso, a melhor maneira de começar é falando com Sir Denton, o taverneiro do Cais Sagrado. Sua capacidade de resolver enigmas e problemas é notável. Por favor, traz-me tuas descobertas depois que tiveres resolvido este pequeno mistério."
+04C3|49|Ele parece intrigado.~~"Entendo. E como chegaste a essa conclusão?"
+04C3|51|Ele sorri e estende a mão.~~"Excelente trabalho,
+04C3|52|. Não consigo expressar devidamente minha gratidão. Cuidarei para que Sir Pendaran seja devidamente repreendido. Agradeço-te,
+04C3|54|"Agora preciso pedir desculpas a Sir Horffe!"
+04C3|56|"Não haver necessidade! Ficar feliz que o verdadeiro vândalo foi descoberto."*
+04C3|57|Ele parece surpreso.~~"Entendo. E como chegaste a essa conclusão?"
+04C3|58|sangue de gárgula
+04C3|59|"Muito bem." Ele está visivelmente perturbado.
+04C3|60|Ele se vira para repreender a gárgula ao seu lado.*
+04C3|61|"Cuidarei disso imediatamente!"
+04C3|62|sangue na lasca
+04C3|63|"Prossegue,
+04C4|1|o Avatar
+04C4|2|adeus
+04C4|3|Irmandade
+04C4|4|ofício
+04C4|5|nome
+04C4|6|Vês um jovem elegante, que se vira para te cumprimentar.~~"Sou Richter, um cavaleiro do Forte. Quem serias tu?"
+04C4|7|"Fico feliz em te conhecer,
+04C4|9|"Entendo", ele te olha desconfiado. "Estás de volta para mais, então? Não vais me enganar de novo, eu te aviso."
+04C4|10|mais
+04C4|11|"Olá,
+04C4|12|", diz Richter.
+04C4|13|estátua
+04C4|14|sangue de gárgula
+04C4|15|"Como já te disse, chamo-me Richter."
+04C4|16|Ele limpa a garganta e te examina mais de perto.~~"Ah, não deves ligar para os meus resmungos,
+04C4|17|Eu ligo
+04C4|18|"Sou o armeiro do Forte."
+04C4|19|Forte
+04C4|20|armas
+04C4|21|armaduras
+04C4|22|"Sim, estás em Serpent's Hold, lar de muitos cavaleiros nobres e valorosos."
+04C4|23|cavaleiros
+04C4|24|"Lord John-Paul é encarregado de supervisionar o Forte, embora Sir Horffe seja de fato o capitão da guarda. O resto de nós, é claro, está aqui para servir a Lord British e às necessidades de Britannia."
+04C4|25|necessidades
+04C4|28|"Eu devia saber que seria Horffe." Seus olhos se estreitam. "Ele tem demonstrado continuamente uma falta geral de moral e de senso de unidade. Vou falar com John-Paul sobre isso."
+04C4|29|"Confio na capacidade dele como na de nenhum outro. Não consigo te dizer o orgulho que senti quando ele me escolheu para ser seu segundo em comando!"
+04C4|30|Ele parece pensativo. "Sei que os outros confiam nele e eu mesmo não duvido de suas habilidades de luta. Mas não consigo escapar desta sensação de que lhe falta mais disciplina moral. Sinto-me obrigado a vigiá-lo às vezes."
+04C4|31|vigiar
+04C4|32|outros
+04C4|33|"Não tenho certeza do que estou procurando ao vigiá-lo. Contudo, espero que ele caia em costumes agressivos ou furtivos. Ele simplesmente não parece acreditar de verdade na unidade do Forte."
+04C4|34|"Bem, é óbvio que John-Paul respeita as habilidades dele. Lady Tory me disse que consegue sentir a honestidade dele, mas não deixo de ter meu ceticismo."
+04C4|35|sentir
+04C4|37|"Lady Tory tem a extraordinária capacidade de sentir empatia pelos outros. Ela consegue perceber as intenções e emoções de outra pessoa com nada mais que um simples cumprimento."
+04C4|38|"Ela é a conselheira do Forte, dando orientação com frequência aos cavaleiros." A expressão dele fica sonhadora. "Ela também é muito, muito bonita."
+04C4|39|"Bem, obviamente há muitas feras vis querendo aterrorizar o interior no continente. É nosso dever proteger o homem comum. Além disso, estamos aqui para dar exemplos de conduta adequada à população em geral."
+04C4|40|Olhando para baixo, ele muda o peso de um pé para o outro por um momento. Erguendo o olhar de novo, com os olhos estreitados, diz: ~~"Não faz muito tempo, entrou em minha armaria um homem que dizia ser o Avatar, assim como tu dizes. Quando me virei para pegar uma arma que ele havia pedido, ele furtou vários itens e fugiu.~~"Presumo", diz ele com cuidado, "que não sejas esse patife."
+04C4|41|"Sinto muito. Uma hora melhor para tratar disso seria quando minha loja estiver aberta."
+04C4|42|"Ora, sim, vejo que também és um membro."
+04C4|43|filosofia
+04C4|44|Uma expressão de repulsa surge no rosto dele.~~"Obviamente, alguém que não busca a unidade fez isso! Ele não é digno de recompensa!"~~Depois de um momento, ele se acalma.
+04C4|45|"Estás investigando este crime contra a humanidade?"
+04C4|46|"Então deixa-me te dar isto." Ele ergue algumas lascas de pedra. "Foram encontradas na base da estátua. Notarás que estão manchadas de vermelho em alguns pontos. Acredito que seja sangue."
+04C4|47|"Talvez, quando tiveres mais espaço, eu possa entregá-las a ti."
+04C4|48|"Entendo."
+04C4|49|"Boas viagens. Lembra-te: confia em teu irmão."*
+04C5|1|adeus
+04C5|2|ofício
+04C5|3|nome
+04C5|4|em sentido logo atrás de Lord John-Paul.
+04C5|5|em sentido logo atrás de outro cavaleiro.
+04C5|7|Vês uma gárgula com uma expressão muito severa no rosto
+04C5|8|"Perguntar como poder ajudar." Os olhos dele se estreitam.
+04C5|9|estátua
+04C5|10|Foi Pendaran
+04C5|11|"Chamar-me Horffe."
+04C5|12|"Ser o Capitão da guarda. Servir e proteger o povo de Serpent's Hold."
+04C5|14|Capitão
+04C5|15|"Ter recebido ordens de proteger as pessoas que vivem em Serpent's Hold e de manter a ordem geral dos cavaleiros."
+04C5|16|cavaleiros
+04C5|17|pessoas
+04C5|18|"Encaminhar-te a Sir Denton, o taverneiro do Cais Sagrado. Saber mais sobre o Forte e as pessoas do que eu."
+04C5|19|"Agradecer-te por esta informação. Ficar satisfeito em saber a identidade do meu agressor."
+04C5|20|"Informar-te que muitos excelentes guerreiros residem entre as muralhas do Forte. Ter pouco receio de um ataque de bandidos ou animais ferozes."
+04C5|21|"Não saber nada sobre isso!"
+04C5|22|sangue nas lascas
+04C5|23|O semblante duro dele se suaviza.~~"Ser meu sangue." Ele suspira. "Mas não ser quem vandalizou a estátua! Ter sido ferido ao tentar deter o vândalo."
+04C5|24|vândalo
+04C5|25|Ele olha para os próprios pés.~~"Não saber quem ele era. Estar muito escuro. Pedir-te para não contar a Sir Richter."
+04C5|27|escuro
+04C5|28|"Haver pouquíssima visibilidade, mas ter certeza de que estava lutando com um cavaleiro armado."
+04C5|29|"Saber que ele não acreditará em quem desafia abertamente a Irmandade."
+04C5|30|Irmandade
+04C5|31|"Saber pouco sobre ela. Gostar pouco dela."
+04C5|32|"Despedir-me."*
+04C6|2|adeus
+04C6|3|ofício
+04C6|4|nome
+04C6|5|Vês um homem que, apesar de cego, logo percebe tua presença.~~"Sou Jordan. Sir Jordan. E tu és?"
+04C6|6|"O prazer é meu,
+04C6|7|." Ele aperta tua mão.
+04C6|8|Ele ri. "Sim, mas é claro que és."
+04C6|9|"É verdade, Sir Jordan. Ele é o Avatar."*
+04C6|10|Jordan sorri. "Entendo. E quem serias tu? Shamino?"*
+04C6|11|"Não." Ele aponta para Shamino. "Ele é. Eu sou Iolo!"*
+04C6|12|"Não. Eu sou Iolo, não Shamino!"*
+04C6|13|"É claro!", diz ele, com ar condescendente. "Como eu poderia não reconhecer o grande Iolo."
+04C6|14|"Saudações,
+04C6|16|estátua
+04C6|17|"Como te disse, meu nome é Sir Jordan."
+04C6|18|"Meu trabalho é vender arcos e bestas aqui na Iolo do Sul."
+04C6|19|vender
+04C6|20|Iolo do Sul
+04C6|21|"A filial original fica em Britain. Mas faço ótimos negócios aqui no Forte."
+04C6|22|Forte
+04C6|23|filial original
+04C6|25|. Já vendi muitos arcos de qualidade para os cavaleiros daqui."
+04C6|26|cavaleiros
+04C6|27|"O próprio grande arqueiro, Iolo, abriu aquela filial há mais de duzentos anos."
+04C6|29|"Eu, er, agradeço-te pelo elogio."*
+04C6|30|"Significaria mais se fosses Iolo!"*
+04C6|31|"Escuta aqui, patife, eu realmente -sou-..."*
+04C6|32|"Sim, sim, eu sei. Tu realmente -és- Iolo... E eu sou Lord British!"*
+04C6|33|"Há muitos que vivem dentro das muralhas do Forte. Sir Denton, o taverneiro do Cais Sagrado, conhece todos eles."
+04C6|34|"Armas ou projéteis?"
+04C6|35|projéteis
+04C6|36|armas
+04C6|37|"Sinto muito,
+04C6|38|, mas só posso vender durante o horário da minha loja - das 6 da manhã às 6 da noite."
+04C6|39|Ele assume um ar defensivo. "Não tive nada a ver com isso.~~ "Mas posso te dizer que, na noite do incidente, ouvi sons de briga no pátio central. E, mais tarde naquela noite, ouvi uma mulher gritar, como que de surpresa!"
+04C6|40|mulher
+04C6|41|"Não tenho certeza absoluta,
+04C6|42|, mas acredito que a voz era de Lady Jehanne." Ele assente com ar entendido. "Alguém perdeu o senso de unidade."
+04C6|43|"Espero te ver de novo,
+04C7|1|adeus
+04C7|2|ofício
+04C7|3|nome
+04C7|4|ajuda
+04C7|5|achei as lascas
+04C7|6|"Saudações para ti, Sir Dupre. Estás de volta para o teu estudo de vinhos para Brommer?"
+04C7|7|"Ora, ah, sim, meu bom amigo Denton. Eu, hum, ainda estou conduzindo esse estudo." Ele se vira para ti e dá de ombros, com um sorriso sem graça.
+04C7|8|O homem diante de ti parece te encarar sem expressão.
+04C7|9|"Olá,
+04C7|10|", diz Denton.
+04C7|11|"Eu sou Sir Denton,
+04C7|13|"Sou o taverneiro,
+04C7|14|. Meu ofício é vender comida e bebida aos cidadãos de Britannia, especialmente aos cavaleiros de Serpent's Hold."
+04C7|15|cavaleiros
+04C7|17|vender
+04C7|18|"Quase todo morador daqui é um nobre guerreiro. As exceções seriam Lady Jehanne, a fornecedora de provisões; Lady Tory; Lady Leigh, a curandeira; e Menion, o treinador. Também posso te falar sobre todos os outros moradores."
+04C7|19|moradores
+04C7|24|"Serpent's Hold fica precisamente a 53 graus leste e 165 graus sul."
+04C7|25|"Sim,
+04C7|26|, posso te falar sobre as seguintes pessoas:
+04C7|32|ninguém
+04C7|33|"Ele é o Senhor de Serpent's Hold. É um líder capaz e um homem justo."
+04C7|34|"Dizem que suas habilidades de cura são incomparáveis."
+04C7|35|"Ele é o segundo em comando de Lord John-Paul. Está me ensinando a jogar bem. Na verdade, ele começou a aumentar as lições depois que entrou para a Irmandade."
+04C7|36|Irmandade
+04C7|37|"Sir Horffe é um excelente guerreiro. É uma gárgula que foi encontrada por dois cavaleiros quando era muito jovem. Eles decidiram criá-lo como seu próprio filho. Ele é muito honrado."
+04C7|38|sotaque gárgula
+04C7|39|"Sir Horffe escolheu usar a sintaxe gárgula da nossa língua para manter melhor seus laços culturais."
+04C7|40|"Apesar da cegueira, Sir Jordan percebe muito bem os objetos ao seu redor. É um excelente artífice e sabe consertar muitos itens."
+04C7|41|"Acredito que ela seja uma druida. Ela estava me mostrando como ter mais compaixão do que eu tinha antes. Ela é muito boa em saber o que os outros estão sentindo e por que estão vivenciando tais emoções."
+04C7|42|"Ele é o instrutor de luta. Nas horas vagas, gosta de fazer espadas. Menion teve a gentileza de me dar uma de suas criações."
+04C7|43|"Sir Pendaran é um cavaleiro do Forte. É muito amigável, mas disseram-me que às vezes pode ser arrogante."
+04C7|44|"Ela é a dama de Sir Pendaran. Tem me ajudado a melhorar meu senso de humor."
+04C7|46|"Minhas piadas são muito ruins. Se quiseres, eu te conto uma."
+04C7|47|"Por que a galinha atravessou a estrada?"
+04C7|48|"Para chegar ao outro lado! Ah, essa piada é nova", diz ele, sarcástico."*
+04C7|49|Iolo sussurra em teu ouvido.~~"
+04C7|50|, já ouvimos essa antes. É melhor o deixarmos antes que ele invente de contar outra piada."
+04C7|51|Não sei
+04C7|52|ir ao outro lado
+04C7|53|Ele quase parece desapontado, mas é mais provável que seja imaginação tua.
+04C7|54|Ele dá um meio-sorriso.~~"Para chegar ao outro lado. Achaste isso engraçado?"
+04C7|55|Ele parece confuso. "Que estranho, mais ninguém acha essa piada engraçada.~~"Talvez eu seja mais engraçado do que pensava..."
+04C7|56|"Mais ninguém acha graça também. Continuarei praticando para ser engraçado."
+04C7|57|"Ah. Já a ouviste antes."
+04C7|58|"A Irmandade é uma organização de vinte anos que realiza muitos festivais, desfiles e celebrações. Além disso, mantém um abrigo na cidade de Paws. Ela tem uma filosofia fundamental chamada Tríade da Força Interior. Essa tríade divide-se nos três princípios conhecidos como 'busca a unidade', 'confia em teu irmão' e 'o mérito precede a recompensa'. Explicarei agora o significado de cada princípio."
+04C7|59|"Esse tal de Denton fala pelos cotovelos."*
+04C7|60|"Busca a unidade parece significar que a Irmandade quer que as pessoas trabalhem juntas pelo bem da sociedade. Confia em teu irmão implica que ninguém deve questionar as ações dos outros. O mérito precede a recompensa indica que a atitude da Irmandade quanto à recompensa é que é preciso agir bem para ser recompensado."
+04C7|61|Ele olha para o teu medalhão.~~"Minha informação está correta?"
+04C7|62|"Agradeço-te. Sempre me esforço para estar correto."
+04C7|63|"Tentarei ficar mais bem informado."
+04C7|64|, posso te ajudar a investigar o crime. Acredito que a melhor maneira de começar seja falando com Sir Richter, já que foi ele quem examinou a estátua após o incidente."
+04C7|65|"Talvez devesses pedir à curandeira, Lady Leigh, que examine estas lascas de pedra."
+04C7|66|sangue de gárgula
+04C7|67|"Esse comportamento não parece típico de Sir Horffe. Talvez queiras relatar isso a Lord John-Paul, mas imagino que haja mais nessa história. Seria uma boa ideia visitar Lady Tory. Ela é muito boa em sentir as emoções dos outros e pode ter descoberto algo observando os moradores após o ocorrido."
+04C7|68|"Bom dia,
+04C8|1|adeus
+04C8|2|ofício
+04C8|3|nome
+04C8|4|A mulher sorri para ti com compaixão.
+04C8|5|Tory sorri e estende a mão para ti. "Olá,
+04C8|6|. Sinto que estás preocupado."
+04C8|7|estátua
+04C8|9|"Eu sou Lady Tory,
+04C8|11|"Mãe de Riky", diz ela, soluçando.
+04C8|12|"Meu ofício é dar conselhos a Lord John-Paul e a qualquer outra pessoa que precise de orientação aqui no Forte."
+04C8|13|Forte
+04C8|15|"Encontraste meu filho?"
+04C8|16|"Nem sei como começar a expressar minha gratidão,
+04C8|17|. Muito, muito obrigada!"~Ela começa a soluçar de alegria. "P-por favor, coloca-o de volta no berço com cuidado."
+04C8|18|"Ora, esse não é o meu pequeno Riky,
+04C8|19|. Estás com o filho de outra pessoa. Ah, para onde podem ter levado meu menino?", diz ela, chorando.
+04C8|20|"Mas não vejo criança alguma contigo. Teu humor é bem cruel. Por favor, volta quando estiveres trazendo meu bebezinho!"*
+04C8|21|"Por favor, eu te suplico, continua tua busca!"
+04C8|22|"Meu pobre bebezinho. Ele - ele foi levado certa noite por harpias cruéis que queriam uma criança para si. Eu - eu não sei para onde o levaram, mas ouvi alguns cavaleiros mencionarem que um bando dessas vis mulheres-pássaro se agrupa ao redor do Santuário da Honra. Mas eles ainda não conseguiram derrotá-las." Ela funga. "Mas tu,
+04C8|23|, tu vais me ajudar a recuperar meu filho. Ah, por favor, vais?"
+04C8|24|"Não tenho como te agradecer o bastante por me ajudares!" Ela parece ter se animado muito.
+04C8|25|"Não passas de um covarde. Vai-te embora, covarde!"
+04C8|26|"Hmm", ela parece pensativa, "quando o incidente foi mencionado a todos aqui no forte, lembro-me de Sir Jordan ter ficado um pouco nervoso. Talvez devesses falar com ele."
+04C8|27|"Sinto que desejas saber sobre os moradores daqui de Serpent's Hold. Está correto?"
+04C8|28|"Muito bem. Procura-me se mudares de ideia."
+04C8|29|"Como conselheira do Forte, posso te falar sobre muitas pessoas. Já conheceste a curandeira ou a fornecedora? E, sendo guerreiro também, talvez queiras visitar o treinador e o armeiro."
+04C8|30|fornecedora
+04C8|31|treinador
+04C8|32|armeiro
+04C8|33|curandeira
+04C8|34|"Ele é um líder extraordinário. Todos o admiram. Basta perguntares ao capitão dele."
+04C8|35|capitão
+04C8|36|"Lady Leigh é muito habilidosa como curandeira. Ainda não a vi perder um paciente."
+04C8|37|"Hmmm. Bem, Sir Richter mudou muito recentemente - desde que entrou para a Irmandade. Ele parece ter um pouco menos de compaixão."
+04C8|38|Irmandade
+04C8|39|taverneiro
+04C8|40|"Sir Denton é o homem mais astuto que já conheci. É o único que não consigo sentir. E nunca o vi tirar a armadura..." Ela dá de ombros.
+04C8|41|"Conheço Menion menos que todos. Ele é muito quieto e passa a maior parte do tempo livre forjando armas. O taverneiro talvez saiba mais sobre ele."
+04C8|42|"O nome dela é Lady Jehanne. Ela é a Dama de Sir Pendaran", diz ela, com um brilho nos olhos.
+04C8|44|"O Capitão da guarda, Sir Horffe, é uma gárgula. Foi encontrado por dois humanos que o criaram para ser um valoroso cavaleiro. É um guerreiro muito dedicado e raramente sai do lado de Lord John-Paul."
+04C8|45|sotaque gárgula
+04C8|46|"Apesar da criação humana, Horffe tem se esforçado para manter sua identidade gárgula. Ao falar do mesmo modo que seus irmãos de raça, ele sente que consegue preservar melhor suas origens."
+04C8|47|"Ele é um lutador bravo e vigoroso e", ela sorri, "também é um tanto atraente."
+04C8|48|"A Irmandade não tem uma filial aqui, mas dois de nossos cavaleiros são membros: Sir Richter e Sir Pendaran. Sei que eles têm interesse em fazer Sir Jordan entrar também."
+04C8|50|"Ele é um prodígio. Apesar da cegueira, luta com destreza impressionante. Na verdade, também gosta de mexer com itens mecânicos, e a perda da visão tampouco parece afetar isso.~~"Contudo, sinto nele uma mudança muito recente, notavelmente parecida com a de Sir Richter. Seria interessante conversares com ele. Podes encontrá-lo na Iolo do Sul."*
+04C8|51|Iolo sorri com orgulho.~~"Minha loja, er, cresceu um pouco desde a última vez que estiveste aqui,
+04C8|52|"Sinto que tens compromissos urgentes em outro lugar. Despeço-me de ti."*
+04C9|1|adeus
+04C9|2|ofício
+04C9|3|nome
+04C9|4|examinar lascas
+04C9|5|Esta mulher atraente te olha com aprovação.
+04C9|6|"Saudações,
+04C9|7|." Leigh sorri para ti.
+04C9|8|Ela cora. "Eu sou Lady Leigh."
+04C9|9|"Sou a Curandeira de Serpent's Hold."
+04C9|10|curar
+04C9|12|"Sinto muito, mas tenho muitos outros pacientes para poder te ajudar agora. Talvez quando eu abrir meu consultório novamente."
+04C9|13|"Lord John-Paul está encarregado de manter a ordem aqui, mas Sir Denton seria uma fonte ainda melhor de informações sobre Serpent's Hold."
+04C9|16|"Ele é um homem fácil de encontrar, pois Sir Horffe quase nunca sai do lado dele. Procura pela gárgula alta e musculosa."
+04C9|17|"Aliás", diz ela, olhando ao longe, "acredito que ele talvez queira falar contigo. Talvez devesses mesmo procurá-lo."
+04C9|18|"Se tiveres assuntos pela cidade e não conseguires localizar John-Paul, talvez queiras falar com Sir Richter."
+04C9|21|"Ele foi encontrado ainda muito jovem, aparentemente abandonado pelo pai. Duas pessoas o acolheram e o criaram como filho. Como podes ver só de conhecê-lo, é uma pessoa muito nobre e um guerreiro valente."
+04C9|22|"Ele é o armeiro. A loja dele fica nos fundos do Forte."
+04C9|23|"Ele é o taverneiro do Cais Sagrado, logo depois das portas do Forte. Ele é maravilhoso para lembrar e discutir fatos importantes."
+04C9|24|Ela olha para ti, intrigada. "Eu já não fiz isso?"
+04C9|25|Ela pega as lascas de pedra de tua mão e as examina. Usando vários frascos de misturas estranhas e incomuns, analisa o sangue. Por fim, após alguns minutos de silêncio, ergue o olhar, sorrindo.~~"Determinei a natureza do sangue. Definitivamente não é humano. Na verdade", ela volta a olhar para a amostra e arqueia uma sobrancelha, "é sangue de gárgula."
+04C9|26|sangue de gárgula
+04C9|27|"Receio que eu precise vê-las para poder examiná-las."
+04C9|28|Ela parece pensativa.~~"O que é estranho,
+04C9|29|, é que só há uma gárgula em Serpent's Hold. Mas não consigo imaginar que Sir Horffe tivesse qualquer relação com essa destruição gratuita."
+04C9|30|"Adeus,
+0876|1|leite
+0876|2|cerveja
+0876|3|vinho
+0876|4|hidromel
+0876|5|queijo
+0876|6|uvas
+0876|7|bolo
+0876|8|presunto
+0876|9|truta
+0876|10|pão
+0876|11|rações de carneiro
+0876|12|nada
+0876|13|a garrafa
+0876|14|o pedaço
+0876|15|o cacho
+0876|16|o pedaço
+0876|17|a fatia
+0876|18|a porção
+0876|19|o pão
+0876|20|por 10 porções
+0876|21|"O que escolherias comprar,
+0876|23|"Muito bem,
+0876|26|. Achas o preço aceitável?"
+0876|27|"Quantos queres comprar?"
+0876|28|"Muito bom,
+0876|29|"Acredito que não possas carregar tudo isso,
+0876|30|"Parece que não tens ouro suficiente para isso!"
+0876|31|"Gostarias de comprar mais alguma coisa?"
+08A1|1|balas de canhão
+08A1|2|jarro
+08A1|3|barril de pólvora
+08A1|4|gazua
+08A1|5|mochila
+08A1|6|frascos de óleo
+08A1|7|tocha
+08A1|8|nada
+08A1|9|cada
+08A1|10|cada
+08A1|11|a dúzia
+08A1|12|"O que queres comprar?"
+08A1|13|"Certo,
+08A1|16|Concordas?"
+08A1|17|"Quantos conjuntos de doze queres?"
+08A1|18|"Quantos queres?"
+08A1|19|. Isso é aceitável?"
+08A1|20|"Muito bom,
+08A1|21|"Mas,
+08A1|22|, não tens como carregar tudo isso!"
+08A1|23|"Sinto muito, mas não tens ouro suficiente para isso!"
+08A1|24|"Gostarias de comprar mais alguma coisa?"
+08A3|1|virotes
+08A3|2|flechas
+08A3|3|nada
+08A3|4|a dúzia
+08A3|5|"O que desejas comprar?"
+08A3|6|"Certo."
+08A3|8|Está de bom tamanho?"
+08A3|9|"Quantas dúzias queres?"
+08A3|10|"Muito bom,
+08A3|12|"Não consegues viajar com tudo isso!"
+08A3|13|"Não tens ouro para isso!"
+08A3|14|"Gostarias de comprar mais alguma coisa?"
+08A4|1|arco mágico
+08A4|2|besta tripla
+08A4|3|besta
+08A4|4|arco
+08A4|5|nada
+08A4|6|cada
+08A4|7|"O que desejas comprar?"
+08A4|8|"Certo."
+08A4|10|Está de bom tamanho?"
+08A4|11|"Muito bom,
+08A4|13|"Não consegues viajar com tudo isso!"
+08A4|14|"Não tens ouro para isso!"
+08A4|15|"Gostarias de comprar mais alguma coisa?"
+08AC|1|"Estou habilitada a curar, tratar envenenamento e ressuscitar. Tens interesse em algum destes serviços?"
+08AC|2|"De qual dos meus serviços precisas?"
+08AC|3|ressuscitar
+08AC|4|curar veneno
+08AC|5|curar
+08AC|6|curado
+08AC|7|curado do veneno
+08AC|8|"Quem desejas que seja
+08AC|10|"Excelente, estás ileso!"
+08AC|11|"Parece não haver ninguém que precise de tal auxílio. Talvez, se deixei alguém passar despercebido, possas colocá-lo diante de mim."*
+08AC|12|"De fato, esta pessoa precisa ser restaurada!"
+08AC|13|"Meu preço é de
+08AC|14|moedas de ouro. Tens interesse?"
+08AC|15|"Não tens ouro suficiente! Talvez possas voltar quando tiveres mais."
+08AC|16|"Então deves procurar outro lugar."
+08AC|17|"Se precisares dos meus serviços mais tarde, estarei aqui."
+08BE|1|"Sinto muito, mas não tens experiência prática suficiente com pesos para treinar neste momento. Talvez no futuro, quando estiveres pronto, eu possa te treinar."
+08BE|2|Reúnes teu ouro e o contas, descobrindo que tens
+08BE|3|moedas de ouro no total.
+08BE|4|"Não tens ouro suficiente para treinar aqui."
+08BE|5|você começa
+08BE|6|você,
+08BE|7|começa
+08BE|8|,
+08BE|9|"Já és tão forte quanto eu!", exclama ele, notando em
+08BE|10|os músculos e o porte físico. "Certamente sabes tanto quanto eu sobre desenvolver músculos fortes."
+08BE|11|Pagas
+08BE|12|moedas de ouro, e a sessão de treino começa.
+08BE|13|Ele começa com um programa curto, mas intenso, de treino com pesos, seguido de uma luta de treino com armas pesadas. Em pouco tempo,
+08BE|14|a se sentir mais forte e mais capaz de usar essa força em batalha.
+08D3|1|alabarda
+08D3|2|espada de duas mãos
+08D3|3|espada
+08D3|4|maça
+08D3|5|estrela-da-manhã
+08D3|6|lança
+08D3|7|adaga
+08D3|8|nada
+08D3|9|cada
+08D3|10|"Que arma gostarias de comprar?"
+08D3|11|"Compreendo perfeitamente,
+08D3|12|. Desde que o Conselho Tributário Britaniano instituiu impostos tão absurdos, os preços subiram por toda a terra."
+08D3|14|." Este preço é aceitável para ti?
+08D3|15|"Feito!"
+08D3|16|"Sinto muito,
+08D3|17|, mas nem mesmo eu conseguiria carregar tudo isso!"
+08D3|18|"Não tens ouro suficiente para isso!"
+08D3|19|"Queres mais alguma coisa?"
+08D4|1|gorjal
+08D4|2|perneiras de placas
+08D4|3|grande elmo
+08D4|4|escudo com espigões
+08D4|5|escudo curvo
+08D4|6|broquel
+08D4|7|manoplas
+08D4|8|grevas
+08D4|9|nada
+08D4|10|cada
+08D4|11|o par
+08D4|12|"Que forma de proteção gostarias de comprar?"
+08D4|13|"Muito bem."
+08D4|15|Ainda tens interesse?"
+08D4|16|"Feito!"
+08D4|17|"Sinto muito,
+08D4|18|, nem mesmo eu conseguiria carregar tudo isso!"
+08D4|19|"Não tens ouro suficiente para isso!"
+08D4|20|"Queres mais alguma coisa?"

@@ -1,0 +1,78 @@
+﻿0401|1|@Calma, calma...@
+0401|2|@É horrível!@
+0401|3|@Eu sei, é chocante!@
+0401|4|@Quem teria feito isso?@
+0401|5|@Não sei...@
+0401|6|@Ele não tinha inimigos...@
+0401|7|@Pobre homem.@
+0401|8|@O que se há de fazer?@
+0401|9|Um homem bastante corpulento e familiar ergue os olhos e te vê. O choque evidente em sua expressão atônita logo se transforma em alegria. Ele abre um largo sorriso.~~"
+0401|10|! Se eu não confiasse na infalibilidade dos meus próprios olhos, não acreditaria! Eu justamente pensava comigo: 'Ah, se o Avatar estivesse aqui!' E então...~~"Eis que surge! Quem disse que a magia está morrendo? Aqui está a prova viva de que não está!~~ "Percebes,
+0401|11|, que se passaram 200 anos britanianos desde nosso último encontro? Ora, tu não envelheceste nada!"
+0401|12|Iolo pisca com ar de cumplicidade. Ele sussurra: "Graças, sem dúvida, à diferença na estrutura do tempo entre nossa terra natal e Britannia?"~~Ele volta a falar em voz alta. "Eu envelheci um pouco, como podes ver. Mas é claro, fiquei aqui em Britannia todo esse tempo.~~"Ah, mas Avatar! Espera até eu contar aos outros! Ficarão felizes em te ver! Bem-vindo a Trinsic!"*
+0401|13|ela
+0401|14|ele
+0401|15|O camponês aflito interrompe Iolo. "Mostra a
+0401|16|os estábulos, milorde. É horrível!"*
+0401|17|Iolo assente, e sua alegria logo se esvai ao lembrar o motivo de estar ali.~~ "Ah, sim. Nosso amigo Petre descobriu algo realmente medonho esta manhã. Dá uma olhada dentro dos estábulos. Eu te acompanho."
+0401|18|Iolo te puxa de lado e sussurra: "Avatar, pela nossa sanidade mútua, sugiro fortemente que compres um mouse."
+0401|19|adeus
+0401|20|ofício
+0401|21|nome
+0401|22|"Sinto muito, não me junto a ladrões."
+0401|23|"Está bem, suponho que aprendeste a lição. Voltarei ao grupo."
+0401|25|sair do grupo
+0401|26|entrar no grupo
+0401|27|Irmandade
+0401|29|assassinato
+0401|30|estábulos
+0401|31|"Sim, meu amigo?", pergunta Iolo.
+0401|32|Teu amigo bufa. "O quê, estás brincando,
+0401|33|? Não conheces teu velho amigo Iolo?"
+0401|34|"Precisas ver com teus próprios olhos,
+0401|35|. Prepara-te, meu amigo. É uma visão realmente horrível."*
+0401|36|"Ora, no momento estou em aventuras com o mais corajoso de todos os heróis lendários, o Avatar!"
+0401|38|"Ora, não há dúvida de que -tu- és o Avatar,
+0401|39|! Porém, talvez tenhas dificuldade em convencer quem não conhece teu rosto.~~"Claro que, entre teus amigos, -deverás- estar seguro!"
+0401|40|amigos
+0401|41|dificuldade
+0401|42|"Bem, afinal, estiveste ausente por 200 anos! A maioria dos que te reconheceriam já se foi há muito! Perdoa a franqueza, meu amigo, mas é assim."
+0401|43|"Horrível, não é? Pelo que ouvi, nem Christopher nem Inamo mereciam morte tão macabra. Deverias perguntar a todos na cidade sobre isso."
+0401|46|"Desejo-te sorte para descobrir o que está acontecendo. Não faço a menor ideia!" Iolo abre um largo sorriso e te dá um tapinha nas costas.
+0401|48|"Bem, cá entre nós, acho que ele envelheceu bem mais do que eu!"
+0401|49|"Sempre cheio de informações, aquele sujeito. Mas parece que nunca mais sai de Britain."
+0401|50|"Meu soberano ficará imensamente feliz em te ver. Devemos viajar para Britain sem demora. Tenho certeza de que ele poderá te dar informações valiosas e te atualizar sobre muito do que perdeste nestes 200 anos de ausência."
+0401|52|informações
+0401|53|"Certamente. LB é sempre um repositório dos fatos mais impressionantes, não? Provavelmente tem algo a ver com ouvir, em vez de falar o tempo todo."
+0401|54|"Não é, Shamino?"~~Shamino resmunga e se afasta, enquanto Iolo sorri com malícia.
+0401|55|"Falando em informações, isso me lembra algo! Tenho um objeto que pode te ser útil. É um ábaco. Usa-o para somar todo o nosso ouro."
+0401|56|"Deves estar falando de Shamino e Dupre."
+0401|59|"Ora, ele está bem ali,
+0401|61|"Estou bem aqui,
+0401|62|"Viste? Eu te disse!"
+0401|63|"Com certeza o encontraremos em algum lugar. A última notícia que tive é que estava em Jhelom. Sabias que ele foi sagrado cavaleiro?"
+0401|64|"Difícil de acreditar, não é?"
+0401|65|"É verdade! Lord British o sagrou cavaleiro há pouco tempo. Por que fez isso, não consigo imaginar!"
+0401|66|"Tua melhor chance de achar aquele patife é procurar em Britain. Ele tem uma namorada que trabalha como atriz no Teatro Real."
+0401|67|"A cidade mudou pouco, não é? Mas todos parecem um tanto na defensiva. Quando nos encontramos, eu estava de passagem e tinha parado para visitar meu amigo Finnigan."
+0401|69|na defensiva
+0401|70|"Acho melhor que fales com eles pessoalmente. Muita coisa mudou desde tua última visita, Avatar. Creio que às vezes te sentirás um tanto... bem, antiquado."
+0401|71|"Cresceu desde a última vez que a viste. Paws agora é praticamente um distrito de Britain! Ela domina a costa leste de Britannia.~~"O castelo de Lord British ainda é o que mais se destaca."
+0401|73|"Ainda fica entre Britain e Trinsic, mas cresceu ainda mais para dentro de Britain."
+0401|74|"É um bom homem. Ele é o prefeito de Trinsic. Eu o conheço há anos."
+0401|75|"Eu não o conhecia,
+0401|77|"Nunca falei com ele. É realmente uma pena. Não há muitas gárgulas vivendo entre os humanos. Isso só vai desencorajar ainda mais essa prática."
+0401|78|gárgulas
+0401|79|Iolo parece magoado. "Queres mesmo que eu vá embora?"
+0401|80|"Queres que eu espere aqui ou que volte para casa, em Yew?"
+0401|81|ir para casa
+0401|82|esperar aqui
+0401|83|"Muito bem. Esperarei aqui até que voltes e me peças para retornar."*
+0401|84|"Adeus, então. Sempre voltarei, se assim desejares." Iolo te dá as costas.*
+0401|85|"Ufa. Tu me assustaste!"
+0401|86|"Eu só esperava que me pedisses!"
+0401|87|"Parece que já tens companheiros demais viajando contigo! Esperarei até que alguém deixe o grupo."
+0401|88|"Desde tua última vez em Britannia, as gárgulas começaram a se integrar aos humanos. A maioria vive na antiga ilha de Sutek, rebatizada de 'Terfin'. Porém, podes ver uma ou outra aqui e ali por estas terras."
+0401|89|"Não sei muito sobre eles, exceto que surgiram há cerca de vinte anos britanianos. Parecem praticar boas ações e são bem-vistos por quase todos. Têm filiais por toda Britannia. Pessoalmente, nunca tive negócios com eles."
+0401|90|"É apenas um conhecido."
+0401|91|"É sempre um prazer falar contigo, meu amigo."*

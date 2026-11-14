@@ -1,0 +1,264 @@
+04A6|1|adeus
+04A6|2|ofício
+04A6|3|nome
+04A6|4|ladrão
+04A6|5|entrega
+04A6|7|Vês um homem coberto do suor de um dia duro de trabalho.
+04A6|8|"Saudações,
+04A6|9|", diz Thurston.
+04A6|10|"Eu sou Thurston."
+04A6|11|"Cuido do moinho aqui em Paws."
+04A6|13|moinho
+04A6|14|"A economia local depende do moinho para ter farinha. Então garanto que ele funcione. Às vezes sinto que manter as rodas girando é a única razão para viver."
+04A6|15|razão para viver
+04A6|16|farinha
+04A6|17|"Um saco te custa 12 moedas de ouro. Tens interesse em comprar?"
+04A6|18|"Aqui está", diz ele, entregando o saco. "Queres outro?"*
+04A6|19|"Não tens espaço para este saco."
+04A6|20|"Não tens ouro para isso,
+04A6|21|. Talvez em outra ocasião."
+04A6|22|"Talvez da próxima vez,
+04A6|24|"O moinho está fechado agora. Por favor, volta quando abrir, e te venderei com prazer toda a farinha que puderes carregar."
+04A6|25|"Caso não tenhas notado, o povo daqui não vive tão bem quanto seus primos de Britain. Aliás, até tivemos um roubo recentemente."
+04A6|26|roubo
+04A6|27|"Pois é, deves ficar atento,
+04A6|28|. Há um ladrão nesta cidade! Morfin, um comerciante, teve roubados vários frascos de valioso veneno de serpente prateada."
+04A6|29|veneno
+04A6|30|"Vem da Serpente Prateada. Creio que as gárgulas o usavam com frequência antigamente. Não sei bem o que faz a um humano. Talvez Morfin possa te contar mais."
+04A6|31|"Já te paguei uma vez pela entrega. Não vou pagar de novo."
+04A6|32|Entregas o saco a Thurston. Ele o abre e enfia a mão. A mão volta cheia de trigo, que ele peneira entre os dedos. "Sei que Camille anda sempre muito ocupada com a fazenda. Obrigado por fazer a entrega."
+04A6|33|"Isto deve compensar teu trabalho." Ele te entrega dez moedas de ouro.
+04A6|34|"Que mistério! Camille prometeu entregar trigo hoje, e está atrasada. Onde será que está?"
+04A6|35|"Não tenho esposa nem família. Já pensei em entrar para a Irmandade, mas me recuso. Só tenho meu trabalho e um trago no Cão Salgado de vez em quando."
+04A6|36|Cão Salgado
+04A6|37|Irmandade
+04A6|38|"Sei que fazem um bom trabalho aqui na cidade, mas há algo neles que me deixa pouco à vontade."
+04A6|39|Ele nota teu medalhão da Irmandade e pigarreia depressa. "Sem ofensa,
+04A6|40|"Na verdade, vou lá mais para ficar perto de Polly, a estalajadeira, do que pelo vinho. Mas ela está sempre ocupada no balcão e não tem tempo para mim, tenho certeza."
+04A6|41|"Eu devia ir ao Cão Salgado ver Polly." Thurston fica olhando para o nada por alguns instantes, de olhos arregalados e cara de apaixonado. De repente, volta à realidade. "Perdão, estavas dizendo alguma coisa?"
+04A6|42|Contas a Thurston o que Polly disse sobre ele. Ele te olha com alegre surpresa. "Polly disse mesmo isso?! É ridículo ela achar que sou bom demais para ela!" De repente esquece o trabalho e começa a correr de um lado para o outro, empolgado. "Há anos amo essa mulher de longe. Vou começar a cortejá-la agora mesmo!"
+04A6|43|"Quero te agradecer por me contar a verdade sobre os sentimentos de Polly. Sou tão enfadonho, cuidando deste maldito moinho o tempo todo, que não teria notado nem se ela usasse um cartaz nas costas! Era disso que eu precisava para começar a aproveitar a vida!"
+04A6|44|"Bom dia para ti,
+04A7|1|"Avatar! Sabias que o comerciante Morfin teve roubada uma quantidade de veneno de serpente prateada? Esse roubo causou bastante aflição à comunidade."
+04A7|2|"Avatar! Ah, Avatar! Tenho novidades!"
+04A7|3|"Garritt, meu filho, me contou que Tobias estava com veneno de serpente prateada. Fui investigar e encontrei Tobias com ele!"*
+04A7|4|"É verdade! Sou testemunha de que o que Feridwyn disse é a verdade!"*
+04A7|5|"Sempre disse que Tobias não prestava. Eis a prova. É o ladrão que anda roubando um dos nossos comerciantes honestos! E pensar que o deixei conviver com meu filho! Espero que seja tratado como merece quem desvia os jovens do caminho da Irmandade.
+04A7|6|"Sugiro que vás falar com a mãe dele imediatamente! Camille devia controlar melhor o filho!"*
+04A7|7|adeus
+04A7|8|ofício
+04A7|9|nome
+04A7|10|Elizabeth e Abraham
+04A7|11|caso resolvido
+04A7|12|veneno achado
+04A7|14|agir
+04A7|15|Garritt pego
+04A7|16|Vês um homem pequeno, de postura torta e curvada. Ele te olha de cima a baixo antes de decidir falar contigo.
+04A7|17|"Soube que virias à nossa cidade. Eu te aguardava. Mas devo admitir que acho difícil acreditar que sejas mesmo o Avatar."
+04A7|18|"Desejas falar comigo de novo, Avatar?", diz Feridwyn.
+04A7|19|"Meu nome é Feridwyn."
+04A7|20|"Cuido do abrigo da Irmandade aqui em Paws, com minha esposa Brita e meu filho Garritt."
+04A7|24|abrigo
+04A7|25|Irmandade
+04A7|26|"Gostarias de entrar?"
+04A7|27|"Então deves procurar Batlin, de Britain. Ele é o fundador da Irmandade."
+04A7|28|"Ainda não compreendes o quanto tua vida poderia melhorar com a orientação da Irmandade."
+04A7|29|"Gentil Avatar, é bondade tua vir à nossa humilde cidade. Bem podes ver que a Irmandade tem muito trabalho a fazer para aliviar o sofrimento dos infelizes de Britannia."
+04A7|30|"Este é o único lugar em toda Britannia criado para ajudar e cuidar dos pobres. É um trabalho duro, mas cada um se esforça para merecer o que deseja receber."
+04A7|31|"Uma mulher maravilhosa. Devias conhecê-la."
+04A7|32|"Meu marido é mesmo um galanteador. A verdade é que nosso trabalho para a Irmandade nos aproximou."*
+04A7|33|"Como já conheces minha esposa Brita, certamente concordarás que não há praticante mais dedicada dos ensinamentos da Irmandade."
+04A7|34|"Felizmente, pudemos educar bem nosso filho, enfatizando os ensinamentos da Irmandade. Garritt não ficará preso à pobreza ao redor. Será superior intelectual, espiritual e moralmente. E também é talentoso!"
+04A7|35|talentoso
+04A7|36|"Ele toca flauta de pã extremamente bem para um rapaz da idade dele! Brita e eu temos muito orgulho. Provavelmente poderá estudar no Salão de Música de Britain quando crescer!"
+04A7|37|"Como esta é uma cidade pequena, com poucos privilégios e pouca privacidade, nossa família conhece bem todos em Paws. Há alguém sobre quem queiras saber? Conheço bem essa gente."
+04A7|38|mendigos
+04A7|39|moradores do abrigo
+04A7|40|fazendeiros
+04A7|41|comerciantes
+04A7|42|"Seriam Morfin, Andrew, Thurston e Beverlea."
+04A7|47|"É uma idosa quase cega que cuida da loja de antiguidades no lado leste do rio."
+04A7|48|"Seriam Camille e o filho dela, Tobias."
+04A7|50|"Ah. Esses. Komor e Fenn." Feridwyn revira os olhos.
+04A7|53|"Nossos moradores são Alina, a filha dela, e Merrick."
+04A7|56|"O marido dela está em algum lugar de Britain. Não sei os detalhes. Ela tem uma filha pequena."
+04A7|57|"Sinto muito! Acabaste de perdê-los! Elizabeth e Abraham estiveram aqui entregando fundos, mas agora foram para Jhelom. Ainda não há filial da Irmandade lá, então estão levando a Tríade da Força Interior às terras do oeste!"
+04A7|58|"Não vejo Elizabeth e Abraham há muitos dias."
+04A7|59|"Thurston é dono do moinho. Poderia ir melhor se cuidasse do negócio de olho no lucro."
+04A7|60|"É uma mulher triste, uma viúva, que vive no passado. Uma pena, na verdade. Felizmente, o marido lhe deixou a fazenda, que por acaso dá lucro."
+04A7|61|"Um belo exemplo de como a Irmandade muda a vida de alguém. Atualmente mora no nosso abrigo."
+04A7|62|"Morfin é um membro esperto e dedicado da Irmandade. Cuida do matadouro local e também negocia veneno de serpente."
+04A7|63|veneno
+04A7|64|"Andrew é um rapaz tão feliz. Nem percebe a infinidade de problemas pessoais que o afligem."
+04A7|65|"Um patife local. Normalmente eu não deixaria Garritt andar com um encrenqueiro desses, mas a Irmandade me ensinou a ser um pai tolerante. Além disso, conviver com meu filho pode fazer bem ao rapaz. Quem sabe?"
+04A7|66|"Não importa que Tobias não tenha roubado o veneno pessoalmente. Causou o roubo com sua influência corruptora sobre meu filho. Embora seus atos não cheguem a ser criminosos, ainda culpo Tobias."
+04A7|67|"Fenn é um mendigo que recusa toda ajuda da Irmandade. Um caso lamentável. Nem o ex-amigo Merrick consegue mais chegar até ele."
+04A7|68|"Komor é o homem mais odioso que já conheci. Um poço de amargura. Em todo o tempo que o conheço, nunca me disse uma palavra que não fosse, no mínimo, um insulto mal disfarçado."
+04A7|69|"Felizmente, agora podemos deixar para trás essa história do roubo de veneno, graças aos teus esforços minuciosos. Cuidarei do meu filho. Não falemos mais disso."
+04A7|70|"Graças aos céus, Garritt, meu menino de olho vivo, chegou ao fundo dessa história do roubo de veneno. Francamente, eu mesmo já desconfiava de Tobias."
+04A7|71|"Morfin, o comerciante local, me informou que lhe roubaram uma quantidade de veneno de serpente prateada. O ladrão continua à solta, então fica atento! É claro, não sei por que alguém ia querer essa coisa asquerosa. Certamente não faz bem à saúde."
+04A7|72|"Eu te prometo que aplicarei a disciplina necessária ao meu filho, para que esse mau hábito que pegou da ralé local não volte a perturbar a comunidade."
+04A7|73|"Encontraste o frasco de veneno entre as coisas de Garritt? Estou pasmo! Estou atônito! Estou... sentido."
+04A7|74|"És uma pessoa engenhosa. Infelizmente, tua descoberta me perturbou muito."
+04A7|75|"Dizes que meu filho admitiu ter roubado o veneno?! Não sei o que dizer. Obrigado, Avatar, por revelar a verdade."
+04A7|76|"Que caminhes com a Irmandade."*
+04A7|77|Percebes que o Cubo não revelou nada em que Feridwyn não acreditasse de verdade. Ele é um dos seguidores inocentes do Guardião.
+04A8|1|adeus
+04A8|2|ofício
+04A8|3|nome
+04A8|4|ladrão
+04A8|5|veneno achado
+04A8|6|Uma mulher de ar severo te olha de volta, sem humor algum.
+04A8|7|"Saudações,
+04A8|8|", ouves Brita dizer.
+04A8|9|"Eu sou Brita."
+04A8|10|"Ajudo meu marido Feridwyn a cuidar do abrigo da Irmandade em Paws."
+04A8|12|abrigo
+04A8|13|Irmandade
+04A8|15|"Meu marido é um homem bom, que se dedica sem egoísmo a ajudar os pobres desta cidade, coisa que eles não valorizam. É um homem bom e um membro zeloso da Irmandade."
+04A8|16|"Meu marido é o homem mais honrado que já conheci na vida."
+04A8|17|"Não dês crédito às orgulhosas gabolices das esposas, bom Avatar. Sou um homem simples, que só faz o que pode."*
+04A8|18|"Devias falar da Irmandade com meu marido. Tenho certeza de que ficarás muito impressionado com o que ele tem a dizer."
+04A8|19|"Ver que entraste para a Irmandade só confirma o que eu já sabia: a Irmandade é o caminho para levar Britannia a um novo e maravilhoso futuro. A notícia da tua entrada se espalha por toda parte!"
+04A8|20|"Cuidar do abrigo é um trabalho duro para meu marido e para mim, mas vale o esforço para aliviar o sofrimento dos menos afortunados."
+04A8|21|"Sabemos de tudo o que acontece em Paws. O que eu não souber, meu marido sabe. Há alguém em particular sobre quem queiras saber?"
+04A8|22|"Sei sobre estas pessoas:"
+04A8|26|"É bom formar a própria impressão dos outros."
+04A8|27|"Alina mora no abrigo com a bebê, coitada. O marido é um ladrão comum que agora está na prisão. Mas vamos ajudá-la a endireitar a vida quando a convencermos a entrar para a Irmandade. Ela não é inteligente o bastante, sabes, para ver sozinha as vantagens. Precisa ser instruída com cuidado."
+04A8|28|"Camille é uma viúva de fazenda. Vive no passado, seguindo as velhas virtudes e questionando os caminhos da Irmandade. Essa gente do campo é tão supersticiosa, sabes. É um defeito de seu baixo intelecto. Ela nem percebe o arruaceiro em que o filho, Tobias, está se transformando! Nada parecido com nosso filho, Garritt."
+04A8|31|"Um pirralho simplesmente miserável. Sempre emburrado. Mas é preciso lembrar que ele não tem pai para discipliná-lo direito."
+04A8|32|"Dizes que aquele frasco de veneno foi encontrado entre as coisas de Garritt? Não acredito! Estás dizendo que meu filho é mentiroso e ladrão? Não vou acreditar! Passar bem!"*
+04A8|33|"Então Garritt admite que roubou o frasco de veneno. Não consigo acreditar! Não sei o que dizer."
+04A8|34|Brita fica radiante. "Garritt é um filho maravilhoso. Está sendo criado segundo os valores da Irmandade. Seu mérito foi recompensado."
+04A8|35|recompensado
+04A8|36|Brita franze a testa mais ainda. "Se queres saber, foi tudo uma trama para meter meu menino em encrenca. Se não tivesses vindo à cidade, nada disso teria acontecido!"
+04A8|37|"Garritt tem tanto talento com a flauta de pã! É um verdadeiro dom!"
+04A8|38|"Polly cuida da taverna local para ficar perto das pessoas. É uma alma solitária, que sente que ninguém quer seu coração. Fico muito triste ao pensar nela. Teria toda a companhia que quisesse, se entrasse para a Irmandade."
+04A8|39|"Um dos nossos membros, um comerciante local chamado Morfin, teve roubada uma remessa de veneno de serpente prateada. Não que eu me importe com o veneno, mas não é chocante?"
+04A8|40|veneno
+04A8|41|"Nunca vi nenhum. Não faço ideia do que faz a alguém, mas não pode ser bom!"
+04A8|42|"Que caminhes com a Irmandade, Avatar."*
+04A9|1|adeus
+04A9|2|ofício
+04A9|3|nome
+04A9|4|Vês uma simples camponesa, de rosto marcado pela tristeza.
+04A9|5|"Bom dia,
+04A9|6|", diz Alina.
+04A9|7|"Eu sou Alina."
+04A9|8|"Não tenho nenhum,
+04A9|9|, a não ser o de mãe. Estou esperando meu marido, Weston, voltar de Britain."
+04A9|11|filha
+04A9|12|"Cassie é minha filha. Só um bebezinho, é minha única alegria."
+04A9|13|"Boas notícias,
+04A9|14|! Meu marido foi perdoado por Lord British. Ele até deu a Weston um emprego temporário, para que volte a mim com dinheiro bastante para nos alimentar por um tempo!~~"Excelente notícia, não é?"
+04A9|15|"Meu marido está preso em Britain por roubar frutas dos Pomares Reais."
+04A9|16|roubar
+04A9|17|"Meu marido não é ladrão,
+04A9|18|. Foi lá comprar frutas para a menina e para mim, para termos o que comer. Foi acusado injustamente, tenho certeza!"
+04A9|19|comer
+04A9|20|"Somos muito pobres. Minha bebê e eu estamos morando no abrigo da Irmandade porque não temos para onde ir."
+04A9|21|abrigo
+04A9|22|Irmandade
+04A9|23|"Foi um membro da Irmandade que acusou meu marido. Agora querem que eu entre para o grupo."
+04A9|24|acusou
+04A9|25|entrar
+04A9|26|"Meu marido é inocente, eu sei! Ele pretendia comprar as frutas. Por que preciso entrar para a tua sociedade para acreditarem em mim?"
+04A9|27|"Temos a sorte de viver da boa vontade da Irmandade, mas não sei por quanto tempo nos deixarão ficar."
+04A9|28|deixarão
+04A9|29|"Não posso entrar para a Irmandade sem sentir que estou traindo meu marido. Como poderia me tornar uma das pessoas que o acusaram falsamente? Mas, se não entrar, não vão deixar minha filha e eu morarmos aqui."~~Ela soluça e cobre o rosto com as mãos. "É tão injusto. Preciso escolher entre a fome e a traição. Se ao menos Weston estivesse aqui. Não sei o que fazer!"
+04A9|30|"Dizem que, se eu entrar, vão tentar libertar meu marido. Mas foram eles que o acusaram injustamente. Não posso confiar neles, mas temo não ter escolha."
+04A9|31|"Dizem que o abrigo é só para membros da Irmandade. Se eu não entrar logo, vão me pedir para sair. E não tenho para onde ir."
+04A9|32|"Tenha um dia agradável,
+04AA|2|Não é da tua conta
+04AA|3|adeus
+04AA|4|ofício
+04AA|5|nome
+04AA|6|ladrão
+04AA|7|roubo resolvido
+04AA|8|desculpas
+04AA|9|Vês um homem nervoso, que pisca sem parar. Ele te vê e parece irritado. "Quem és tu?"
+04AA|10|"Muito bem,
+04AA|11|. O que queres?"
+04AA|12|"Ótimo!"
+04AA|13|"És um vermezinho patético. Sério, toda essa bobagem de Avatar não passa de um triste apelo por atenção."*
+04AA|14|"Ah,
+04AA|15|. És tu!"
+04AA|16|"Eu sou Merrick."
+04AA|17|"Eu era fazendeiro aqui em Paws. Agora acho que trabalho para a Irmandade. Moro no abrigo deles."
+04AA|18|Irmandade
+04AA|20|fazendeiro
+04AA|21|"Peço-te humildemente desculpas,
+04AA|22|. Como certamente sabes, muitos têm dito ser o único e verdadeiro Avatar desde tua última visita."
+04AA|23|"Eu era fazendeiro, é claro, antes da seca de sete anos. Komor, Fenn e eu ficamos reduzidos à miséria."
+04AA|24|miséria
+04AA|27|"Ouvi dizer que foi Garritt quem roubou o veneno. Hum! E pensar que moro sob o mesmo teto que esse arruaceiro. Vou ter de cuidar melhor das minhas coisas."
+04AA|28|"Morei em Paws a vida toda. Não vou sair agora. Nunca sairei."
+04AA|29|"É bom ver que és um dos nossos. Ter o Avatar como membro dá muito prestígio à Irmandade. Tenho certeza de que mais gente já quer entrar por causa disso."
+04AA|30|filosofia
+04AA|31|"Ouvi dizer que roubaram parte do veneno de Morfin. Não imagino quem faria isso, a não ser aquele pirralho que mora com a viúva da fazenda."
+04AA|32|viúva
+04AA|33|pirralho
+04AA|34|"Acho que o nome dele é Tobias."
+04AA|35|"Acho que o nome dela é Camille."
+04AA|36|"Ele já foi dono de uma das maiores fazendas de toda Britannia. Nasceu de pais ricos. Depois de perder a fazenda, passou a dormir à beira da estrada. Uma noite, uma gangue de valentões quis roubar seu ouro. Ele não tinha nenhum, então o espancaram até deixá-lo manco. É um homem muito amargo. Trágico."
+04AA|37|"Fenn era trabalhador de fazenda e um dos amigos de maior confiança de Komor. Sem a fazenda, Fenn simplesmente não tinha para onde ir nem como viver."
+04AA|38|"Por anos, Komor, Fenn e eu vivemos do lixo dos outros, dormindo à beira da estrada. Então encontrei a Irmandade, e minha vida mudou para melhor. Tentei dividir minha nova sorte com meus amigos, mas temo que me odeiem por ser mais engenhoso que eles."
+04AA|39|"Bom dia,
+04AB|1|adeus
+04AB|2|ofício
+04AB|3|nome
+04AB|5|veneno achado
+04AB|6|Vês um rapaz alegre, que te cumprimenta com simpatia.
+04AB|7|"Tenha um dia agradável,
+04AB|8|", diz Garritt.
+04AB|9|"Eu sou Garritt, filho de Feridwyn e Brita."
+04AB|12|"Ainda sou novo demais para aprender um ofício, mas ajudo meus pais a cuidar do abrigo. Espero ser conselheiro da Irmandade um dia. Ou flautista profissional de flauta de pã."
+04AB|13|flauta de pã
+04AB|14|Irmandade
+04AB|15|abrigo
+04AB|16|"Meu pai trabalha para a Irmandade ajudando os pobres de Paws. Ele tenta recrutá-los, mas a maioria recusa."
+04AB|17|pobres
+04AB|18|recrutar
+04AB|20|"Na verdade, não gosto muito desta cidade. Todo mundo aqui é pobre, e o único da minha idade é Tobias."
+04AB|21|"E", acrescenta ele, "há um ladrão aqui."
+04AB|22|ladrão
+04AB|23|"Toco flauta de pã desde pequeno. Sou bem bom agora, modéstia à parte! Guardo a flauta perto da cama e pratico toda noite antes de dormir!"
+04AB|24|"Posso não ter dito a verdade sobre Tobias roubar o veneno, mas sei que ele não presta. Vai acabar mal, é só esperar para ver!"
+04AB|25|"Ele e a mãe rejeitam a Irmandade. São tolos e burros, e não gosto deles."
+04AB|26|"Já disse mil vezes. Tobias tem caráter fraco! Ele e a mãe são pobres porque são preguiçosos. Agora ficou provado que eu tinha razão, porque Tobias é um ladrão. Um ladrão que foi pego!"
+04AB|27|"Meu pai já foi chefe de recrutamento em Britain, até o mandarem para cá. Uma vez o ouvi dizer à minha mãe que a Irmandade estava perdendo tempo aqui."
+04AB|28|"Meu pai diz que os pobres rejeitam a Irmandade porque a Tríade da Força Interior exige força de caráter."
+04AB|29|caráter
+04AB|30|"Meu pai diz que os pobres têm caráter fraco, e é por isso que são pobres. Não precisariam ser. Só têm preguiça de trabalhar. Concordas?"
+04AB|31|"Eu não tinha certeza, mas, se meu pai diz, deve ser verdade."
+04AB|32|"Hunf. Para um membro da Irmandade, falta-te discernimento. Não entendes os ensinamentos da Irmandade."
+04AB|33|"Então também deves ser uma pessoa de caráter fraco."
+04AB|34|"Ah, é só minha mãe. Faz o que meu pai manda."
+04AB|35|"Há muitas camas disponíveis, se quiseres ficar no abrigo", diz ele, em tom condescendente.
+04AB|36|"Sou membro e tenho orgulho de dizer que também recruto para eles."
+04AB|37|"Ah, posso te contar tudo o que precisas saber sobre nós!"
+04AB|38|filosofia
+04AB|39|"Também entendo bastante da nossa filosofia. Seguimos a Tríade da Força Interior e não deixamos que fracassos pessoais nos atrapalhem ou nos atrasem."
+04AB|40|"Queres entrar?"
+04AB|41|"Peguei mais um!", diz ele, contente. "Precisas falar com meu pai agora mesmo!"
+04AB|42|"Pensa nisso por enquanto, então."
+04AB|43|"Tu me descobriste! Sim, fui eu quem plantou o veneno com Tobias. Ele mereceu! Eu te imploro, por favor, não contes aos meus pais!"
+04AB|44|pais
+04AB|45|plantou
+04AB|46|"Roubei o veneno de Morfin para poder pôr a culpa em Tobias."
+04AB|48|"Não sei por que Morfin tem aquilo nem o que faz com ele. Só sabia que era valioso e que todos ficariam preocupados se fosse roubado."
+04AB|49|Garritt não te olha nos olhos. Sabes por instinto que ele não está dizendo a verdade, e que pode muito bem estar usando o veneno.
+04AB|50|usando veneno?
+04AB|51|preocupados
+04AB|52|Garritt arrasta os pés e franze a testa. "Bem... provei só uma vez. Desculpa. Nunca mais vou usar."
+04AB|53|"Achei que, se Tobias fosse acusado de roubar algo que todos notassem, a mãe dele entraria para a Irmandade e o obrigaria a entrar também. Isso melhoraria a vida deles e os obrigaria a ver a verdade sobre si mesmos."
+04AB|54|"Vais contar aos meus pais?"
+04AB|55|"Mas eu, como tu, sou membro da Irmandade. Precisas ficar em unidade comigo pelo que tentei fazer!"
+04AB|56|"Tens caráter fraco! Senão entenderias o que tentei fazer!"
+04AB|57|"Agradeço muito, com todo o entusiasmo! Então será nosso segredinho."
+04AB|58|"Há um ladrão nesta cidade! Nosso comerciante Morfin teve roubado um valioso veneno de serpente prateada. O culpado continua solto. Então fica atento!"
+04AB|59|"Adeus, então."*
+04AB|60|@Nhé nhé!@
+04AB|61|@Não me pegas!@
+04AB|62|@Pega-me se puderes!@
+04AB|63|@Peguei! É contigo!@

@@ -1,0 +1,380 @@
+0405|1|adeus
+0405|2|ofício
+0405|3|nome
+0405|4|sair do grupo
+0405|5|entrar no grupo
+0405|7|curar
+0405|8|Tu te surpreendes ao ver tua velha companheira Jaana, só um pouco mais velha desde tua última visita.
+0405|9|"Sim,
+0405|10|?", pergunta Jaana.
+0405|11|"Ora, sou Jaana. Devias te lembrar de mim!"
+0405|12|"Sou a Curandeira de Cove há algum tempo e posso te oferecer meus serviços de cura. Como a magia não é confiável, ando com vontade de me juntar a um grupo de aventureiros, como meus velhos amigos. Sinto falta da vida antiga!"
+0405|13|magia
+0405|14|amigos
+0405|15|"Sinto muito, preciso esperar um pouco antes de poder curar de novo."
+0405|16|"Nossos velhos amigos: Iolo, Shamino e Dupre. Os homens que vencem o mal em nome de Lord British!"
+0405|21|"Será uma honra me juntar a ti,
+0405|23|"Acho que há gente demais viajando no teu grupo. Vou esperar até alguém sair e me pedires de novo."
+0405|24|"Queres que eu espere aqui ou devo ir para casa?"
+0405|25|ir para casa
+0405|26|esperar aqui
+0405|27|"Muito bem. Vou esperar até que voltes."*
+0405|28|"Obedecerei ao teu desejo. Terei prazer em voltar ao grupo, se pedires. Adeus."*
+0405|29|"Minha magia foi afetada por algo no ar, mas meus sentidos continuam comigo. Notaste que os magos destas terras estão afetados da cabeça? É muito desconcertante. Mesmo assim, consigo lançar um feitiço ou dois na maior parte do tempo."
+0405|30|"Sinto que o éter agora flui sem obstáculos. A magia está viva de novo!"
+0405|31|Jaana enrubesce. "Sim, tenho saído com nosso Prefeito há algum tempo."
+0405|32|"Vejo que vais deixar Cove por um tempo, minha querida?"*
+0405|33|"Sim, milorde. Mas voltarei. Eu te prometo."*
+0405|34|"Vou tentar não me preocupar contigo, mas será difícil."*
+0405|35|"Não te preocupes. Estarei segura com o Avatar."*
+0405|36|"Assim espero." O Prefeito abraça Jaana.*
+0405|37|"Onde ele está? Seria bom vê-lo!"
+0405|38|"Para mim, está igual! Talvez com um pouco mais de cintura... mas é de esperar quando se fica muito tempo longe das aventuras!"*
+0405|39|"O que queres dizer? 'Um pouco mais de cintura', ora essa!"*
+0405|40|"Sem ofensa, Iolo!"
+0405|41|"Ah, eu adoraria vê-lo. Onde será que está?"
+0405|42|"Shamino, já não pareces um 'garoto'! O que aconteceu? Chegaste à venerável idade de trinta anos?"*
+0405|43|"Hunf. Continuo garoto no coração."*
+0405|44|"Que alívio." Ela sorri, atrevida.
+0405|45|"Sinto falta de tomar um trago ou dois com aquele patife! Vamos procurar esse cavaleiro!"
+0405|46|"Para alguém sagrado há pouco, ele manteve a boa aparência e o charme de menino, não é?"*
+0405|47|"Queres dizer charme 'de homem', não é?"*
+0405|48|"Ah, perdão, -senhor-. Tua imaturidade me confundiu por um momento."*
+0405|49|"Vais deixá-la falar assim,
+0405|50|?"
+0405|51|Dupre fica sem palavras e se afasta, indignado.*
+0405|52|"Ótimo!" Jaana pisca para ti, pelas costas dele.*
+0405|53|"Não vejo nosso soberano há muitos anos."
+0405|54|"Adeus,
+044A|1|adeus
+044A|2|ofício
+044A|3|nome
+044A|4|Portais Lunares
+044A|5|pedra-negra
+044A|6|Este mago idoso parece mais velho e mais senil do que da última vez que o viste.
+044A|7|"Quem és tu?", pergunta Rudyom. "Ah, já me lembro."
+044A|8|"Olá de novo, Avatar!", diz Rudyom, radiante.
+044A|9|"Isso eu sei. Meu nome é Rudyom."
+044A|10|"Já não tenho certeza. Fui um mago poderoso! Agora nada funciona. A magia desandou! Acho que posso te vender alguns reagentes e feitiços, se quiseres. E cuidado com o tapete: não funciona!"
+044A|11|tapete
+044A|12|"Sou um mago poderoso! A magia é meu elemento! Posso te vender feitiços ou reagentes."
+044A|13|reagentes
+044A|14|feitiços
+044A|15|magia
+044A|16|"Não entendo o que há de errado. Minha magia não funciona mais tão bem."
+044A|17|"O éter flui livremente! A magia está conosco de novo!"
+044A|18|"O grande tapete azul. É um tapete voador. Não funciona como devia."
+044A|19|Rudyom olha ao redor e coça a cabeça.
+044A|20|"Engraçado. Estava aqui há pouco. Ah! Agora me lembro. Alguns aventureiros pegaram meu tapete voador emprestado há algumas semanas. Quando voltaram, disseram que o tinham perdido perto da Espinha da Serpente, nas redondezas do Rio Perdido. Se quiseres procurá-lo, podes ficar com ele. Não funcionava muito bem. Talvez consigas fazê-lo funcionar. Eu nem gostava da cor!"
+044A|21|"Queres comprar alguns feitiços?"
+044A|22|"Ah. Deixa para lá, então."
+044A|23|"Queres comprar alguns reagentes?"
+044A|24|"Não me fales o nome desse mineral maldito! Só me causou frustração! Antes de perder o juízo, eu fazia experimentos com esse material infernal. Mas agora, nem que me matem, lembro o que estava tentando fazer."
+044A|25|experimentos
+044A|26|"São um incômodo, não são? Acredito que a pedra-negra seja a solução do problema. Quem dera eu não tivesse perdido o juízo, para continuar meu trabalho..."
+044A|27|"Pelo que sei, acabaram para sempre. Não te culpes, Avatar. O desastre só vai abrir caminho para uma nova era de experimentos e descobertas. Assim espero."
+044A|28|"Anotei tudo no meu caderno, que está em algum lugar por aqui. Podes olhar à vontade. Mas fica longe daquele maldito transmutador, é perigoso!"
+044A|29|caderno
+044A|30|transmutador
+044A|31|"Eu o usava para registrar meus experimentos com a pedra-negra e o transmutador de pedra-negra."
+044A|32|"É aquela coisa parecida com uma varinha. Devia magnetizar e transmutar magicamente a pedra-negra, mas não funciona direito. Experimenta apontar para um pedaço de pedra-negra, e verás o que quero dizer. Mas não fiques muito perto! Podes levar, se quiseres um pedaço de lixo!"
+044A|33|"Já vais? Minha nossa. Espero me lembrar de ti se voltares."*
+044A|34|"Adeus, Avatar."*
+044B|1|adeus
+044B|2|ofício
+044B|3|nome
+044B|8|Notícia do teu pai
+044B|9|beijo
+044B|10|É uma jovem mulher atraente, que parece triste.
+044B|11|A emoção logo aperta teu coração ao ver uma jovem tão bela e tão triste.
+044B|12|Ela ergue o olhar quando te apresentas.
+044B|13|"Olá de novo,
+044B|14|!", diz Nastassia.
+044B|15|"Eu sou Nastassia."
+044B|16|Ela pensa um momento. "Suponho que meu ofício seja manter puro o Santuário da Compaixão, embora não seja um cargo oficial."
+044B|17|Santuário
+044B|18|"O Santuário da Compaixão está aqui há muitas gerações, como todos os santuários de Britannia. Minha trisavó Ariana pediu em testamento que sua linhagem cuidasse deste santuário em particular."
+044B|19|cuidasse
+044B|20|santuários
+044B|21|"Muitos santuários caíram em desuso ou foram tomados pelo mato até se perderem. É triste."
+044B|22|"Receio que encontres os outros santuários em mau estado. Mantenho este... bem, bonito. E faço isso não só para manter viva a tradição da minha trisavó, mas... por outros motivos também."
+044B|23|motivos
+044B|24|tradição
+044B|25|"Algumas pessoas podem achar estranho uma jovem se apegar tanto aos velhos costumes. Mas isso me dá muito conforto. Dá a sensação de que há neste mundo algo ao qual pertenço."
+044B|26|"Eu... prefiro não dizer. Por favor, não perguntes."
+044B|27|"Tu sabes os motivos."
+044B|28|ela
+044B|29|ele
+044B|30|"Sim, era minha trisavó. Pelo que sei, ela chegou a conhecer o Avatar, e
+044B|31| causou um impacto profundo em sua vida.~~"É estranho, mas pareces com os retratos que vi do Avatar."
+044B|32|Eu sou o Avatar
+044B|33|"Sabes do meu pai? Suponho que o povo da cidade tenha falado de novo. Eu queria tê-lo conhecido. Há algo em mim que anseia por notícias dele. Qualquer coisa."
+044B|34|"Minha mãe. Ela morreu de modo horrível, pelas próprias mãos. Esse é o verdadeiro motivo da minha homenagem a este Santuário. Espero um dia dar a ela os meios para descansar em paz."
+044B|35|"Meu pai morreu lá, na Grande Floresta. Algum animal selvagem, ou algo assim, o matou. Por acaso vais viajar para Yew?"
+044B|36|"Ah,
+044B|37|, eu queria tanto que tentasses descobrir algo sobre meu pai. Como ele morreu? O que aconteceu? Por favor! Vais procurar a verdade e voltar para me contar?"
+044B|38|"Deus te abençoe! Estarei aqui esperando."
+044B|39|"Sei que agora temos um laço forte. Seremos como irmãs."
+044B|40|Inesperadamente, Nastassia puxa tua cabeça para junto da dela e te beija na boca.
+044B|41|Nastassia se vira, parecendo prestes a chorar. "Muito bem. Por favor, deixa-me em paz."*
+044B|42|"Não? Bem, avisa-me se fores no futuro. Talvez possas me ajudar."
+044B|43|Beijas Nastassia, e ela suspira.
+044B|44|Vocês dois correm um para os braços do outro, e suas bocas se encontram. Tinhas esquecido como os lábios dela eram bons.
+044B|45|Beijas de novo a linda boca de Nastassia. Ela corresponde.~~"Nenhum homem fez isso tão bem quanto tu."~~ Ela te olha com olhos arregalados.~~"Faz de novo, milorde."
+044B|46|beijar de novo
+044B|47|Beijas Nastassia mais uma vez. Agora seus corpos se apertam, e sabes que isto promete ser mais do que um caso passageiro com uma taverneira qualquer.
+044B|48|Nastassia estuda teu rosto.~~"De algum modo, eu sabia. Dizia-se que voltarias."
+044B|49|Contas a Nastassia o que soubeste por Trellek. Ela fecha os olhos, e parece que um grande peso saiu de seus ombros.~~A mulher ergue os braços para o céu e grita: "Ouviste isso, mãe? Teu marido só queria sustentar a família! E morreu... como herói! Não era um vagabundo! Estás ouvindo? Agora podes descansar tua alma atormentada. Por favor, mãe, perdoa-o. Faz isso, para que agora eu possa te perdoar."~~Ela enxuga as lágrimas e olha para ti.
+044B|50|"Obrigada,
+044B|51|. Tu me fizeste muito feliz. Sempre me lembrarei de ti."
+044B|52|Ela te beija de leve uma vez. "Obrigada,
+044B|53|. Tu me fizeste muito feliz. Se um dia te cansares das aventuras, estarei aqui esperando. Serás bem-vindo para morar e dividir a vida comigo. Agora vai. Termina o que precisas fazer. Mas guarda-me em teus pensamentos."
+044B|54|"Adeus." Ela te beija de novo e depois se vira para não te ver partir.*
+044B|55|"Adeus,
+044C|1|adeus
+044C|2|ofício
+044C|3|nome
+044C|5|Assustas um lutador que parece perdido em pensamentos.
+044C|6|O cachorro dele também parecia estar meditando.
+044C|7|"Olá de novo", diz Rayburt.
+044C|8|"Eu sou Rayburt."
+044C|9|Ele se vira para o cachorro. "E este é Regal."
+044C|11|"Sou treinador. Especializo-me em um estilo de combate baseado na concentração e na meditação. Aumenta tua destreza, tua inteligência e tua habilidade de combate."
+044C|12|treinar
+044C|13|meditação
+044C|14|"É um animal excepcionalmente esperto. Ele entende o modo de vida meditativo."~~Rayburt joga um biscoito para o cachorro, que o devora em um piscar de olhos. "E também é fofo", diz Rayburt, com toda a seriedade.
+044C|15|Notas um indício de sorriso no rosto de Rayburt. "Ela e eu somos uma só pessoa."
+044C|16|"A maior parte do combate acontece na mente, antes do primeiro golpe. A chave da vitória é vencer primeiro a batalha interior. É isso que ajudo meus alunos a aprender."
+044C|17|"Cobro 60 moedas de ouro por sessão, mas terás grande benefício. Concordas?"
+044C|18|"Não é a primeira vez que me acusam de ser caro demais."
+044C|19|"Por favor, vem ao meu estúdio no horário de trabalho, se quiseres treinar."
+044C|20|Rayburt se curva.*
+044D|1|adeus
+044D|2|ofício
+044D|3|nome
+044D|5|Lago Lock
+044D|6|projeto de lei
+044D|7|Este cavalheiro majestoso é a imagem de um político querido.
+044D|8|"Olá! Lord British avisou que talvez nos visitasses. Bem-vindo a Cove, Avatar!"
+044D|9|"Olá de novo, Avatar!", proclama Lord Heather.
+044D|10|"Sou Lord Heather. E eu te reconheço, Avatar!"
+044D|11|"Sou o Prefeito de Cove, lar do Santuário da Compaixão."
+044D|12|Santuário
+044D|14|"É um lugar pequeno, eu sei. Muitos moradores se mudaram para cidades maiores, principalmente Britain. Mas mantivemos um pequeno núcleo de cidadãos leais."
+044D|15|"Temos orgulho do nosso Santuário. Uma moradora cuida bem dele. Tenta visitá-lo, se ainda não o fizeste. É um monumento a todos os apaixonados da cidade."
+044D|16|apaixonados
+044D|17|"Britain pode ser a cidade da Compaixão, mas Cove se tornou a cidade da Paixão. Todos aqui parecem se apaixonar com bastante facilidade. Verás que todo mundo ama alguém. Quase todo mundo, no caso."
+044D|18|quase todo mundo
+044D|19|todo mundo
+044D|20|"Bem, vejamos... Estou apaixonado por Jaana, nossa curandeira. E ela está apaixonada por mim, é claro. Depois há Zinaida, que cuida da Esmeralda. Ela tem interesse em De Maria, nosso bardo local. E vice-versa. Rayburt, nosso treinador, está cortejando Pamela, a estalajadeira."
+044D|21|"Parece teatro ruim!"
+044D|22|"Alguma moça da minha idade por aqui?"*
+044D|23|"Vejo que vais deixar Cove por um tempo, minha querida?"*
+044D|24|"Sim, milorde. Mas voltarei. Eu te prometo."*
+044D|25|"Vou tentar não me preocupar contigo, mas será difícil."*
+044D|26|"Não te preocupes. Estarei segura com o Avatar."*
+044D|27|"Assim espero." O Prefeito abraça Jaana.*
+044D|28|"Exceto Nastassia."
+044D|29|"É uma jovem adorável, sempre melancólica. De Maria pode te contar mais sobre ela. Sugiro que o procures na Esmeralda. É uma história triste, mas envolvente."
+044D|30|alguém
+044D|31|um homem como tu
+044D|32|"Espero mesmo que possas ajudá-la. Ela precisa de
+044D|33| para sair da depressão."
+044D|34|"Já era hora de o governo fazer algo contra o fedor terrível daquele lago! Terei prazer em assinar teu projeto de lei! Leva-o de volta ao Grande Conselho sem demora!" Lord Heather assina o projeto e o devolve a ti.
+044D|35|"Mas não tens nenhum projeto de lei!"
+044D|36|"Achei que já tinha assinado esse projeto!"
+044D|37|"Ficou tão pútrido que nos dias quentes de verão o fedor sufoca. Acredito que a Companhia Britaniana de Mineração, em Minoc, seja a origem do problema. Estão despejando resíduos de mineração no Lago. Dá graças por estar quase no inverno!"
+044D|38|"Volta para nos visitar, Avatar!"*
+044E|1|adeus
+044E|2|ofício
+044E|3|nome
+044E|5|Vês uma mulher simpática de uns trinta anos.
+044E|6|"Saudações de novo!", diz Pamela.
+044E|7|"Eu sou Pamela!"
+044E|8|"Sou a Estalajadeira da Entra-e-Sai."
+044E|9|"Se quiseres um quarto, é só dizer!"
+044E|10|quarto
+044E|11|"Passa por lá, se quiseres descansar os pés cansados à noite!"
+044E|12|Entra-e-Sai
+044E|13|"O quarto é bem barato. Só 8 moedas de ouro por pessoa. Queres um?"
+044E|14|"Estás carregando coisas demais para pegar a chave do quarto!"
+044E|15|"Aqui está a chave do teu quarto. Só vale até saíres."
+044E|16|"Não tens ouro suficiente, é? Que pena."
+044E|17|"Fica para outra noite, então."
+044E|18|"Bem... Cove é a cidade do Amor e da Paixão, não sabias? Toma cuidado. Se ficares muito tempo em Cove, vais te apaixonar por alguém! Guarda minhas palavras!"
+044E|19|"Uuh, é um homem maravilhoso, não achas? Tão intenso e sério. E bonito também! Ah, e também gosto de Regal."
+044E|21|"Para um cachorro, também é bonito!"
+044E|22|"Até logo!"*
+044F|1|adeus
+044F|2|ofício
+044F|3|nome
+044F|5|Esta bela mulher simples, de uns quarenta anos, te dá um sorriso simpático.
+044F|6|"Olá", diz Zinaida.
+044F|7|"Eu sou Zinaida", diz ela, com uma reverência.
+044F|8|"Sou a dona e gerente da Esmeralda."
+044F|9|"Se eu puder te servir comida ou bebida, é só dizer. Nunca tive um cliente insatisfeito."
+044F|10|comprar
+044F|11|comida
+044F|12|bebida
+044F|13|"Vem à taverna quando estiver aberta, e terei prazer em te servir!"
+044F|14|"A Esmeralda tem prazer em te servir a melhor cozinha deste lado de Britain. Talvez queiras provar o prato especial: Folha-de-Prata."
+044F|15|Folha-de-Prata
+044F|16|Ela pisca para ti. "Dizem que é um poderoso afrodisíaco... De todo modo, é delicioso. Vem da raiz de uma árvore exótica que cresce em algum lugar de Britannia."
+044F|17|"A Esmeralda só serve o melhor vinho e a melhor cerveja. Mas não posso recomendar a água. Graças ao Lago Lock."
+044F|18|Lago Lock
+044F|19|"É a luz da minha vida. Não existe homem melhor." Ela fica radiante.
+044F|20|"O fedor deixou nossa água com gosto horrível. Aquela companhia de mineração precisa parar de despejar esgoto no que já foi um belo lago!"
+044F|21|"Volta logo!"*
+0450|1|adeus
+0450|2|ofício
+0450|3|nome
+0450|6|Este bardo extravagante transmite um clima de festa.
+0450|7|"Já cantei sobre ti em muitas canções! E aqui estás em carne e osso! Eu te reconheci na hora." O homem se curva. "Bem-vindo, Avatar!"
+0450|8|"Saudações de novo, Avatar!" De Maria se curva.
+0450|9|"Sou De Maria, o Bardo."
+0450|10|"Conto histórias e canto canções!"
+0450|11|"E também sei bastante sobre o povo de Cove."
+0450|12|povo
+0450|13|canção
+0450|14|história
+0450|15|"E se eu juntar as três coisas? Queres que eu cante uma canção que é uma história sobre o povo de Cove?"
+0450|16|"Muito bem, então!"
+0450|17|"A escolha é tua... e o erro também!"
+0450|18|"Ah, querida Nastassia. Gostarias de ouvir a história dela?"
+0450|19|"Ah. Achei que tivesses curiosidade. Deixa para lá, então."
+0450|20|"Meu amor! Minha flor! Meu anjo! O néctar mais doce que minha boca já conheceu! A luz do meu dia! As notas das minhas canções! A carne da minha..."~~
+0450|21|"Chega, meu amor. Acho que o Avatar já entendeu!"*
+0450|22|De Maria interrompe o devaneio, suspira e sorri para ti. "Entendes o que quero dizer..."
+0450|23|"Cuida bem de ti!"*
+0877|1|"Vou te contar a história da única pessoa infeliz de Cove: Nastassia. É a única da cidade sem um amor. Não que lhe faltem pretendentes, pois é muito bonita! Ela só pensa no Santuário da Compaixão, onde provavelmente a encontrarias agora."~~De Maria dedilha o alaúde e canta:~~
+0877|2|"Era uma vez a jovem Ariana~ Que tinha o santuário por tesouro.~ Pediu que seus filhos fizessem igual~ E o guardassem por anos, como ouro.
+0877|3|"Seu filho Mikhail foi prefeito,~ Com a meta de manter em ação~ A velha e amada fama da vila~ De cidade do amor e da paixão!
+0877|4|"A filha mais velha foi Magda;~ Fez o Passeio dos Amantes, belo parque,~ Onde os jovens e velhos de Cove~ Se cortejavam no escuro, sem alarde!
+0877|5|Ah, mas as nuvens do infortúnio se escondem~ Onde o sol mais belo parece brilhar.~ E a pobre Nadia, filha de Magda,~ Teve infortúnio de sobra a enfrentar!
+0877|6|"Começou quando Nadia se casou um dia~ Com Julius, um rapaz sem muita riqueza.~ Ele a deixou grávida e partiu para longe.~ E o pobre coração de Nadia se encheu de tristeza.
+0877|7|"Um dia de Yew veio a notícia fatal:~ Julius por uma fera fora morto;~ A criança nasceu cedo, num parto difícil;~ E a alma de Nadia gelou, sem conforto.
+0877|8|"Com a adaga na mão e a criança no braço~ Ao Santuário Nadia correu.~ Cravou a adaga no próprio peito;~ E nunca mais o sol ela viu do céu.
+0877|9|"Nastassia cresceu órfã, entendes,~ Sem amor e sem ninguém que a queira;~ Hoje caminha envolta em solidão,~ À espera do destino, a vida inteira.
+0877|10|"E essa é a história da pobre Nastassia. Talvez possas alegrá-la. Procura-a, eu te imploro!"*
+089E|1|"Posso curar, tratar envenenamento e ressuscitar. Tens interesse em algum destes serviços?"
+089E|2|"De qual dos meus serviços precisas?"
+089E|3|ressuscitar
+089E|4|curar veneno
+089E|5|curar
+089E|6|curado
+089E|7|curado do veneno
+089E|8|"Quem desejas que seja
+089E|10|Ninguém
+089E|11|"Avatar! Tu me mandas preparar a cura e depois me dizes 'Ninguém'! É esta tua ideia de piada? Curar é coisa séria!"
+089E|12|"Acho que estou ficando cega. Não vejo ninguém que precise de ressurreição. Estás me enganando de novo ou escondendo o ferido? Preciso ver a pessoa para ajudá-la. Se estás carregando teu amigo na mochila, peço que o deites no chão, para que eu possa fazer o que pediste."
+089E|13|"De fato, teu amigo está gravemente ferido. Abre espaço aqui, e farei o melhor que puder para curá-lo."
+089E|14|"Como viajo no teu grupo, dispenso meu pagamento."
+089E|15|"Meu preço é de
+089E|16| moedas de ouro. Este preço te agrada?"
+089E|17|"Não tens todo esse ouro! Talvez possas voltar com mais e comprar o serviço."
+089E|18|"Então deves procurar esse serviço em outro lugar."
+089E|19|"Se precisares dos meus serviços mais tarde, estarei aqui."
+08D0|1|se sente
+08D0|2|você
+08D0|3|se sente
+08D0|4|ela
+08D0|5|ele
+08D0|6|"Sinto muito, mas não tens experiência suficiente para treinar agora. Volta mais tarde, e terei muito prazer em conduzir uma sessão."
+08D0|7|"Parece que não tens ouro suficiente. Volta quando estiveres um pouco mais rico."
+08D0|8|"Estou impressionado! Já tens tanta experiência quanto eu! Não posso te treinar mais."
+08D0|9|Rayburt pega teu dinheiro. "A sessão vai começar."
+08D0|10|Primeiro, Rayburt manda
+08D0|11| deitar no chão e relaxar. Ele ensina a
+08D0|12| exercícios de respiração e técnicas para limpar a mente de todos os pensamentos.
+08D0|13|Depois de um tempo, ele pede a
+08D0|14| que se levante e demonstra equilíbrio e controle, ligando-os à meditação e à concentração.
+08D0|15|Por fim, ele demonstra vários bons movimentos de combate corpo a corpo e com espada. Ao fim da hora,
+08D0|17| muito mais conhecedor e hábil nesta forma incomum de luta.*
+08DB|1|"Em que círculo desejas estudar?"
+08DB|2|Oitavo
+08DB|3|Sétimo
+08DB|4|Sexto
+08DB|5|Quinto
+08DB|6|Quarto
+08DB|7|Terceiro
+08DB|8|Segundo
+08DB|9|Primeiro
+08DB|10|nenhum
+08DB|11|Despertar Todos
+08DB|12|Luz
+08DB|13|Detectar Armadilha
+08DB|14|Curar Veneno
+08DB|15|nada
+08DB|16|Telecinese
+08DB|17|Grande Luz
+08DB|18|Rajada de Fogo
+08DB|19|Destruir Armadilha
+08DB|20|Veneno
+08DB|21|Paralisar
+08DB|22|Curar
+08DB|23|Maldição
+08DB|24|Sessão Espírita
+08DB|25|Retorno
+08DB|26|Marca
+08DB|27|Relâmpago
+08DB|28|Grande Cura
+08DB|29|Explosão
+08DB|30|Dança
+08DB|31|Encantar
+08DB|32|Campo do Sono
+08DB|33|Campo de Veneno
+08DB|34|Tempestade Mágica
+08DB|35|Clone
+08DB|36|Restauração
+08DB|37|Encanto em Massa
+08DB|38|Explosão Retardada
+08DB|39|Criar Ouro
+08DB|40|Golpe de Espada
+08DB|41|Invocar
+08DB|42|Ressuscitar
+08DB|43|Armagedom
+08DB|44|"Que feitiço queres comprar?"
+08DB|45|"Certo."
+08DB|46|"O feitiço
+08DB|47| custará
+08DB|48| moedas de ouro."
+08DB|49|"Feito!"
+08DB|50|"Não tens um grimório."
+08DB|51|"Não tens ouro suficiente para isso!"
+08DB|52|"Já tens esse feitiço!"
+08DB|53|"Queres outro feitiço?"
+08DC|1|Pérola Negra
+08DC|2|Raiz de Mandrágora
+08DC|3|Cinza Sulfurosa
+08DC|4|Musgo-Sangue
+08DC|6|nada
+08DC|7|"Que reagente queres comprar?"
+08DC|8|"Certo."
+08DC|10| Estás disposto a pagar isso?"
+08DC|11|"Quantos queres?"
+08DC|12|"Feito!"
+08DC|13|"Não consegues carregar tudo isso!"
+08DC|14|"Não tens ouro suficiente para isso!"
+08DC|15|"Queres mais alguma coisa?"
+0951|1|cerveja
+0951|2|vinho
+0951|3|bolo
+0951|4|Folha-de-Prata
+0951|5|truta
+0951|6|hidromel
+0951|7|pão
+0951|8|carneiro
+0951|9|nada
+0951|10| a garrafa
+0951|11| a fatia
+0951|12| a porção
+0951|13| o pão
+0951|14|"O que desejas?"
+0951|15|"Certo."
+0951|16|"Lamento informar que este belo estabelecimento não poderá mais oferecer Folha-de-Prata aos nossos clientes. Quem me fornece esta delicada refeição não consegue mais obtê-la. Sinto muitíssimo,
+0951|19| É um preço justo, não é?"
+0951|20|"Quantos queres?"
+0951|21|"Feito!"
+0951|22|"Não consegues carregar tudo isso!"
+0951|23|"Não tens ouro suficiente para isso!"
+0951|24|"Queres mais alguma coisa?"

@@ -1,0 +1,376 @@
+0096|1|@As velas devem ser recolhidas antes de erguer as pranchas.@
+0096|2|@Acho que a prancha de embarque está bloqueada.@
+009A|1|@Malditas velas!@
+009A|2|@An Ailem!
+009A|3|@Estou faminto!@
+009A|4|@Minha porta, enfim.@
+009A|5|@Ah, uma parede.@
+009A|6|@Vou segui-la.@
+009A|7|@Onde estou?@
+009A|8|"Não falarei mais contigo, Avatar!" Ele te ignora.*
+009A|9|Com a tua aproximação, o velho se endireita e, olhando diretamente para ti, diz: "Bem-vindo,
+009A|10|. Chamo-me Erethian. Embora não me conheças, eu te conheço bem.
+009A|11|Vi-te destruir o poder de Mondain e assim derrotar aquele mago desencaminhado, vi-te vencer a feiticeira Minax, e também vi, de um modo muito singular, como derrubaste a cria infernal Exodus."
+009A|12|Ele se cala e percebes que os olhos do velho são de um branco leitoso.
+009A|13|adeus
+009A|14|Exodus
+009A|15|Minax
+009A|16|Mondain
+009A|17|ofício
+009A|18|nome
+009A|19|"Saudações mais uma vez,
+009A|20|. Como posso ajudar-te?" O velho cego olha sem hesitar na tua direção.
+009A|21|"Nunca conseguirei terminar trabalho algum desse jeito! O que desejas de mim?" Erethian parece um pouco irritado a essa altura.
+009A|22|espada negra
+009A|23|artefato poderoso
+009A|24|espelho do demônio
+009A|25|gema do demônio
+009A|26|lâmina do demônio
+009A|27|a Psique retorna
+009A|28|grande mal
+009A|29|Talismã do Infinito
+009A|30|"Poderia isso ser verdade?" Os olhos cegos de Erethian se iluminam com um júbilo contagiante. "Que oportunidade tenho aqui."
+009A|31|Ele nota novamente a tua presença. "Ora, não deixes que ideias estranhas de destruição entrem em tua mente, Avatar. Não permitirei que me prives desta chance de presenciar uma verdadeira maravilha do mundo. Vai andando agora... Não há algum mal a ser reparado em outro lugar?
+009A|32|O velho mago franze o cenho. "Não sinto nenhum grande mal, mas nunca tive muito jeito para a consciência cósmica. Ainda assim, não te preocupes demais. Essas coisas tendem a se resolver sozinhas." Sentes como se tivesses acabado de receber um afago na cabeça e um pedido para ir brincar em outro lugar.
+009A|33|"Ah, sim. Certa vez tive um pergaminho que falava de um talismã com esse nome. Se ao menos eu lembrasse onde o coloquei. Por acaso tens contigo o pergaminho intitulado Pergaminho do Infinito?
+009A|34|"Se não tens o pergaminho, não posso ajudar-te nessa questão."
+009A|35|"Aqui está. Ora, parece estar escrito em um formato estranho. Poder-se-ia até chamar de uma espécie de código... Entendi! Aparentemente, o Talismã reside atualmente no Grande Vazio. Um plano um tanto distante do nosso. Se desejas obter acesso a esse vazio, precisarás forjar duas lentes: uma côncava e outra convexa. A luz focalizada através das lentes devidamente encantadas abrirá um conduíte entre o nosso reino e o vazio. Creio que este tratado fala de três Talismãs do Princípio que enviam um chamado ao Talismã do Infinito e o trazem para cá. Uma vez aqui, parece que seu único propósito é forçar uma força poderosa para dentro do vazio." Um pensamento atinge o mago como um raio atinge uma árvore. "Oh, não, Avatar... Não obterás mais nenhuma ajuda de mim. Posso ser cego, mas vejo através da tua farsa. Não te ajudarei a enviar o Núcleo para o vazio." Erethian se cala, e parece que não falará mais.
+009A|36|A voz de Arcadion sussurra para ti como uma ondulação num lago tranquilo: "Não temas, meu mestre. Tenho algum conhecimento sobre esses assuntos."*
+009A|37|"Muito bem. Precisarei do pergaminho para te dar mais informações."
+009A|38|"Tens o Pergaminho do Infinito entre os teus pertences?"
+009A|39|"Preciso tocar o pergaminho para extrair o seu sentido. Caso contrário, não poderei ajudar-te nessa questão."
+009A|40|"Se me trouxeres o pergaminho, poderei ajudar-te a descobrir o significado do texto arcaico."
+009A|41|"Certa vez tentei criar uma espada de grande poder." Erethian franze a testa em concentração e diz: "Se desejas continuar meu trabalho, precisarás de algumas peças de equipamento de forja... E de um lugar para colocá-las... Conheço o lugar exato. Vem comigo e verei o que posso fazer para ajudar-te."*
+009A|42|Erethian assente com a cabeça quando lhe contas o teu dilema com a espada negra. "Sim, compreendo como a lâmina seria desajeitada demais para brandir em combate. Contudo, se vinculasses uma fonte mágica de poder ao punho da lâmina, talvez pudesses compensar a natureza desajeitada da espada."
+009A|43|A pequena gema brilha com esse rumo da conversa. "Acredito que, em minha forma atual, eu poderia servir perfeitamente como a força estabilizadora da lâmina. Na verdade, isso me permitiria dar-te acesso a alguns dos meus poderes mais dramáticos." O demônio parece empolgado com essa perspectiva, talvez um pouco empolgado demais.
+009A|44|A voz de Erethian é baixa ao dizer: "Pensa bem antes de vinculares Arcadion à espada. Pois é verdade que ele poderá resolver o problema de equilíbrio da espada, mas será capaz de resolver seus próprios problemas também?"
+009A|45|problemas
+009A|46|Perguntas-te se talvez Arcadion possa lançar alguma luz sobre essa questão e, como se lesse teus pensamentos, Erethian diz: "Cuidado com o demônio. Os objetivos dele não são os teus nem os meus. Se ele se oferece para te ajudar, é para ajudar a si mesmo. Disso podes ter certeza."
+009A|47|"Essa escolha cabe a ti. Aparentemente precisas fazer esta espada funcionar, mas se o demônio é o teu único recurso, tenho pena de ti. Pois tão certo quanto Arcadion estará preso à espada, tu estarás preso à posse dela. Não posso dizer-te mais nada."
+009A|48|O mago te dá um meio sorriso: "Parece que a tua memória está te falhando,
+009A|49|. Como já disse, meu nome é Erethian."
+009A|50|"Sou um seguidor do princípio da Verdade. Mas, diferentemente daqueles do Lycaeum, prefiro buscar o conhecimento em vez de esperar que ele venha até mim.
+009A|51|É essa curiosidade que me trouxe a esta ilha de onde Exodus, a cria de Mondain e Minax, buscou governar o mundo.
+009A|52|Os livros e pergaminhos daqui ensinaram-me muito sobre a história de Britannia e outros... assuntos interessantes."
+009A|53|Seus olhos nublados brilham com inteligência. Mas não consegues deixar de te perguntar de que servem livros e pergaminhos para um homem afligido pela cegueira.
+009A|54|cegueira
+009A|55|assuntos
+009A|56|"Se tens interesse, fica à vontade para inspecioná-los. Isto não é uma biblioteca." Como se lamentasse seu gesto generoso, ele acrescenta: "Contudo, confio que terás o máximo cuidado com os mais antigos." Ele para, prestes a dizer algo mais.
+009A|57|"És uma criança cansativa. Deixa-me em paz!" Ele ignora a tua presença.*
+009A|58|Erethian franze o cenho: "Aí estava um mago poderoso. Um tanto deturpado, mas quem sabe o que acontece à mente humana quando é submetida aos poderes que ele manejava.
+009A|59|Diz-se até que seu crânio sozinho tinha o poder de destruir inimigos... ele deve ter fixado uma matriz mágica nele, terei de pesquisar isso." Ele assente, parecendo fazer uma nota mental, e continua com um olhar nostálgico em suas feições envelhecidas:
+009A|60|"Eu teria adorado estudar aquela fascinante Gema da Imortalidade, mas, infelizmente, nasci em uma era tardia demais."
+009A|61|crânio
+009A|62|Gema da Imortalidade
+009A|63|Um sorriso doce e triste surge no rosto do mago: "Ela já foi uma jovem bastante bela, com uma mente sempre inquisitiva." Sua expressão se fecha: "Mas então Mondain arrancou todo o bom senso dela.
+009A|64|Com o tempo, ela se tornou um poder por si só. Não acho que chegasse a rivalizar com seu antigo mentor, Mondain, mas ainda assim era uma força a ser respeitada.
+009A|65|E isso tu fizeste, com a Espada Veloz, Enilno. Esse feito provavelmente terá canções entoadas pelo próximo éon." Baixinho, ele acrescenta: "Mesmo que Iolo seja o único a cantá-las."
+009A|66|Com um olhar de indignação, Iolo diz: "Perdão, senhor. Mas fica sabendo que as baladas do Avatar ainda abrilhantam todos os melhores estabelecimentos de bebida de Britannia."
+009A|67|"E que distinção duvidosa é essa." Os cantos da boca do mago se erguem num sorriso delicado.
+009A|68|Uma resposta irritada morre nos lábios de Iolo quando o velho mago ergue as mãos num gesto de paz.
+009A|69|"Por favor, perdoa a ofensa que causei. Deves saber que vi, quase em primeira mão, a bravura do Avatar diante da adversidade.
+009A|70|Não tenho senão o mais alto apreço pelo Destruidor da Era das Trevas e Arauto da Era do Iluminismo.
+009A|71|Enilno
+009A|72|"Esse ser tornou-se uma paixão minha ultimamente." Ele quase brilha de entusiasmo. "De fato, foi o que me trouxe aqui. Enquanto estava no Lycaeum, deparei-me com uma passagem num manuscrito que descrevia uma Ilha de Fogo.
+009A|73|Após mais pesquisas, descobri que a entidade conhecida como Exodus não foi verdadeiramente destruída. A interface entre suas duas partes e o mundo foi apenas rompida."
+009A|74|interface
+009A|75|duas partes
+009A|76|"Uma parte, que chamaremos de sua psique, foi levada pelas gárgulas que vivem abaixo de nós em um reino do outro lado do mundo. Uma cultura verdadeiramente fascinante elas têm, mas divago..." Começas a te perguntar há quanto tempo este velho está fora de circulação.
+009A|77|Ele continua: "A outra, tenho aqui. Chamo-a de Núcleo Negro, porque sem a psique está quase sem vida." Seu rosto parece rejuvenescer, e sentes como se estivesses falando com uma criança descrevendo seu brinquedo novo... ou talvez seu bicho de estimação.
+009A|78|"Acredito que foi a remoção da psique do Núcleo que fez esta ilha afundar sob as ondas."
+009A|79|gárgulas
+009A|80|psique
+009A|81|Núcleo Negro
+009A|82|Sua expressão é indecifrável: "A máquina que destruíste era o meio de comunicação e controle de Exodus sobre o mundo.
+009A|83|Quando foi destruída, sua psique não pôde mais manter o domínio sobre o Núcleo Negro.
+009A|84|Muitas vezes me perguntei se, caso outra interface fosse implementada, a psique retornaria, ou possivelmente seria regenerada..."
+009A|85|Quando seus devaneios ociosos começam a rumar para conclusões possivelmente perigosas, sua boca se fecha com um estalo audível.
+009A|86|"Criaturas interessantes; poderias chamá-las de balrons, mas não são as feras que a história fez delas.
+009A|87|As maiores, aladas, são inteligentes e mágicas por natureza, enquanto as menores, sem asas, parecem ser a força de trabalho da espécie."
+009A|88|Ele vira a cabeça na tua direção com uma expressão intrigada nos olhos: "Tenho a estranha sensação de que já ouviste tudo isso antes..." Erethian fica em silêncio.
+009A|89|"Com o tempo, voltarei meus estudos para esse ser. As gárgulas o colocaram dentro de uma estátua, em um santuário que dedicaram ao seu princípio da Diligência.
+009A|90|"Sim, aqui está ele. É o cilindro sobre aquele pedestal ali." Ele aponta na direção do Núcleo Negro.
+009A|91|"Descobri que é um verdadeiro tesouro de fatos úteis. Seu único propósito parece ser o armazenamento de informações.
+009A|92|Grande parte da informação é trivial, como a descrição detalhada da cor do céu em um dia específico eras atrás,
+009A|93|enquanto outros trechos dão instruções para a manipulação do mundo.
+009A|94|Dentro dele encontrei até o conhecimento para erguer e sustentar esta ilha sobre a qual estamos. É realmente um artefato notável."
+009A|95|Ele pensa por um momento e depois olha nervosamente na tua direção: "Por favor, tem cuidado perto dele. Artefatos parecem ter uma tendência a, digamos, desaparecer perto de ti."
+009A|96|"Ah, eis uma boa pergunta. Não ouvi nada sobre a existência dela desde que a Era das Trevas terminou. Quem me dera saber sua localização.
+009A|97|Diziam ser um grande item de magia. Achaste isso também?" Ele inclina a cabeça para o lado ao fazer a pergunta.
+009A|98|"Sim, é uma pena perder tal relíquia da antiguidade. Talvez com o passar do tempo ela reapareça. Essas coisas têm o costume de surgir nos momentos mais estranhos."
+009A|99|"Não? Pareceu servir-te muito bem para despachar a feiticeira Minax. Mas suponho que só um mau bardo culpa o seu instrumento." Ele pisca maliciosamente na tua direção geral.
+009A|100|Olhos leitosos brilham para ti como duas bolas de gude: "Ah, sim. Mas tu sabes muito bem sobre essa pequena quinquilharia.
+009A|101|Afinal, foste tu quem a despedaçou nos fragmentos que te causaram tantos problemas durante a regência de Lord Blackthorn.
+009A|102|Tanto poder que, mesmo estilhaçada, sua magia ainda fluía. É triste perder tal artefato." Como se lembrasse de repente com quem está falando, ele emenda: "Muito melhor do que ter Mondain correndo por aí bagunçando as coisas, suponho."
+009A|103|"Parece que alguém", ele faz uma pausa dramática, "deixou isso cair num vulcão..." Seu sorriso irônico desmente o tom despreocupado.
+009A|104|"Ah, então conheceste aquele velho falastrão. Na verdade, sinto que faria melhor em libertar-me daquela besta enfadonha, mas às vezes ele se mostra útil. Se não fosse pela sua choradeira, talvez ele e eu nos déssemos melhor."
+009A|105|libertar
+009A|106|choradeira
+009A|107|"É o passatempo favorito dele. Ele implora, suplica e me ameaça para que eu o liberte daquele espelho estúpido. Acredita-me, se eu pudesse, já o teria feito há muito tempo." O rosto marcado de Erethian mostra seu desgosto.
+009A|108|"Ele quer uma quinquilharia especial. Certa vez possuí essa gema que ele procura, e não acho que ele ficaria muito feliz quando a conseguisse. Tentei dizer-lhe que isso apenas o prenderia numa prisão mais móvel, mas, infelizmente, a cabeça dele é feita de pedra."
+009A|109|prisão
+009A|110|"Exatamente. Arcadion busca ter domínio sobre Britannia e acredita que a gema lhe dará a capacidade de exercer seu poder aqui. Na verdade, a Gema do Éter funciona ao contrário: o poder dele se tornará acessível a quem possuir a gema."
+009A|111|Gema do Éter
+009A|112|"A gema foi furtada de mim por uma dragoa mal-humorada. Ela abriu caminho a sopros até este castelo, emboscou os golens que protegem o Altar do Princípio e depois destruiu uma porta secreta perfeitamente boa a caminho do Teste da Coragem. Eu gostaria de tê-la visto espremer-se pelo buraco que fez, mal é grande o bastante para uma criatura do porte dela." Os olhos leitosos do mago brilham com riso contido.
+009A|113|Teste da Coragem
+009A|114|Altar do Princípio
+009A|115|golens
+009A|116|"Mmmm... Sim. Esse par de constructos mágicos de forma humana costumava guardar o Altar do Princípio, mas, infelizmente, um deles foi vítima de pedras que caíram quando a dragoa atacou o castelo. O outro pegou seu, ah... irmão, por falta de palavra melhor, e o carregou pelo portal para o Teste do Amor."
+009A|117|Teste do Amor
+009A|118|"O altar fica além das portas nos fundos do salão principal. Lá podes encontrar três estátuas, cada uma dedicada a um Princípio estabelecido por Lord British no início da Era do Iluminismo." Em tom conspiratório, ele acrescenta: "Um tanto pomposas, mas dão ótimos cabides de capa."
+009A|119|"Ainda não tive a chance de inspecionar essa curiosidade, contudo, estás convidado a examiná-la quando quiseres." Ele sorri como um avô dando um presente a uma criança.
+009A|120|uma heroína
+009A|121|um herói
+009A|122|"Creio que foi posto em movimento por Lord British a fim de testar..." Ele faz um gesto na tua direção: "A virtude de
+009A|123|em sua habilidade de luta e coragem. As estátuas nos fundos deste castelo podem te dizer mais sobre os testes, contudo." Erethian dá um sorriso misterioso.
+009A|124|"Então... fizeste de Arcadion um servo. É bom livrar-me de sua choradeira incessante. Espero que o aches tão útil quanto eu achei." Não tens certeza, mas as palavras dele poderiam ser interpretadas como uma maldição.
+009A|125|A gema brilha mais forte: "É bom ver-te pelas costas também, velho. Talvez em outra vida eu seja o teu mestre, e tu o escravo." O demônio solta uma risadinha sinistra.
+009A|126|Erethian parece um pouco abalado ao ouvir a voz do demônio, mas logo recupera a compostura. "Acho que não, demônio. Não tenho nada de certeza de que haja um modo de saíres dessa pequena gema." A expressão do velho mago é indecifrável.*
+009A|127|"Vejo que não deste ouvidos ao meu aviso. Infelizmente, minha piedade será tua eternamente. E então, o que queres de mim, Mestre e Escravo da Lâmina das Sombras."
+009A|128|"Adeus e boa sorte... Precisarás dela." O velho mago ri baixinho como se apreciasse uma piada particular, muito possivelmente às tuas custas.*
+009A|129|"Adeus e boa sorte..." Erethian parece sinceramente solidário.
+009B|1|A figura encapuzada no barco te ignora completamente.*
+009B|2|sacrifício
+009B|3|Diante de ti está uma figura alta e esquelética em um barco fantasmagórico. Ele estende a mão para ti e diz com voz sepulcral: "Sou o Barqueiro de Skara Brae... Deves pagar duas moedas... para atravessar o Canal Nebuloso."
+009B|4|O Barqueiro de Skara Brae está de pé em seu barco espectral, estendendo a mão para qualquer um que pague o seu preço.
+009B|5|O Barqueiro de Skara Brae está de pé em seu barco espectral, segurando a vara cruzada sobre o peito. Ele nota a tua aproximação. "Não precisas pagar... para retornar ao continente."
+009B|6|retornar
+009B|7|Ele parece um pouco contrariado. "Eu te disse que estaria aqui... até o fim da eternidade."
+009B|8|adeus
+009B|9|Skara Brae
+009B|10|Canal Nebuloso
+009B|11|Barqueiro
+009B|12|ofício
+009B|13|nome
+009B|14|pagar
+009B|15|"Eu sou... o Barqueiro." Sua voz range como o balançar do barco.
+009B|16|O Barqueiro não responde a princípio, balançando a cabeça de um lado para o outro, intrigado. "Eu sou... o Barqueiro."
+009B|17|"Sim, se me pagares... posso levar-te através do Canal Nebuloso."
+009B|18|Ele se vira de lado e move a mão esquelética num gesto amplo sobre a água onde repousa o barco. "Isto... é o Canal Nebuloso."
+009B|19|Ele se vira completamente e aponta através da água para o oeste. "Lá..."
+009B|20|"Er...
+009B|21|, tens certeza de que precisamos ir até lá?"*
+009B|22|"Qual é o problema, Shamino? Estás com -medo-?"*
+009B|23|"Claro que não! Eu só... bem, eu... oh, deixa para lá! Vamos!"*
+009B|24|Os olhos de Iolo se estreitam enquanto ele adota um ar condescendente no rosto.~~"E suponho que tu não tenhas medo?" diz ele a Spark.*
+009B|25|"Não, senhor. Não tenho medo de um esqueleto", diz ele. Ao olhar para o barqueiro, porém, ele engole em seco.*
+009B|26|A figura esquálida olha ao redor como se estivesse perplexa. "Isto... é Skara Brae."
+009B|27|"Pagarás o meu preço... pela passagem para Skara Brae?"
+009B|28|Colocas as moedas na palma do espectro e os dedos ossudos dele se fecham sobre elas. "Sobe a bordo... se queres ir... à Ilha dos Mortos."
+009B|29|"Não atravessarei... sem o devido pagamento."
+009B|30|"Muito bem." Ele parece um pouco desapontado.
+009B|31|"Desejas... retornar ao continente?"
+009B|32|"Não posso levar espíritos para o continente." Ele segura a vara diante de si, bloqueando teu caminho até o barco.
+009B|33|O Barqueiro parece sorrir sob o capuz enquanto faz sinal para que subas mais uma vez em seu barco espectral.
+009B|34|Achas ver chamas pálidas bruxulearem no fundo do capuz dele, onde deveriam estar os olhos. Elas se apagam enquanto ele suspira: "Não importa..."
+009B|35|Por um só instante achas ver uma fugaz expressão de esperança cruzar as feições esqueléticas do Barqueiro, e então ela desaparece. "Devo cumprir meu dever... até o fim da eternidade."
+009B|36|"Não zombes de mim... com esperanças de libertação. Devo cumprir meu dever... até o fim da eternidade."
+009B|37|Sem responder à tua despedida, o Barqueiro abaixa a cabeça e segura a vara cruzada sobre o peito.*
+00FB|1|@A escritura desta embarcação deve ser comprada primeiro.@
+00FB|2|@Devemos comprar a escritura desta embarcação antes de navegarmos nela.@
+0102|1|@Já era hora!@
+0105|1|@Creio que se deve passar o fio no tear antes de usá-lo.@
+011C|2|horas
+011C|3|Meio-dia
+011C|4|@^<Avatar>, creio que a palavra-chave em relógio de sol é 'sol'.@
+0149|1|@Tenta lá fora!@
+0154|1|@O que é isto!@
+0154|2|@Essas coisas são caras, <Gender>!
+0154|3|Por favor, não as desperdices!@
+018A|1|adeus
+018A|2|ofício
+018A|3|nome
+018A|4|Vês um guarda do palácio de aparência durona que leva seu ofício -muito- a sério.
+018A|5|"Sou um guarda."
+018A|6|O homem olha para ti como se fosses um ignorante. "Sou um guarda do palácio, idiota. Deverias cuidar da tua vida."
+018A|7|"Adeus."*
+018A|8|@Circulando!@
+018A|9|@Para o lado!@
+018A|10|@Cuida da tua vida!@
+018A|11|@Continua andando!@
+01B2|1|@Já era hora!@
+01BF|1|Arghh
+01DF|1|A criatura te ignora.*
+01DF|2|A criatura símia aproxima-se de ti com cautela. Após alguns minutos, diz: "Tu és saudado, humano."
+01DF|3|O emp aproxima-se de ti com cautela. Após alguns minutos, diz: "Tu és saudado, humano."
+01DF|4|"Mais mel é tido por ti?" pergunta o Emp, esperançoso.
+01DF|5|"Nenhum mel é tido por ti", diz o Emp, obviamente desapontado.
+01DF|6|Obviamente desapontado, o Emp diz: "Isso é muito mau. Qual é o teu desejo?"
+01DF|7|adeus
+01DF|8|ofício
+01DF|9|nome
+01DF|10|"Terandan é o meu nome."
+01DF|11|ele
+01DF|12|"Sendala é o meu nome."
+01DF|13|ela
+01DF|14|"Tvellum é o meu nome."
+01DF|15|"Simrek é o meu nome."
+01DF|16|"Nenhum ofício é tido por mim. Comida é colhida por mim."
+01DF|17|comida
+01DF|18|"Frutas, leite e queijo são comidos pelos Emps.
+01DF|19|queijo
+01DF|20|leite
+01DF|21|frutas
+01DF|22|"Queijo e leite são apreciados pelos Emps, mas são difíceis de achar. Só com humanos essas comidas podem ser achadas."
+01DF|23|"Frutas são achadas facilmente na floresta",
+01DF|24|diz. "Elas são o que os Emps usam como comida com mais frequência."
+01DF|25|"Adeus é dito a ti."*
+01EF|1|@Vem, gatinho, gatinho@
+01EF|2|@Odeio gatos.@
+01EF|3|@Miau@
+01F0|1|@Bom cachorrinho.@
+01F0|2|@Au@
+01F0|3|@Au au@
+01F4|1|@Muuu!@
+01F4|2|@Muuu@
+01F7|1|"Agora é a hora de jovens e velhos mexerem nos bolsos e doarem seu ouro. * Desejas doar uma moeda de ouro?"
+01F8|1|"Bem-vindo, buscador. Sou Dracothraxus. Teu teste e, temo eu, tua derrota estão diante de ti. Pois deves saber que fui tornada imortal pelo Guardião da Coragem. Seria preciso um artefato verdadeiramente poderoso para me destruir... um que não existe." A grande dragoa raspa a terra na expectativa da batalha iminente.
+01F8|2|Dracothraxus fareja o ar com desagrado: "Sinto minha perdição por perto. Talvez eu seja libertada finalmente. Desejo-te boa sorte, mortal. Defende-te!" Com isso, a dragoa salta sobre ti.
+01F8|3|"Retornaste para provar tua fibra, pequenino. Tua coragem te honra; contudo, acho que levarás tua honra contigo para o túmulo."*
+01F8|4|A dragoa solta um suspiro abrasador: "Libertada, enfim. Vou agora buscar minha recompensa, pois este foi um teste da minha coragem tanto quanto da tua. Tua recompensa está além da porta ao norte. Entra no portal azul e o Amuleto da Coragem será teu."*
+01F8|5|"Muito bem, pequeno humano. És tão poderoso quanto corajoso. Não penses que me destruíste; apenas me superaste. E por esse feito maravilhoso, acho que mereces uma recompensa. Tenho uma gema verdadeiramente magnífica que te daria, se tua coragem puder durar mais um pouco." Dracothraxus abre bem a bocarra. Lá dentro, vês uma multidão de dentes, cada um afiado como uma agulha. Além disso, perto do fundo, vês uma pequena mas brilhante gema azul. Estendes a mão lá dentro para pegá-la?
+01F8|6|Ao colocares a mão na fornalha que é a bocarra da dragoa, não consegues deixar de te perguntar se uma pequena gema vale o risco.
+01F8|7|Ainda assim, perseveras e recuperas a bela geminha.
+01F8|8|Exatamente quando estás prestes a arrancar a gema literalmente das mandíbulas da morte, a dragoa a coloca delicadamente em seu ninho. Dracothraxus fecha a boca e pisca para ti. "Foi apenas um teste da tua coragem, pequenino."
+01F8|9|"É uma pena que tua coragem vá apenas até a bravura em batalha, e não até a confiança em um oponente honrado. Contudo, conquistaste tua recompensa, e aqui está ela." A dragoa empurra a gema para a frente com a língua e a retira da boca. Em seguida, coloca-a delicadamente em seu ninho.
+01F8|10|"Vou agora descansar, mas retornarei. A porta não se abrirá até que tenhas encontrado um modo de me vencer de uma vez por todas. Adeus, pequeno mortal.*
+01FA|1|Batlin observa a morte de Gancho com gélida resignação. O tempo parece desacelerar quando ele se vira para ti. "Esta batalha não acabou, Avatar. Imaginas-te um imortal? O Guardião é muito mais. Retorna à tua preciosa Terra e descansa.~Dorme, para que ele possa visitar teus sonhos com incontáveis visões de morte no ventre da Grande Serpente Marinha."
+01FA|2|"Quanto a mim, partirei! Jamais me encontrarás! Adeus, Avatar!"
+020A|1|Trancado
+0247|1|@Não há espaço para o teu saco de dormir aí.@
+0269|1|"Parabéns, Avatar, por destruíres a Esfera. Estou livre da minha prisão celestial. Agradeço-te. Mas lamento informar-te que O Guardião projetou a Esfera de tal modo que sua destruição desativou permanentemente os Portais Lunares, bem como o teu Orbe das Luas. Não podes retornar ao teu lar por meio de um Portal Lunar vermelho.~~
+0269|2|"Tua única esperança de deixar Britannia ao concluir tua jornada é usar o próprio veículo do Guardião para entrar nesta terra -- O Portal Negro.
+0269|3|"Os seguidores do Guardião estão construindo O Portal Negro com pedra-negra e usarão magia e elementos naturais para ativá-lo. O Guardião planeja entrar em Britannia durante o próximo Alinhamento Astronômico, que é iminente. Esse é o único momento em que os elementos funcionarão bem o bastante para que O Portal Negro fique permeável e ativo. Precisarás de um dispositivo capaz de subjugar a pedra-negra. Se ainda não encontraste tal dispositivo, poderás achar algo para te ajudar na oficina de Rudyom, o Mago, em Cove.
+0269|4|"Antes que possas localizar O Portal Negro, há mais um gerador que deve ser destruído. É o dispositivo usado para transmitir a voz do Guardião aos seus seguidores e encantá-los para que obedeçam aos seus desejos. Procura na área próxima a Serpent's Hold por uma masmorra contendo esse gerador. Muito provavelmente tem a forma de um Cubo. Pode muito bem estar na ilha da Irmandade a leste de Serpent's Hold.
+0269|5|"Quando tiveres concluído essa tarefa, concentra teus esforços em Buccaneer's Den. Poderás encontrar pistas lá sobre a localização do Portal Negro.
+0269|6|"Se desejares falar comigo novamente, basta usares a ampulheta. Adeus."*
+0269|7|"Avatar! O Alinhamento Astronômico está quase aí! O tempo está se esgotando! O Guardião deve ser impedido de atravessar O Portal Negro!
+0269|8|"O Cubo te ajudará a encontrar a localização do Portal Negro. Com ele em tua posse, aqueles sob a influência do Guardião estarão mais receptivos a te dizer a verdade.
+0269|9|"Vai a Buccaneer's Den. Procura por aquele chamado 'Gancho'. Fala com a dita Irmandade. Não deverás ter dificuldade em descobrir o paradeiro dele lá. Tenho certeza de que acabarás encontrando a localização do Portal Negro! Boa sorte!"*
+0269|10|adeus
+0269|11|ofício
+0269|12|nome
+0269|13|Vês uma figura vagamente familiar, porém intimidadora, encerrada em algum tipo de cela cilíndrica. Ele olha para ti intensamente.~~"Passaram-se muitos anos desde que nos encontramos no tempo de Exodus! Nunca quis tanto ver-te de novo quanto recentemente! Já era hora de chegares! Não tenho eras a perder enquanto espero por ti! Há uma crise e Britannia precisa da tua ajuda! Eu preciso da tua ajuda! O universo inteiro precisa da tua ajuda!"
+0269|14|crise
+0269|15|já era hora
+0269|16|"Já decidiste se vais me ajudar?"
+0269|17|O Senhor do Tempo parece aliviado.
+0269|18|"Então tenho uma missão para ti."
+0269|19|missão
+0269|20|"Então vai-te!"*
+0269|21|"Como posso ajudar-te, Avatar?" pergunta o Senhor do Tempo.
+0269|22|O Guardião
+0269|23|defesa etérea
+0269|24|Tetraedro
+0269|25|Portal Lunar
+0269|26|Esfera
+0269|27|Cubo
+0269|28|ruído
+0269|29|consertar magia
+0269|30|"Sou conhecido como o Senhor do Tempo."
+0269|31|"Garanto que o tempo flua suavemente pelo espaço." Ele dá de ombros. "Não me peças para explicar isso. Está além da compreensão dos seres mortais."
+0269|32|"Fui eu quem enviou o Portal Lunar vermelho à tua terra natal para atrair-te a Britannia! Custou cada gota da minha força torná-lo funcional, e ainda assim algo deu errado. Chegaste em Trinsic, o que não era minha intenção. Por isso levaste muito mais tempo para chegar até mim do que eu previra.
+0269|33|"Depois que chegaste a Britannia, a única outra forma de eu te contatar foi através dos Fogos-Fátuos. Após o descanso considerável que tive desde a criação do Portal Lunar vermelho, consegui consertar o único destino do Orbe das Luas que te traria a mim. Não posso vagar livremente pelo tempo e pelo espaço, fazendo meu trabalho, enquanto estou preso aqui."
+0269|34|Fogos-Fátuos
+0269|35|"A terra está sob ataque de um ser poderoso e malicioso de outra dimensão, e tu és o único que pode detê-lo! Fui preso aqui por um truque, devido a uma feitiçaria que O Guardião realizou. O Guardião colocou uma dobra no contínuo espaço-tempo ao criar um poderoso 'gerador' que tornou os Portais Lunares e o teu Orbe das Luas quase inoperantes.
+0269|36|"Tu -deves- me libertar e devemos trabalhar juntos no combate ao Guardião. O destino do teu povo depende disso. Aceitas?"
+0269|37|"Então estarás fadado a jamais concluir tua demanda. Tens certeza? Dou-te mais uma chance. Queres ajudar?"
+0269|38|"Então adeus, Avatar. Parte agora. Voltarás quando perceberes que é teu destino ajudar-me."*
+0269|39|"Eu sabia que não me decepcionarias.~~"Vai imediatamente para a região da Espinha da Serpente. Procura pela entrada de uma masmorra em algum lugar a noroeste de Britain. Creio que se chama 'Masmorra Despise'. Ela te levará ao gerador que está causando o problema. Se o meu palpite estiver correto, ele se parecerá com uma grande Esfera.
+0269|40|"Talvez já a tenhas visto.
+0269|41|"Deves encontrar um modo de destruí-la.
+0269|42|"Ela pode ter um mecanismo de defesa. Se não conseguires vencê-lo, retorna aqui e descreve a defesa para mim. Talvez eu possa ajudar-te mais. Seria prudente usar os feitiços Marcar e Retornar para poupar-te do trabalho de atravessar toda a masmorra uma segunda vez, caso tenhas de viajar para lá novamente."
+0269|43|"A defesa dela, como sabes, é um Portal Lunar incomum."
+0269|44|"Criaturas estranhamente distantes. Já deram bons mensageiros no passado."
+0269|45|"Ele é a personificação do mal supremo. Deve ser detido. Ele prospera na dominação e no controle."
+0269|46|"É um gerador mágico que O Guardião conseguiu enviar de seu mundo. Seu propósito é desativar os Portais Lunares. Deves romper sua defesa externa e entrar na estrutura, pegando a Esfera menor que flutua lá dentro. Guarda a pequena Esfera, pois será útil mais tarde."
+0269|47|"A defesa externa da Esfera envia teu grupo de volta para uma posição específica no espaço. Até que essa defesa seja quebrada, não poderás entrar no gerador. Deves encontrar a ampulheta de Nicodemus.~~"Se estou correto em minha hipótese, a defesa interna da Esfera envolverá Portais Lunares. Procura por um padrão visual para ajudar-te a resolver esse mistério."
+0269|48|Nicodemus
+0269|49|ampulheta
+0269|50|"É uma ampulheta encantada que te ajudará se for usada no local da Esfera. Assim que eu estiver livre do poder do gerador, poderás invocar-me usando a ampulheta."
+0269|51|"Ela não tem mais utilidade para ti agora, a menos que queiras invocar-me novamente."
+0269|52|"Ele é um mago que vive a oeste da floresta de Yew."
+0269|53|O Senhor do Tempo pensa por um momento.~~"O éter deve ser reparado antes que os magos de Britannia possam usar magia novamente. Sugiro que procures Penumbra em Moonglow. Ela talvez possa ajudar-te com esse problema."
+0269|54|Penumbra
+0269|55|"A magia deve estar funcionando adequadamente agora, Avatar. Usa-a com sabedoria."
+0269|56|"É um gerador mágico que O Guardião enviou de seu mundo. Ele está controlando o éter do qual os magos dependem para realizar magia. Assim como na Esfera, deves penetrar sua defesa externa, entrar na estrutura e pegar o Tetraedro menor que flutua lá dentro."
+0269|57|"Não surpreende que o Tetraedro tenha tal defesa. Penumbra, em Moonglow, deverá poder ajudar-te com isso. É óbvio agora que o Tetraedro deve ser destruído antes que possas destruir a Esfera.~~"Não tenho certeza de que tipo de defesa interna o Tetraedro pode conter. Pode ser perigosa. Certifica-te de estar bem armado ao entrar nele."
+0269|58|"Ela é uma maga idosa que vive em Moonglow."
+0269|59|"É um gerador mágico que O Guardião enviou de seu mundo. Pelo que dizes, parece-me ser o dispositivo que ele usa para 'falar' aos seus seguidores e encantá-los para que se submetam aos seus desejos. Receio que, antes de poderes destruí-lo, devas cuidar dos outros geradores mágicos que O Guardião colocou em Britannia."
+0269|60|"É o terceiro e último gerador mágico que O Guardião enviou de seu mundo. É o dispositivo que ele usa para 'falar' aos seus seguidores e encantá-los para que se submetam aos seus desejos. Fica em uma masmorra perto de Serpent's Hold. Deves destruir sua defesa externa, entrar nele e pegar o Cubo menor que flutua lá dentro."
+0269|61|defesa do Cubo
+0269|62|"Essa defesa externa pode ser vencida usando elmos especiais que cobrem as orelhas. Os elmos devem ser feitos de um mineral raro chamado 'Caddellite'. Ele está presente em meteoros. Procura Brion, no Observatório perto do Lycaeum. Ele pode dar-te mais conselhos sobre onde encontrar esse mineral.~~"A defesa interna muito provavelmente envolverá o próprio Guardião. Não dês ouvidos ao que ele possa te dizer."
+0269|63|"Adeus, Avatar. Boa sorte para ti."*
+026F|1|@A espada não está aquecida.@
+026F|2|@A espada está fria demais.@
+0270|1|@Deves segurar isso em tua mão.@
+0270|2|Parece que a árvore não renderá nada de valor.
+0270|3|Parece que não é preciso uma picareta para isso.
+0273|1|Destrancado
+0273|2|Gazua quebrou
+0273|3|@Estranho isso não ter funcionado.@
+0273|4|@Tenta usar isso num baú ou porta trancados.@
+0281|1|Destrancado
+0281|2|Chave dentro
+0281|3|Trancado
+0284|1|@Escolhe.@
+0284|2|@Coroa.@
+0284|3|@Deu cara.@
+0284|4|@Cara.@
+0284|5|@Deu coroa.@
+0284|6|@De novo!@
+0285|1|@Creio que a taxa de câmbio atual é de
+0285|2|dez coroas por pepita na casa da moeda em Britain.@
+0286|1|@Creio que a taxa de câmbio atual é de
+0286|2|cem coroas por barra na casa da moeda de Britannia.@
+0288|1|@Não desperdices isso!@
+028A|2|Oeste
+028A|3|Leste
+028A|4|Norte
+028A|5|Sul
+028A|6|@Não funcionará debaixo de um telhado!@
+028B|1|@Suspeito que fiar a lã será mais produtivo
+028B|2|do que girar uma roda vazia.@
+0292|1|@Não o asses demais!@
+0292|2|@Creio que o pão está pronto.@
+0292|3|@Mmm... Cheira bem.@
+0296|1|@De fato, um baita peixe!@
+0296|2|@Já vi maiores.@
+0296|3|@Que refeição!@
+0296|4|parece bom.@
+0296|5|@Esse peixe não
+0296|6|@Nem uma beliscada!@
+0296|7|@Escapou!@
+0296|8|@Era o Grandão!@
+0296|9|@Perdi minha isca.@
+0296|10|@Senti uma beliscada.@
+029C|1|@A espada não está quente.@
+029C|2|@Não consigo pegá-la.@
+02A3|1|@Ei, isso doeu!@
+02A3|2|@Vou contar!@
+02A3|3|@O tesouro está a@
+02A3|4|@169 Sul@
+02A3|5|@28 Leste@
+02A3|6|@Cóóó!@
+02A3|7|@Louro quer biscoito?@
+02A3|8|@Eu sei onde@
+02A3|9|@está o tesouro!@
+02A3|10|@Dá um biscoito!@
+02A3|11|@Belo pássaro!@
+02A3|12|@Pássaro feio!@
+02A3|13|@Garoto feio!@
+02A3|14|@Ei!!@
+02A3|15|@Isso é muito estranho.@
+02A3|16|Ouro do grupo:
+02BA|1|@Isso não seria útil para cortar tecido em ataduras?@
+02BE|1|@Precisa de pólvora!@
+02BE|2|@Precisa de balas de canhão!@
+
+0334|1|Esta não é uma placa válida
+0334|14|DA IRMANDADE
+0334|15|SALÃO
+0334|30|Olha para ela agora!
+0334|31|A placa parece ter mudado!
+0334|32|Por Júpiter, acho que estás no caminho certo!
+0334|136|@Yancey-Hausman vai pagar!@
+0334|137|@Ele está morto, Avatar!@

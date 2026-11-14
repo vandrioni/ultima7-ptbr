@@ -1,0 +1,136 @@
+0402|2|Vês um menino que parece ser um adolescente novo. Está sujo e desleixado. Parece ter chorado, mas endireita o corpo e fica alerta ao te ver.
+0402|3|"Quem és tu e o que queres?" Percebes que o menino tem uma funda na mão.
+0402|4|Encaras o menino e dizes quem és.
+0402|5|"E daí? O que tens de tão especial?"*
+0402|6|"A última vez que ouvi -essa-, caí de uma criatura pré-histórica de Eodon!"
+0402|7|"Rapaz, este é o Avatar!
+0402|8|Dou-te minha palavra de que é! Veio para te ajudar!"*
+0402|9|Dou-te minha palavra de que é! Veio para te ajudar!"*
+0402|10|Então o menino aperta os olhos, te estudando. Ele abaixa a arma devagar, pronto para agir caso seja uma armadilha. Admiras a óbvia experiência do menino em lidar com estranhos.
+0402|11|Tu e Spark se encaram. Ele não sabe o que fazer. Por fim, acena com a cabeça. "Está bem. Acredito em ti. Tu pareces com pinturas que já vi. Sinto muito,
+0402|13|"Sim,
+0402|14|?", pergunta Spark. "O que queres?"
+0402|15|adeus
+0402|16|assassinato
+0402|17|ofício
+0402|18|nome
+0402|19|chave
+0402|20|sair do grupo
+0402|21|entrar no grupo
+0402|22|pergaminho
+0402|23|medalhão
+0402|24|ouro
+0402|25|"Sempre me chamaram de Spark."
+0402|26|"Não tenho ofício. Tenho só quatorze anos, então estou apenas aprendendo a ajudar meu pai na ferraria", diz ele, orgulhoso. Mas de repente percebe algo que o apavora. "E agora que meu pai morreu, sou órfão!"
+0402|27|órfão
+0402|28|pai
+0402|29|ferraria
+0402|30|"Meu pai era o melhor ferreiro de Britannia. Vinha gente de toda parte para encomendar isto e aquilo."
+0402|31|"Minha mãe morreu há muito tempo. Mal me lembro dela."
+0402|32|"Não consigo acreditar que meu pai morreu. E o pobre Inamo também. É tão estranho. Eu -sonhei- que estava acontecendo. Bem, de certo modo.~~"Ontem à noite tive um pesadelo com meu pai. Sonhei que ele gritava, e isso me acordou. Olhei pela casa, mas ele não estava na cama. Eu estava bem desperto, então saí para procurá-lo."
+0402|33|procurar
+0402|34|pesadelo
+0402|36|"Tenho certeza de que consegues encontrar o homem que matou meu pai!"
+0402|37|"Queres que eu repita tudo o que sei sobre o assassinato?"
+0402|38|"Sobre o que queres saber?"
+0402|39|baú
+0402|40|minha história
+0402|41|"Está bem."
+0402|42|"Não tenho certeza se é o mesmo, mas acho que vi meu pai com um pergaminho igual ao do baú, um ou dois dias atrás. Sei que ele estava fazendo algo especial para alguém. Tenho quase certeza de que era na oficina dele. Quanto ao medalhão, ele costumava usá-lo. Não sei por que estava no baú. E o ouro... nunca vi tanto ouro na vida. Não imagino por que meu pai o tinha."
+0402|43|"Devias tentar abrir o baú."
+0402|44|"É tão estranho. Eu -sonhei- que estava acontecendo. Bem, de certo modo.~~"Ontem à noite tive um pesadelo com meu pai. Sonhei que ele gritava, e isso me acordou. Olhei pela casa, mas ele não estava na cama. Eu estava bem desperto, então saí para procurá-lo."
+0402|45|"Sei que parece bobagem, mas... sonhei que um homem grande de rosto vermelho observava tudo lá de cima e... Ele olhou para baixo... E notou meu pai... É tudo de que me lembro."
+0402|46|"Não, não o encontrei. Pelo menos, não de imediato. Mas vi uma coisa."
+0402|47|coisa
+0402|48|"Eu estava em frente aos estábulos. Vi um homem e uma gárgula sem asas correndo de trás do prédio. Correram para o cais. Então entrei e encontrei... meu pai."~~A voz de Spark falha, e ele começa a soluçar um pouco.
+0402|49|gárgula
+0402|50|homem
+0402|51|"Tudo o que vi dele é que o homem tinha um gancho no lugar da mão direita."
+0402|52|gancho
+0402|53|"Não sei distinguir uma gárgula da outra. Eu não saberia identificá-la, a não ser por não ter asas."
+0402|54|"Vais atrás do Homem do Gancho? Deixa-me ajudar!", implora o menino. As lágrimas cessam, e o rosto dele ganha um ar determinado e firme.
+0402|55|"Leva-me contigo! Por favor! Preciso vingar a morte do meu pai! Se não me levares, vou te seguir de qualquer jeito!"
+0402|56|O menino está todo animado agora. "Sou perito com a funda! Acerto ratos de esgoto em quase todo tiro! E sou pequeno, não como muito! Por favor, leva-me! Por favor, pede que eu me junte a ti!"*
+0402|57|Iolo sussurra para ti. "Não sei se é bom levar uma criança na estrada conosco,
+0402|58|."*
+0402|59|De repente, Spark dispara a funda. Seu alvo, uma mosquinha pairando sobre a cabeça de Iolo, é abatido no ar. Tu ris enquanto Iolo grita, salta para longe, pragueja e passa os dedos pelos cabelos.
+0402|60|De repente, Spark dispara a funda. Seu alvo, uma mosquinha pairando sobre tua cabeça, é abatido no ar.
+0402|61|"Eu te disse que sou bom! Posso ir?"
+0402|62|"Viva!", o menino salta de alegria.
+0402|63|"Tudo bem." O menino parece zangado. "Mas vou te seguir de qualquer jeito."
+0402|64|"Sei que vais encontrar aquele homem."
+0402|65|"Até que enfim pediste de novo!"
+0402|66|"Viva!"
+0402|67|"Bem, pensando melhor, parece gente demais. Não gosto de multidões."
+0402|68|"Não me faças ir!", chora Spark. "Queres mesmo que eu vá?" Ele te olha com olhos de cachorrinho.
+0402|69|"Bem, devo só esperar aqui ou queres que eu volte para casa, em Trinsic?"
+0402|70|ir para casa
+0402|71|esperar aqui
+0402|72|"Está bem. Vou esperar aqui até que voltes e me peças para retornar."*
+0402|73|Spark abaixa a cabeça e murmura: "Adeus, então."*
+0402|74|"Não vais te arrepender!"
+0402|75|"Meu pai era o ferreiro. Não consigo acreditar que o assassinaram! Ele não tinha inimigos, que eu saiba. A não ser que fosse a Irmandade."
+0402|76|Irmandade
+0402|77|"Bem, no começo eles importunavam meu pai e a mim, quando vinham nos pedir para entrar. Acho que fazem coisas boas. Muita gente gosta deles. Meu pai acabou entrando para o grupo depois de ir a Britain e fazer um dos testes deles."
+0402|78|testes
+0402|79|"Não sei nada sobre eles. Nunca fiz um. Talvez devas perguntar ao homem da filial da Irmandade. Klog."
+0402|81|filial
+0402|82|"A Irmandade tem filiais por toda Britannia."
+0402|83|"É o chefe da filial da Irmandade aqui em Trinsic. Ele e meu pai discutiram há uma semana, quando Klog e dois amigos vieram falar com meu pai."
+0402|84|amigos
+0402|85|discussão
+0402|86|"Não sei o motivo. Talvez devas perguntar a Klog."
+0402|87|"Não lembro como eram. Não os reconheci. Deviam ser outros membros da Irmandade."
+0402|88|"Aquela chave abriu o baú do meu pai, não foi?"
+0402|89|"Parece a chave do baú do meu pai. Eu me perguntava onde estava!"
+0402|90|"Que chave? Tens a chave do baú do meu pai? Onde está?"
+0402|91|Os olhos do menino se arregalam. "Eu não fazia ideia de que meu pai tinha tanto dinheiro escondido!"
+0402|92|"Acho que posso dá-lo a ti, se vais procurar quem matou meu pai!"
+0402|93|"Meu pai era membro da Irmandade. Não sei por que o medalhão estava no baú; ele costumava usá-lo."
+0402|94|"Não tenho certeza se é o mesmo, mas acho que vi meu pai com um pergaminho igual a esse, um ou dois dias atrás. Sei que ele estava fazendo algo especial para alguém. Tenho quase certeza de que era na oficina dele."
+0402|95|oficina
+0402|96|"Fica no canto sudoeste da cidade."
+0402|97|"Era uma gárgula muito boa. Ajudava muito meu pai e fazia tarefas nos estábulos. Não entendo por que alguém ia querer matá-lo!"
+0402|98|"Está bem, falo contigo depois."*
+0410|1|adeus
+0410|2|assassinato
+0410|3|ofício
+0410|4|nome
+0410|5|teste
+0410|6|discussão
+0410|7|Gancho
+0410|8|pergaminho
+0410|9|medalhão
+0410|10|ouro
+0410|11|Joia da Coroa
+0410|12|Este homem transborda bondade e simpatia. "Ah, Avatar! Eu te reconheci na hora! A notícia correu rápido pela cidade. Ouvi dizer que estavas aqui."
+0410|13|"Olá de novo,
+0410|14|", diz Klog. "Como posso te ajudar?"
+0410|15|"Meu nome é Klog."
+0410|16|"Sou o líder da filial de Trinsic da Irmandade. Trabalho aqui com minha esposa, Ellen."
+0410|18|Irmandade
+0410|19|O Cubo vibra. "Gancho fez um trabalho esplêndido, não foi? Pena que perdi. Tive de manter as aparências e ficar em casa. Precisava de um álibi."
+0410|20|"Bem", diz o homem, refletindo, "passei a noite toda em casa, e minha esposa Ellen certamente confirmará. Mas, como dizemos na Irmandade, 'O Mérito Precede a Recompensa'. Christopher deve ter feito algo de ruim. E a pobre gárgula Inamo! É uma pena."
+0410|23|"A Irmandade se reúne aqui na filial de Trinsic toda noite, às nove. És bem-vindo.
+0410|24|filosofia
+0410|25|"Ora, a esta altura já deverias saber tudo sobre nossa pequena família!"
+0410|26|"É minha esposa e a contadora da nossa filial."
+0410|27|"Christopher foi um valioso membro da Irmandade por algum tempo. Infelizmente, tivemos uma discussão boba na semana passada."
+0410|28|"Eu não conhecia a gárgula. Parece que estava no lugar errado, na hora errada. É uma pena."
+0410|29|"Na semana passada, Christopher disse que queria sair da Irmandade! Dá para imaginar? Bem, apenas tentamos conversar com ele e fazê-lo mudar de ideia. O homem agrediu com palavras a mim e aos meus companheiros, sem nenhuma provocação!"
+0410|30|companheiros
+0410|31|"Batlin, em Britain, terá prazer em aplicar nosso teste a ti. Com certeza deves fazê-lo. Quem sabe? Talvez encontres dentro de ti algo que precise melhorar."
+0410|32|"Foram para a sede da Irmandade, em Britain. Estavam aqui entregando fundos da Irmandade. Eles se chamam Elizabeth e Abraham."
+0410|33|O Cubo vibra. "Aquilo foi o pagamento pela entrega dos planos dos pedestais do Portal Negro."
+0410|34|Portal Negro
+0410|35|"Não sei do que estás falando."
+0410|36|"Só sei que está sendo construído na Ilha do Avatar."
+0410|37|"Christopher havia manifestado interesse em sair da Irmandade. Talvez o tenha guardado por segurança."
+0410|38|O Cubo vibra. "Christopher recebeu a recompensa antes de mostrar seu mérito. Ele voltou atrás na entrega dos planos do pedestal. Foi apenas um aviso."
+0410|39|"Não sei nada a respeito."
+0410|40|O Cubo vibra. "É o navio de Gancho."
+0410|41|"Não conheço esse navio."
+0410|42|O Cubo vibra. "É quem foi designado para matar Christopher. Não sei onde está agora."
+0410|43|"Receio não conhecer um homem com essa descrição."
+0410|44|"Se eu puder ajudar em mais alguma coisa,
+0410|45|, é só avisar."*
