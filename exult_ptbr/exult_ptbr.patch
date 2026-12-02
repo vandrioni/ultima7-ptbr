@@ -1,0 +1,1151 @@
+diff --git a/exult.cc b/exult.cc
+index 65e8e07..8689e8a 100644
+--- a/exult.cc
++++ b/exult.cc
+@@ -572,7 +572,7 @@ int exult_main(const char* runpath) {
+ 	bool         crc_ok   = true;
+ 	const char*  flexname = BUNDLE_CHECK(BUNDLE_EXULT_FLX, EXULT_FLX);
+ 	const uint32 crc      = crc32(flexname);
+-	if (crc != EXULT_FLX_CRC32) {
++	if (false && crc != EXULT_FLX_CRC32) {    // PT-BR: o ex_pt.flx traduzido tem outro checksum
+ 		crc_ok = false;
+ 		cerr << "exult.flx has a wrong checksum!" << endl;
+ 	}
+diff --git a/exultmenu.cc b/exultmenu.cc
+index 8873159..427f082 100644
+--- a/exultmenu.cc
++++ b/exultmenu.cc
+@@ -226,7 +226,7 @@ std::unique_ptr<MenuList> ExultMenu::create_main_menu(int first) {
+ 		menu->add_entry(entry);
+ 		if (exultgame.has_mods()) {
+ 			auto* mod_entry = new MenuTextEntry(
+-					navfonton, navfont, "SHOW MODS", menux,
++					navfonton, navfont, "VER MODS", menux,
+ 					ypos + entry->get_height() + 4);
+ 			mod_entry->set_id(i + MAX_GAMES);
+ 			menu->add_entry(mod_entry);
+@@ -242,11 +242,11 @@ std::unique_ptr<MenuList> ExultMenu::create_main_menu(int first) {
+ 			gwin->get_win()->get_end_y() - 5 * font->get_text_height());
+ 
+ 	constexpr static const std::array menuchoices{
+-			"SETUP", "CREDITS", "QUOTES",
++			"OPCOES", "CREDITOS", "FRASES",
+ #ifdef __IPHONEOS__
+-			"HELP"
++			"AJUDA"
+ #else
+-			"EXIT"
++			"SAIR"
+ #endif
+ 	};
+ 	const int max_width = maximum_size(font, menuchoices, centerx);
+diff --git a/fnames.h b/fnames.h
+index 0900b32..b5d2cb7 100644
+--- a/fnames.h
++++ b/fnames.h
+@@ -157,7 +157,7 @@
+ #define MAINMENU_TIM "<STATIC>/mainmenu.tim"
+ #define INTRO_TIM    "<STATIC>/u7intro.tim"
+ 
+-#define EXULT_FLX     "<DATA>/exult.flx"
++#define EXULT_FLX     "<DATA>/ex_pt.flx"    // PT-BR: creditos, frases e mensagens do Exult em portugues
+ #define EXULT_BG_FLX  "<DATA>/exult_bg.flx"
+ #define EXULT_SI_FLX  "<DATA>/exult_si.flx"
+ #define EXULT_GAM_FLX "<DATA>/exult_%s.flx"
+diff --git a/game.cc b/game.cc
+index 9274ddc..c7a2aec 100644
+--- a/game.cc
++++ b/game.cc
+@@ -545,8 +545,8 @@ bool Game::show_menu(bool skip) {
+ void Game::journey_failed_text() {
+ 	std::shared_ptr<Font> font = fontManager.get_font("MENU_FONT");
+ 	font->center_text(
+-			ibuf, centerx, centery + 30, "You must start a new game first.");
+-	font->center_text(ibuf, centerx, centery + 42, "Press ESC to return.");
++			ibuf, centerx, centery + 30, "Comece um jogo novo primeiro.");
++	font->center_text(ibuf, centerx, centery + 42, "Tecle ESC para voltar.");
+ 	pal->fade_in(50);
+ 	while (!wait_delay(10))
+ 		;
+diff --git a/gamemgr/bggame.cc b/gamemgr/bggame.cc
+index 1173a61..0518a7c 100644
+--- a/gamemgr/bggame.cc
++++ b/gamemgr/bggame.cc
+@@ -1725,6 +1725,17 @@ std::vector<unsigned int> BG_Game::get_congratulations_messages() {
+ }
+ 
+ void BG_Game::end_game(bool success, bool within_game) {
++	// PT-BR: copia dos textos antes da animacao. Durante o final a lista de textos do Exult as vezes
++	// ja foi liberada (aparecia lixo no lugar de "You cannot do that" e das telas finais).
++	std::vector<std::string> textos_fim;
++	for (int i = 0; i < get_num_text_msgs(); i++) {
++		const char* s = get_text_msg(i);
++		textos_fim.emplace_back(s ? s : "");
++	}
++	auto texto_fim = [&textos_fim](unsigned num) -> const char* {
++		return num < textos_fim.size() ? textos_fim[num].c_str() : "";
++	};
++
+ 	waitforspeech();
+ 
+ 	std::shared_ptr<Font> font = fontManager.get_font("MENU_FONT");
+@@ -1743,14 +1754,14 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 
+ 		gwin->clear_screen();
+ 		font->center_text(
+-				ibuf, centerx, centery - 10, get_text_msg(end_of_ultima7));
++				ibuf, centerx, centery - 10, texto_fim(end_of_ultima7));
+ 		pal->fade_in(c_fade_in_time);
+ 		wait_delay(4000);
+ 		pal->fade_out(c_fade_out_time);
+ 
+ 		gwin->clear_screen();
+ 		font->center_text(
+-				ibuf, centerx, centery - 10, get_text_msg(end_of_britannia));
++				ibuf, centerx, centery - 10, texto_fim(end_of_britannia));
+ 		pal->fade_in(c_fade_in_time);
+ 		wait_delay(4000);
+ 		pal->fade_out(c_fade_out_time);
+@@ -1819,7 +1830,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		std::shared_ptr<Font> normal   = fontManager.get_font("NORMAL_FONT");
+ 
+ 		{
+-			const char* message = get_text_msg(you_cannot_do_that);
++			const char* message = texto_fim(you_cannot_do_that);
+ 			const int   height  = topy + 200 - endfont2->get_text_height() * 2;
+ 			const int   width
+ 					= (gwin->get_width() - endfont2->get_text_width(message))
+@@ -1847,7 +1858,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		}
+ 
+ 		{
+-			const char* message = get_text_msg(damn_avatar);
++			const char* message = texto_fim(damn_avatar);
+ 			const int   height  = topy + 200 - endfont2->get_text_height() * 2;
+ 			const int   width
+ 					= (gwin->get_width() - endfont2->get_text_width(message))
+@@ -1891,7 +1902,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 
+ 		// Paint text
+ 		{
+-			const char* message = get_text_msg(blackgate_destroyed);
++			const char* message = texto_fim(blackgate_destroyed);
+ 			const int   height
+ 					= (gwin->get_height() - normal->get_text_height()) / 2;
+ 			const int width
+@@ -1920,7 +1931,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 
+ 		// Paint text
+ 		{
+-			const char* message = get_text_msg(guardian_has_stopped);
++			const char* message = texto_fim(guardian_has_stopped);
+ 			const int   height
+ 					= (gwin->get_height() - normal->get_text_height()) / 2;
+ 			const int width
+@@ -1980,7 +1991,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 						endfont3->center_text(
+ 								ibuf, centerx,
+ 								starty + endfont3->get_text_height() * m,
+-								get_text_msg(txt_screen0 + m));
++								texto_fim(txt_screen0 + m));
+ 					}
+ 				}
+ 				win->ShowFillGuardBand();
+@@ -2019,7 +2030,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		starty = (gwin->get_height() - normal->get_text_height() * 11) / 2.5;
+ 
+ 		for (unsigned int i = 0; i < 11; i++) {
+-			const char* message = get_text_msg(txt_screen1 + i);
++			const char* message = texto_fim(txt_screen1 + i);
+ 			normal->draw_text(
+ 					ibuf, centerx - normal->get_text_width(message) / 2,
+ 					starty + normal->get_text_height() * i, message);
+@@ -2050,7 +2061,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		starty = (gwin->get_height() - normal->get_text_height() * 9) / 2;
+ 
+ 		for (unsigned int i = 0; i < 9; i++) {
+-			const char* message = get_text_msg(txt_screen2 + i);
++			const char* message = texto_fim(txt_screen2 + i);
+ 			normal->draw_text(
+ 					ibuf, centerx - normal->get_text_width(message) / 2,
+ 					starty + normal->get_text_height() * i, message);
+@@ -2081,7 +2092,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		starty = (gwin->get_height() - normal->get_text_height() * 8) / 2;
+ 
+ 		for (unsigned int i = 0; i < 8; i++) {
+-			const char* message = get_text_msg(txt_screen3 + i);
++			const char* message = texto_fim(txt_screen3 + i);
+ 			normal->draw_text(
+ 					ibuf, centerx - normal->get_text_width(message) / 2,
+ 					starty + normal->get_text_height() * i, message);
+@@ -2112,7 +2123,7 @@ void BG_Game::end_game(bool success, bool within_game) {
+ 		starty = (gwin->get_height() - normal->get_text_height() * 5) / 2;
+ 
+ 		for (unsigned int i = 0; i < 5; i++) {
+-			const char* message = get_text_msg(txt_screen4 + i);
++			const char* message = texto_fim(txt_screen4 + i);
+ 			normal->draw_text(
+ 					ibuf, centerx - normal->get_text_width(message) / 2,
+ 					starty + normal->get_text_height() * i, message);
+diff --git a/gumps/AdvancedOptions_gump.cc b/gumps/AdvancedOptions_gump.cc
+index 452e27f..ca91416 100644
+--- a/gumps/AdvancedOptions_gump.cc
++++ b/gumps/AdvancedOptions_gump.cc
+@@ -71,17 +71,17 @@ AdvancedOptions_gump::AdvancedOptions_gump(
+ 	int button_gap = 20;
+ 	elems.push_back(
+ 			apply = new CallbackTextButton<AdvancedOptions_gump>(
+-					this, &AdvancedOptions_gump::on_apply, "APPLY",
++					this, &AdvancedOptions_gump::on_apply, "APLICAR",
+ 					rect.w / 2 - 25 - 50 - button_gap, buttony, 50));
+ 	// Cancel
+ 	elems.push_back(
+ 			cancel = new CallbackTextButton<AdvancedOptions_gump>(
+-					this, &AdvancedOptions_gump::on_cancel, "CANCEL",
++					this, &AdvancedOptions_gump::on_cancel, "VOLTAR",
+ 					rect.w / 2 - 25, buttony, 50));
+ 	// Help
+ 	elems.push_back(
+ 			help = new CallbackTextButton<AdvancedOptions_gump>(
+-					this, &AdvancedOptions_gump::on_help, "HELP",
++					this, &AdvancedOptions_gump::on_help, "AJUDA",
+ 					rect.w / 2 + 25 + button_gap, buttony, 50));
+ 
+ 	// set all buttons in elems to self managed
+diff --git a/gumps/AudioOptions_gump.cc b/gumps/AudioOptions_gump.cc
+index 0b7fe1b..df2d6c8 100644
+--- a/gumps/AudioOptions_gump.cc
++++ b/gumps/AudioOptions_gump.cc
+@@ -58,11 +58,11 @@ static const int rowy[]
+ 		= {5, 17, 29, 41, 56, 68, 80, 92, 104, 116, 131, 143, 158, 173, 185};
+ static const int colx[] = {35, 50, 134};
+ 
+-static const char applytext[]    = "APPLY";
+-static const char canceltext[]   = "CANCEL";
+-static const char helptext[]     = "HELP";
+-static const char mixertext[]    = "VOLUME MIXER";
+-static const char advancedtext[] = "SETTINGS";
++static const char applytext[]    = "APLICAR";
++static const char canceltext[]   = "VOLTAR";
++static const char helptext[]     = "AJUDA";
++static const char mixertext[]    = "VOLUME";
++static const char advancedtext[] = "AJUSTES";
+ 
+ uint32 AudioOptions_gump::sample_rates[5]  = {11025, 22050, 44100, 48000, 0};
+ int    AudioOptions_gump::num_sample_rates = 0;
+@@ -86,7 +86,7 @@ void AudioOptions_gump::advanced() {
+ 	}
+ 	AdvancedOptions_gump aog(
+ 			&advancedsettings,
+-			"Advanced settings for\n" + midi_driver_name + " midi driver.",
++			"Op\xe7""\xf5""es avan\xe7""adas do\n" + midi_driver_name + " driver MIDI.",
+ 			"https://exult.info/docs.php#advanced_midi_gump",
+ 			[midi_driver_name] {
+ 				MyMidiPlayer* midi = Audio::get_ptr()->get_midi();
+@@ -176,7 +176,7 @@ void AudioOptions_gump::rebuild_buttons() {
+ 			this, &AudioOptions_gump::toggle_sample_rate,
+ 			std::move(sampleRates), sample_rate, colx[2], rowy[2], 59);
+ 
+-	std::vector<std::string> speaker_types = {"Mono", "Stereo"};
++	std::vector<std::string> speaker_types = {"Mono", "Est\xe9""reo"};
+ 	buttons[id_speaker_type]               = std::make_unique<AudioTextToggle>(
+             this, &AudioOptions_gump::toggle_speaker_type,
+             std::move(speaker_types), speaker_type, colx[2], rowy[3], 59);
+@@ -190,7 +190,7 @@ void AudioOptions_gump::rebuild_buttons() {
+ 	}
+ 
+ 	// sfx on/off
+-	std::vector<std::string> sfx_options = {"Disabled"};
++	std::vector<std::string> sfx_options = {"Desligado"};
+ 	if (have_digital_sfx()) {
+ 		sfx_options.emplace_back("Digital");
+ 	}
+@@ -212,7 +212,7 @@ void AudioOptions_gump::rebuild_buttons() {
+ 
+ 	// speech on/off
+ 	std::vector<std::string> speech_options
+-			= {"Subtitles only", "Voice only", "Voice + Subtitles"};
++			= {"S\xf3"" legendas", "S\xf3"" voz", "Voz + legendas"};
+ 	buttons[id_speech_enabled] = std::make_unique<AudioTextToggle>(
+ 			this, &AudioOptions_gump::toggle_speech_enabled,
+ 			std::move(speech_options), speech_option, colx[2] - 49, rowy[12],
+@@ -235,7 +235,7 @@ void AudioOptions_gump::rebuild_midi_buttons() {
+ 
+ 	// looping type
+ 	std::vector<std::string> looping_options
+-			= {"Never", "Limited", "Auto", "Endless"};
++			= {"Nunca", "Limitado", "Auto", "Sem fim"};
+ 	buttons[id_music_looping] = std::make_unique<AudioTextToggle>(
+ 			this, &AudioOptions_gump::change_music_looping,
+ 			std::move(looping_options), static_cast<int>(midi_looping), colx[2],
+@@ -257,7 +257,7 @@ void AudioOptions_gump::rebuild_midi_driver_buttons() {
+ 	for (unsigned int i = 0; i < num_midi_drivers; i++) {
+ 		midi_drivertext.emplace_back(MidiDriver::getDriverName(i));
+ 	}
+-	midi_drivertext.emplace_back("Default");
++	midi_drivertext.emplace_back("Padr\xe3""o");
+ 
+ 	// midi driver
+ 	buttons[id_midi_driver] = std::make_unique<AudioTextToggle>(
+@@ -283,7 +283,7 @@ void AudioOptions_gump::rebuild_sfx_buttons() {
+ 			sfx_digitalpacks.emplace_back("Sound Blaster");
+ 		}
+ 		if (have_custom_pack) {
+-			sfx_digitalpacks.emplace_back("Custom");
++			sfx_digitalpacks.emplace_back("Pr\xf3""prio");
+ 		}
+ 		buttons[id_sfx_pack] = std::make_unique<AudioTextToggle>(
+ 				this, &AudioOptions_gump::toggle_sfx_pack,
+@@ -292,7 +292,7 @@ void AudioOptions_gump::rebuild_sfx_buttons() {
+ 	}
+ #ifdef ENABLE_MIDISFX
+ 	else if (sfx_enabled == midi_state) {
+-		std::vector<std::string> sfx_conversiontext = {"None", "GS"};
++		std::vector<std::string> sfx_conversiontext = {"N\xe3""o", "GS"};
+ 
+ 		// sfx conversion
+ 		buttons[id_sfx_pack] = std::make_unique<AudioTextToggle>(
+@@ -304,7 +304,7 @@ void AudioOptions_gump::rebuild_sfx_buttons() {
+ }
+ 
+ void AudioOptions_gump::rebuild_mididriveroption_buttons() {
+-	std::string s = "Default";
++	std::string s = "Padr\xe3""o";
+ 	if (midi_driver != MidiDriver::getDriverCount()) {
+ 		s = MidiDriver::getDriverName(midi_driver);
+ 	}
+@@ -461,7 +461,7 @@ AudioOptions_gump::AudioOptions_gump() : Modal_gump(nullptr, -1) {
+ 	have_custom_pack = have_config_pack && configpack != rolandpack
+ 					   && configpack != blasterpack;
+ 
+-	nsfxopts  = 1;    // For "Disabled".
++	nsfxopts  = 1;    // For "Desligado".
+ 	nsfxpacks = 0;
+ 	if (have_digital_sfx()) {
+ 		// Have digital sfx.
+@@ -634,29 +634,29 @@ void AudioOptions_gump::paint() {
+ 	font->paint_text(iwin->get_ib8(), "Audio:", x + colx[0], y + rowy[1] + 1);
+ 	if (audio_enabled) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "sample rate", x + colx[1], y + rowy[2] + 1);
++				iwin->get_ib8(), "frequ\xea""ncia", x + colx[1], y + rowy[2] + 1);
+ 		font->paint_text(
+-				iwin->get_ib8(), "speaker type", x + colx[1], y + rowy[3] + 1);
++				iwin->get_ib8(), "sa\xed""da", x + colx[1], y + rowy[3] + 1);
+ 		font->paint_text(
+-				iwin->get_ib8(), "Music:", x + colx[0], y + rowy[4] + 1);
++				iwin->get_ib8(), "M\xfa""sica:", x + colx[0], y + rowy[4] + 1);
+ 		if (midi_enabled) {
+ 			font->paint_text(
+-					iwin->get_ib8(), "looping", x + colx[1], y + rowy[5] + 1);
++					iwin->get_ib8(), "repetir", x + colx[1], y + rowy[5] + 1);
+ 			font->paint_text(
+-					iwin->get_ib8(), "digital music", x + colx[1],
++					iwin->get_ib8(), "digital", x + colx[1],
+ 					y + rowy[6] + 1);
+ 			if (!midi_ogg_enabled) {
+ 				font->paint_text(
+-						iwin->get_ib8(), "midi driver", x + colx[1],
++						iwin->get_ib8(), "driver MIDI", x + colx[1],
+ 						y + rowy[7] + 1);
+ 			}
+ 		}
+ 		font->paint_text(
+-				iwin->get_ib8(), "SFX:", x + colx[0], y + rowy[10] + 1);
++				iwin->get_ib8(), "Efeitos:", x + colx[0], y + rowy[10] + 1);
+ 		if (sfx_enabled == 1 && have_digital_sfx()
+ 			&& !gwin->is_in_exult_menu()) {
+ 			font->paint_text(
+-					iwin->get_ib8(), "pack", x + colx[1], y + rowy[11] + 1);
++					iwin->get_ib8(), "pacote", x + colx[1], y + rowy[11] + 1);
+ 		}
+ #ifdef ENABLE_MIDISFX
+ 		else if (sfx_enabled == midi_state) {
+@@ -666,7 +666,7 @@ void AudioOptions_gump::paint() {
+ 		}
+ #endif
+ 		font->paint_text(
+-				iwin->get_ib8(), "Speech:", x + colx[0], y + rowy[12] + 1);
++				iwin->get_ib8(), "Fala:", x + colx[0], y + rowy[12] + 1);
+ 	}
+ 	gwin->set_painted();
+ }
+diff --git a/gumps/Enabled_button.cc b/gumps/Enabled_button.cc
+index 84625c4..c4c83ff 100644
+--- a/gumps/Enabled_button.cc
++++ b/gumps/Enabled_button.cc
+@@ -24,7 +24,7 @@ Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+ 
+ #include "gamewin.h"
+ 
+-const char* Enabled_button::selections[] = {"Disabled", "Enabled"};
++const char* Enabled_button::selections[] = {"Desligado", "Ligado"};
+ 
+ /*
+  *  Redisplay as 'pushed'.
+diff --git a/gumps/File_gump.cc b/gumps/File_gump.cc
+index 7e29da5..a1542f3 100644
+--- a/gumps/File_gump.cc
++++ b/gumps/File_gump.cc
+@@ -419,7 +419,7 @@ void File_gump::save() {
+ 		return;    // Shouldn't ever happen.
+ 	}
+ 	if (!gwin->get_save_name(num).empty()) {    // Already a game in this slot?
+-		if (!Yesno_gump::ask("Okay to write over existing saved game?")) {
++		if (!Yesno_gump::ask("Gravar por cima do jogo salvo?")) {
+ 			return;
+ 		}
+ 	}
+@@ -435,7 +435,7 @@ void File_gump::save() {
+  */
+ 
+ void File_gump::quit() {
+-	if (!Yesno_gump::ask("Do you really want to quit?")) {
++	if (!Yesno_gump::ask("Quer mesmo sair?")) {
+ 		return;
+ 	}
+ 	quitting_time = QUIT_TIME_YES;
+diff --git a/gumps/GameDisplayOptions_gump.cc b/gumps/GameDisplayOptions_gump.cc
+index 3043ef2..7e97c35 100644
+--- a/gumps/GameDisplayOptions_gump.cc
++++ b/gumps/GameDisplayOptions_gump.cc
+@@ -55,8 +55,8 @@ static const int rowy[]
+ static const int colx[] = {35, 50, 120, 170, 192, 209};
+ 
+ static const char* oktext     = "OK";
+-static const char* canceltext = "CANCEL";
+-static const char* helptext   = "HELP";
++static const char* canceltext = "VOLTAR";
++static const char* helptext   = "AJUDA";
+ 
+ using GameDisplayOptions_button = CallbackTextButton<GameDisplayOptions_gump>;
+ using GameDisplayTextToggle = CallbackToggleTextButton<GameDisplayOptions_gump>;
+@@ -87,7 +87,7 @@ void GameDisplayOptions_gump::help() {
+ }
+ 
+ void GameDisplayOptions_gump::build_buttons() {
+-	const std::vector<std::string> yesNo = {"No", "Yes"};
++	const std::vector<std::string> yesNo = {"N\xe3""o", "Sim"};
+ 
+ 	int y_index    = 0;
+ 	int small_size = 44;
+@@ -95,21 +95,21 @@ void GameDisplayOptions_gump::build_buttons() {
+ 
+ 	// Status Bar Positions
+ 	std::vector<std::string> stats
+-			= {"Disabled", "Left", "Middle", "Right", "Vertical"};
++			= {"Desligado", "Esquerda", "Meio", "Direita", "Vertical"};
+ 	buttons[id_facestats] = std::make_unique<GameDisplayTextToggle>(
+ 			this, &GameDisplayOptions_gump::toggle_facestats, std::move(stats),
+ 			facestats, colx[5] - 41, rowy[y_index], large_size);
+ 
+-	std::vector<std::string> sc_enabled_txt = {"No", "Transparent", "Yes"};
++	std::vector<std::string> sc_enabled_txt = {"N\xe3""o", "Transparente", "Sim"};
+ 	buttons[id_sc_enabled] = std::make_unique<GameDisplayTextToggle>(
+ 			this, &GameDisplayOptions_gump::toggle_sc_enabled,
+ 			std::move(sc_enabled_txt), sc_enabled, colx[5] - 41,
+ 			rowy[++y_index], large_size);
+ 
+ 	// keep in order of Pixel_colors
+-	// "No" needs to be last.
++	// "N\xe3""o" needs to be last.
+ 	sc_outline_txt = std::vector<std::string>{
+-			"Green", "White", "Yellow", "Blue", "Red", "Purple", "Black", "No"};
++			"Verde", "Branco", "Amarelo", "Azul", "Rubro", "Roxo", "Preto", "N\xe3""o"};
+ 	buttons[id_sc_outline] = std::make_unique<GameDisplayTextToggle>(
+ 			this, &GameDisplayOptions_gump::toggle_sc_outline, sc_outline_txt,
+ 			sc_outline, colx[5], rowy[++y_index], small_size);
+@@ -119,17 +119,17 @@ void GameDisplayOptions_gump::build_buttons() {
+ 			sb_hide_missing, colx[5], rowy[++y_index], small_size);
+ 
+ 	std::vector<std::string> textbgcolor
+-			= {"Disabled",   "Solid Gray",  "Dark Purple", "Bright Yellow",
+-			   "Light Blue", "Light Green", "Dark Red",    "Purple",
+-			   "Orange",     "Light Gray",  "Green",       "Yellow",
+-			   "Pale Blue",  "Dark Green",  "Red",         "Bright White",
+-			   "Dark Gray",  "White"};
++			= {"Desligado",   "Cinza",  "Roxo escuro", "Amarelo vivo",
++			   "Azul claro", "Verde claro", "Vinho",    "Roxo",
++			   "Laranja",     "Cinza claro",  "Verde",       "Amarelo",
++			   "Azul p\xe1""lido",  "Verde musgo",  "Rubro",         "Branco vivo",
++			   "Grafite",  "Branco"};
+ 	buttons[id_text_bg] = std::make_unique<GameDisplayTextToggle>(
+ 			this, &GameDisplayOptions_gump::toggle_text_bg,
+ 			std::move(textbgcolor), text_bg, colx[5] - 41, rowy[++y_index],
+ 			large_size);
+ 
+-	std::vector<std::string> smooth_text = {"No", "25%", "50%", "75%", "100%"};
++	std::vector<std::string> smooth_text = {"N\xe3""o", "25%", "50%", "75%", "100%"};
+ 	buttons[id_smooth_scrolling] = std::make_unique<GameDisplayTextToggle>(
+ 			this, &GameDisplayOptions_gump::toggle_smooth_scrolling,
+ 			std::move(smooth_text), smooth_scrolling, colx[5], rowy[++y_index],
+@@ -287,39 +287,39 @@ void GameDisplayOptions_gump::paint() {
+ 	Image_window8*        iwin    = gwin->get_win();
+ 	int                   y_index = 0;
+ 	font->paint_text(
+-			iwin->get_ib8(), "Status Bars:", x + colx[0],
++			iwin->get_ib8(), "Barras de status:", x + colx[0],
+ 			y + rowy[y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Use ShortcutBar :", x + colx[0],
++			iwin->get_ib8(), "Barra de atalhos:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Use outline color :", x + colx[1],
++			iwin->get_ib8(), "Cor de contorno:", x + colx[1],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Hide missing items:", x + colx[1],
++			iwin->get_ib8(), "Ocultar faltantes:", x + colx[1],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Text Background:", x + colx[0],
++			iwin->get_ib8(), "Fundo do texto:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Smooth scrolling:", x + colx[0],
++			iwin->get_ib8(), "Rolagem suave:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Skip intro:", x + colx[0],
++			iwin->get_ib8(), "Pular introdu\xe7""\xe3""o:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	if (buttons[id_usecode_intro]) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Skip scripted first scene:", x + colx[0],
++				iwin->get_ib8(), "Pular cena inicial:", x + colx[0],
+ 				y + rowy[++y_index] + 1);
+ 	}
+ 	if (buttons[id_extended_intro]) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Use extended SI intro:", x + colx[0],
++				iwin->get_ib8(), "Intro longa do SI:", x + colx[0],
+ 				y + rowy[++y_index] + 1);
+ 	}
+ 	if (buttons[id_paperdolls]) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Paperdolls:", x + colx[0],
++				iwin->get_ib8(), "Bonecos:", x + colx[0],
+ 				y + rowy[++y_index] + 1);
+ 	}
+ 	if (buttons[id_android_autolaunch]) {
+diff --git a/gumps/GameEngineOptions_gump.cc b/gumps/GameEngineOptions_gump.cc
+index b05c23c..86b1640 100644
+--- a/gumps/GameEngineOptions_gump.cc
++++ b/gumps/GameEngineOptions_gump.cc
+@@ -58,8 +58,8 @@ namespace {
+ 	constexpr const std::array colx{35, 50, 120, 170, 192, 209};
+ 
+ 	const char* oktext     = "OK";
+-	const char* canceltext = "CANCEL";
+-	const char* helptext   = "HELP";
++	const char* canceltext = "VOLTAR";
++	const char* helptext   = "AJUDA";
+ 
+ 	std::array framerates{2, 4, 5, 6, 8, 10, -1};
+ 	// -1 is placeholder for custom framerate
+@@ -90,7 +90,7 @@ void GameEngineOptions_gump::help() {
+ }
+ 
+ void GameEngineOptions_gump::build_buttons() {
+-	const std::vector<std::string> yesNo = {"No", "Yes"};
++	const std::vector<std::string> yesNo = {"N\xe3""o", "Sim"};
+ 
+ 	int y_index    = 0;
+ 	int small_size = 44;
+@@ -121,15 +121,15 @@ void GameEngineOptions_gump::build_buttons() {
+ 			this, &GameEngineOptions_gump::toggle_mode, yesNo, mode, colx[5],
+ 			rowy[++y_index], small_size);
+ 
+-	std::vector<std::string> charmedDiff = {"Normal", "Hard"};
++	std::vector<std::string> charmedDiff = {"Normal", "Dif\xed""cil"};
+ 	buttons[id_charmDiff] = std::make_unique<GameEngineTextToggle>(
+ 			this, &GameEngineOptions_gump::toggle_charmDiff,
+ 			std::move(charmedDiff), charmDiff, colx[5], rowy[++y_index],
+ 			small_size);
+ 
+ 	std::vector<std::string> diffs
+-			= {"Easiest (-3)", "Easier (-2)", "Easier (-1)", "Normal",
+-			   "Harder (+1)",  "Harder (+2)", "Hardest (+3)"};
++			= {"M\xed""nima (-3)", "F\xe1""cil (-2)", "F\xe1""cil (-1)", "Normal",
++			   "Dif\xed""cil (+1)",  "Dif\xed""cil (+2)", "M\xe1""xima (+3)"};
+ 	buttons[id_difficulty] = std::make_unique<GameEngineTextToggle>(
+ 			this, &GameEngineOptions_gump::toggle_difficulty, std::move(diffs),
+ 			difficulty, colx[5] - 41, rowy[++y_index], large_size);
+@@ -243,30 +243,30 @@ void GameEngineOptions_gump::paint() {
+ 	Image_window8*        iwin    = gwin->get_win();
+ 	int                   y_index = 0;
+ 	font->paint_text(
+-			iwin->get_ib8(), "Take automatic notes:", x + colx[0],
++			iwin->get_ib8(), "Notas autom\xe1""ticas:", x + colx[0],
+ 			y + rowy[y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Gumps pause game:", x + colx[0],
++			iwin->get_ib8(), "Janelas pausam jogo:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Alternative drag and drop:", x + colx[0],
++			iwin->get_ib8(), "Arrastar alternativo:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Speed:", x + colx[0], y + rowy[++y_index] + 1);
++			iwin->get_ib8(), "Velocidade:", x + colx[0], y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Combat Show Hits:", x + colx[0],
++			iwin->get_ib8(), "Mostrar acertos:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Combat paused with Space:", x + colx[0],
++			iwin->get_ib8(), "Espa\xe7""o pausa combate:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Combat Charmed Difficulty:", x + colx[0],
++			iwin->get_ib8(), "Dific. enfeiti\xe7""ado:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Combat Difficulty:", x + colx[0],
++			iwin->get_ib8(), "Dificuldade:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Cheats:", x + colx[0], y + rowy[++y_index] + 1);
++			iwin->get_ib8(), "Trapa\xe7""as:", x + colx[0], y + rowy[++y_index] + 1);
+ 	gwin->set_painted();
+ }
+ 
+diff --git a/gumps/Gamemenu_gump.cc b/gumps/Gamemenu_gump.cc
+index 27db412..7d2e5be 100644
+--- a/gumps/Gamemenu_gump.cc
++++ b/gumps/Gamemenu_gump.cc
+@@ -47,15 +47,15 @@ using std::string;
+ static const int rowy[] = {4, 17, 30, 43, 56, 69, 82};
+ static const int colx   = 31;
+ 
+-static const char* loadsavetext = "Load/Save Game";
+-static const char* videoopttext = "Video Options";
+-static const char* audioopttext = "Audio Options";
+-static const char* displaytext  = "Game Display";
+-static const char* enginetext   = "Game Engine";
+-static const char* inputtext    = "Game Input";
++static const char* loadsavetext = "Abrir/Salvar";
++static const char* videoopttext = "V\xed""deo";
++static const char* audioopttext = "Audio";
++static const char* displaytext  = "Exibi\xe7""\xe3""o";
++static const char* enginetext   = "Jogabilidade";
++static const char* inputtext    = "Controles";
+ #ifndef __IPHONEOS__
+ [[maybe_unused]] static const char* quitmenutext = "Quit to Menu";
+-static const char*                  quittext     = "Quit";
++static const char*                  quittext     = "Sair";
+ #endif
+ 
+ using Gamemenu_button = CallbackTextButton<Gamemenu_gump>;
+@@ -96,7 +96,7 @@ Gamemenu_gump::Gamemenu_gump() : Modal_gump(nullptr, -1) {
+ //++++++ IMPLEMENT RETURN_TO_MENU!
+ void Gamemenu_gump::quit(bool return_to_menu) {
+ 	ignore_unused_variable_warning(return_to_menu);
+-	if (!Yesno_gump::ask("Do you really want to quit?")) {
++	if (!Yesno_gump::ask("Quer mesmo sair?")) {
+ 		return;
+ 	}
+ 	quitting_time = QUIT_TIME_YES;
+diff --git a/gumps/Gump_manager.cc b/gumps/Gump_manager.cc
+index ba94950..e8c807d 100644
+--- a/gumps/Gump_manager.cc
++++ b/gumps/Gump_manager.cc
+@@ -495,7 +495,7 @@ bool Gump_manager::okay_to_quit(Paintable* paint) {
+ 		return false;
+ 	}
+ 	inthis = true;
+-	if (Yesno_gump::ask("Do you really want to quit?", paint)) {
++	if (Yesno_gump::ask("Quer mesmo sair?", paint)) {
+ 		quitting_time = QUIT_TIME_YES;
+ 	}
+ 	inthis = false;
+diff --git a/gumps/InputOptions_gump.cc b/gumps/InputOptions_gump.cc
+index 1f253aa..6fcd4e0 100644
+--- a/gumps/InputOptions_gump.cc
++++ b/gumps/InputOptions_gump.cc
+@@ -53,8 +53,8 @@ static const int rowy[]
+ static const int colx[] = {35, 50, 120, 170, 192, 209};
+ 
+ static const char* oktext     = "OK";
+-static const char* canceltext = "CANCEL";
+-static const char* helptext   = "HELP";
++static const char* canceltext = "VOLTAR";
++static const char* helptext   = "AJUDA";
+ 
+ static const char* pathfind_texts[3] = {"no", "single", "double"};
+ 
+@@ -78,14 +78,14 @@ void InputOptions_gump::help() {
+ }
+ 
+ void InputOptions_gump::build_buttons() {
+-	const std::vector<std::string> yesNo = {"No", "Yes"};
++	const std::vector<std::string> yesNo = {"N\xe3""o", "Sim"};
+ 
+ 	int y_index = 0;
+ 
+-	std::vector<string> dpad_text = {"None"};
++	std::vector<string> dpad_text = {"N\xe3""o"};
+ 	if (touchui != nullptr) {
+-		dpad_text.emplace_back("Left");
+-		dpad_text.emplace_back("Right");
++		dpad_text.emplace_back("Esquerda");
++		dpad_text.emplace_back("Direita");
+ 	}
+ 	buttons[id_doubleclick] = std::make_unique<InputTextToggle>(
+ 			this, &InputOptions_gump::toggle_doubleclick, yesNo, doubleclick,
+@@ -95,7 +95,7 @@ void InputOptions_gump::build_buttons() {
+ 			this, &InputOptions_gump::toggle_rightclick_close, yesNo,
+ 			rightclick_close, colx[5], rowy[++y_index], 44);
+ 
+-	std::vector<std::string> pathfind_text = {"No", "Single", "Double"};
++	std::vector<std::string> pathfind_text = {"N\xe3""o", "Simples", "Duplo"};
+ 	buttons[id_right_pathfind]             = std::make_unique<InputTextToggle>(
+             this, &InputOptions_gump::toggle_right_pathfind,
+             std::move(pathfind_text), right_pathfind, colx[5], rowy[++y_index],
+@@ -215,35 +215,35 @@ void InputOptions_gump::paint() {
+ 	Image_window8*        iwin    = gwin->get_win();
+ 	int                   y_index = 0;
+ 	font->paint_text(
+-			iwin->get_ib8(), "Doubleclick closes Gumps:", x + colx[0],
++			iwin->get_ib8(), "Duplo clique fecha janelas:", x + colx[0],
+ 			y + rowy[y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Right click closes Gumps:", x + colx[0],
++			iwin->get_ib8(), "Bot\xe3""o direito fecha janelas:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Pathfind with Right Click:", x + colx[0],
++			iwin->get_ib8(), "Andar com bot\xe3""o direito:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Scroll game view with mouse:", x + colx[0],
++			iwin->get_ib8(), "Rolar a tela com o mouse:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	if (buttons[id_mouse3rd]) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Use Middle Mouse Button:", x + colx[0],
++				iwin->get_ib8(), "Usar bot\xe3""o do meio:", x + colx[0],
+ 				y + rowy[++y_index] + 1);
+ 	}
+ 	if (buttons[id_fastmouse]) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Fullscreen Fast Mouse:", x + colx[0],
++				iwin->get_ib8(), "Mouse r\xe1""pido (tela cheia):", x + colx[0],
+ 				y + rowy[++y_index] + 1);
+ 	}
+ 	font->paint_text(
+-			iwin->get_ib8(), "Item helper menu:", x + colx[0],
++			iwin->get_ib8(), "Menu de itens:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "D-Pad screen location:", x + colx[0],
++			iwin->get_ib8(), "Posi\xe7""\xe3""o do D-Pad:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Pathfind with Long Touch:", x + colx[0],
++			iwin->get_ib8(), "Andar com toque longo:", x + colx[0],
+ 			y + rowy[++y_index] + 1);
+ 
+ 	gwin->set_painted();
+diff --git a/gumps/Mixer_gump.cc b/gumps/Mixer_gump.cc
+index 40f5a0c..17efc91 100644
+--- a/gumps/Mixer_gump.cc
++++ b/gumps/Mixer_gump.cc
+@@ -51,8 +51,8 @@ static const int rowy[] = {8, 21, 34, 47, 61, 74};
+ static const int colx[] = {35, 84, 95, 117, 206, 215, 253};
+ 
+ static const char* oktext     = "OK";
+-static const char* canceltext = "CANCEL";
+-static const char* helptext   = "HELP";
++static const char* canceltext = "VOLTAR";
++static const char* helptext   = "AJUDA";
+ 
+ using Mixer_button     = CallbackButton<Mixer_gump>;
+ using Mixer_Textbutton = CallbackTextButton<Mixer_gump>;
+@@ -288,18 +288,18 @@ void Mixer_gump::paint() {
+ 
+ 	// if don't have both music sliders
+ 	if (!midislider || !oggslider) {
+-		font->paint_text_right_aligned(ib8, "Music:", x + colx[1], y + rowy[0]);
++		font->paint_text_right_aligned(ib8, "M\xfa""sica:", x + colx[1], y + rowy[0]);
+ 	}
+ 	// if have neither
+ 	if (!midislider && !oggslider) {
+ 		font->paint_text(
+-				iwin->get_ib8(), " disabled", x + colx[1], y + rowy[0]);
++				iwin->get_ib8(), " desligado", x + colx[1], y + rowy[0]);
+ 	}
+ 	// midi Slider
+ 	if (midislider) {
+ 		if (oggslider) {
+ 			font->paint_text_right_aligned(
+-					iwin->get_ib8(), "MIDI Music:", x + colx[1], y + rowy[0]);
++					iwin->get_ib8(), "M\xfa""sica MIDI:", x + colx[1], y + rowy[0]);
+ 		}
+ 
+ 		if (use3dslidertrack) {
+@@ -321,7 +321,7 @@ void Mixer_gump::paint() {
+ 	if (oggslider) {
+ 		if (midislider) {
+ 			font->paint_text_right_aligned(
+-					iwin->get_ib8(), "OGG Music:", x + colx[1],
++					iwin->get_ib8(), "M\xfa""sica OGG:", x + colx[1],
+ 					y + rowy[num_sliders - 3]);
+ 		}
+ 
+@@ -342,7 +342,7 @@ void Mixer_gump::paint() {
+ 				y + rowy[num_sliders - 3], font);
+ 	}
+ 	font->paint_text_right_aligned(
+-			ib8, "SFX:", x + colx[1], y + rowy[num_sliders - 2]);
++			ib8, "Efeitos:", x + colx[1], y + rowy[num_sliders - 2]);
+ 	if (sfxslider) {
+ 		if (use3dslidertrack) {
+ 			ib8->draw_beveled_box(
+@@ -361,11 +361,11 @@ void Mixer_gump::paint() {
+ 				y + rowy[num_sliders - 2], font);
+ 	} else {
+ 		font->paint_text(
+-				iwin->get_ib8(), " disabled", x + colx[1],
++				iwin->get_ib8(), " desligado", x + colx[1],
+ 				y + rowy[num_sliders - 2]);
+ 	}
+ 	font->paint_text_right_aligned(
+-			ib8, "Speech:", x + colx[1], y + rowy[num_sliders - 1]);
++			ib8, "Fala:", x + colx[1], y + rowy[num_sliders - 1]);
+ 	if (speechslider) {
+ 		if (use3dslidertrack) {
+ 			ib8->draw_beveled_box(
+@@ -384,7 +384,7 @@ void Mixer_gump::paint() {
+ 				y + rowy[num_sliders - 1], font);
+ 	} else {
+ 		font->paint_text(
+-				iwin->get_ib8(), " disabled", x + colx[1],
++				iwin->get_ib8(), " desligado", x + colx[1],
+ 				y + rowy[num_sliders - 1]);
+ 	}
+ 
+diff --git a/gumps/Newfile_gump.cc b/gumps/Newfile_gump.cc
+index 0c248fd..1fc4cd1 100644
+--- a/gumps/Newfile_gump.cc
++++ b/gumps/Newfile_gump.cc
+@@ -93,25 +93,25 @@ const short Newfile_gump::infoy        = 67;
+ const short Newfile_gump::infow        = 92;
+ const short Newfile_gump::infoh        = 79;
+ const char  Newfile_gump::infostring[] = "Avatar: %s\n"
+-										 "Exp: %i  Hp: %i\n"
+-										 "Str: %i  Dxt: %i\n"
+-										 "Int: %i  Trn: %i\n"
++										 "Exp: %i  Vida: %i\n"
++										 "For: %i  Des: %i\n"
++										 "Int: %i  Tre: %i\n"
+ 										 "\n"
+-										 "Game Day: %i\n"
+-										 "Game Time: %02i:%02i\n"
++										 "Dia: %i\n"
++										 "Hora: %02i:%02i\n"
+ 										 "\n"
+-										 "Save Count: %i\n"
+-										 "Date: %i%s %s %04i\n"
+-										 "Time: %02i:%02i";
++										 "Salvos: %i\n"
++										 "Data: %i%s %s %04i\n"
++										 "Hora: %02i:%02i";
+ 
+ const char* Newfile_gump::months[12]
+-		= {"Jan",  "Feb", "March", "April", "May", "June",
+-		   "July", "Aug", "Sept",  "Oct",   "Nov", "Dec"};
++		= {"Jan",  "Fev", "Mar", "Abr", "Mai", "Jun",
++		   "Jul", "Ago", "Set",  "Out",   "Nov", "Dez"};
+ 
+-static const char* loadtext   = "LOAD";
+-static const char* savetext   = "SAVE";
+-static const char* deletetext = "DELETE";
+-static const char* canceltext = "CANCEL";
++static const char* loadtext   = "ABRIR";
++static const char* savetext   = "SALVAR";
++static const char* deletetext = "APAGAR";
++static const char* canceltext = "VOLTAR";
+ 
+ /*
+  *  One of our buttons.
+@@ -228,7 +228,7 @@ void Newfile_gump::save() {
+ 
+ 	// Already a game in this slot? If so ask to delete
+ 	if (selected != -2) {
+-		if (!Yesno_gump::ask("Okay to write over existing saved game?")) {
++		if (!Yesno_gump::ask("Gravar por cima do jogo salvo?")) {
+ 			return;
+ 		}
+ 	}
+@@ -270,7 +270,7 @@ void Newfile_gump::delete_file() {
+ 	}
+ 
+ 	// Ask to delete
+-	if (!Yesno_gump::ask("Okay to delete saved game?")) {
++	if (!Yesno_gump::ask("Apagar o jogo salvo?")) {
+ 		return;
+ 	}
+ 
+@@ -335,9 +335,9 @@ void Newfile_gump::PaintSaveName(int line) {
+ 	const char* text;
+ 
+ 	if (actual_game == -1) {
+-		text = "Quick Save";
++		text = "R\xe1""pido";
+ 	} else if (actual_game == -2 && selected != -2) {
+-		text = "Empty Slot";
++		text = "Vazio";
+ 	} else if (actual_game != selected || buttons[id_load]) {
+ 		text = games[actual_game].savename;
+ 	} else {
+@@ -438,15 +438,7 @@ void Newfile_gump::paint() {
+ 
+ 		char info[320];
+ 
+-		const char* suffix = "th";
+-
+-		if ((details->real_day % 10) == 1 && details->real_day != 11) {
+-			suffix = "st";
+-		} else if ((details->real_day % 10) == 2 && details->real_day != 12) {
+-			suffix = "nd";
+-		} else if ((details->real_day % 10) == 3 && details->real_day != 13) {
+-			suffix = "rd";
+-		}
++		const char* suffix = "";    // PT-BR: sem "st/nd/rd/th" depois do dia
+ 
+ 		snprintf(
+ 				info, sizeof(info), infostring, party[0].name, party[0].exp,
+@@ -457,7 +449,7 @@ void Newfile_gump::paint() {
+ 				details->real_hour, details->real_minute);
+ 
+ 		if (filename) {
+-			std::strncat(info, "\nFile: ", sizeof(info) - strlen(info) - 1);
++			std::strncat(info, "\nArq.: ", sizeof(info) - strlen(info) - 1);
+ 
+ 			int offset = strlen(filename);
+ 
+@@ -492,21 +484,21 @@ void Newfile_gump::paint() {
+ 
+ 		if (!is_readable) {
+ 			sman->paint_text(
+-					2, "Unreadable",
++					2, "Ileg\xed""vel",
+ 					x + infox
+-							+ (infow - sman->get_text_width(2, "Unreadable"))
++							+ (infow - sman->get_text_width(2, "Ileg\xed""vel"))
+ 									  / 2,
+ 					y + infoy + (infoh - 18) / 2);
+ 			sman->paint_text(
+-					2, "Savegame",
++					2, "Salvo",
+ 					x + infox
+-							+ (infow - sman->get_text_width(2, "Savegame")) / 2,
++							+ (infow - sman->get_text_width(2, "Salvo")) / 2,
+ 					y + infoy + (infoh) / 2);
+ 		} else {
+ 			sman->paint_text(
+-					4, "No Info",
++					4, "Sem dados",
+ 					x + infox
+-							+ (infow - sman->get_text_width(4, "No Info")) / 2,
++							+ (infow - sman->get_text_width(4, "Sem dados")) / 2,
+ 					y + infoy + (infoh - sman->get_text_height(4)) / 2);
+ 		}
+ 	}
+@@ -627,7 +619,7 @@ bool Newfile_gump::mouse_down(
+ 		screenshot  = gd_shot.get();
+ 		details     = gd_details;
+ 		party       = gd_party;
+-		strcpy(newname, "Quick Save");
++		strcpy(newname, "R\xe1""pido");
+ 		cursor      = -1;    // No cursor
+ 		is_readable = true;
+ 		filename    = nullptr;
+diff --git a/gumps/VideoOptions_gump.cc b/gumps/VideoOptions_gump.cc
+index bf56ac5..60fa811 100644
+--- a/gumps/VideoOptions_gump.cc
++++ b/gumps/VideoOptions_gump.cc
+@@ -57,9 +57,9 @@ VideoOptions_gump* VideoOptions_gump::video_options_gump = nullptr;
+ static const int rowy[]
+ 		= {5, 17, 29, 41, 53, 65, 77, 89, 101, 113, 130, 139, 156};
+ static const int   colx[]     = {35, 50, 119, 127, 131, 153};
+-static const char* applytext  = "APPLY";
+-static const char* canceltext = "CANCEL";
+-static const char* helptext   = "HELP";
++static const char* applytext  = "APLICAR";
++static const char* canceltext = "VOLTAR";
++static const char* helptext   = "AJUDA";
+ 
+ static inline uint32 make_resolution(uint16 width, uint16 height) {
+ 	return (uint32(width) << 16) | uint32(height);
+@@ -143,7 +143,7 @@ void VideoOptions_gump::rebuild_buttons() {
+ 			std::move(game_restext), selected_game_resolution, colx[2], rowy[6],
+ 			74);
+ 
+-	std::vector<std::string> fill_scaler_text = {"Point", "Bilinear"};
++	std::vector<std::string> fill_scaler_text = {"Pixelado", "Suave"};
+ 	buttons[id_fill_scaler] = std::make_unique<VideoTextToggle>(
+ 			this, &VideoOptions_gump::toggle_fill_scaler,
+ 			std::move(fill_scaler_text), fill_scaler, colx[2], rowy[7], 74);
+@@ -166,9 +166,9 @@ void VideoOptions_gump::rebuild_buttons() {
+ 	} else {
+ 		sel_fill_mode = 3;
+ 	}
+-	std::vector<std::string> fill_mode_text = {"Fill", "Fit", "Centre"};
++	std::vector<std::string> fill_mode_text = {"Preencher", "Ajustar", "Centralizar"};
+ 	if (startup_fill_mode > Image_window::AspectCorrectCentre) {
+-		fill_mode_text.emplace_back("Custom");
++		fill_mode_text.emplace_back("Pr\xf3""prio");
+ 	}
+ 
+ 	buttons[id_fill_mode] = std::make_unique<VideoTextToggle>(
+@@ -236,7 +236,7 @@ void VideoOptions_gump::rebuild_dynamic_buttons() {
+ 		|| fill_mode == Image_window::AspectCorrectFit
+ 		|| fill_mode == Image_window::Centre
+ 		|| fill_mode == Image_window::AspectCorrectCentre) {
+-		std::vector<std::string> ac_text = {"Disabled", "Enabled"};
++		std::vector<std::string> ac_text = {"Desligado", "Ligado"};
+ 		buttons[id_has_ac]               = std::make_unique<VideoTextToggle>(
+                 this, &VideoOptions_gump::toggle_aspect_correction,
+                 std::move(ac_text), has_ac ? 1 : 0, colx[4], rowy[9], 62);
+@@ -336,7 +336,7 @@ VideoOptions_gump::VideoOptions_gump()
+ 	SetProceduralBackground(TileRect(29, 2, 166, 166), -1);
+ 	video_options_gump = this;
+ 
+-	const std::vector<std::string> enabledtext = {"Disabled", "Enabled"};
++	const std::vector<std::string> enabledtext = {"Desligado", "Ligado"};
+ 
+ 	fullscreen = gwin->get_win()->is_fullscreen();
+ #if !defined(__IPHONEOS__) && !defined(ANDROID)
+@@ -350,7 +350,7 @@ VideoOptions_gump::VideoOptions_gump()
+ 			colx[2], rowy[2], 74);
+ 	config->value("config/video/share_video_settings", share_settings, false);
+ 
+-	std::vector<std::string> yesNO = {"No", "Yes"};
++	std::vector<std::string> yesNO = {"N\xe3""o", "Sim"};
+ #if !defined(__IPHONEOS__) && !defined(ANDROID)
+ 	buttons[id_share_settings] = std::make_unique<VideoTextToggle>(
+ 			this, &VideoOptions_gump::toggle_share_settings, std::move(yesNO),
+@@ -389,16 +389,16 @@ void VideoOptions_gump::save_settings() {
+ 			resx, resy, scaling + 1, fill_mode, tgw, tgh, tw, th);
+ 	if (tw / (scaling + 1) < 320 || th / (scaling + 1) < 200) {
+ 		if (!Yesno_gump::ask(
+-					"Scaled size less than 320x200.\nExult may be "
+-					"unusable.\nApply anyway?",nullptr,
++					"Tamanho menor que 320x200.\nO Exult pode ficar "
++					"inutiliz\xe1" "vel.\nAplicar mesmo assim?",nullptr,
+ 					"TINY_BLACK_FONT")) {
+ 			return;
+ 		}
+ 	}
+ 	if (highdpi != o_highdpi) {
+ 		if (!Yesno_gump::ask(
+-					"After toggling HighDPI you will need to restart "
+-					"Exult!\nApply anyway?",nullptr,
++					"Depois de mudar o Alto DPI, reinicie "
++					"o Exult!\nAplicar mesmo assim?",nullptr,
+ 					"TINY_BLACK_FONT")) {
+ 			return;
+ 		}
+@@ -410,7 +410,7 @@ void VideoOptions_gump::save_settings() {
+ 	set_pos();
+ 	gwin->set_all_dirty();
+ 
+-	if (!Countdown_gump::ask("Settings applied.\nKeep?", 20)) {
++	if (!Countdown_gump::ask("Op\xe7""\xf5""es aplicadas.\nManter?", 20)) {
+ 		resx = get_width(o_resolution);
+ 		resy = get_height(o_resolution);
+ 		gw   = get_width(o_game_resolution);
+@@ -464,41 +464,41 @@ void VideoOptions_gump::paint() {
+ 	Image_window8*        iwin = gwin->get_win();
+ #if !defined(__IPHONEOS__) && !defined(ANDROID)
+ 	font->paint_text(
+-			iwin->get_ib8(), "Full Screen:", x + colx[0], y + rowy[0] + 1);
++			iwin->get_ib8(), "Tela cheia:", x + colx[0], y + rowy[0] + 1);
+ 	if (fullscreen) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Display Mode:", x + colx[0], y + rowy[1] + 1);
++				iwin->get_ib8(), "Modo de tela:", x + colx[0], y + rowy[1] + 1);
+ 	} else {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Window Size:", x + colx[0], y + rowy[1] + 1);
++				iwin->get_ib8(), "Tam. janela:", x + colx[0], y + rowy[1] + 1);
+ 	}
+ #else
+ 	font->paint_text(
+ 			iwin->get_ib8(), "Resolution:", x + colx[0], y + rowy[1] + 1);
+ #endif
+-	font->paint_text(iwin->get_ib8(), "HighDPI:", x + colx[0], y + rowy[2] + 1);
+-	font->paint_text(iwin->get_ib8(), "Scaler:", x + colx[0], y + rowy[3] + 1);
++	font->paint_text(iwin->get_ib8(), "Alto DPI:", x + colx[0], y + rowy[2] + 1);
++	font->paint_text(iwin->get_ib8(), "Filtro:", x + colx[0], y + rowy[3] + 1);
+ 	if (buttons[id_scaling] != nullptr) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "Scaling:", x + colx[0], y + rowy[4] + 1);
++				iwin->get_ib8(), "Escala:", x + colx[0], y + rowy[4] + 1);
+ 	}
+ 	font->paint_text(
+-			iwin->get_ib8(), "Game Area:", x + colx[0], y + rowy[6] + 1);
++			iwin->get_ib8(), "Area do jogo:", x + colx[0], y + rowy[6] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Fill Quality:", x + colx[0], y + rowy[7] + 1);
++			iwin->get_ib8(), "Qualidade:", x + colx[0], y + rowy[7] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "Fill Mode:", x + colx[0], y + rowy[8] + 1);
++			iwin->get_ib8(), "Preencher:", x + colx[0], y + rowy[8] + 1);
+ 	if (buttons[id_has_ac] != nullptr) {
+ 		font->paint_text(
+-				iwin->get_ib8(), "AR Correction:", x + colx[0],
++				iwin->get_ib8(), "Corrigir prop.:", x + colx[0],
+ 				y + rowy[9] + 1);
+ 	}
+ #if !defined(__IPHONEOS__) && !defined(ANDROID)
+ 	font->paint_text(
+-			iwin->get_ib8(), "Same settings for window", x + colx[0],
++			iwin->get_ib8(), "Mesmas op\xe7""\xf5""es p/ janela", x + colx[0],
+ 			y + rowy[10] + 1);
+ 	font->paint_text(
+-			iwin->get_ib8(), "and fullscreen:", x + colx[0], y + rowy[11] + 1);
++			iwin->get_ib8(), "e tela cheia:", x + colx[0], y + rowy[11] + 1);
+ #endif
+ 	gwin->set_painted();
+ }
+diff --git a/keyactions.cc b/keyactions.cc
+index fd8ba7d..8e0744e 100644
+--- a/keyactions.cc
++++ b/keyactions.cc
+@@ -66,7 +66,7 @@ static Actor* Get_party_member(int num    // 0=avatar.
+ 	return Game_window::get_instance()->get_npc(npc_num);
+ }
+ 
+-//  { ActionQuit, 0, "Quit", normal_keys, NONE },
++//  { ActionQuit, 0, "Sair", normal_keys, NONE },
+ void ActionQuit(const int* params) {
+ 	ignore_unused_variable_warning(params);
+ 	Game_window::get_instance()->get_gump_man()->okay_to_quit();
+diff --git a/usecode/intrinsics.cc b/usecode/intrinsics.cc
+index cea28e4..7ac2e24 100644
+--- a/usecode/intrinsics.cc
++++ b/usecode/intrinsics.cc
+@@ -2429,10 +2429,14 @@ USECODE_INTRINSIC(start_speech) {
+ 			Usecode_value sh(face);
+ 			Usecode_value fr(0);
+ 			show_npc_face(sh, fr);
+-			int x;
+-			int y;    // Wait for click.
+-			Get_click(x, y, Mouse::hand);
+-			remove_npc_face(sh);
++			// PT-BR: com voz + legenda, segue direto para o texto (funcao 0614), que aparece
++			// enquanto a voz toca; sem legenda, espera o clique como antes.
++			if (!Audio::get_ptr()->is_speech_with_subs()) {
++				int x;
++				int y;    // Wait for click.
++				Get_click(x, y, Mouse::hand);
++				remove_npc_face(sh);
++			}
+ 		}
+ 	}
+ 	return Usecode_value(okay ? 1 : 0);

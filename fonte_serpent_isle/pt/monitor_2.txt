@@ -1,0 +1,996 @@
+0447|1|@Covarde!@
+0447|2|@Desculpa patética...@
+0447|3|@Esfola esse forasteiro!@
+0447|4|"Eu adoraria conversar contigo, amigo Avatar. Mas esta é a hora em que Andral esculpe minha imagem."
+0447|5|@Continua, Andral!@
+0447|6|@Sim, meu senhor.@
+0447|7|"O que tu és, um idiota? Não consegues ver que o artista está trabalhando? Andral está me esculpindo."
+0447|8|"Quando meu busto estiver completo, então minha fama será perfeita e certamente me proclamarão Cavaleiro Campeão!"
+0447|9|@Segue em frente!@
+0447|10|@Sir Cavaleiro!@
+0447|11|@Hã?@
+0447|12|"Hmpf! Tu és um guerreiro? Não me pareces um guerreiro!"
+0447|13|"Mais parece alguém para cozinhar as refeições do Luther! Har!"
+0447|14|"Tu pareces alguém para carregar os baldes de água do Luther! Har!"
+0447|15|"Olá, pequeno guerreiro! Pisaste em alguma formiga hoje?"
+0447|16|"Olhem só o novo Cavaleiro! Certamente ficas bem atraente com tua tatuagem. Hah!"
+0447|17|"Agora que me venceste no campo de batalha, sou teu amigo. O que posso fazer por ti?"
+0447|18|entrar no grupo
+0447|19|deveres
+0447|20|nome
+0447|21|valentão
+0447|22|fanfarrão
+0447|23|repulsivo
+0447|24|escudo novo
+0447|25|garrafa marrom
+0447|26|traidor
+0447|27|adeus
+0447|28|"Os goblins não emboscaram aquela patrulha sem ajuda. Se Lord Marsten não reconhece isso, então é cego além de acéfalo."
+0447|29|"Não é preciso um feiticeiro para desenrolar esse novelo. Quem entre nós age de forma estranha, faz coisas em segredo e evita seus deveres de cavaleiro?"
+0447|30|"Fala com Krayg, o Provedor. Obriga-o a revelar seus segredos imundos. Eu mesmo faria isso, mas Marsten me ordenou que ficasse longe daquele verme."
+0447|31|"E o que me importa se encontraste lixo na floresta?"
+0447|32|"Não ponhas isso na minha cara! Essa garrafa está imunda..."
+0447|33|"Além disso, não bebo essa cerveja. É cerveja de Fawn. Uma bebida amarga!"
+0447|34|"Sem dúvida a garrafa pertence àquele traidor, Krayg."
+0447|35|"Eu sou Luther! Sou um Urso e um instrutor de força inigualável. É meu destino tornar-me o próximo Cavaleiro Campeão de Monitor!"
+0447|36|destino
+0447|37|Cavaleiro Campeão
+0447|38|"O Cavaleiro Campeão é o guerreiro mais bravo e resistente de toda a terra. Agora que Astrid teve um fim prematuro, o posto está aberto para quem o tomar!"
+0447|39|"Na verdade, ela devia ser bem tonta para deixar os goblins a emboscarem daquele jeito. Quando eu for Campeão, os goblins tremerão de medo!"
+0447|40|"Sou o maior guerreiro de Monitor! Mas sinto que estás incerto. Tu discordas?"
+0447|41|"Terei prazer em provar-te -- no Campo de Lutas! Encontra-me lá pela manhã,..."
+0447|42|"...mas não muito cedo. Gosto do meu sono. A nona hora deve bastar."
+0447|43|"Bom para ti."
+0447|44|"Como Cavaleiro da Ordem do Urso, estou encarregado de defender Monitor a todo momento."
+0447|45|"Frequentemente sou chamado por Caladin para liderar patrulhas fora dos muros da cidade, ou para explorar sozinho os ermos. Sou muito corajoso."
+0447|47|corajoso
+0447|48|Ursos
+0447|49|"Nós somos a esperança de Monitor, a única defesa contra os goblins. Os Leopardos não têm jeito, e os Lobos são espertos demais para o próprio bem."
+0447|50|"Se tu te tornares um Cavaleiro de Monitor -- o que é altamente improvável pela tua aparência -- não serás um Urso."
+0447|51|"As Cinzas de Gurnordir não selecionam fracotes insignificantes para o nosso Comando."
+0447|52|Cinzas de Gurnordir
+0447|53|"Paspalho ignorante! As Cinzas são consagradas ao ideal da Proeza -- aos guerreiros maiores, mais fortes e mais corajosos!"
+0447|54|"No Teste da Cavalaria, são as Cinzas que te mostrarão teu animal totêmico. Pelo sangue."
+0447|55|"Mas por que estou falando disso contigo? Se tentasses o Teste, ele certamente te mataria."
+0447|56|"Muitos dos Cavaleiros contam histórias sobre meus feitos. Deverias falar especialmente com Lucilla -- ela está muito impressionada comigo..."
+0447|57|"...se é que me entendes, sim?"
+0447|58|"Um dia serei Lorde dos Ursos, quando Caladin for finalmente visto como o covarde patético que realmente é."
+0447|59|"Então desafiaremos os goblins para uma batalha final, e usarei seus crânios patéticos para afiar minha lâmina!"
+0447|60|"Agora que sou Lorde dos Ursos, Monitor está finalmente a salvo de invasões."
+0447|61|"Muitas vezes sou enviado nos tipos mais perigosos de patrulha. Caladin, chefe do Comando do Urso, gosta de brincar dizendo que me manda nessas patrulhas na esperança de que eu não volte. Mas sei a verdade. Ele me manda porque sabe que sou o único resistente o bastante."
+0447|62|"Como ousas chamar-me de valentão! Aquela meretriz da Lydia deve ter te colocado contra mim..."
+0447|63|"Fico feliz que ela esteja morta, a cadela!"
+0447|64|"Então, tu e ela estão se juntando contra mim, é? Espalhando mentiras e boatos? Envenenando minha reputação?"
+0447|65|@Maldito sejas!@
+0447|66|"Fanfarrão! Quem tu estás chamando de fanfarrão? Tu és um verme chorão!"
+0447|67|"Aquele peixe frio do Spektor deve ter te instigado a isso. Ele tem inveja da minha masculinidade há muitas luas..."
+0447|68|"Ele sabe que as mulheres preferem a mim do que a ele, e trama contra mim!"
+0447|69|"Ora, eu devia arrancar tua cabeça e dá-la aos porcos!"
+0447|70|@Amaldiçoado sejas!@
+0447|71|"Lucilla disse o quê?! Ela me acha repulsivo? Tu mentes, é uma mentira imunda..."
+0447|72|"Vou colocar tua cabeça numa estaca por espalhar tais histórias!"
+0447|73|@Inferno contigo!@
+0447|74|achei o escudo
+0447|75|"Muito obrigado por me devolveres meu escudo, amigo."
+0447|76|"Não, esse não parece o meu escudo. Não creio que tenha visto esse escudo antes na minha vida."
+0447|77|"Não perdi meu escudo. Tu estás enganado."
+0447|78|"Além disso, tenho este escudo novo -- que, aliás, é uma relíquia de família. Muito obrigado."
+0447|79|"Então, ouviste falar do meu escudo novo! Ninguém nunca viu nada igual antes. É tão leve, e ainda assim os golpes parecem ricochetear nele..."
+0447|80|@Olhem! Ele está com o meu escudo desaparecido!@
+0447|81|@Ora, acho que esse é o escudo desaparecido de Dupre!@
+0447|82|@Olhem! Ele está com o escudo desaparecido de Dupre!@
+0447|83|@E aquele escudo misterioso que temos deve ser o dele!@
+0447|84|"O que foi que ele disse?!"
+0447|85|"O que foi que tu disseste?!"
+0447|86|não dizer nada
+0447|87|pagarei por esse escudo
+0447|88|devolve nosso escudo
+0447|89|"Não, não vou! Este é meu escudo, e é meu desde que meu pai -- um grande Cavaleiro de Monitor -- o passou para mim!"
+0447|90|"Se tu me chamares de ladrão outra vez, estarás me chamando de mentiroso -- e desonrando o nome do meu pai!"
+0447|91|"Se fizesses isso, eu teria que te desafiar para um combate no Campo de Lutas! Então, se eu fosse tu, pensaria duas vezes antes de falar comigo num tom tão insolente!"
+0447|92|"Eu não poderia aceitar dinheiro de um amigo!"
+0447|93|"Hah! Um belo escudo como este não está à venda. Afinal, é uma relíquia de família."
+0447|94|"Os outros Cavaleiros podem se humilhar por dinheiro, mas eu não! Não sou nenhum Spektor!"
+0447|96|@Luther! Viajando conosco?!@
+0447|97|@Não acho que esta seja uma boa ideia...@
+0447|98|@Se ele for, eu vou embora!@
+0447|99|"Bem que poderias usar um guerreiro como eu, para te guardar contra teus inimigos. Comigo por perto, nada poderia te ferir!"
+0447|100|"Mas, infelizmente, meu dever como Cavaleiro me mantém aqui em Monitor. Os goblins são uma ameaça constante, mesmo tendo tu matado o rei deles."
+0447|101|"Mas, infelizmente, meu dever como Cavaleiro me mantém aqui em Monitor. Os goblins são uma ameaça constante."
+0447|102|@Coragem!@
+0447|103|@Lesma!@
+0447|104|@Adeus!@
+0448|1|"Então! Tu me descobriste!"
+0448|2|"Sim, eu te envenenei, mas não direi quem me instruiu a fazê-lo!"
+0448|3|"Não há antídoto, então podes esperar uma morte longa e dolorosa!"
+0448|4|"Eu cuspo em ti, peão do Demônio British!"
+0448|5|@Ufa!@
+0448|6|"Tu pareces terrível, 
+0448|7|. Acho que algum mal terrível te atingiu."
+0448|8|@Tu precisas de um curandeiro!@
+0448|9|@Ah...@
+0448|10|@Tu estás bem?@
+0448|11|@Olá.@
+0448|12|@Olá.@
+0448|13|"Sai daqui, forasteiro. Ninguém que não tenha passado no Teste da Cavalaria é digno do meu tempo."
+0448|14|@Bom dia.@
+0448|15|"Eu sou Lydia. O que posso fazer por ti, 
+0448|17|"Olá, 
+0448|19|deveres
+0448|20|tatuagem
+0448|21|traidor
+0448|22|veneno
+0448|23|adeus
+0448|24|"Por mais repugnante que Luther seja, talvez ele tenha razão. Krayg de fato faz longas caminhadas na floresta, bem estranhamente..."
+0448|25|"Contudo, se ele te contou sobre um ponto de encontro goblin, então deverias examinar o local. Pode haver provas lá para condenar o traidor, quem quer que seja."
+0448|26|"Mas um homem não pode ser condenado apenas por hábitos estranhos! Precisamos de provas..."
+0448|27|"Olha ao teu redor! Tu vês as agulhas, os frascos de tinta e os esboços!"
+0448|28|"Olha mais de perto. Tu vês os padrões que adornam meu corpo, os redemoinhos de cor? Cada um tem seu significado..."
+0448|29|"Sou a artista que cria tatuagens."
+0448|30|"Tu és novo nesta cidade, ou já terias ouvido falar de mim. Minha é a arte de usar agulhas e tinta para criar padrões harmoniosos."
+0448|31|"Eu sou Lydia, a tatuadora."
+0448|32|padrões
+0448|33|artista
+0448|34|"Aprendi o ofício com meu pai. Contando comigo, houve doze gerações de tatuadores em nossa família."
+0448|35|"Como tatuadora, é meu privilégio conceder a primeira tatuagem a qualquer guerreiro que complete o Teste da Cavalaria."
+0448|36|"Lord Marsten às vezes me autoriza a dar tatuagens adicionais, mas somente quando quem as recebe as mereceu por Coragem ou Bravura."
+0448|37|tatuagens especiais
+0448|38|tradição
+0448|39|"A arte é algo com que se nasce -- não pode ser aprendida nem imitada. Como nasci com o talento, não pude negar meu dever."
+0448|40|"Como podes ver, pratiquei bastante em mim mesma. Como tatuadora, posso ter quantas tatuagens eu desejar..."
+0448|41|"Meu corpo é coberto de tatuagens! Minha mãe tatuou minhas costas e outros lugares que eu não alcançava confortavelmente."
+0448|42|lugares?
+0448|43|mãe
+0448|44|"Ela era uma Cavaleira corajosa! Sinto muita falta dela..."
+0448|45|"Outros te dirão que minha mãe morreu numa batalha contra bandidos de estrada, mas eu sei melhor. Ela tinha perdido a vontade de viver!"
+0448|46|"Seu coração foi partido, desde que aquele Bruxo de Moonshade roubou sua filha mais velha!"
+0448|47|filha
+0448|48|Bruxo
+0448|50|"Essa é a Cidade dos Magos, a leste, na Ilha do Além. É um lugar depravado, indulgente e indisciplinado."
+0448|51|"Nenhum guerreiro jamais se sentiria confortável num ambiente assim. Eles não se importam com Dever e Coragem -- apenas com prazer!"
+0448|52|"Não sei o nome dele. O feiticeiro maligno viaja por toda a Serpent Isle, em busca de crianças para roubar para a escola de magos."
+0448|53|"Qualquer criança com potencial é levada na calada da noite, e uma pedra branca é deixada em seu lugar."
+0448|54|"Minha irmã Selene era uma garota muito bela. Ela era quatro anos mais velha do que eu, e eu a achava tão madura!"
+0448|55|"Ela tinha apenas doze anos quando foi levada, então nunca teve a chance de passar no Teste da Cavalaria... Selene não tem tatuagens."
+0448|56|"Muitas vezes me perguntei sobre sua vida entre os Magos, aprendendo feitiços e enfeitiçando seus inimigos. Eu daria qualquer coisa para vê-la de novo!"
+0448|57|"Bem, tu sabes... lugares íntimos!"
+0448|58|"Milady, eu ficaria muito interessado em ver todas as tuas tatuagens. Talvez pudéssemos ir até..."
+0448|59|"Não estou em exibição, senhor! Não penses que qualquer grosseirão pode ver a galeria inteira."
+0448|60|"Perdão, milady."
+0448|61|"Mais tarde, talvez... belo estranho."
+0448|62|"Apenas Lord Marsten pode aprovar alguém para uma Tatuagem da Bravura. Elas são conquistadas por grandes feitos no campo de batalha."
+0448|63|"Nossos guerreiros mais bravos têm muitas tatuagens. Caladin e Brendann, rivais em tudo, têm mais tatuagens do que qualquer outro em Monitor!"
+0448|64|"Caladin exibe as suas naqueles braços musculosos dele, enquanto as de Brendann ficam em locais mais discretos..."
+0448|65|"Estes redemoinhos e pontos podem parecer aleatórios, mas cada um tem seu significado. Um artista treinado pode ler teu passado pelas tuas tatuagens."
+0448|66|"Não olhes tão de perto para as minhas tatuagens! Quero que meus segredos continuem sendo só meus."
+0448|67|"Tu conquistaste o direito de usar a Tatuagem de Cavaleiro. Sem ela, ninguém pode ser empossado na Cavalaria."
+0448|68|"Já que mataste o Lobo no Teste, estás destinado a receber a Marca do Lobo."
+0448|69|"Tu estás pronto para obter tua tatuagem?"
+0448|70|Vai doer?
+0448|71|Não
+0448|72|Sim
+0448|73|"Agora começaremos o processo. Isto vai doer, mas como guerreiro, estás acostumado ao sofrimento."
+0448|74|@Senta-te.@
+0448|75|"Vai doer! Tu não serves para ser um Cavaleiro de Monitor."
+0448|76|"Tu envergonhas todas as mulheres com tua covardia."
+0448|77|"Volta quando estiveres pronto para ser homem!"
+0448|78|@Fora!@
+0448|79|"Então talvez mais tarde."
+0448|80|"Se vieres à minha oficina quando eu estiver trabalhando, terei prazer em conceder-te tua Marca da Cavalaria."
+0448|81|"Sim, eu te envenenei, mas não direi por insistência de quem foi feito!"
+0448|82|@Tu envenenaste 
+0448|83| por causa de Lord British?@
+0448|84|"Sim, Demônio British!"
+0448|85|"Eu odeio aquele monstro! Ele representa tudo o que é maligno!"
+0448|86|"Já que o veneno não te matou, vejo que devo fazer o serviço eu mesma!"
+0448|87|"Não podes me levar às masmorras sem luta!"
+0448|88|@Em guarda!@
+0448|89|@Detende-a!@
+0448|90|@Até logo...@
+0448|91|@Bom dia!@
+0449|1|Ele
+0449|2|Ela
+0449|3|@Saudações, senhor.@
+0449|4|@O quê?@
+0449|5|"Escuta aqui! Sou Renfry, o Cremador, e há um funeral em andamento. Lordes Marsten, Spektor, Brendann e Caladin estão todos nas criptas prestando suas últimas homenagens."
+0449|6|"Digo, digo, quem é? Tu és um forasteiro?"
+0449|7|"Não, não, não falo com forasteiros... Só me importo em falar com meus colegas Cavaleiros."
+0449|8|@Vai embora...@
+0449|9|"Perdoa-me por não te reconhecer, Sir Cavaleiro. Sou um homem velho, e minha vista já não é o que era."
+0449|10|"O quê? O quê? Ah, és tu de novo."
+0449|11|deveres
+0449|12|nome
+0449|13|Pagamento
+0449|14|mão decepada
+0449|15|adeus
+0449|16|"Lume? Ah, sim, mantemos o fogo aceso constantemente."
+0449|18| disse NOME, velho. Não LUME.@
+0449|19|"Ah. Como podes notar, minha audição já não é o que era. É o rugido das chamas que causou isso..."
+0449|20|"Sou Renfry, Cavaleiro e Cremador."
+0449|21|"O quê? Ora, sou o coveiro de Monitor. Não sabias disso? Achei que todos soubessem. Não te esqueças, Cavaleiro, que um dia hei de cremar-te!"
+0449|22|Corpo
+0449|23|coveiro
+0449|24|"Eu cuido dos mortos. Estou encarregado do Crematório. Preparo os corpos para a cremação e supervisiono a câmara que abriga as Cinzas dos Mortos."
+0449|25|Cinzas dos Mortos
+0449|26|O Cremador
+0449|27|"É bem curioso saberes tão pouco sobre nossos costumes -- tens certeza de que és um Cavaleiro?"
+0449|28|"Então passaste tempo demais nos campos de lutas, e tempo de menos meditando sobre as tradições do nosso povo. Presta atenção!"
+0449|29|"Não falo com forasteiros!"
+0449|30|@Para as chamas!@
+0449|31|"É costume monitoriano cremar nossos mortos. As cinzas de um Cavaleiro morto são sagradas. Elas representam a essência da vida daquela pessoa, destilada pelos processos místicos do Cremador."
+0449|32|"Nas Criptas dos Mortos há urnas cheias com as cinzas de gerações de Cavaleiros. As Cinzas dos Mortos são nossa herança."
+0449|33|misticismo
+0449|34|"Sê reverente quando estiveres na presença da Máquina de Cremação, pois ela representa a própria Morte."
+0449|35|"Depois que aciono a alavanca, as bombas começam a trabalhar. Quando o calor aumenta, o alçapão no topo se abre. O corpo então cai nas chamas abaixo."
+0449|36|"O mecanismo recolhe as Cinzas dos Mortos e as coloca numa urna. Uma esteira rolante traz a urna para fora do ventre flamejante da máquina, para que eu possa recolhê-la e levá-la às Criptas dos Mortos."
+0449|37|"Cuidado com o que pões perto dessa coisa! Ela tem capacidade de destruir praticamente qualquer objeto do mundo!"
+0449|38|urna
+0449|39|os Mortos
+0449|40|"Fico feliz que tenhas mencionado isso. Lembra-te de que, se algum dia encontrares os restos de um bravo lanceiro caído, deves trazer o corpo dele para casa para a cremação."
+0449|41|"Se não fizeres isso, o fantasma do morto te atormentará até o dia de tua morte!"
+0449|42|"Recebi autoridade de Lord Marsten para pagar 100 monetari por cada corpo de lanceiro trazido de volta. Assim eles podem ser devidamente sepultados nas criptas."
+0449|43|criptas
+0449|44|"Ficam logo além da cortina no crematório."
+0449|45|"Andral, o escultor da nossa cidade, é quem as faz."
+0449|47|"Pessoa talentosa, mas muito solitária. Nunca sai de casa, exceto para ir à sua oficina. Ficou especialmente abalado com o roubo recente em sua loja."
+0449|48|roubo
+0449|49|"Teve algo a ver com aquele sábio que esteve na cidade recentemente. Andral saberá mais sobre isso. Fala com ele."
+0449|50|@Tu sabes o nome desse sábio?@
+0449|51|"Tenho uma memória perfeita para nomes. Era Badwin, creio. Um homem muito grande, com um companheiro encapuzado."
+0449|52|@Deve ser Batlin!@
+0449|53|"Somos uma comunidade de Cavaleiros. Para nós, o mundo é um lugar duro onde apenas os valentes sobrevivem."
+0449|54|"Não confiamos em magia -- não conseguirias vender uma arma mágica nesta cidade por preço nenhum! Contudo, há poderes maiores que mera magia..."
+0449|55|"Um desses mistérios diz respeito às Cinzas dos Mortos. Como todos sabemos, as Cinzas de Gurnordir jazem ao final do Teste do Cavaleiro. Qual é o poder que faz o animal totêmico aparecer? Nem eu saberia dizer!"
+0449|56|"E ninguém consegue explicar o Portal da Serpente, contudo construímos nossa cidade sobre ele."
+0449|57|Portal da Serpente
+0449|59|"Mal posso fazer justiça à história -- deverias falar com Lord Marsten."
+0449|60|"Basta dizer que, quando nosso sangue é misturado às cinzas do falecido rei goblin Gurnordir, o animal totêmico de um cavaleiro de Monitor aparece."
+0449|61|"Gurnordir era nosso maior inimigo! Será que suas cinzas representam o ódio, e por isso os animais são produzidos para tentar nos matar?"
+0449|62|"Ou suas cinzas simbolizam Coragem? Se assim for, isso sugere que os goblins têm mais em comum com os monitorianos do que muitos gostariam de acreditar..."
+0449|63|"Uma plataforma de pedra escondida nas Criptas..."
+0449|64|"A serpente inscrita marca a cantaria como produto dos Demônios. Tais demônios outrora habitavam toda esta terra, mas desde que os Cavaleiros estão aqui, os Demônios confinaram-se à masmorra chamada Furnace."
+0449|65|"Segundo a lenda, a plataforma é chamada de Portal da Serpente. Mas um portal para onde? Para quê?"
+0449|66|"Por teu serviço a Monitor e à comunidade dos Cavaleiros, hei de pagar-te pelo teu trabalho."
+0449|67|"Agradeço-te por cremares aquele guerreiro outrora orgulhoso."
+0449|68|"Tu carregas o corpo de um lanceiro para cremação?"
+0449|69|"Ah, coloca-o ali no alçapão no topo do Cremador. Eu te pagarei depois que tiveres realizado os últimos ritos pelo caído."
+0449|70|"Ah, coloca-os um de cada vez no alçapão no topo do Cremador." *"Eu te pagarei depois que cada um receber os ritos finais."
+0449|71|"Tu não carregas nenhum lanceiro! Só posso pagar-te por me trazeres os corpos de cavaleiros caídos. Só eles merecem tal respeito..."
+0449|72|"Deduzo que a mão decepada encontrada em tua posse não está morta. Que tipo de magia poderia fazer isso? Nunca vi nada igual."
+0449|73|@Adeus!@
+0449|74|@O quê? Ah, adeus.@
+044A|1|forasteiro
+044A|2|Cavaleiro
+044A|3|@Trabalha mais duro!@
+044A|4|@Sim, Shazzana.@
+044A|5|@Não descanses!@
+044A|6|@Perdão, senhora.@
+044A|7|@Feitora de escravos...@
+044A|8|@Eu ouvi isso!@
+044A|9|@Com vigor!@
+044A|10|@Não abrandes!@
+044A|11|@Muito bem!@
+044A|12|@Obrigado.@
+044A|13|@Continua trabalhando.@
+044A|14|@Faz do meu jeito!@
+044A|15|@Não mandes em mim!@
+044A|16|@Não devemos discutir.@
+044A|17|@Exterminai os goblins!@
+044A|18|@Concordo.@
+044A|19|@As colheitas adoecem.@
+044A|20|@O mundo está acabando?@
+044A|21|@Há dinheiro sumindo.@
+044A|22|@Precisamos achar o ladrão.@
+044A|23|@Matai Marsten!@
+044A|24|@Mas como...?
+044A|25|@Como eu dizia...@
+044A|26|@Silêncio!@
+044A|27|@Salve, Cavaleiro!@
+044A|28|@Sim?@
+044A|29|"Não temos tido muitos forasteiros em nossa cidade ultimamente. Deixa-me apresentar. Sou Shazzana, Cavaleira dos Leopardos."
+044A|30|Leopardos
+044A|31|"Não sou de perder tempo com palavras. Qual é teu assunto comigo, Cavaleiro?"
+044A|32|deveres
+044A|33|marujo misterioso
+044A|36|adeus
+044A|37|"Tu mataste o Rei Goblin Pomdirgun. Que maravilha!"
+044A|38|"Entendi que determinaste que o traidor em nossa cidade era Simon. Tenho certeza de que lidaste com ele como devia."
+044A|39|"O marinheiro misterioso de quem falas era um pirata chamado Deadeye. Travamos combate cavaleiresco no Campo de Lutas e uma forma mais esotérica de combate corpo a corpo em outro lugar. Ele era bastante... divertido."
+044A|40|"Houve um homem muito estranho que veio à cidade não faz muito tempo. Disse que seu nome era Batlin. Ele queria que eu trabalhasse para ele. Mas senti que não podia confiar nele, então recusei."
+044A|41|"O que tens a ver com isso? Se desejas treinar comigo, encontra-me no Campo de Lutas ao meio-dia."
+044A|42|"Se não, segue teu caminho."
+044A|43|@Ao meio-dia...@
+044A|44|"Sou uma das melhores guerreiras desta cidade. É por isso que todos os Cavaleiros desejam ser treinados por mim."
+044A|45|"Luto com mais afinco do que qualquer homem ou mulher vivo. Costumo vencer, mas quando não venço, o vencedor sabe que esteve numa luta terrível."
+044A|46|treinar
+044A|47|melhor
+044A|48|"Poucos conseguem igualar-se a mim! O segredo é manter o controle. Um Cavaleiro que perde a calma na batalha é um Cavaleiro derrotado."
+044A|49|"Os Ursos dizem que a força é a chave. Pois bem, eu consigo golpear antes que aqueles brutos musculosos consigam reagir!"
+044A|50|"Os Lobos se orgulham da astúcia. Tolos! Eles não conseguem pensar mais rápido que meus golpes fulminantes de espada."
+044A|51|"Já que questionaste minha habilidade, desafio-te para um duelo. Tu aceitas?"
+044A|52|"Encontra-me no Campo de Lutas ao meio-dia, e eu te ensinarei a apreciar minha habilidade com uma lâmina."
+044A|53|"Se não apareceres, então saberei que és o covarde que pareces."
+044A|54|"Não és digno da tua Cavalaria..."
+044A|55|@Bah!@
+044A|56|Lobos
+044A|57|Ursos
+044A|58|"Eu ensino a arte do combate. Minha técnica baseia-se em rapidez e precisão de movimento. Se estiveres no Campo de Lutas ao meio-dia, poderei treinar contigo."
+044A|59|"Tenho certeza de que também poderia ensinar uma coisa ou duas ao teu amigo..."
+044A|60|"Tu te referes a mim?"
+044A|61|"Creio que ela se referia a ti!"
+044A|62|"Creio que era a ti que ela se referia, Avatar."
+044A|63|"Posso treinar qualquer um."
+044A|64|"Os Lobos e os Ursos vivem cheios de sonhos. Nós, Leopardos, somos realistas. Vivemos um dia de cada vez."
+044A|65|"Os Lobos têm esse grande plano de unir as Três Cidades numa comunidade, ligada por rotas comerciais."
+044A|66|"Como pode ser isso, quando os goblins ameaçam nossa própria existência? Os Lobos simplesmente não são práticos."
+044A|67|"Os Ursos acreditam numa defesa forte, disso dou-lhes crédito! Mas não podemos nos esconder atrás dos muros de Monitor -- devemos buscar nossos inimigos."
+044A|68|"Nossa maior prioridade deveria ser invadir aquele acampamento goblin escondido e destruir aquela raça maligna!"
+044A|69|destruir
+044A|70|incursão
+044A|71|"Devemos recuperar o Elmo de Monitor e vingar a morte de Astrid!"
+044A|72|"A guerra é o teste supremo para qualquer Cavaleiro. É assim que se testa a própria força interior."
+044A|73|"A guerra é ao mesmo tempo sagrada e obscena, bela e ainda assim hedionda. Eu a amo. Sou muito boa nela."
+044A|74|Elmo de Monitor
+044A|76|"Astrid era uma Cavaleira Campeã magnífica! Mesmo sendo ela uma Ursa e eu uma Leopardo, éramos grandes companheiras."
+044A|77|"É preciso um indivíduo raro para liderar guerreiros em combate. Astrid nos uniu contra os goblins. Agora temo que os Ursos e os Lobos voltem a brigar entre si..."
+044A|78|"O Elmo foi originalmente tomado do velho rei goblin, Gurnordir, nos dias da Horda Goblin."
+044A|79|"É um talismã antigo e poderoso, dotado do Princípio da Coragem. Assim, só pode ser usado pelo mais bravo dos guerreiros."
+044A|80|"Agora tu és o Cavaleiro Campeão de Monitor. Era uma honra que eu desejava para mim. Mas devo admitir que o usas bem."
+044A|81|"Astrid era uma pessoa assim. Quando eu me tornar a Cavaleira Campeã e o Elmo for recuperado, hei de usá-lo em memória de Astrid."
+044A|82|"Se os goblins se recusam a admitir que este território nos pertence, então o que mais faremos? Pedir paz?!"
+044A|83|"Devemos travar guerra contra eles até que estejam todos mortos. Esta é a natureza do mundo. Que assim seja."
+044A|84|Bom dia para ti.
+044A|85|E para ti.
+044B|1|@Saudações, Guarda!@
+044B|2|"Foi horrível! Eu era um lobo! Sei que era! Eu me vi num reflexo numa poça d'água!"
+044B|3|@Aieee!!@
+044B|4|@Saudações!@
+044B|5|@Não pode ser!@
+044B|6|"Mas eu não entendo. Como sobreviveste ao Teste do Cavaleiro? Preparamos o lugar com armadilhas para ser absolutamente fatal!"
+044B|7|"Eu não queria fazer isso. Ela me seduziu para tentar te matar! Mesmo agora, não consigo traí-la..."
+044B|8|@Meu amor!@
+044B|9|@Morre com desonra!@
+044B|10|@Toma isto!@
+044B|11|"Olá de novo."
+044B|12|"Meu nome é Shmed. Sou um Cavaleiro de Monitor, ao teu serviço..."
+044B|13|o Teste
+044B|14|adeus
+044B|15|deveres
+044B|16|"Mas tu já sabes!"
+044B|17|"Sou o Cavaleiro encarregado do Teste dos Cavaleiros."
+044B|18|"O Teste acontece aqui, além daquela porta trancada."
+044B|19|"Todos os monitorianos devem passar no Teste antes que lhes seja concedida a Cavalaria."
+044B|20|"O Teste dos Cavaleiros é um desafio que apenas alguém firme de coração, aguçado de mente e forte de braço consegue superar. É especialmente projetado para testar teu poderio, tua rapidez, tua coragem e tua astúcia. Se completares o teste, deverás seguir as instruções das palavras contidas nos pergaminhos que encontrarás. Teu animal totêmico então aparecerá. Mata-o e leva-o de volta à cidade. Cellia usará a pele dele para fazer uma capa para ti. Lucilla cozinhará a carne. Todos os Cavaleiros farão um banquete em tua honra -- se passares no teste."
+044B|21|"É um teste que se deve suportar sozinho, sem companheiros."
+044B|22|@Mas não antes de concluirmos nossa busca, 
+044B|23|!@
+044B|24|"Se desejas fazer o Teste, deves falar com Lord Marsten e obter a permissão dele."
+044B|25|"Tu desejas testar teu valor fazendo o Teste da Cavalaria?"
+044B|26|"Vem ao prédio logo ao sul da entrada do Teste do Cavaleiro. Lá poderei atender-te devidamente antes do teste."
+044B|27|@Adeus.@
+044B|28|@Vejo-te lá...@
+044B|29|"Dize-me, por favor, qual é a senha?"
+044B|30|"Coragem é a Alma da Vida."
+044B|31|"Prepara-te! Se chegares ao outro lado, então todos saberão que és digno de ser um Cavaleiro de Monitor."
+044B|32|"Teus amigos devem esperar por ti aqui."
+044B|33|@Então ele não pode fazer este Teste! Recuso-me a sair!@
+044B|34|"Não posso mudar as regras do Teste. Portanto, não posso admitir-te, forasteiro."
+044B|35|@Adeus.@
+044B|36|@Não poderíamos esperar na taverna da cidade?@
+044B|37|@Claro que não. Esperaremos fielmente por ti aqui, 
+044B|40|"Por enquanto tomarei tuas coisas e as guardarei em segurança. Só te é permitido vestir armadura de couro e não carregar nenhuma outra arma senão uma simples maça quando estiveres fazendo o Teste do Cavaleiro de Monitor."
+044B|43|@Segue-me...@
+044B|44|@Guia-nos avante...@
+044B|45|"Harrumph! Talvez quando tiveres encontrado um pouco de coragem!"
+044B|46|@Segue teu caminho então!@
+044B|47|"Se me encontrares no Local do Teste, poderás fazer o Teste da Cavalaria."
+044B|48|"Segue a Estrada dos Reis ao norte de Monitor, depois pega a trilha que leva para oeste."
+044B|49|"Posso ser encontrado lá todos os dias, do amanhecer até o fim da tarde."
+044B|50|@A caminho, então.@
+044B|51|Podes começar.
+044B|52|Lá vais tu...
+044C|1|"Então, tu me desmascaraste? Pois bem, para o inferno com tudo isso!"
+044C|3|@Olá!@
+044C|4|@Bem-vindo!@
+044C|5|"Gosto incomum, hein? Ouso dizer que sou o único fora da cidade de Fawn que a bebe."
+044C|6|"Eu compartilharia mais contigo, mas acho que não aprecias. Além disso, preciso limpar esta imundície!"
+044C|7|@Que desperdício!@
+044C|8|"Como posso ajudar-te? Meu nome é Simon."
+044C|9|"Como posso ajudar, 
+044C|11|visitantes
+044C|12|deveres
+044C|13|garrafa marrom
+044C|14|vinho estranho
+044C|15|traidor
+044C|16|adeus
+044C|17|"Sou o estalajadeiro de O Soldado Adormecido, a estalagem de Monitor. Se precisares de uma cama, certamente posso acomodar-te."
+044C|18|"Ou, se quiseres acompanhar-me numa garrafa de cerveja, dividirei contigo de bom grado."
+044C|19|cerveja
+044C|20|cama
+044C|22|O Soldado Adormecido
+044C|23|estalajadeiro
+044C|24|"Tenho sido o estalajadeiro de Monitor por -- bem, mais tempo do que gosto de lembrar! Sou provavelmente a pessoa mais velha da cidade. Lembro-me de quando Marsten, nosso atual Lorde de Monitor, não passava de um bebê! Mas não tenho queixas. Tem sido uma boa vida."
+044C|25|vida
+044C|26|"Bem, ninguém pode realmente controlar o próprio destino, não é? Tive minha cota de infortúnio. Aprendi a seguir em frente e tentar esquecer o passado."
+044C|27|o passado
+044C|28|infortúnio
+044C|29|"Infelizmente, há muito tempo, minha jovem esposa foi morta por goblins. Tínhamos nos aventurado pelas estradas para viajar até Fawn. Naquela época eu era um Cavaleiro, e tolamente acreditei que poderia protegê-la sozinho. Fomos emboscados pelas criaturas imundas. Mal escapei com minha própria vida."
+044C|30|"Quando eu era jovem, era um Cavaleiro de Monitor. Suponho que tecnicamente ainda seja. Minha idade impede-me de realizar Missões de Coragem ou sair em patrulha, claro. Passei no Teste da Cavalaria, mas logo depois aconteceu o incidente com os goblins. Receio que não tive mais desejo de batalhar depois daquilo. Escolhi viver tranquilamente e administrar a estalagem."
+044C|31|"É uma estalagem antiga. Tão antiga quanto a própria Monitor. Posso acomodar-te com prazer, se desejares."
+044C|32|"Vivi aqui toda a minha vida. Meus pais foram mortos quando eu era muito jovem. Num ataque goblin, claro. A maioria das mortes costuma ser causada por goblins. Passamos toda a nossa história combatendo essas criaturas."
+044C|33|goblins
+044C|34|"Ninguém sabe onde fica a morada deles. Templar é nosso especialista local em goblins, então deverias falar com ele."
+044C|35|"Desde a morte de Astrid, alguns dizem que há um traidor entre nós -- vendendo nossos segredos aos goblins."
+044C|36|"Tenho minhas próprias suspeitas. Observa bem o Krayg. Ele parece passar muito tempo na floresta em longas caminhadas... sozinho."
+044C|37|"O custo é de 5 monetari por pessoa. Gostarias de um quarto para a noite?"
+044C|38|"Aqui está tua chave."
+044C|39|@Mas não temos dinheiro suficiente...@
+044C|40|"Creio que não tens monetari suficientes. Por favor, volta quando tiveres a quantia adequada."
+044C|41|"Por favor, volta quando tiveres a quantia adequada."
+044C|42|"Noutra ocasião, então."
+044C|43|"Posso dar-te um quarto se vieres à minha estalagem quando eu estiver aberto!"
+044C|44|"Sim, podes beber à vontade da cerveja aqui. Mas tenho especial apreço pela minha própria marca pessoal de cerveja. Queres um gole?"
+044C|45|@Pfffz!@
+044C|47|! Tu estás bem?"
+044C|48|@Que bagunça!@
+044C|49|@Eca!@
+044C|50|@Blerg!@
+044C|51|@Eeehhh!@
+044C|52|@Ohh!@
+044C|53|"Como quiseres, então."
+044C|54|"Os únicos dois visitantes memoráveis que tivemos -- além de ti mesmo -- foram um sábio gordo e uma estudiosa."
+044C|55|estudiosa
+044C|56|sábio gordo
+044C|57|"Ele tinha tamanha curiosidade pelas ruínas antigas. Creio que seguiu Renfry até as Criptas para poder dar uma olhada -- algo lá o fascinou."
+044C|58|"Deverias também falar com Andral, o escultor. Ele e o sábio passaram muitas horas conversando, aqui na estalagem."
+044C|59|"Creio que ele seguiu para nordeste daqui, em direção ao pequeno povoado de Touro Adormecido."
+044C|60|@O nome do homem -- tu te lembras?!@
+044C|61|"Ora, qual era mesmo o nome daquele homem? Era um nome simples, de som desagradável e mesquinho..."
+044C|62|"Batlin, era isso. Ele se autodenominava o Sábio Batlin."
+044C|63|@Encontramos o rastro de Batlin!@
+044C|64|"Ah, e mencionei que ele tinha vários subordinados viajando com ele? Havia um guerreiro, um marinheiro e um homem encapuzado."
+044C|65|homem encapuzado
+044C|66|marinheiro
+044C|67|guerreiro
+044C|68|"Standarr teve um desentendimento com esse guerreiro. Aposto que ele poderia contar-te uma história ou duas sobre ele!"
+044C|69|"Um homem moreno que era chamado de Deadeye. Ele tinha jeito de pirata. Shazzana passou um tempo com ele, pelo que me lembro."
+044C|70|"Notei um cheiro estranho nele... quase como -- enxofre? Eu também juraria que sob o capuz havia chifres em sua cabeça. Mas, não -- isso é tolice. Deve ser algum tipo de truque."
+044C|71|"Ela disse que estava pesquisando a terra e parecia ansiosa para aprender tudo sobre Serpent Isle. Spektor lidou com ela, na maior parte."
+044C|72|"Gwenno! Só pode ter sido Gwenno!"
+044C|73|"Sim, acredito que esse era o nome dela..."
+044C|74|! Que sorte! Encontramos um rastro para seguir! Ah, Gwenno! Tu sabes para onde ela foi daqui, meu senhor?"
+044C|75|"Creio que ela foi para leste, ansiosa para aprender a sabedoria dos Monges de Xenka. Ela zarpou com o Capitão Hawk, rumo a Moonshade e terras além."
+044C|76|"Claro, isso foi antes das Tempestades. Nenhum marinheiro desafiará estas águas perigosas agora."
+044C|77|"Louvada seja a Virtude! Isso significa que ela está viva e bem! Agradeço-te, senhor, pois esta mulher é minha esposa!"
+044C|78|"Mulher muito gentil, ela era, senhor."
+044C|79|"O nome dela era Gwenno. Ela partiu daqui rumo ao leste, ansiosa para aprender a sabedoria dos Monges de Xenka."
+044C|80|@Que sorte! Encontramos um rastro para seguir!@
+044C|81|"Hmmm. Não consigo imaginar... ah sim, lembrei-me. Eu estava dando um passeio naquela área. Devo ter sido descuidado e deixado cair a garrafa."
+044C|82|mudar de assunto
+044C|83|área
+044C|84|Passeio?
+044C|85|"Isso mesmo. Eu estava dando um passeio. Às vezes quero me exercitar e aproveitar o ar fresco."
+044C|86|E os goblins?
+044C|87|Lá tão longe?
+044C|88|"Sim. O que há de errado nisso?"
+044C|89|"O que têm eles? Não me incomodaram. Não podemos deixá-los controlar nossas vidas!"
+044C|90|"É essa a área que eles acreditam ser o ponto de encontro goblin? Não acredito nisso. Nunca vi goblins lá."
+044C|91|"Então tu vais lá com frequência?"
+044C|92|"Er, não, de modo algum. Só quis dizer que não vi nenhum goblin naquela hora."
+044C|93|"Meus instintos dizem que este homem está mentindo, Avatar!"
+044C|94|Tu estás mentindo!
+044C|95|"Então fui desmascarado! Pois bem, para o inferno com tudo isso!!"
+044C|96|"Com prazer! Caíste em si..."
+044C|97|"Os Patrulheiros de Moonshade fazem vinho. Talvez seja de lá que tenha vindo este vinho de que falas."
+044C|98|@Até logo!@
+044C|99|@Volta sempre!@
+044C|100|@Precisas de um quarto?@
+044C|101|@Ótima hospedagem!@
+044C|102|@Descansa teus ossos aqui!@
+044C|103|@Dorme bem aqui!@
+044D|1|@Meu dinheiro...@
+044D|2|@Foi plano dele!@
+044D|3|@Silêncio!@
+044D|4|@Eu te odeio!@
+044D|5|@Acabai com os boatos!@
+044D|6|@Impossível.@
+044D|7|@Preciso anotar isso.@
+044D|8|@Os goblins estão fracos.@
+044D|9|@Tende cautela...@
+044D|10|@Onde estão os goblins?@
+044D|11|@Enviai uma patrulha.@
+044D|12|@Uma tempestade se aproxima.@
+044D|13|@Outra?@
+044D|14|@Não sou ladrão.@
+044D|15|@Claro que não.@
+044D|16|@Pobre Simon...@
+044D|17|@Mas ele era um traidor!@
+044D|18|@Matai Marsten agora!@
+044D|19|@Por que tanta pressa?@
+044D|20|@Não há traidor.@
+044D|21|@Eu discordo.@
+044D|22|@Falta dinheiro.@
+044D|23|"Muito bem, fui desmascarado. Ouve meus segredos, bruto, pois devo confessar tudo com meu último suspiro..."
+044D|24|"Sim, Marsten e eu conspiramos com os goblins -- mas pensávamos em enganá-los no final! Então os Leopardos teriam governado Monitor."
+044D|25|"E fui eu quem roubou do tesouro da cidade, pois precisávamos do dinheiro para adquirir um estoque de armas poderosas -- armas explosivas..."
+044D|26|"O sangue do pai de Cantra pesa em minha alma. Ele tropeçou em nosso segredo, então teve de ser morto. Se nosso segredo não tivesse sido protegido, Marsten teria me matado."
+044D|27|@Saudações, meu senhor.@
+044D|28|@Tu não!@
+044D|29|Sim?
+044D|30|"Minhas ações estão além da moralidade rasa de qualquer tribunal. Nenhuma corte pode me condenar. O único crime do qual sou verdadeiramente culpado é o de ter me deixado capturar."
+044D|31|"Muito bem, fui desmascarado. Não há sentido em negar minha culpa por mais tempo. Fui eu quem roubou o dinheiro do tesouro."
+044D|32|"Eu estava mancomunado com Lord Marsten, que tramava tornar-se Rei de Monitor. Os Ursos e os Lobos teriam ficado impotentes!"
+044D|33|"O pai de Cantra tropeçou em nossa caverna secreta, então teve de ser morto. Se o segredo das armas explosivas tivesse sido revelado, Marsten teria me matado..."
+044D|34|"Sim, como posso ajudar?"
+044D|35|"Sou Spektor, tesoureiro de Monitor."
+044D|36|trocar moedas
+044D|37|deveres
+044D|38|sei do traidor
+044D|39|moedas estranhas
+044D|41|encantador
+044D|42|provas
+044D|43|ladrão
+044D|44|adeus
+044D|45|"Francamente, faço tantas coisas. Sou o tesoureiro de Monitor. Lord Marsten pode ordenar que as coisas sejam feitas, mas eu preciso achar um jeito de pagar por tudo!"
+044D|46|"Cuido dos livros e da papelada, e sou o cambista local. Também recolho e administro os impostos."
+044D|47|"Francamente, não sou grande coisa como lutador, embora eu seja um Cavaleiro."
+044D|48|cavaleiro
+044D|49|impostos
+044D|50|"Nossos lanceiros patrulham as principais estradas que ligam Monitor a Fawn e a Touro Adormecido, e guarnecem as torres de vigia."
+044D|51|"Em tempos melhores, caravanas percorriam essas rotas, e nós cobrávamos uma gorda recompensa dos mercadores ansiosos pela nossa proteção."
+044D|52|"Com o Rei Goblin morto, talvez as estradas voltem a se encher. Mas as tempestades também desencorajam as viagens..."
+044D|53|"Mas agora, os boatos de uma iminente invasão goblin espantaram os viajantes das estradas! Francamente, isso é um absurdo."
+044D|54|invasão
+044D|55|"Os Cavaleiros de Monitor repeliram tais agressões goblins com sucesso no passado e o farão novamente."
+044D|56|"Bem, cumpri meu dever e passei no Teste da Cavalaria aos quinze anos. Mas, francamente, nem todos nasceram para ser Cavaleiros. Eu admito."
+044D|57|"O que eu sou é um intelectual. Outros Cavaleiros podem zombar, mas não me importo. Posso ser um alvo fácil no Campo de Lutas, mas num debate sou mortal!"
+044D|58|"Talvez devesses considerar fazer o Teste da Cavalaria. Não é tão difícil, com o treinamento adequado."
+044D|59|"Nós, cidadãos, somos muito mais gentis contigo quando és um Cavaleiro, em vez de um forasteiro. Desconfiamos de estranhos."
+044D|60|Teste da Cavalaria
+044D|61|"Sim, francamente, é verdade. Mas não gosto de falar sobre isso."
+044D|62|"Alguém em Monitor é um ladrão. Dinheiro está sendo tirado do tesouro. É um mistério."
+044D|63|"Os Ursos acham que os Lobos são responsáveis. E, claro, os Lobos acham que os Ursos são responsáveis. Nós, Leopardos, estamos fazendo o possível para impedi-los de se matarem."
+044D|64|"Por favor, guarda isso contigo. Apenas alguns indivíduos selecionados sabem desse crime. Francamente, não queremos pânico."
+044D|65|francamente
+044D|66|Leopardos
+044D|67|Lobos
+044D|68|Ursos
+044D|69|"Canso-me de todo este sistema. Lobos! Ursos! Leopardos! Por que não podemos ser unidos, em vez de divididos em Comandos?"
+044D|70|"Sou um Leopardo e, francamente, somos os únicos sensatos. Quando um Leopardo como Lord Marsten está no cargo como Lorde de Monitor, as coisas ficam muito mais em... equilíbrio."
+044D|71|"Quanto aos Lobos e aos Ursos, são como crianças. "
+044D|72|"Sim, digo mesmo isso muitas vezes, não digo? Peço desculpas. É um mau hábito. Francamente... er, para falar a verdade, eu devia parar."
+044D|73|"Esteve uma mulher aqui há algum tempo que passou muito tempo no Salão de Monitor, examinando nossa exposição de museu. Muito simpática."
+044D|74|@Para onde ela foi daqui? Tu sabes?@
+044D|75|"Ela partiu daqui para o leste. Para estudar na biblioteca da Ilha dos Monges, pelo que me lembro."
+044D|76|Ilha dos Monges
+044D|77|@Avatar! Precisamos seguir viagem e encontrá-la!@
+044D|78|"Francamente, é um lugar misterioso. Não sei muito a respeito, exceto a lenda de que monges sábios habitam lá."
+044D|79|"O único modo de ir até lá é de navio, mas não há marinheiros aqui -- as tempestades os desencorajaram."
+044D|80|"Talvez pudesses contratar um capitão em Fawn -- que é a cidade dos pescadores -- ou no povoado de Touro Adormecido."
+044D|81|Touro Adormecido
+044D|83|"Fawn é uma cidade costeira cheia de adoradores da beleza. Francamente, acho aquele povo um pouco superficial demais para o meu gosto."
+044D|84|"A estalagem de lá é um estabelecimento muito antigo, construído nos dias anteriores à fundação das Três Cidades. A vila cresceu ao redor da estalagem."
+044D|85|"Como é um entroncamento assim, frequentemente podes encontrar todo tipo de gente interessante lá. E é a ligação direta com a Cidade dos Magos."
+044D|86|Cidade dos Magos
+044D|87|"Um lugar onde nunca serei visto! Desconfio da magia em todas as suas formas."
+044D|88|"Moonshade fica na Ilha do Além, que fica do outro lado do canal a partir de Touro Adormecido. Precisarias de um barco para viajar até lá."
+044D|89|@Talvez pudesses obter um novo livro de magias lá...@
+044D|90|"Na verdade é bem fácil. Não acredites no que os Cavaleiros te disserem. Francamente, se eu consegui passar, qualquer um consegue!"
+044D|91|"Se desejares saber mais, eu sugeriria falar com Caladin. Ele é o instrutor dos jovens candidatos a Cavaleiro."
+044D|92|"Também poderias falar com a pequena Cantra. Ela está se preparando para fazer o Teste no mês que vem, e está cheia de informações."
+044D|93|"O quê!? O que queres dizer? Estás me chamando de traidor? Posso não ser grande coisa como lutador, mas sei me defender!"
+044D|94|@Cuidado!@
+044D|95|"Marsten é o traidor? Isso é incrível demais para acreditar. Tens provas?"
+044D|96|"Preciso ver isso. Posso ver as provas?"
+044D|97|@Eu não as trouxe.@
+044D|98|@Nós não as trouxemos conosco...@
+044D|99|"Então não posso fazer nada por ti. Prova não vista é prova inútil."
+044D|100|"Estudarei estas provas e, se tiveres razão, as levarei diante dos outros Lordes."
+044D|101|"Agora deixa-me, para que eu possa examinar este assunto."
+044D|102|@Deixa-me em paz.@
+044D|103|"Então segue teu caminho! Marsten é o traidor -- que piada!"
+044D|104|@Não desperdices meu tempo...@
+044D|105|"Dá-me tempo, 
+044D|106|! Tais assuntos não se resolvem depressa."
+044D|107|@Mais tempo!@
+044D|108|"Ainda não tenho certeza se podemos confiar em Iolo, aquele teu amigo encantador. Diz a ele que é melhor se comportar o melhor possível. É um aviso amigável."
+044D|109|"Talvez devesses pagar-me, digamos -- uma multa -- sim, uma multa! Isso mesmo. Para pagar pelos delitos desse malandro do Iolo. Afinal, sou o tesoureiro da cidade, como bem sabes. Portanto, seria o mais apropriado."
+044D|110|multa
+044D|111|"Ah, deves estar falando daquele mago rebelde desvairado que foi preso recentemente tentando interromper o funeral de Groat! Creio que disse que seu nome era Iolo. Deverias falar com Lord Marsten. Ele lidou com ele."
+044D|112|"Estarias disposto a pagar uma multa de 30 Monetari?"
+044D|113|"Muito bem. Aqui está a chave da cela do infrator. Diz a ele que se considere sortudo. Raramente a cidade de Monitor é tão indulgente com as transgressões dos outros."
+044D|114|"Tu não tens 30 Monetari! Estás tentando me enganar! Bah!"
+044D|115|"Então! Teu amigo não vale o preço da justiça, hein? Pois que apodreça!"
+044D|116|"As moedas que descreveste são a moeda corrente da cidade de Fawn. Mas onde as terias conseguido, sem viajar até Fawn, não faço ideia!"
+044D|117|Adeus!
+044D|118|Vai em Coragem!
+044E|1|Cavaleiro
+044E|2|@Salve!@
+044E|3|@Saudações.@
+044E|4|"O que desejas de mim, 
+044E|6|"Sou Standarr, o Armeiro. O que desejas de mim?"
+044E|7|peitoral estranho
+044E|9|Missões de Coragem
+044E|11|Elmo de Monitor
+044E|14|adeus
+044E|15|comprar
+044E|16|"Invejo-te a chance de matar Pomdirgun. Espero que o tenhas feito sofrer!"
+044E|17|"Graças a ti por libertares o Elmo de Monitor dos goblins. Mereceste verdadeiramente o título de Cavaleiro Campeão."
+044E|18|"Simon era um espião goblin! Eu jamais teria suspeitado..."
+044E|19|"Antes de ser preso, eu trabalhava para Marsten. Ele era, afinal, o Lorde em exercício de Monitor. Criei um novo tipo de arma para ele. Um pó altamente combustível que explodia ao entrar em contato com o fogo. Deverias manter os olhos abertos para isso. Seria um desastre se caísse nas mãos dos goblins."
+044E|20|"Nós, Cavaleiros, às vezes partimos no que chamamos de Missões de Coragem. Muitas vezes envolvem ir à floresta em incursões contra goblins. Outras vezes envolvem entrar nas profundezas de uma masmorra chamada Furnace. Aquele lugar é tomado por um calor abrasador e muitos monstros vivem lá. Recentemente, um Cavaleiro e bom amigo nosso chamado Pendar partiu numa missão para Furnace em busca de um tesouro do qual ouvira boatos. Ele não retornou, e nos preocupamos com ele e nos perguntamos se algum dia o veremos de novo. Talvez esteja gastando seu tesouro! Ha!"
+044E|21|"Deixa-me dizer-te, no ofício de ferreiro, a pessoa desenvolve os músculos. Não sou nenhum fracote, garanto-te. Mas esse sujeito Brunt que acompanhou o sábio Batlin pela cidade provavelmente conseguiria me erguer com o braço fraco. Não é dos mais brilhantes, repara bem. Mas forte como um touro! Ele me venceu no torneio, mas não por habilidade. Por puro músculo."
+044E|22|"Estarias interessado em comprar ou vender?"
+044E|23|vender
+044E|24|comprar
+044E|25|nada
+044E|26|"Gostarias de comprar armas ou armaduras?"
+044E|27|armaduras
+044E|28|armas
+044E|29|comprar armas
+044E|30|comprar armadura
+044E|31|"Eu compro apenas armaduras, amigo, e não pechincho no preço."
+044E|32|vender armadura
+044E|33|"Noutra ocasião, talvez."
+044E|34|"Volta quando minha loja estiver aberta, e poderemos falar de negócios."
+044E|35|"Reconheço isto! Este é o peitoral ornamental que fiz para Kylista, sacerdotisa de Fawn."
+044E|36|"Conheço bem a feitura de muitos tipos de arma e armadura. É uma pena que não o tenhas contigo. Sem olhar para ele, não posso dizer-te mais nada."
+044E|37|@Fica bem!@
+044E|38|@Adeus!@
+044E|39|@Armaduras?@
+044E|40|@Vendemos as melhores armaduras aqui!@
+044E|41|@Os melhores artigos aqui!@
+044E|42|@As melhores armas de Monitor!@
+044F|1|@Salve, Cavaleiro.@
+044F|2|@Salve.@
+044F|3|@Belo golpe!@
+044F|4|@Boa postura!@
+044F|5|@Eu faria melhor.@
+044F|6|"O que posso fazer por ti? Sou Templar."
+044F|7|"Sim?"
+044F|8|deveres
+044F|9|escova macabra
+044F|10|goblins
+044F|11|garrafa marrom
+044F|13|traidor
+044F|14|adeus
+044F|15|"Uma escova peculiar? Suspeito que já saiba o que é, mas deixa-me ver..."
+044F|16|"Isso é uma escova de cabelo goblin! Feita com os ossos de suas vítimas, ou assim contam as lendas."
+044F|17|"Talvez talhada no fêmur de um dos meus velhos amigos. Um dia, tu ou eu também poderemos virar móveis esquisitos numa cabana goblin!"
+044F|18|artefatos goblins
+044F|19|"Não posso identificar o objeto se não o mostrares para mim. Não vou perder meu tempo fazendo palpites vazios."
+044F|20|"Os goblins têm umas coisas bem estranhas. Joias feitas de ossos humanos. Tambores feitos com pele humana. Muito vidro quebrado. Muito macabro."
+044F|21|"Suspeito que a própria aldeia deles deva estar repleta de tais pequenos pesadelos."
+044F|22|"Eles comem quase qualquer coisa, exceto a própria espécie. Os goblins gostam especialmente de crianças. Tivemos que construir os muros da cidade para impedir que seus batedores roubassem nossos bebês."
+044F|23|"Os goblins consideram as peles dos Gwani grandes troféus -- podes reconhecer um chefe goblin pela pele que ele veste."
+044F|24|"O chefe sempre guarda os artefatos premiados para si. Mas ele precisa trancá-los num lugar seguro, ou seus seguidores os roubarão!"
+044F|25|peles de Gwani
+044F|26|"As peles são tiradas dos Gwani, uma raça de guerreiros ferozes que vivem no extremo norte. Diz-se que são ainda mais cruéis que os goblins."
+044F|27|"O pelo de Gwani oferece grande calor, mas também é valorizado por sua grande beleza -- ele brilha na luz."
+044F|28|"O que tens a ver com isso, forasteiro? Não vês que estou me recuperando de ferimentos?"
+044F|29|"Não desejo gastar minha vitalidade limitada em conversa fiada. Sou um guerreiro, não um escrivão..."
+044F|30|@Com licença...@
+044F|31|"Sou um Cavaleiro de Monitor e membro do Comando do Urso. Também sirvo Lord Marsten como seu conselheiro tático."
+044F|32|conselheiro
+044F|33|Comando do Urso
+044F|34|"Somos de longe o mais forte dos três comandos. A inveja de Serpent Isle."
+044F|35|"Conselheiro para assuntos militares, isto é. Alguns me consideram um especialista em táticas."
+044F|36|"Por exemplo, já notaste que os goblins costumam atacar em padrões? Observando-os, às vezes consigo prever quando e como vão atacar em seguida. Gosto de imaginar como deve ser estar reunidos ao redor das fogueiras de sua aldeia enquanto traçam seus planos contra nós. Quanto melhor eu os compreender, melhor poderei defender contra eles."
+044F|37|mudar de assunto
+044F|38|como
+044F|39|quando
+044F|40|padrões
+044F|41|"Mas não devo falar dessas coisas com um forasteiro. Tu poderias ser um espião deles..."
+044F|42|"São criaturas de hábito, sem dúvida. Se conheces os costumes deles, então tens o conhecimento para derrotá-los."
+044F|43|"Eles sempre montam seus acampamentos de viagem no mesmo padrão. A cabana do chefe é a maior, e fica no centro."
+044F|44|"Cada dia termina numa farra de bebedeira, e então os festeiros exaustos cambaleiam até suas cabanas e dormem até muito depois do amanhecer."
+044F|45|"Ao atacar um acampamento goblin, golpeia pela manhã, logo quando o sol está nascendo. É quando há menos guardas, e a chance de sucesso é maior."
+044F|46|"Os goblins parecem não gostar do sol, e o momento favorito deles para atacar os inimigos é exatamente depois que o sol se pôs para a noite. Muitas vezes exércitos goblins marcharam até a borda de uma cidade ou acampamento e esperaram até o anoitecer. Frequentemente esses cercos duravam a noite inteira."
+044F|47|"Os goblins não praticam nenhum tipo sofisticado de estratégia ou tática militar. Na maioria das vezes contam com o puro número, bem como com o medo que inspiram nos corações de homens e mulheres."
+044F|48|"O que mais desejas de mim?"
+044F|49|"É uma guerra sangrenta a que estamos travando. O fato de eu estar vivo hoje, falando contigo, é um milagre."
+044F|50|"Os goblins são criaturas imundas, mas fascinantes. São mais inteligentes do que se pensaria. De um modo bestial, claro."
+044F|51|"Se ao menos eu pudesse falar com o general deles, Pomdirgun! Imagina como deve ser aquela mente -- tão calculista, tão incisiva, contudo tão inteiramente desumana."
+044F|52|"Talvez na minha próxima vida eu o veja novamente. Mas não por um período prolongado de tempo, espero."
+044F|54|milagre
+044F|55|guerra
+044F|56|"Temos combatido os malditos goblins desde que nossos antepassados desembarcaram nestas praias. Esta cidade foi construída sobre o local de uma aldeia goblin."
+044F|57|"Agora que recuperaste o Elmo de Monitor das mãos demoníacas deles, a balança pendeu novamente a nosso favor."
+044F|58|"Como anseio pelo dia em que os goblins tiverem sido exterminados desta terra!"
+044F|59|"Havia um certo equilíbrio, até a emboscada à patrulha de Astrid. Como Cavaleira Campeã, ela usava o Elmo de Monitor, e agora os goblins o têm."
+044F|60|"O poder do Elmo não pode ser subestimado! Com ele, Pomdirgun pode novamente reunir a Horda Goblin e invadir as terras dos Homens."
+044F|61|"De algum modo, precisamos recuperar o Elmo!"
+044F|62|antepassados
+044F|63|"A maior batalha das guerras goblins ocorreu nos dias em que Gurnordir era Rei dos Goblins."
+044F|64|"Ele era o goblin mais poderoso que já viveu, e liderou a Horda Goblin na invasão que colocou a própria Monitor sob cerco."
+044F|65|"Os goblins invadiram os muros e abriram caminho lutando para dentro da cidade. Contudo, os Ursos os cercaram, e Gurnordir foi enfim morto."
+044F|66|"De seu corpo morto foi tomado o Elmo da Coragem, e suas cinzas estão consagradas no Teste do Cavaleiro."
+044F|67|cinzas
+044F|68|Elmo da Coragem
+044F|69|"Agora o chamamos de Elmo de Monitor, e é usado pelo Cavaleiro Campeão. Mas ele veio primeiro dos goblins."
+044F|70|"De onde veio antes que pusessem as mãos nele, ninguém sabe dizer."
+044F|71|"O Elmo tem poderes místicos, que acreditamos deverem-se a estar imbuído da essência da Coragem."
+044F|72|"Como Renfry pode te dizer, nós monitorianos temos uma reverência especial pelas Cinzas dos Mortos."
+044F|73|"Quando um Cavaleiro morre, seu corpo deve ser trazido de volta a Monitor para cremação. As cinzas são então colocadas nas Criptas."
+044F|74|"No caso de Gurnordir, suas cinzas têm um poder estranho. Como todas as cinzas, estão imbuídas da essência do ser vivo."
+044F|75|"Como viste, as cinzas são usadas no clímax do Teste da Cavalaria. De algum modo, elas têm o poder de invocar o animal totêmico de cada um."
+044F|76|"No clímax do Teste da Cavalaria, mistura-se o próprio sangue com as Cinzas de Gurnordir."
+044F|77|"Por um processo místico, isso faz com que o próprio animal totêmico apareça. Assim, revela-se a qual Comando pertences."
+044F|78|"Envergonha-me dizer que sou o único sobrevivente da emboscada à patrulha de Astrid. Os goblins me deixaram para morrer, mas eu estava apenas atordoado."
+044F|79|"Havia uma pilha de corpos onde Astrid estivera lutando por último, mas o corpo dela não estava lá. É óbvio para mim que a levaram viva."
+044F|80|"Consegui alcançar o Teste do Cavaleiro, onde Shmed me deu abrigo e mandou chamar Harnna para enfaixar minhas feridas. Quando eu me recuperar, irei para lá novamente!"
+044F|81|emboscada
+044F|82|viva
+044F|84|"Um goblin transformou-se magicamente num homem e se escondeu entre nós como Simon. Espantoso! Um dia teremos que aprender o segredo de como conseguiram realizar tal coisa."
+044F|85|"Foi como se soubessem nossos planos! Estavam de tocaia em nosso caminho e caíram sobre nós em instantes. Que carnificina!"
+044F|86|"Entristece-me dizer isso, mas deve haver um traidor em Monitor. Alguém deve ter revelado nossos planos aos goblins."
+044F|87|"Como Urso, sei que nosso Comando é inocente. Caladin tem muitos defeitos, mas ser traiçoeiro não é um deles."
+044F|88|"O traidor é um Lobo ou um Leopardo. Talvez se perguntares por aí, encontres pistas neste mistério."
+044F|89|Leopardo
+044F|90|Lobo
+044F|91|"Os Lobos têm sido desleais a Monitor desde que Brendann assumiu o comando. Ele gostaria que guardássemos as estradas, e não a própria cidade!"
+044F|92|"Se alguém é o espião, deve ser Krayg. Ele está frequentemente na floresta, sozinho -- e nunca traz espólios nem prisioneiros."
+044F|93|"O que pode estar fazendo? Diz que tem uma velha lesão, mas é apenas um covarde chorão."
+044F|94|"Marsten, o líder do Comando do Leopardo, governa oficialmente a cidade e está com as mãos cheias. Não só há os goblins com que se preocupar, mas também um ladrão roubando dinheiro do tesouro. Spektor, seu braço direito, também é responsável por isso. Escusado dizer que isso deixou as coisas desagradáveis entre os comandos ultimamente."
+044F|95|"Ela foi a maior Cavaleira ao lado de quem já tive a honra de lutar. Levar adiante seu estandarte é um desafio ao qual me dedicarei pelo resto da minha vida."
+044F|96|"Ser capturado vivo pelos goblins é um destino muito pior do que ser morto por eles no campo de batalha. Sobreviventes contam histórias horripilantes de tortura, mutilação e coisas das quais eu nem deveria falar."
+044F|97|"Com Pomdirgun morto, aqueles goblins perversos serão muito mais fáceis de derrotar. O cérebro maligno dele era constantemente capaz de criar estratégias que nos confundiam. Tu nos prestaste um grande serviço e eu te agradeço."
+044F|98|"Ele é o líder goblin -- um rei ou um chefe, dependendo de como se traduz a língua goblin."
+044F|99|"Pomdirgun afirma ser descendente direto de Gurnordir. Tendo-o ouvido nos amaldiçoar no campo de batalha, sei que ele fala nossa língua -- um grande feito para uma daquelas criaturas."
+044F|100|"Que estranho! Tu nunca encontrarias uma garrafa intacta num acampamento goblin -- as criaturas têm prazer em quebrar vidro. Seus impulsos bárbaros são muito fortes."
+044F|101|"Isto deve ter sido deixado por um Homem. Enfim -- provas para identificar nosso traidor!"
+044F|102|"Uma garrafa tão incomum... Talvez Lucilla possa identificá-la para ti."
+044F|103|"Deves perguntar para ver se alguém consegue identificar esta garrafa."
+044F|104|"Ele era um Cavaleiro de Monitor com quem tive uma altercação. Ele aceitava subornos, e quando meu amigo o acusou disso, Argus o matou no Campo de Lutas."
+044F|105|"Então houve um grande clamor, pois a honra do Campo de Lutas estava em jogo! Os Lobos queriam proteger Argus, mas os Ursos queriam justiça!"
+044F|106|"Pouco depois, Argus deixou a cidade. Ele devia ser culpado, ou teria ficado para provar sua inocência."
+044F|107|@Adeus!@
+044F|108|@Vigilância!@
+0450|1|@Salve!@
+0450|2|"Alto! Quem és tu e qual é teu assunto?"
+0450|3|Quem deseja saber?
+0450|4|Eu sou 
+0450|5|Eu sou o Avatar
+0450|6|"Quem? Nunca ouvi falar de ti."
+0450|7|"Entendo."
+0450|8|Quem quer saber?
+0450|9|"Quem faz as perguntas aqui sou eu."
+0450|10|"Outro forasteiro! Muito suspeito. Não tem havido muitos viajantes ultimamente."
+0450|11|forasteiros
+0450|12|abrir o portão
+0450|13|"O que é agora?"
+0450|14|deveres
+0450|15|nome
+0450|16|portão
+0450|17|traidor
+0450|20|adeus
+0450|21|"Tu mataste o pior inimigo que Monitor já enfrentou! Certamente o dia da morte dele será motivo de celebração por muitos anos vindouros. Tens meus agradecimentos, e os agradecimentos de toda Monitor."
+0450|22|"Talvez agora que Simon foi exposto como espião goblin a cidade fique segura de novo. Por outro lado, tenho a sensação de que enquanto houver um goblin vivo em algum lugar do mundo, nunca estaremos verdadeiramente seguros."
+0450|23|"Tu me confundiste com alguém que perde tempo com conversa fiada, 
+0450|25|"Se há um traidor, sem dúvida Lord Marsten o desmascarará. Enquanto isso, farei meu dever."
+0450|26|"És amigo ou inimigo?"
+0450|27|inimigo
+0450|28|amigo
+0450|29|"Não sei se és amigo... Vou deixar-te entrar, mas deverás ter uma escolta até falares com Lord Marsten."
+0450|30|"Podes encontrá-lo no Crematório, lamentando pelos mortos. Segue a estrada para o norte."
+0450|31|"Lembra-te, estaremos de olho em ti!"
+0450|32|@Lanceiros!@
+0450|33|"Então certamente não te deixarei entrar."
+0450|34|@Vai embora!@
+0450|35|"As Tempestades Coloridas e os goblins têm mantido a maioria das pessoas longe das estradas, por isso é incomum ver forasteiros em Monitor."
+0450|36|goblins
+0450|37|tempestades
+0450|38|"Suspeito, na verdade..."
+0450|39|"Talvez estejas mancomunado com o encantador que se materializou no centro da cidade! Nós o prendemos imediatamente."
+0450|40|"Mas o tumulto interrompeu as cerimônias fúnebres."
+0450|41|funeral
+0450|42|encantador
+0450|43|"Não viste a tempestade que passou por aqui tão recentemente? Até um Cavaleiro precisa se esconder da fúria da Natureza!"
+0450|44|"Notaste os relâmpagos? Vêm em muitas cores, e têm propriedades mágicas sinistras!"
+0450|45|"Sim, é um portão mesmo. E bem forte. Para repelir qualquer inimigo que ouse tentar romper estes muros." *"Suponho que queres que eu o opere. Como se eu não tivesse nada para fazer..."
+0450|46|"Mostras um interesse incomum por este homem. Fala com Lord Marsten. Não te direi mais nada sobre o assunto."
+0450|47|"É um caso triste. Uma de nossas patrulhas foi emboscada, e os goblins mataram quase todos! Apenas Templar sobreviveu para voltar."
+0450|48|"Pior ainda, a patrulha era liderada pela Cavaleira Campeã, e ela continua desaparecida. Devemos presumir que foi morta, e o Elmo de Monitor tomado!"
+0450|49|Elmo de Monitor
+0450|50|Cavaleiro Campeão
+0450|51|"Estamos perdidos sem Astrid, pois ela era uma Guerreira dentre Guerreiros!"
+0450|52|"Apenas o Cavaleiro mais bravo pode ser o Campeão de Monitor. Competimos constantemente pelo título, e isso nos mantém em forma para enfrentar as hordas goblins."
+0450|53|"Astrid era única entre nós, pois manteve o título por quase três anos. No norte, dizem que as mulheres são fracas, mas não em Monitor!"
+0450|54|"O Elmo é mais do que simbólico. Sim, o Cavaleiro Campeão o usa. Mas ele representa algo!"
+0450|55|"Outrora foi propriedade do chefe goblin que quase conquistou Monitor!"
+0450|56|"Agora que eles o têm de novo, estamos em graves apuros."
+0450|57|"Já que o trouxeste de volta, Monitor certamente jamais cairá."
+0450|58|"Sou Flicken, e sou um Cavaleiro de Monitor. Pertenco ao Comando do Urso."
+0450|59|"Somos todos Cavaleiros aqui. Se não és um Cavaleiro de Monitor, então não pertences a Monitor!"
+0450|60|Comando
+0450|61|Leopardos
+0450|62|Lobos
+0450|63|Ursos
+0450|64|"Os Cavaleiros de Monitor são organizados em três clãs, que são chamados de Comandos."
+0450|65|"Os Ursos são a elite, mas também há os Lobos e os Leopardos. Podes nos distinguir por nossas tatuagens."
+0450|66|"Se algum dia te tornares um Cavaleiro de Monitor, reza para que as Cinzas de Gurnordir te proclamem um Cavaleiro dos Ursos!"
+0450|67|Cinzas de Gurnordir
+0450|68|"Somos o mais forte dos Comandos. Os goblins jamais quebrarão esta cidade, enquanto estivermos aqui para guarnecer os muros!"
+0450|69|"Eu provavelmente não deveria falar de assuntos sagrados com forasteiros, mas é verdade que as Cinzas dos Mortos são santas."
+0450|70|"Se quiseres saber mais, fala com Caladin ou Marsten -- eles lidam com forasteiros."
+0450|71|"Bah! Se dependesse deles, os Lobos desperdiçariam todos os nossos homens defendendo as estradas e deixariam Monitor indefesa!"
+0450|72|"O líder deles, Brendann, é um libertino. Passar tempo demais com mulheres levianas faz mal a um guerreiro -- grava minhas palavras!"
+0450|73|"Ninguém sabe mais o que os Leopardos representam! Marsten costumava ser forte e viril, mas agora governa a cidade de sua escrivaninha."
+0450|74|"Quanto a Spektor, ele preferiria pegar uma pena do que uma espada. Com líderes assim, como podem os Leopardos valer grande coisa!"
+0450|75|governante
+0450|76|"Com Marsten na prisão, os Leopardos precisam ser restaurados ao que outrora foram! Mas Shazzana é uma tigresa... ela vai endireitar as coisas."
+0450|77|"Monitor não tem Rei nem Rainha -- não acreditamos em tais coisas, e deixamos nossa antiga terra natal para escapar de um tirano que pensava o contrário."
+0450|78|"Os Lordes dos Comandos se revezam governando Monitor. Atualmente, Marsten tem esse dever. No ano que vem será Caladin, depois disso teremos que sofrer um ano sob o jugo de Brendann."
+0450|79|"Sou o Chefe dos Lanceiros, e meu posto é o Portão Sudoeste. A tarefa dos Lanceiros de Monitor é guarnecer os muros da cidade e vigiar por goblins."
+0450|80|"Criaturas imundas! São a praga da nossa existência. Estamos em guerra com os goblins, e temos estado por muitas gerações. Se não fosse pelos Lanceiros patrulhando as estradas, nunca se poderia viajar a lugar algum!"
+0450|81|viajar
+0450|82|estradas
+0450|83|"Não sabes nada?! Ora, nós monitorianos reconstruímos as antigas estradas reais e acrescentamos novas trilhas e atalhos."
+0450|84|"Cada um de nossos Comandos fornece os homens para guardar as Torres que protegem as rotas comerciais."
+0450|85|"Mas é tudo tolice! A Torre de Fawn foi conquistada, e os goblins não vão parar por aí!"
+0450|86|"Por que alguém se daria ao trabalho de ir a qualquer lugar além de Monitor? Aqui é onde a Coragem prospera -- lá fora, reina a frivolidade..."
+0450|87|"Moonshade não passa de uma cidade de magos. Quem precisa de magia? Ela empalidece diante de uma espada bem afiada."
+0450|88|"Quanto a Fawn, o lugar é obcecado por costumes estranhos. E eles adoram a Beleza -- ora, como pode isso se comparar à Coragem?"
+0450|89|"Não te surpreendas se a maioria das pessoas não falar contigo! Como não és um Cavaleiro de Monitor, não pertences a este lugar."
+0450|90|"Apenas os mais bravos dentre os bravos podem ser membros da nossa comunidade!"
+0450|91|@Obrigado.@
+0450|92|@Coragem!@
+0496|1|@Protegei as estradas!@
+0496|2|@Protegei a cidade!@
+0496|3|@Devemos encerrar!@
+0496|4|@O Rei Goblin está morto!@
+0496|5|@Vida longa ao Avatar!@
+0496|6|@Os goblins estão vindo!@
+0496|7|@Então devemos atacar.@
+0496|8|@As tempestades pioram.@
+0496|9|@Nada podemos fazer.@
+0496|10|@Quem é o ladrão?@
+0496|11|@Não olheis para mim!@
+0496|12|@Simon era o traidor!@
+0496|13|@Alegro-me com sua morte...@
+0496|14|@Executai Marsten!@
+0496|15|@Devemos considerar...@
+0496|16|@Há um traidor.@
+0496|17|@Difícil de acreditar.@
+0496|18|@Os Ursos estão errados!@
+0496|19|@Finalmente!@
+0496|20|@Saudações, senhor.@
+0496|21|@Olá.@
+0496|22|"Sou Brendann, forasteiro."
+0496|23|"Sou Brendann. Eu te conheci no Salão de Banquetes."
+0496|24|"E tu és a criatura mais bela que já vi."
+0496|25|"Então nos encontramos de novo, 
+0496|27|"E tua tatuagem te deixa ainda mais desejável do que antes, 
+0496|28|deveres
+0496|29|incursão goblin
+0496|30|quero duelar
+0496|31|traidor
+0496|32|sei do traidor
+0496|33|meias
+0496|35|Bem-vindo aos Lobos
+0496|37|garrafa marrom
+0496|38|Elmo de Monitor
+0496|39|adeus
+0496|40|"Como reconquistaste o elmo de Monitor, és verdadeiramente digno do título de Cavaleiro Campeão de Monitor. Eu te saúdo!"
+0496|41|mudar de assunto
+0496|42|"De que falaremos?"
+0496|43|"Que raciocínio claro, 
+0496|44|! Agora compreendo a sabedoria do Teste da Cavalaria, quando te proclamou membro do nosso Comando."
+0496|45|"Certamente isso prova a inocência de Krayg, pois ele não é homem de beber."
+0496|46|"É certamente uma garrafa singular, diferente das garrafas comuns de cerveja."
+0496|47|"Se eu fosse tu, levaria isso a Luther e o confrontaria. Sempre suspeitei dele, e um beberrão como ele bem poderia deixar cair uma garrafa na floresta!"
+0496|48|"Talvez alguém pudesse identificar a garrafa, se a mostrases por aí. Lucilla, na taverna, talvez a reconheça."
+0496|49|"Uma bela mulher, mas não sei mais nada sobre ela. Simon seria a pessoa certa a perguntar sobre os forasteiros que passam pela cidade."
+0496|50|"É bom contar contigo entre nós, 
+0496|51|. Mais uma vez, parabéns por receberes tua Cavalaria."
+0496|52|"Sou o líder do Comando do Lobo. Como todos os Lobos, sou um guerreiro tanto de astúcia quanto de força."
+0496|53|"Ora, ouso dizer que sou o cavaleiro mais capaz de toda Monitor... Exceto tu, Cavaleiro Campeão. Agora que conquistaste inegavelmente essa honra, as damas certamente se derreterão por ti!"
+0496|54|"Quando eu recuperar o Elmo de Monitor dos goblins, então minha proeza será conhecida por todos, e me tornarei o próximo Cavaleiro Campeão de Monitor!"
+0496|55|"Então a glória será minha. E as damas realmente se derreterão por mim!"
+0496|56|"Mas eu não deveria estar falando contigo até que te tornes um Cavaleiro de Monitor. Fala com Marsten sobre isso."
+0496|57|damas
+0496|58|Cavaleiro Campeão
+0496|59|astúcia
+0496|60|Lobos
+0496|61|"Os Lobos são os lutadores mais sagazes de Monitor. Somos rápidos, silenciosos e mortais. Somos especialistas em rastrear e caçar nossa presa, e quando atacamos -- nada pode nos resistir. Um dia toda Serpent Isle pertencerá a Monitor, e será por causa do Comando do Lobo!"
+0496|63|"Não vejo por que ficamos aqui no sul! Sem dúvida, o clima é mais quente aqui, mas todo o continente está ao nosso alcance! Os Ursos apenas querem se esconder aqui e estagnar. E os Leopardos não têm ambição nenhuma!"
+0496|64|Leopardos
+0496|65|Ursos
+0496|66|"Acredito que um deles é um traidor! Ouviste que a patrulha deles foi emboscada na Torre de Fawn? Nossa querida Cavaleira Campeã foi morta por goblins naquela batalha."
+0496|67|"Ela podia ser uma Ursa, mas era bela..."
+0496|68|"Mas, er, tu és ainda mais bela, 
+0496|69|"A patrulha foi traída. E quem poderia saber os planos? Ora, outro Urso, claro!"
+0496|70|"As acusações contra Krayg são odiosas. Só porque um homem é diferente não faz dele um criminoso! Ele não é o traidor."
+0496|71|"Então Krayg te contou sobre um ponto de encontro secreto na floresta? De toda forma, investiga! Certamente encontrarás provas lá para condenar o traidor."
+0496|72|"Ainda não consigo acreditar que Marsten trairia a cidade inteira para os goblins. Ainda assim, tuas provas são muito convincentes..."
+0496|73|"E Marsten certamente precisaria de um cúmplice para seus feitos malignos. Parece que esse é o papel que Spektor escolheu desempenhar neste trágico pequeno drama."
+0496|74|"Não me surpreenderia descobrir que um dos Ursos foi traidor ao próprio Comando! Observa de perto as ações de Luther. Ele não é confiável. É um fanfarrão e um bufão. Ele acha que será o próximo Cavaleiro Campeão. Mas nunca me venceu!"
+0496|75|Campo de Lutas
+0496|77|Lydia era traidora?
+0496|78|Shmed era traidor?
+0496|79|"Acho difícil acreditar que qualquer membro do meu Comando pudesse ser um traidor de Monitor."
+0496|80|"Como ela poderia trair a patrulha? Ela era uma tatuadora, não uma guerreira..."
+0496|81|"Não, Luther ainda é o suspeito mais provável. Continua tua busca para encontrar o traidor, meu amigo. Como teu comandante, eu ordeno."
+0496|82|"Não finjo saber o que aconteceu na Masmorra da Cavalaria, mas parece mais feitiçaria do que travessura goblin."
+0496|83|"Tu tens inimigos na Cidade dos Magos, 
+0496|84|? Tu já foste a Moonshade?"
+0496|85|"Lord Marsten pode querer que acreditemos que o traidor foi pego, mas eu não acredito."
+0496|86|"Como um favor a mim, por favor continua procurando pelo espião. Certamente, provas conclusivas aparecerão cedo ou tarde..."
+0496|87|"Ele pode ser um Urso, mas age como um porco! Ha!"
+0496|88|"Se estiveres com vontade de uma escaramuça, ficarei feliz em te encontrar lá no Campo de Lutas. Costumo dar lições de combate, ensinando a golpear rápido. Estou lá todos os dias às três horas. Tu pareces capaz de aguentar alguns assaltos!"
+0496|89|"E se me encontrares em meu quartel na próxima meia-noite, eu te mostrarei outro jeito de treinar..."
+0496|90|"Meu quarto fica na esquina da Rua Kosric com a Rua Roland, de frente para o Campo de Lutas."
+0496|91|"Ah, eles são aceitáveis. Pelo menos nos escutam e tentam ver nosso ponto de vista. Já é hora de dispensarmos a noção de 'todos-por-um e um-por-todos' e adotarmos o conceito de -- que vença o melhor Cavaleiro!"
+0496|92|"Furtividade e astúcia são atributos primordiais de um lutador. Os Lobos são especialistas nisso. Ser perseguido e capturado por uma patrulha Lobo seria uma morte terrível, porém totalmente honrosa."
+0496|93|"E um grande campeão tu és, também. Um verdadeiro orgulho para o Comando do Lobo."
+0496|94|"Não apenas extirpaste o impostor em nosso meio, como mataste nosso antigo inimigo Pomdirgun, o Rei Goblin. Um dia serás tema de lendas, certamente! Teu lugar na história de Monitor está assegurado."
+0496|95|"Astrid era uma mulher brava. Mas o próximo Cavaleiro Campeão serei eu."
+0496|96|"A menos que, minha cara, tu mesma reivindiques o título."
+0496|97|"Nenhuma das damas em Monitor é tão bela quanto tu! Quando contemplo teus lindos traços, não me lembro mais de que tive relações com quase todas as mulheres desta cidade."
+0496|98|"Quais eram os nomes delas? Lydia, Lucilla, Shazzana, Cellia... e não vês a semelhança entre mim e a jovem Cantra? Mas eu não deveria falar disso..."
+0496|99|"Bem, elas nada significam para mim agora que estás em minha vida."
+0496|100|"Ah, as damas de Monitor. Todas são governadas por suas próprias paixões particulares."
+0496|101|"Lydia, Lucilla, Shazzana, Cellia, Harnna..."
+0496|107|"Lydia era uma mulher estranha, bela mas perigosa."
+0496|108|"Ela é uma moça fogosa, aquela! Tem um belo temperamento e é muito opiniosa."
+0496|109|"Dizem que a irmã dela era ainda mais bela, mas os feiticeiros a levaram para a cidade deles. Seria certamente uma experiência conhecê-la, disso tenho certeza!"
+0496|110|"Ela é bem namoradeira, aquela. Uma verdadeira provocadora, se entendes o que quero dizer. Bem atraente, e divertida, também.
+0496|111|"Talvez possas apreciar a companhia dela?"
+0496|112|"Para falar a verdade, acredito que ela deva estar interessada em outra pessoa. Um caso secreto e tórrido, talvez? Ora, quem poderia ser o amante dela? Não faço ideia."
+0496|113|"Agora que Astrid está morta, Shazzana deseja profundamente ser a nova Cavaleira Campeã de Monitor. Isso não é lá uma grande revelação, claro. Qualquer um de nós acolheria tal honra com prazer."
+0496|114|"Ela é mais quieta. Ainda assim, não é imune à vida muitas vezes solitária de um cavaleiro de Monitor."
+0496|115|"A pele dela é lisa e macia. Mais fina que qualquer juba ou couro luxuoso que encontrarás na loja dela, garanto-te... Harrumph, desculpa-me!"
+0496|116|"Ela agora é viúva, e tem uma bela filha."
+0496|117|"Hoje em dia, ela fica na dela e mexe com magia, consegues imaginar? Hah!"
+0496|118|"Espero que Cantra possa ser encontrada. Os goblins devem tê-la levado -- eles comem crianças, como sabes."
+0496|119|"Se queres dizer o que penso que queres dizer, por favor, encontra-me em meu quartel hoje à noite."
+0496|120|"Tua incursão ao acampamento goblin e a recuperação do Elmo de Monitor viverão para sempre em nossa história. Astrid está vingada!"
+0496|121|"Tu planejas atacar o acampamento goblin? Temo que seja perigoso demais, 
+0496|122|. Melhor deixar isso para guerreiros mais experientes."
+0496|123|Com licença!
+0496|124|Eu irei!
+0496|125|"Bem, se é assim que te sentes... Vai tu. Prova teu valor! Vai em frente!"
+0496|126|"Sentirei tua falta se não voltares..."
+0496|127|"Templar é o especialista nos goblins. Talvez consideres buscar o conselho dele, antes de arriscares tua vida."
+0496|128|"Aha! Eu sempre soube que aquele bufão do Luther era o criminoso. Aqueles Ursos vão cantar outra música agora!"
+0496|129|"Mas tu tens provas?"
+0496|130|@Encontrei provas no acampamento goblin.@
+0496|131|@Encontramos provas entre os goblins. Documentos assinados pelo traidor!@
+0496|132|"Posso ver?"
+0496|133|@Aqui estão os pergaminhos.@
+0496|134|@Aqui está.@
+0496|135|"Mas isto não é o que eu esperava..."
+0496|136|"Isto é prova de que Lord Marsten esteve conspirando com os goblins! Aquele bode velho!"
+0496|137|"Ele planejou destruir os Lobos! E os Ursos! E fazer-se Rei da cidade!"
+0496|138|"Lord Marsten era o traidor, e aquele verme do Spektor o ajudou! A morte seria bondosa demais para eles!"
+0496|139|"Parece que Marsten procurou poupar a vida de Astrid, mas falhou com ela assim como traiu sua masculinidade."
+0496|140|"Marsten procurou trair a Torre do Touro! Devemos agir rápido para avisar a Torre."
+0496|141|"Agradeço-te por me mostrares este documento. A justiça será feita. Podes ficar com este documento se quiseres."
+0496|142|"Agradeço-te por me mostrares estes documentos. A justiça será feita. Podes ficar com estes documentos se quiseres."
+0496|143|"Não te preocupes -- prenderemos esses vermes!"
+0496|144|"Não te preocupes -- verei pessoalmente que Marsten seja caçado como o cão que é."
+0496|145|@Lanceiros!@
+0496|146|@Sim, lorde!@
+0496|147|"Não te preocupes, 
+0496|148|! Ordenarei aos lanceiros que prendam os traidores!"
+0496|149|! Ordenarei aos lanceiros que prendam o traidor!"
+0496|150|@Eu não trouxe.@
+0496|151|@Nós não trouxemos conosco.@
+0496|152|"Até que tragas provas, ninguém acreditará em nós..."
+0496|153|@Traz provas!@
+0496|154|"Ha! Suponho que ouviste falar da minha reputação como uma espécie de mulherengo. Puramente imerecida, garanto-te. Tentarei responder às tuas perguntas."
+0496|155|"Uma maga usaria meias como as que descobriste entre teus pertences."
+0496|156|"Deves estar com as meias que descobriste entre teus pertences? Se não estás com elas, não posso te dizer nada sobre elas."
+0496|157|"As meias que tiraste de Shmed foram feitas na cidade de Fawn."
+0496|158|"Se garantires pelo comportamento futuro do teu amigo, então o deixarei livre."
+0496|159|"Muito bem. Fica de olho nele. Não queremos gente aparecendo e sumindo da nossa cidade como ele fez!"
+0496|160|"Aqui está a chave da cela do teu amigo. Solta-o."
+0496|161|"Então ele deve permanecer em sua cela."
+0496|162|"Eu já te dei a chave da cela do teu amigo!"
+0496|163|"Perdeste a chave que te dei?"
+0496|164|"Muito bem. Toma então esta cópia. E não percas esta!"
+0496|165|"Ótimo. Eu detestaria que a tivesses perdido..."
+0496|166|@Adeus@
+0496|167|@Até esta noite!@
+0496|168|@Belas pernas...@
+0496|169|@Sê astuto!@

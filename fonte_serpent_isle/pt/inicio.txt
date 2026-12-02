@@ -1,0 +1,19 @@
+01D1|1|"Espera, marinheiro! Vou te cantar a única canção do meu coração... Receio que seja uma canção triste..."
+01D1|2|"É uma pena, uma pena dolorida,"
+01D1|3|"Que eu cante meu amor sem resposta na vida."
+01D1|4|"Pois perdi minha dama, meu amor,"
+01D1|5|"E vou procurá-la, sim, procurá-la,"
+01D1|6|"Até mesmo entre as estrelas, onde for."
+01D1|7|"Gwenno, consegues me ouvir? Gwenno, minha querida,"
+01D1|8|"Tem coragem, pois teu amado Iolo está aqui, minha vida!"
+01D1|9|@Que triste...@
+01D1|10|@Que melodia contagiante...@
+01D1|11|"Por favor, liberta teu velho amigo! Houve um terrível engano,
+01D1|12|!"
+01D1|13|"Aquela tempestade me trouxe para esta cidade esquisita. Como sou forasteiro, me prenderam. Dizem que sou um feiticeiro!"
+01D1|14|"Fala com Lord Marsten e consegue minha liberdade! Sei que não vais me abandonar..."
+01D1|15|"Avatar! Por favor, liberta teu velho amigo! Agora que o Marsten está preso, fala com o Brendann e consegue minha liberdade!"
+01D1|16|@Volta logo...@
+01D1|17|@Estão todos bem?@
+01D1|18|@O que aconteceu?@
+01D1|19|@Avatar!@

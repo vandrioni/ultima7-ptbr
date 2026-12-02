@@ -1,0 +1,56 @@
+Glossario da traducao do Serpent Isle (mesmos termos do Black Gate, mais os novos)
+
+Tratamento: "thou/thee" = tu/te/ti (como no Black Gate); "ye/you" (plural) = vós.
+Nomes de pessoas e lugares ficam como no original (Monitor, Fawn, Moonshade, Serpent Isle), salvo os
+nomes descritivos de estabelecimentos e acidentes geograficos, que sao traduzidos.
+
+Opcoes de dialogo (chaves) comuns
+  bye = adeus
+  name = nome
+  job = ofício
+  join = entrar no grupo
+  leave = sair do grupo
+  buy = comprar
+  sell = vender
+  train / training = treinar / treinamento
+  food = comida
+  drink = bebida
+  room = quarto
+  magic = magia
+  belongings = pertences
+  X's whereabouts = onde está X
+
+Termos do Black Gate (manter)
+  Fellowship = Irmandade
+  Black Gate = Portal Negro
+  the Guardian = o Guardião
+  Lord British = Lord British
+  Britannia = Britannia
+  Avatar = Avatar
+  Virtues = Virtudes
+  gargoyle = gárgula
+  healer = curandeiro
+  Moonstone = Pedra da Lua
+
+Termos do Serpent Isle
+  Serpent Isle = Serpent Isle
+  Serpent Pillars = Pilares da Serpente
+  Ophidian = Ofidiano
+  Knights of Monitor / Knight = Cavaleiros de Monitor / cavaleiro
+  Test of Knighthood = Teste da Cavalaria
+  Pikeman / Pikemen = lanceiro / lanceiros
+  Mages of Moonshade / MageLord = Magos de Moonshade / Lorde Mago
+  Mage / Sorcerer / Sorceress = mago / feiticeiro / feiticeira
+  the Canton = o Cantão
+  Mountains of Freedom / Freedom = Montanhas da Liberdade / Liberdade
+  Monk Isle / monks = Ilha dos Monges / monges
+  Sleeping Bull (estalagem) = Touro Adormecido
+  Blue Boar Inn = Estalagem do Javali Azul
+  Great Hierophant = Grande Hierofante
+  Order / Chaos / Balance = Ordem / Caos / Equilíbrio
+  Banes of Chaos = Flagelos do Caos
+  Wall of Lights = Muralha de Luzes
+  Serpent's Fang / Tooth / Jawbone = Presa / Dente / Mandíbula da Serpente
+  Goblin = goblin
+  the Void = o Vazio
+  Sands of Time = Areias do Tempo

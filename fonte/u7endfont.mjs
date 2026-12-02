@@ -3,14 +3,22 @@
 // estilo: letra de uma cor so, contorno escuro em volta e sombra de 1 pixel para a direita e para baixo.
 // O acento vai acima do contorno da letra (o quadro cresce para cima); a cedilha, embaixo.
 // Grava patch\endgame.dat: copia do ENDGAME.DAT com as duas fontes trocadas (o Exult le o patch no lugar).
-// Uso: node u7endfont.mjs
+// Serve tambem para outros arquivos IFF com fontes do mesmo desenho, como o INTRO.DAT do Serpent Isle (fonte 14,
+// SIINTRO_FONT: legendas da introducao e do final):
+// Uso: node u7endfont.mjs                                  (Black Gate: STATIC\ENDGAME.DAT, fontes 4 e 5)
+//      node u7endfont.mjs <pasta do jogo> <ARQUIVO.DAT> <fontes separadas por virgula>
+//      ex.: node u7endfont.mjs ..\..\Ultima_7_-_Serpent_Isle_Plus_Addon-IND INTRO.DAT 14
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const AQUI = path.dirname(fileURLToPath(import.meta.url)), JOGO = path.resolve(AQUI, '..');
-const orig = fs.readFileSync(path.join(JOGO, 'STATIC', 'ENDGAME.DAT'));
-if (orig.toString('latin1', 0, 4) !== 'FORM' || orig.toString('latin1', 8, 12) !== 'ENDG') throw new Error('ENDGAME.DAT diferente do esperado');
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const JOGO = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(AQUI, '..');
+const ARQ = process.argv[3] || 'ENDGAME.DAT';
+const FONTES = process.argv[4] ? process.argv[4].split(',').map(Number) : [4, 5];
+const orig = fs.readFileSync(path.join(JOGO, 'STATIC', ARQ));
+const TIPO = orig.toString('latin1', 8, 12);
+if (orig.toString('latin1', 0, 4) !== 'FORM') throw new Error(ARQ + ' nao e um arquivo IFF');
 
 // pedacos do IFF: id (4), tamanho (4, big-endian), dados (nome de 8 bytes + conteudo), alinhamento par
 const pedacos = [];
@@ -71,9 +79,25 @@ const TABELA = [
 ];
 const FORMAS = { agudo: ['..X', '.X.'], grave: ['X..', '.X.'], circ: ['.X.', 'X.X'], til: ['.X.X', 'X.X.'] };
 
+// --manter-altura: nenhuma letra passa da altura original da fonte (o Exult calcula a altura da linha pelas
+// letras; no Serpent Isle, legendas mais altas deixavam restos na tela). As maiusculas acentuadas perdem 2 linhas
+// para o acento caber, e o que passar do limite (a borda de cima do acento, o pe da cedilha) e cortado.
+const MANTER = process.argv.includes('--manter-altura');
+function baixar(px, n) { // tira n linhas espalhadas da letra; o que esta acima de cada linha tirada desce
+  const ys = [...px.keys()].map(k => XY(k)[1]), topo = Math.min(...ys), alt = Math.max(...ys) - topo + 1;
+  const tirar = new Set(); for (let i = 1; i <= n; i++) tirar.add(topo + Math.floor(i * alt / (n + 1)));
+  const r = new Map();
+  for (const [k, v] of px) { const [x, y] = XY(k); if (tirar.has(y)) continue; r.set(K(x, y + [...tirar].filter(t => t > y).length), v); }
+  return r;
+}
 function acentuar(fonte, baseCh, acento, contorno, cor) {
   const b = fonte[baseCh.charCodeAt(0)];
   const g = { xr: b.xr, xl: b.xl, ya: b.ya, yb: b.yb, px: new Map(b.px) };
+  const topoMin = Math.min(...[...fonte[111].px.keys()].map(k => XY(k)[1]));
+  if (MANTER && acento !== 'cedilha') {
+    const topoLetra = Math.min(...[...g.px.keys()].map(k => XY(k)[1]));
+    if (topoLetra < topoMin) g.px = baixar(g.px, topoMin - topoLetra);
+  }
   if (baseCh === 'i') { // tira o pingo: tudo acima do topo do contorno do "o"
     const topoO = Math.min(...[...fonte[111].px.keys()].map(k => XY(k)[1]));
     for (const k of [...g.px.keys()]) if (XY(k)[1] < topoO + 1) g.px.delete(k);
@@ -98,11 +122,16 @@ function acentuar(fonte, baseCh, acento, contorno, cor) {
     if ((dx === 2 || dy === 2) && (dx < 0 || dy < 0)) continue;
     const k = K(x + dx, y + dy); if (!g.px.has(k)) g.px.set(k, contorno);
   }
+  if (MANTER) {
+    const A = Math.max(...fonte.map(f => f.ya)), B = Math.max(...fonte.map(f => f.yb));
+    for (const k of [...g.px.keys()]) { const y = XY(k)[1]; if (y < -A || y > B) g.px.delete(k); }
+    g.ya = Math.min(g.ya, A); g.yb = Math.min(g.yb, B);
+  }
   return g;
 }
 
 let trocas = 0;
-for (const indice of [4, 5]) {
+for (const indice of FONTES) {
   const pc = pedacos[indice];
   if (pc.id !== 'FONT') throw new Error('pedaco ' + indice + ' nao e fonte');
   const nome = pc.dados.subarray(0, 8), fonte = lerForma(pc.dados.subarray(8));
@@ -120,12 +149,13 @@ for (const indice of [4, 5]) {
   console.log(`fonte ${indice}: letra ${cor.toString(16)}, contorno ${contorno.toString(16)}, ${TABELA.length} acentuadas`);
 }
 
-const corpo = [Buffer.from('ENDG', 'latin1')];
+const corpo = [Buffer.from(TIPO, 'latin1')];
 for (const pc of pedacos) {
   const c = Buffer.alloc(8); c.write(pc.id, 0, 'latin1'); c.writeUInt32BE(pc.dados.length, 4);
   corpo.push(c, pc.dados); if (pc.dados.length & 1) corpo.push(Buffer.alloc(1));
 }
 const resto = Buffer.concat(corpo), cab = Buffer.alloc(8); cab.write('FORM', 0, 'latin1'); cab.writeUInt32BE(resto.length, 4);
-const saida = path.join(JOGO, 'patch', 'endgame.dat');
+fs.mkdirSync(path.join(JOGO, 'patch'), { recursive: true });
+const saida = path.join(JOGO, 'patch', ARQ.toLowerCase());
 fs.writeFileSync(saida, Buffer.concat([cab, resto]));
-console.log('patch/endgame.dat gravado (' + trocas + ' fontes com acentos)');
+console.log('patch/' + ARQ.toLowerCase() + ' gravado (' + trocas + ' fontes com acentos)');

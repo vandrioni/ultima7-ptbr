@@ -1,0 +1,957 @@
+0856|1|@Atacai-o!@
+0856|2|@Lor glak!@
+0856|3|@Ska ska krak!@
+0856|4|@Grik!@
+0857|1|"Tu tens mais de um! Quantos estás disposto a vender?"
+0857|2|"Ficarei com o teu Coração de Pedra e te darei 
+0857|3| guilders por ele..."
+0857|4|"Pronto. Feito!"
+0857|5|"Ficarei com os teus 
+0857|6| Corações de Pedra e te darei 
+0857|7| guilders por eles..."
+0857|8|"Mas disseste que venderias o Coração de Pedra!"
+0858|1|invisibilidade
+0858|2|proteção
+0858|3|despertar
+0858|4|antídoto
+0858|5|luz
+0858|6|cura
+0858|7|sono
+0858|8|nada
+0858|9|"Mais tarde então, 
+0858|11|"Serão 
+0858|12| guilders. Se dormes mal, esta é a solução perfeita, 
+0858|13|"Aceitas?"
+0858|14|"Vendo minhas poções de cura por 
+0858|15| guilders cada."
+0858|16|"O que te parece?"
+0858|17|"Eu te venderei uma poção de iluminação pelo preço justo de 
+0858|18| guilders."
+0858|19|"Concordas?"
+0858|21| guilders é um preço baixo a pagar se precisas remover venenos do teu corpo, 
+0858|22|"O preço é aceitável?"
+0858|23|"Esta poção, claro, despertará qualquer um... ou qualquer coisa... do sono mais profundo. 
+0858|24| guilders é o preço."
+0858|25|"O preço te parece aceitável, 
+0858|27|"Posso te vender isto por 
+0858|28| guilders. A eficácia desta poção é garantida, 
+0858|30|"Concordas, 
+0858|31|"Nem preciso dizer que esta é uma poção muito útil, 
+0858|33| guilders é um excelente preço, modéstia à parte."
+0858|34|"O que dizes?"
+0858|35|"Quantas gostarias?"
+0858|36|"Boa sorte com tua compra, 
+0858|37|"Tuas mãos estão cheias, 
+0858|38|@Mas 
+0858|39|, não temos os guilders para comprar isto.@
+0858|40|"Não dou minha mercadoria de graça!"
+0858|41|"Sinto muito, mas não tens guilders suficientes para comprar isto!"
+0858|42|"Desejas fazer outra compra?"
+0859|1|coração de verme
+0859|2|cinza
+0859|3|seda de aranha
+0859|4|alho
+0859|5|mandrágora
+0859|6|pérolas negras
+0859|7|nada
+0859|8|"Como desejares, 
+0859|10|"Minhas pérolas negras são procuradas por toda Serpent Isle por sua potência. Certamente 
+0859|11| guilders é um preço justo?"
+0859|12|"Aceitas?"
+0859|14| guilders cada por uma raiz de mandrágora, que é um excelente reagente para feitiços poderosos."
+0859|15|"Achas este preço aceitável?"
+0859|16|"Pelo preço justo de 
+0859|17| guilders, posso te vender alho muito eficaz para lançar feitiços."
+0859|18|"Concordas?"
+0859|19| guilders pela seda fiada mais fina que podes encontrar, 
+0859|20|"O preço é aceitável?"
+0859|21|"Fiz grandes esforços para conseguir as cinzas da própria Furnace! 
+0859|22| guilders é o preço pedido."
+0859|23|"Aceitas este preço?"
+0859|24|"Ah, estes corações de verme são preciosíssimos, 
+0859|25|, e nem preciso dizer que são muito difíceis de obter! Peço 
+0859|26| guilders cada por estas belas joias."
+0859|27|"O que achas, 
+0859|29|"Quantos gostarias?"
+0859|30|"Boa sorte com tua compra, 
+0859|31|"Creio que tuas mãos estão cheias, 
+0859|33|@Mas 
+0859|34|, não temos os guilders para comprar isto.@
+0859|35|"Ah... parece que tua bolsa está vazia, 
+0859|36|"Não dou minha mercadoria de graça! Não tens os guilders para comprar isto!"
+0859|37|"Desejas fazer outra compra?"
+085A|1|Espada de Vidro
+085A|2|Virotes Mágicos
+085A|3|Espada da Defesa
+085A|4|Machado Mágico
+085A|5|Botas Mágicas
+085A|6|Perneiras Mágicas
+085A|7|nada
+085A|8|"Passa por aqui novamente, 
+085A|10|"Bem, para alguém guerreiro como tu, suponho que perneiras mágicas serão úteis. Vendo-te um par por 
+085A|11| guilders."
+085A|12|"Vais comprar?"
+085A|13|"Hmmm... um par de botas mágicas te protegerá muito bem. Ofereço um par por 
+085A|14|"Vais levar?"
+085A|15|"Não me lembro quem encantou meus machados mágicos, mas asseguro-te que são muito bem feitos! Posso te vender um por 
+085A|16|"Concordas?"
+085A|17|"Ah, escolheste o que considero a arma suprema para quem nasceu guerreiro! A Espada da Defesa te protegerá tão bem quanto uma armadura de placas, mas sem o peso e o incômodo. Posso te vender uma por 
+085A|18|"Aceitas o preço?"
+085A|19|"Pelo baixo custo de 
+085A|20| guilders posso te vender dez virotes mágicos. São mais precisos e muito mais mortais do que os comuns."
+085A|21|"O preço é aceitável?"
+085A|22|virotes mágicos, em pacotes de dez,
+085A|23|"Alguns dizem que a Espada de Vidro é a arma mais mortal que se pode almejar empunhar. Não sei ao certo, mas podes ter certeza de que é letal ao extremo. Por 
+085A|24| guilders ela é tua."
+085A|25|"Aceitas este preço?"
+085A|26|"Talvez noutra hora, 
+085A|27|"Quantos 
+085A|28| gostarias?"
+085A|29|"Boa sorte com tua compra, 
+085A|30|"Tuas mãos estão cheias, 
+085A|32|@Mas 
+085A|33|, não temos os guilders para comprar isto.@
+085A|34|"Não dou minha mercadoria de graça!"
+085A|35|"Sinto muito, mas não tens guilders suficientes para comprar isto!"
+085A|36|"Desejas mais alguma coisa?"
+085B|1|pechinchar
+085B|2|não
+085B|3|sim
+085B|4|"Nunca vou me recuperar desta vergonha, se contares a alguém..."
+085B|5|"É raro encontrar alguém que negocie tão bem quanto tu..."
+085B|6|"Quem me dera ter mais estoque, para poder fazer um negócio melhor!"
+085B|7|"Só ofereço a melhor mercadoria pelos preços mais justos!"
+085B|8|"Seria melhor para mim dizer a todos que roubaste isto de mim!"
+085B|9|"Eu quase poderia suspeitar que me enfeitiçaste..."
+085B|10|"Acho que nós dois fizemos um bom negócio, 
+085B|12|"Negociar contigo é muito desafiador, 
+085B|13|"Não há muitos outros que vendam tais coisas, 
+085B|14|"És um ótimo freguês... Volta quando quiseres!"
+085B|15|"Que a fortuna te favoreça, 
+085B|17|"Se eu tivesse mais estoque, 
+085B|18|, eu poderia te oferecer um preço melhor. "
+085B|19|"Concordas com o preço de 
+085B|20| guilders, 
+085B|22|"Tu concordaste! Não pensei que voltarias atrás na tua palavra!"
+085B|23|"É assim que o Avatar negocia?"
+085B|24|"Farei questão de informar o Conselho sobre tua negociação desleal, 
+085B|25|"Eu disse que 
+085B|26| era minha oferta final. Aceitas?"
+085B|28| guilders é minha oferta final. É pegar ou largar..."
+085B|29|"Nenhum dos Magos gosta de barganhar como tu... Que tal 
+085B|30| guilders?"
+085B|31|"És um oponente digno! Concordas com 
+085B|32| guilders?"
+085B|33|"Ofereço-te 
+085B|34| guilders. Aceitas?"
+085B|35|"Tenho tão pouco para vender agora... Talvez 
+085B|36|"Deixa-me pensar... 
+085B|37|"Como hei de viver! 
+085B|38|"Não posso de forma alguma aceitar menos de 
+085B|39| guilders!"
+085B|40|"O que dizes a isto?"
+085B|41|"Oferta e procura... 
+085B|42| guilders, nem um a menos."
+085B|43|"Não sou o tolo que todos pensam que sou. Não aceitarei menos de 
+085B|44| guilders."
+085B|45|"Eu preferiria suportar as Montanhas da Liberdade! 
+085B|46| guilders é o que ofereço."
+085B|47|"Não sou uma criança para ser enganado assim! 
+085B|48| guilders, e nem um a menos!"
+085B|49|"Se eu aceitasse um preço desses, teria de fechar minha loja e começar a mendigar!"
+085B|50| guilders é minha posição firme."
+085E|1|bolo de mel
+085E|2|cordeiro assado
+085E|3|linguiça
+085E|4|peixe
+085E|5|carne seca
+085E|6|nada
+085E|7|Minha Senhora
+085E|8|Meu Senhor
+085E|9|"Então, pelo que tens apetite, 
+085E|11|"Talvez noutra hora, então."
+085E|12|Aceitas?
+085E|13|Queres um pouco?
+085E|14|Pagarias tal valor?
+085E|15|, concordas?
+085E|16|, este é um preço que podes pagar?
+085E|17|"Receio que o preço seja 
+085E|18| guilders por duas tiras de carne seca... pois são tempos terríveis e tudo mais."
+085E|20|carne seca, em tiras duplas,
+085E|21|"Ninguém prepara peixe melhor do que minha Petra!"
+085E|22|"O jantar custa 
+085E|23| guilders, mas se eu não fosse um estalajadeiro tão honesto cobraria mais e faria fortuna!"
+085E|24|jantar de peixe
+085E|25|"A linguiça da Petra é muito boa. 
+085E|26| guilders é o meu preço."
+085E|27|linguiça
+085E|28|"Pessoalmente, 
+085E|29|, esta é a minha refeição favorita que a Petra prepara! 
+085E|30| guilders é o que eu cobro."
+085E|31|cordeiro assado
+085E|32| guilders te comprarão o bolo de mel mais doce que já provaste."
+085E|33|bolo de mel
+085E|34|"Quantas porções de 
+085E|35| gostarias?"
+085E|36|"Tenho certeza de que vais apreciar tua refeição, 
+085E|37|."
+085E|38|"Creio que não consegues carregar tanta comida, 
+085E|39|@Mas 
+085E|40|, não temos os guilders para pagar por isto.@
+085E|41|"Bem, odeio te ver passar fome, mas Petra e eu não podemos nos dar ao luxo de te alimentar de graça. Sinto muito, 
+085E|42|"Não tens guilders suficientes para isso!"
+085E|43|"Gostarias de mais alguma coisa?"
+085F|1|cerveja
+085F|2|hidromel
+085F|3|vinho
+085F|4|nada
+085F|5|"Então, pelo que tens sede, 
+085F|7|"Lembra-te de que estas mercadorias estarão aqui quando voltares!"
+085F|8|"Preciso cobrar a quantia salgada de 
+085F|9| guilders, considerando o terrível estado do comércio com o continente. Este é um preço que podes pagar?"
+085F|10|garrafas de vinho
+085F|11|"Temos uma bebida deliciosa para ti, suavemente adocicada com o mel de abelhas criadas nas terras altas das montanhas."
+085F|12|"Certamente por 
+085F|13| guilders, aceitarás um pouco?"
+085F|14|garrafas de hidromel
+085F|15|"Esta cerveja é fraca, importada do continente, mas ainda assim preciso cobrar 
+085F|16| guilders por ela. Pagarias tal valor?"
+085F|17|garrafas de cerveja
+085F|18|"Quantas 
+085F|19| gostarias?"
+085F|20|"Saúde, 
+085F|22|"Não devias viajar tão carregado -- não acho que consigas carregar as garrafas que desejas!"
+085F|23|@Mas 
+085F|24|, faltam-nos fundos adequados!@
+085F|25|"Então não vais beber aqui!"
+085F|26|"Não tens os guilders para me pagar!"
+085F|27|"Gostarias de mais alguma coisa?"
+0860|1|pechinchar
+0860|2|não
+0860|3|sim
+0860|4|"Por favor, não menciones isto à Petra -- ela nunca me perdoaria por baixar meus preços assim."
+0860|5|"Por este preço, é melhor eu vender a estalagem e ir morar numa cabana! Negocias duro, 
+0860|7|"Não acredito que me venceste na pechincha desse jeito..."
+0860|8|"Estás velho demais para ser estalajadeiro, Rocco! Tua mente está ficando mole, como uma fruta passada."
+0860|9|"Não é verdade..."
+0860|10|"Nossos preços são justos aqui no Javali Azul, não?"
+0860|11|"Ontem não me terias encontrado num humor tão generoso assim. Eu passaria fome se vendesse mercadorias por esse preço todos os dias!"
+0860|12|"Tens língua afiada para negociar, meu amigo. Lembra-me quando eu tinha tua idade..."
+0860|13|moça
+0860|14|rapaz
+0860|15|"Já consideraste mudar de ocupação? Vou me aposentar um dia, e talvez alguém como tu, jovem 
+0860|16|, tenha interesse em administrar uma estalagem..."
+0860|17|dela
+0860|18|dele
+0860|19|@Creio que não, estalajadeiro. O Avatar não é de deixar crescer mato sob os pés 
+0860|20|.@
+0860|21|"Muito justo, modéstia à parte."
+0860|22|"Não ficarei rico com fregueses como tu..."
+0860|23|"E deixa-me lembrar que servimos com um sorriso por aqui. É por isso que a Estalagem do Javali Azul é famosa por estas bandas."
+0860|24|"Fizeste de mim um homem feliz, 
+0860|25|"És uma bênção para esta estalagem, tu e teus companheiros!"
+0860|26|"Em tempos como estes, preciso cobrar preços altos ou fechar..."
+0860|27|"Combinamos o preço de 
+0860|28| guilders, 
+0860|30|"O quê? Pensei que tínhamos um acordo."
+0860|31|"Então vai-te embora -- não tenho tempo para joguinhos."
+0860|32|"Achas que sou tolo, para discutir comigo e depois mudar de ideia? Vou espalhar a notícia sobre ti nesta cidade, espera e verás!"
+0860|33|"Olha, 
+0860|34|, eu disse que 
+0860|35| era minha oferta final. Aceitas?"
+0860|36|"Muito bem. 
+0860|37| guilders é minha oferta final."
+0860|38|"Agrada-me fazer negócios com uma alma tão digna. Que tal 
+0860|39| guilders?"
+0860|40|"Que o Espírito da Verdade ilumine teu caminho, caro amigo. Então, combinamos 
+0860|41| guilders?"
+0860|42|"Meu preço é 
+0860|43| guilders -- um preço especial para meu bom amigo, se posso te chamar de amigo. Aceitas?"
+0860|44|"Estes são tempos difíceis, e os suprimentos são escassos... 
+0860|45|"Não tenho certeza... Talvez 
+0860|46|"Mas preciso ganhar o suficiente para pagar os reparos desta estalagem, que tem muitas correntes de ar no inverno... Talvez 
+0860|47|"Petra, vem cá ouvir isto! O freguês está zombando de mim!"
+0860|48|@Não podemos de modo algum aceitar menos de 
+0860|49| guilders.@
+0860|51| guilders é o mínimo que posso aceitar."
+0860|52|"O que dizes a isto?"
+0860|53|"Mas as tempestades cortaram o contato com o continente, e meus custos estão disparando! Certamente vês que não posso baixar de 
+0860|54| guilders."
+0860|55|"Não estás falando com um tolo, 
+0860|56|. Mereço no mínimo 
+0860|57|"Eu preferiria ser devorado por ratos a aceitar uma oferta tão miserável. Meu preço anterior se mantém, em 
+0860|58|"Deves pensar que sou surdo, cego e estúpido para aceitar um negócio desses. 
+0860|59| guilders, e nem um a menos!"
+0860|60|"Ora, se eu aceitasse um preço desses, teria de desmontar a Petra em sucata e vendê-la para fechar as contas!"
+0860|61|"Esta pessoa é um grosseirão, minha querida. Joga o tolo porta afora."
+0860|62| guilders é minha posição."
+0861|1|"Tenho muitos itens em minha posse que podem te ajudar. Gostarias de recebê-los?"
+0861|2|"Aqui estão."
+0861|3|"Teus companheiros terão de te ajudar a carregar algumas destas coisas."
+0861|4|"Estás sobrecarregado como uma mula de carga!"
+0861|5|"Como não consegues carregar estes 
+0861|6| itens restantes, eles ficarão aos teus pés."
+0861|7|"Como não tens espaço suficiente para este último item, ele ficará aos teus pés."
+0861|8|"Se é isso que queres, que assim seja."
+0863|1|"Estou carregando muitos itens, alguns dos quais podem te ser úteis. Gostarias de tê-los de volta?"
+0863|2|"Aqui estão."
+0863|3|"Teus amigos terão de ajudar a carregar estas coisas."
+0863|4|"Como não consegues carregar estes 
+0863|5| itens restantes, vou colocá-los aos teus pés."
+0863|6|"Como não tens espaço suficiente para este último item, vou colocá-lo aos teus pés."
+0863|7|"Se mudares de ideia, basta voltar e pedir novamente."
+0864|1|"Obrigado, Avatar! Obrigado por me devolver o Pente da Beleza. Toma esta chave..."
+0864|2|"...E vai até o canto sudeste da Sala do Trono. Procura a parede ilusória -- ela revelará o caminho para o tesouro que procuras."
+0864|3|"A chave te permitirá abrir o portão da Sala do Tesouro. A armadura que te prometi está guardada lá."
+0864|4|@Mil agradecimentos!@
+0864|5|@Estou restaurado!@
+0865|1|"Para trocar moedas, cobro uma pequena taxa sobre o dinheiro trocado. Concordas?"
+0865|2|"Quais moedas desejas?"
+0865|3|Moedas de Ouro
+0865|4|Filari
+0865|5|Guilders
+0865|6|Monetari
+0865|7|"O que desejas trocar por monetari?"
+0865|8|Nada
+0865|9|"Não devias desperdiçar meu tempo assim! Sou um homem ocupado!"
+0865|10|"Posso te dar 1 monetari para cada 3 guilders que tiveres."
+0865|11|"Posso te dar 1 monetari para cada 4 filari que tiveres."
+0865|12|"Posso te dar 1 monetari para cada 2 moedas de ouro que tiveres."
+0865|13|"Concordas com minha cotação?"
+0865|14|"Que quantidade de 
+0865|15| gostarias de trocar?"
+0865|16|"Por favor, decide-te!"
+0865|17|"Deves oferecer pelo menos 
+0865|19| para trocar por 
+0865|21|"Minha taxa te deixará sem nada!"
+0865|22|"Receberei 
+0865|23| e te darei 
+0865|24| Monetari, descontando minha taxa de 
+0865|25| Monetari, resultando na quantia final de 
+0865|26| Monetari entregue a ti."
+0865|27|"As moedas são tuas!"
+0865|28|"Não tens 
+0865|29|"Não encontrarás cotações melhores..."
+0865|30|"Qual moeda desejas trocar por guilders?"
+0865|31|"Posso te dar 3 guilders para cada 1 monetari que tiveres."
+0865|32|"Posso te dar 3 guilders para cada 4 filari que tiveres."
+0865|33|"Posso te dar 3 guilders para cada 2 moedas de ouro que tiveres."
+0865|34|Guilder
+0865|35| Guilders, descontando minha taxa de 
+0865|36|, resultando na quantia final de 
+0865|37| entregue a ti."
+0865|38|"Qual moeda desejas trocar por filari?"
+0865|39|"Posso te dar 4 filari para cada 1 monetari que tiveres."
+0865|40|"Posso te dar 4 filari para cada 3 guilders que tiveres."
+0865|41|"Posso te dar 2 filari para cada 1 moeda de ouro que tiveres."
+0865|42|Moeda de Ouro
+0865|43| Filari, descontando minha taxa de 
+0865|44| Filari, resultando na quantia final de 
+0865|45| Filari entregue a ti."
+0865|46|"Qual moeda desejas trocar por ouro?"
+0865|47|"Posso te dar 2 moedas de ouro para cada 1 monetari que tiveres."
+0865|48|"Posso te dar 2 moedas de ouro para cada 3 guilders que tiveres."
+0865|49|"Posso te dar 1 moeda de ouro para cada 2 filari que tiveres."
+0865|50|Pepitas de Ouro
+0865|51|"Posso te dar 20 moedas de ouro para cada 1 pepita de ouro que tiveres."
+0865|52| Moedas de Ouro, descontando minha taxa de 
+0865|53|"Desejas trocar mais moedas?"
+0865|54|"Não encontrarás outros cambistas com uma taxa tão baixa quanto a minha!"
+0866|1|amigo
+0866|2|forasteiro
+0866|3|elmo com crista
+0866|4|elmo grande
+0866|5|escudo com espinhos
+0866|6|manoplas
+0866|7|perneiras de placas
+0866|8|perneiras de malha
+0866|9|armadura de placas
+0866|10|cota de malha
+0866|11|armadura de escamas
+0866|12|nada
+0866|13|Minha Senhora
+0866|14|Meu Amigo
+0866|15|"O que desejas comprar, 
+0866|17|"Talvez noutra hora, 
+0866|19|Aceitas?
+0866|20|Pagarias meu preço?
+0866|21|Achas o preço razoável?
+0866|22|, concordas?
+0866|23|, o preço é aceitável?
+0866|24|"
+0866|25| monetari é um preço baixo por uma armadura de escamas resistente, meu amigo."
+0866|26|trajes de armadura de escamas
+0866|27|"Se levas o combate a sério, então devias comprar a melhor cota de malha encontrada em Monitor. Cobro 
+0866|28| monetari por um camisão de cota de malha."
+0866|29|trajes de cota de malha
+0866|30|"Ah, armadura de placas é a melhor armadura que um cavaleiro poderia pedir, 
+0866|31|. Vender-te-ei um traje por 
+0866|32| monetari."
+0866|33|trajes de armadura de placas
+0866|34|"Posso te vender perneiras de malha por 
+0866|35|pares de perneiras de malha
+0866|36|"Perneiras de placas protegerão tuas pernas muito bem, 
+0866|37|. Vender-te-ei um par por 
+0866|38|pares de perneiras de placas
+0866|39|"Um par de manoplas custa 
+0866|40|pares de manoplas
+0866|41|"Uma excelente escolha, amigo! O escudo com espinhos pode ser usado a curta distância para surpreender teu inimigo. 
+0866|42| monetari é um preço baixo a pagar por um destes escudos."
+0866|43|escudos com espinhos
+0866|44|"Não é nada extravagante, mas cumpre bem o seu propósito. Posso te vender um elmo grande por 
+0866|45|elmos grandes
+0866|46|"A maioria dos Cavaleiros de Monitor prefere o elmo grande, mas o elmo com crista não obstrui tanto a tua visão. Cobro 
+0866|47| monetari por um."
+0866|48|elmos com crista
+0866|49|"Quantos 
+0866|50| gostarias?"
+0866|51|"Foi um prazer, 
+0866|52|! Aproveita tua compra!"
+0866|53|, tuas mãos estão cheias!"
+0866|54|@Mas 
+0866|55|, não temos os monetari para comprar isto.@
+0866|56|"Se não podes pagar, por favor, sai!"
+0866|57|"Não tens monetari suficientes para comprar isto..."
+0866|58|"Desejas comprar mais armaduras?"
+0867|1|amigo
+0867|2|forasteiro
+0867|3|virotes
+0867|4|besta
+0867|5|alabarda
+0867|6|machado de duas mãos
+0867|7|espada de duas mãos
+0867|8|espada
+0867|9|flechas
+0867|10|arco
+0867|11|estrela-da-manhã
+0867|12|lança
+0867|13|nada
+0867|14|Minha Senhora
+0867|15|Meu Senhor
+0867|16|"Qual arma gostarias de comprar?"
+0867|17|"Talvez noutra hora, 
+0867|19|Aceitas?
+0867|20|Pagarias meu preço?
+0867|21|Achas o preço razoável?
+0867|22|Concordas?
+0867|23|O preço é aceitável?
+0867|24|"Minhas lanças podem estripar um goblin tão bem quanto uma espada. Cobro 
+0867|25| monetari por uma."
+0867|27|lança
+0867|28|"Um verdadeiro Cavaleiro possui uma seleção de armas para escolher. Esta é uma arma excelente. A estrela-da-manhã custa 
+0867|29| monetari."
+0867|30|estrela-da-manhã
+0867|31|"Eu te venderei um arco por 
+0867|32| monetari. Embora a maioria dos Cavaleiros não carregue estas armas, acho que se deve estar sempre preparado, não?"
+0867|33|arco
+0867|34|"Posso te vender 20 flechas por 
+0867|35|flechas, em feixes de 20,
+0867|36| monetari pelas espadas mais afiadas de toda Serpent Isle! Muitas das minhas lâminas já foram banhadas em sangue de goblin, meu amigo."
+0867|37|espada
+0867|38|"Uma excelente escolha, meu amigo! Terás uma vantagem decisiva em combate com esta lâmina! 
+0867|39| monetari é o que cobro."
+0867|40|espada de duas mãos
+0867|41|"Não muito sutil, mas um goblin entende o teu argumento mesmo assim, não? Posso te vender um ótimo machado de duas mãos por 
+0867|42|machado de duas mãos
+0867|43|"Minhas alabardas não são nada extravagantes, mas são baratas e cumprem bem o papel. Posso te vender uma por 
+0867|44|alabarda
+0867|45|"Bestas não são as armas mais dignas de um Cavaleiro, mas são deveras úteis. Por 
+0867|46| monetari te venderei uma."
+0867|47|besta
+0867|48|"Pelo custo de 
+0867|49| monetari posso te vender 20 virotes."
+0867|50|virotes, em feixes de 20,
+0867|51|"Quantas unidades de 
+0867|52| gostarias?"
+0867|53|"Foi um prazer, amigo! Aproveita tua compra!"
+0867|54|, tuas mãos estão cheias!"
+0867|55|@Mas 
+0867|56|, não temos os monetari para comprar isto.@
+0867|57|"Se não podes pagar, por favor, sai!"
+0867|58|"Não tens monetari suficientes para comprar isto!"
+0867|59|"Desejas comprar mais armas?"
+0868|1|amigo
+0868|2|forasteiro
+0868|3|Meu Amigo
+0868|4|Minha Senhora
+0868|5|"Estou interessado apenas em comprar armaduras de placas, cota de malha ou de escamas, perneiras de placas ou de malha, e elmos grandes ou com crista."
+0868|6|nada
+0868|7|armadura de escamas
+0868|8|cota de malha
+0868|9|armadura de placas
+0868|10|perneiras de malha
+0868|11|perneiras de placas
+0868|12|elmo grande
+0868|13|elmo com crista
+0868|14|"O que desejas vender, amigo?"
+0868|15|"Como desejares."
+0868|16|Aceitas?
+0868|17|Vendes pelo meu preço?
+0868|18|Achas o preço razoável?
+0868|19|, concordas?
+0868|20|, o preço é aceitável?
+0868|21|Hmmm... Não tenho certeza.
+0868|22|Bem... estas não são as melhores mercadorias.
+0868|23|Isto tem ferrugem!
+0868|24|Estão enferrujadas!
+0868|25|Não está em muito bom estado.
+0868|26|Não estão em muito bom estado.
+0868|27|, isto levará semanas para consertar!
+0868|28|, estas levarão semanas para consertar!
+0868|29|Onde encontraste isto -- enterrado debaixo da terra?
+0868|30|Onde encontraste estas -- apodrecendo debaixo da terra?
+0868|31|"Quantos trajes de armadura de escamas desejas vender?"
+0868|32|"Talvez noutra hora, 
+0868|35|"Muito bem, comprarei teus 
+0868|36| trajes de armadura de escamas por 
+0868|37| monetari."
+0868|38|"Muito bem, comprarei esta armadura de escamas por 
+0868|39|"Quantos trajes de cota de malha desejas vender?"
+0868|40|"Hmmm... suponho que possa comprar teus 
+0868|41| trajes de cota de malha por 
+0868|42|"Suponho que possa te pagar 
+0868|43| monetari por um traje de cota de malha."
+0868|44|"Quantos trajes de armadura de placas desejas vender?"
+0868|45|"Eu te darei 
+0868|46| monetari por teus 
+0868|47| trajes de armadura de placas."
+0868|48|"Por esta armadura de placas, posso oferecer 
+0868|49|"Quantos pares de perneiras de malha desejas vender?"
+0868|50|"Hmmm... talvez eu possa te dar 
+0868|51| pares de perneiras de malha."
+0868|52|"Pois bem, oferecerei 
+0868|53| monetari pelas perneiras de malha."
+0868|54|"E quantos pares de perneiras de placas desejas vender?"
+0868|55|"Por teus 
+0868|56| pares de perneiras de placas, posso te dar 
+0868|57| monetari é o que posso te dar pelo par de perneiras de placas."
+0868|58|"Quantos elmos grandes desejas vender?"
+0868|59|"Muito bem..." ~"Posso te oferecer 
+0868|60| elmos grandes."
+0868|61|"Muito bem, comprarei teu elmo grande por 
+0868|62|"Quantos elmos com crista desejas vender?"
+0868|63|"Suponho que possa te dar 
+0868|64| elmos com crista."
+0868|65|"Por este elmo com crista, posso te dar 
+0868|66|"Tu é que perdes, então."
+0868|67|"Desejas vender mais armaduras?"
+0868|68|"Não tens nada que eu queira comprar!"
+0869|1|amigo
+0869|2|forasteiro
+0869|3|Minha Senhora
+0869|4|Meu Senhor
+0869|5|pechinchar
+0869|6|não
+0869|7|sim
+0869|8|"Tens bom olho para um bom negócio, 
+0869|9|. Agradeço por mais fregueses meus não serem como tu."
+0869|10|"
+0869|11|, tens bom tino para negociar. Temo ter na verdade perdido dinheiro neste negócio."
+0869|12|"Tuas habilidades de negociação são tão afiadas quanto uma das minhas lâminas, 
+0869|13|."
+0869|14|"Devias ficar contente por eu gostar de ti, 
+0869|15|! Não é sempre que abaixo meus preços..."
+0869|16|, espero que deixes a cidade logo! Se ficares muito mais tempo ficarei sem um tostão!"
+0869|17|"Espero que sejas tão bom guerreiro quanto negociante, 
+0869|18|! Honrarás os meus produtos."
+0869|19|"Estás pagando por trabalho de qualidade, 
+0869|20|. Se não concordas, então devias ir embora."
+0869|21|"Não é sempre que tenho um desafio desses ao pechinchar, 
+0869|22|. Por favor, volta sempre!"
+0869|23|, lembra-te de que temos muito orgulho do nosso trabalho!"
+0869|24|"Muito obrigado, 
+0869|26|"Que te sirva bem, 
+0869|27|"Temo que os ataques dos Goblins tenham elevado meus preços, 
+0869|28|. Leva tempo para produzir mercadorias de qualidade, e a procura tem sido grande."
+0869|29|"Concordaste com um preço de 
+0869|30| monetari, 
+0869|32|"É insensato mudar de ideia depois de concordar com um preço firme!"
+0869|33|"Toma cuidado, 
+0869|34|. Sou tão hábil como guerreiro quanto como armeiro."
+0869|35|"Não tens honra! Vai embora, antes que eu te arranque a cabeça dos ombros!"
+0869|36|"Eu disse que 
+0869|37| era minha oferta final. Aceitas?"
+0869|38| monetari é minha oferta final."
+0869|39|"É um prazer negociar com uma pessoa tão honrada, 
+0869|40|. Que tal 
+0869|41| monetari?"
+0869|42|, eu te oferecerei um preço especial. Que tal 
+0869|43| monetari?"
+0869|44|"Meu preço é 
+0869|45|. Aceitas?"
+0869|46|"Deixa-me pensar... Talvez 
+0869|47| monetari?"
+0869|48|"Preciso reconsiderar... 
+0869|49|"Percebes que faço apenas produtos de qualidade. Talvez 
+0869|50| monetari seja o mínimo que posso aceitar. Preciso manter alguma honra para mim mesmo."
+0869|51|"O que dizes a isto?"
+0869|52|"Não posso aceitar menos de 
+0869|53| monetari. Tenho um negócio para tocar."
+0869|54|"Não posso aceitar menos de 
+0869|55| monetari. O que diria o povo da cidade?"
+0869|56|"Minha oferta anterior se mantém, em 
+0869|57| monetari. Não sou tolo!"
+0869|58|"Não faço caridade! 
+0869|59| monetari, e nem um a menos!"
+0869|61| monetari é o mínimo que aceito! Preciso comer e pagar pelos meus suprimentos..."
+086A|1|"Tenho muitos dos teus pertences em minha posse. Queres que sejam devolvidos?"
+086A|2|"Aqui estão."
+086A|3|"Teus companheiros terão de te ajudar com este fardo."
+086A|4|"Como não consegues carregar estes 
+086A|5| itens restantes, vou colocá-los no chão."
+086A|6|"Como não tens espaço suficiente para este último item, vou colocá-lo no chão."
+086A|7|"Então continuarei guardando teus pertences para ti. Basta voltares e pedir novamente."
+086B|1|"Quem desejas curar?"
+086B|2|ninguém
+086B|3|"Que assim seja."
+086B|4|dele
+086B|6|dela
+086B|7|"Curei-te de tuas feridas. Descansa tranquilo, meu amigo."
+086B|8|"Curei quem te acompanha, 
+086B|9|, dos ferimentos 
+086B|10|."
+086B|11|"Pareces bastante saudável!"
+086B|13| já está saudável!"
+086B|14|"O que é isto?! Nunca vi tal veneno! Receio não poder curar isto, 
+086B|16|"Ah, este veneno eu posso remediar. Um momento... *Pronto, está feito. Estás curado mais uma vez."
+086B|17|"Quem te acompanha, 
+086B|18|, está gravemente envenenado. Vou removê-lo. *Pronto. Está feito."
+086E|1|"Ah, desejas me vender gemas? Mas é claro que comprarei todas as que tiveres! Mestre Ducio tem necessidade constante de gemas em suas obras mais importantes! Comprarei tuas gemas por 100 guilders cada."
+086E|2|"Quantas gemas gostarias de vender?"
+086E|3|gemas
+086E|4|gema
+086E|5|"Muito bem...~Aqui, toma teus 
+086E|6| guilders, e eu ficarei com 
+086E|8| em troca."
+086E|9|"Talvez noutra hora, então..."
+086E|10|"Não tens nenhuma gema para vender!"
+086F|1|bolo
+086F|2|pãezinhos
+086F|3|pão
+086F|4|tecido
+086F|5|lamparina
+086F|6|jarro
+086F|7|balde
+086F|8|picareta
+086F|9|tocha
+086F|10|pá
+086F|11|espada
+086F|12|manto
+086F|13|nada
+086F|14|Minha Senhora
+086F|15|Meu Senhor
+086F|16|"Oh, vendemos todo tipo de coisa. Mantos, espadas..."
+086F|17|@Pás, também...@
+086F|18|"Sim, Mestre, pás também. Jarros e outros recipientes. Tecido e algumas armas. Também vendemos assados."
+086F|19|"Oh, vendemos todo tipo de coisa. Mantos, espadas, e pás também. Jarros e outros recipientes. Tecido e algumas armas. Também vendemos assados."
+086F|20|"Então, 
+086F|21|, o que desejas comprar?"
+086F|22|"Talvez noutra hora, 
+086F|24|Aceitas, 
+086F|26|O que achas?
+086F|27|Pagarias o preço do meu mestre?
+086F|28|, concordas?
+086F|29|, o preço é aceitável?
+086F|30|"Bem, nossos mantos não são elegantes, mas são quentes." *"Se quiseres um, vai te custar 
+086F|31| guilders."
+086F|33|manto
+086F|34|"["Oh, vendemos espadas que o autômato ferreiro faz. São lâminas muito duráveis..." *"Por 
+086F|35| guilders posso te vender uma de nossas ótimas espadas."
+086F|36|espada
+086F|37|"Nossas pás são muito bem feitas. Acredito que até Mortegro já comprou algumas. Posso te vender uma por 
+086F|38|pá
+086F|39|"As tochas que vendemos são embebidas em piche, então queimam por muito tempo." *"Eu te venderei uma tocha por 
+086F|40|tocha
+086F|41|"Creio que nossas picaretas foram usadas nas Montanhas da Liberdade. Apenas 
+086F|42| guilders te comprarão uma."
+086F|43|picareta
+086F|44| guilders e um de nossos baldes finamente trabalhados pode ser teu, 
+086F|45|balde
+086F|46|"Até a Petra usa nossos jarros! Posso te vender uma bela peça de cerâmica por 
+086F|47|jarro
+086F|48|"Uma de nossas lamparinas a óleo durará muito tempo, 
+086F|49|. Posso te vender uma por 
+086F|50|lamparina a óleo
+086F|51|"Posso te vender um rolo de tecido tingido por 
+086F|52|rolo de tecido
+086F|53|"O pão assado pelo autômato padeiro sustenta bastante, 
+086F|54|. Por 
+086F|55| guilders te venderei um pão fresco."
+086F|56|pão
+086F|57| guilders te comprarão um delicioso pãozinho."
+086F|58|"O autômato padeiro faz um bolo muito doce, 
+086F|59| guilders podes levar um."
+086F|60|bolo
+086F|61|"Quantas unidades de 
+086F|62| gostarias?"
+086F|63|"Aproveita tua compra!"
+086F|64|"Tuas mãos estão cheias!"
+086F|65|@Mas 
+086F|66|, não temos os guilders para comprar isto.@
+086F|67|"Por favor, sai se não podes pagar."
+086F|68|"Não tens guilders suficientes para comprar isto..."
+086F|69|"Desejas mais alguma coisa?"
+0870|1|Minha Senhora
+0870|2|Meu Senhor
+0870|3|pechinchar
+0870|4|não
+0870|5|sim
+0870|6|"És um negociante astuto, 
+0870|7|. Eu teria dificuldade em obter lucro com um preço desses."
+0870|8|"
+0870|9|, tua habilidade em pechinchar é excelente. Creio que na verdade perdi dinheiro neste negócio."
+0870|10|"Tuas habilidades de negociação são muito afiadas, 
+0870|12|"Tens sorte de eu estar de tão bom humor hoje, 
+0870|13|! Não é sempre que abaixo meus preços assim..."
+0870|14|, és um patife! Eu ficaria sem um tostão muito depressa se aceitasse um preço desses mais algumas vezes!"
+0870|15|"Não é sempre que praticamente dou minhas mercadorias de graça! És um negociante habilidoso, 
+0870|17|"Meus preços são justos, 
+0870|18|. Devias viajar até Fawn se achas os meus salgados."
+0870|19|"É um prazer negociar contigo, 
+0870|20|, eu me lembrarei de ti! Por favor, vem à minha loja sempre que estiveres em Monitor!"
+0870|21|, tens a minha gratidão!"
+0870|22|"Uma bênção sobre ti, 
+0870|23|"Meus preços são altos, 
+0870|24|, pois os suprimentos são muito escassos devido aos ataques dos Goblins."
+0870|25|"Concordaste com um preço de 
+0870|26| guilders, 
+0870|28|"Não devias discutir comigo só para mudar de ideia quando já combinamos um preço firme!"
+0870|29|"E o nosso acordo? Decepcionaste-me, 
+0870|30|"Isto não é honrado! Não tenho tempo para joguinhos contigo! Desaparece!"
+0870|31|"Eu disse que 
+0870|32| era minha oferta final. Aceitas?"
+0870|33| guilders é minha oferta final."
+0870|34|. Que tal 
+0870|35| guilders?"
+0870|36|, só para ti darei um preço especial. Que tal 
+0870|37| guilders?"
+0870|38|"Meu preço é 
+0870|39|. Aceitas?"
+0870|40|"Não tenho certeza. Considerarias 
+0870|41| guilders?"
+0870|42|"Hmmm... Não tenho certeza... 
+0870|43|"O custo das minhas mercadorias aumentou. Talvez 
+0870|44|"Se eu não soubesse melhor, pensaria que estás zombando de mim. 
+0870|45| guilders é o mínimo que posso aceitar."
+0870|46|"O que dizes a isto?"
+0870|47|"Mesmo que as tempestades estejam afastando meus fregueses, ainda assim não posso aceitar menos de 
+0870|48| guilders."
+0870|49|"Tens uma opinião elevada demais de ti mesmo, meu amigo. Não posso aceitar menos de 
+0870|50|"Foste afetado pelas tempestades se achas que eu aceitaria uma oferta tão ridícula! Meu preço anterior se mantém, em 
+0870|51|"Não dou minhas mercadorias de graça! 
+0870|52| guilders, e nem um a menos!"
+0870|53|"Eu preferiria pertencer ao Comando do Urso a aceitar uma oferta dessas!"
+0870|54| guilders é o mínimo que aceito!"
+0871|1|"Só aceito guilders!"
+0871|2|guilders
+0871|3|"Qual círculo te interessa?"
+0871|4|Sétimo
+0871|5|Sexto
+0871|6|Quinto
+0871|7|Quarto
+0871|8|Terceiro
+0871|9|Segundo
+0871|10|Primeiro
+0871|11|nada
+0871|12|Luz
+0871|13|Detectar Armadilha
+0871|14|Curar
+0871|15|Despertar
+0871|16|Traduzir
+0871|17|Encantar Projéteis
+0871|18|Transcrever
+0871|19|Criar Prisma da Alma
+0871|20|Cura Maior
+0871|21|Criar Autômato
+0871|22|Causar Medo
+0871|23|Trair
+0871|24|Relâmpago
+0871|25|Força em Massa
+0871|26|"Qual feitiço te interessa?"
+0871|27|"Muito bem..."
+0871|28|"O feitiço 
+0871|29| custará 
+0871|31|. Isto é aceitável?"
+0871|32|"O preço do feitiço 
+0871|33| é 
+0871|34|. Achas isto aceitável?"
+0871|35|"Feito!"
+0871|36|"Não tens um livro de feitiços."
+0871|37|"Não tens 
+0871|38| suficientes para isso!"
+0871|39|"Tu já tens esse feitiço!"
+0871|40|"Gostarias de outro feitiço?"
+0872|1|pechinchar
+0872|2|não
+0872|3|sim
+0872|4|"Não sei por quê, mas aceito tua oferta. Negocias bem, amigo."
+0872|5|"Não fará bem algum à minha reputação, mas aceito tua oferta."
+0872|6|"Se contares a alguém que aceitei tal oferta, direi que és mentiroso."
+0872|7|"Não tenho tido muitos negócios ultimamente. Aceitarei tua oferta."
+0872|8|"Negocias bem. Aceitarei este preço."
+0872|9|"Espero que saibas que estás levando uma bela pechincha por este preço."
+0872|10|"Só 
+0872|11|??! Seria melhor dar isto de graça..."
+0872|12|"Nada mal..."
+0872|13|"Não podes me culpar por tentar ter lucro. Aceitarei este preço."
+0872|14|"Aceito tua oferta!"
+0872|15|"És um ótimo freguês. Passa por aqui quando quiseres."
+0872|16|"É um ótimo preço para mim!"
+0872|17|"Então, concordas com o preço de 
+0872|19|"Então por que vieste aqui?!"
+0872|20|"És um bufão mal-educado!"
+0872|21|"Lembrar-me-ei da tua falta de modos no futuro! Grava minhas palavras!"
+0872|23| é minha oferta final. Concordas ou não?"
+0872|24|"Não posso oferecer menos que 
+0872|26|"Estou inclinado a te fazer um bom negócio. Que tal 
+0872|27|?"
+0872|28|"Gosto do jeito que barganhas. Que tal 
+0872|29|"Só para ti ofereço 
+0872|30|"Hmmm.... Talvez 
+0872|31|? Tenho muitas despesas."
+0872|32|? Não posso me dar ao luxo de ser generoso demais hoje em dia."
+0872|33|"Com quem pensas que estás lidando -- um Mundano?! 
+0872|34| e nem um a menos!"
+0872|35|"Não baixarei de 
+0872|36|. Não valorizas o trabalho envolvido."
+0872|37|"Isto vale pelo menos 
+0872|38|. Acho que devias reconsiderar."
+0872|39|"Não deves querer muito isto... Minha oferta anterior se mantém, em 
+0872|40|"És um tolo se pensas que baixarei de 
+0872|41|"Prefiro passar fome! Minha oferta se mantém em 
+0873|1|"Cobro 200 moedas de ouro para instruir alunos nas artes da guerra. Concordas?"
+0873|2|Não
+0873|3|Sim
+0873|4|"Eu sabia que te faltava Disciplina!"
+0873|5|"Quem desejas treinar?"
+0873|6|Ninguém
+0873|7|"Nunca serás guerreiro com uma determinação tão fraca!"
+0873|8|"Ainda não estás pronto para aprender!"
+0873|10| ainda não está pronto para aprender!"
+0873|11|"Não tens 200 moedas de ouro! Não sou tão fácil de enganar!
+0873|12|"Fala comigo novamente quando levares a sério aprender os segredos do combate."
+0873|13|"Já possuis mais habilidade do que eu te poderia ensinar!"
+0873|14| já possui mais habilidade do que eu jamais poderia ensinar!"
+0873|15|"Segura tua arma em posição... Agora golpeia... De novo.
+0873|16|"Acho que vejo o teu problema, 
+0873|17|. Seguras tua arma com força demais.
+0873|18|"Se a segurares assim, nunca terás a fluidez adequada para enfrentar o ataque de um inimigo.
+0873|19|"Aqui, segura-a assim. Vês? Não sacrificaste nada do controle, e ganhaste muito em velocidade.
+0873|20|"Sei que isto parece estranho. Pratica assim e não verás perda alguma de precisão."
+0874|1|"Ainda tenho alguns dos teus pertences inúteis. Se os queres, é melhor levá-los agora."
+0874|2|"Queres tais itens devolvidos?"
+0874|3|"Aqui estão."
+0874|4|"Teus companheiros terão de carregar algumas destas coisas inúteis."
+0874|5|"Como não consegues carregar estes 
+0874|6| itens restantes, eles irão para o chão."
+0874|7|"Como não tens espaço suficiente para este último item, ele irá para o chão."
+0874|8|"Se é isso que queres, que assim seja."
+0875|1|"Cobro 30 monetari para instruir alunos no meu conhecimento de combate. Concordas?"
+0875|2|Não
+0875|3|Sim
+0875|4|"Como me juntei a ti, não cobrarei minha taxa habitual!"
+0875|5|"És um grosseirão por não me pagar!"
+0875|6|"Quem desejas treinar?"
+0875|7|Ninguém
+0875|8|"Muito bem, mas devias te decidir!"
+0875|9|"Eu não treino a mim mesmo!"
+0875|10|"Ainda não estás pronto para aprender!"
+0875|12| ainda não está pronto para aprender!"
+0875|13|"Não tens 30 monetari! Fala comigo novamente quando puderes me pagar!"
+0875|14|"Já possuis mais habilidade do que eu te poderia ensinar!"
+0875|15| já possui mais habilidade do que eu jamais poderia ensinar!"
+0875|16|"Primeiro, deixa-me ver tua postura."
+0875|17|"Hmmm... Se segurares tua arma mais alto, terás melhor alavanca para esmagar teus inimigos."
+0875|18|"Em segundo lugar, deves sempre completar o movimento do golpe, pois isso aumentará tuas chances de te recuperares para acertar os golpes seguintes."
+0875|19|"Vejo alguma melhora em ti!"
+0876|1|Eu sou 
+0876|3|"Estar perguntando o que queres com Zhelkas, governante das Gárgulas! Estar pensando quão triste e lamentável pareces ao te encolheres para falar. Estar te dizendo para ter coragem! Estar te dizendo para ter orgulho. Estar te dizendo para te anunciares."
+0876|4|"Ser chamado governante das gárgulas. Responder por Zhelkas. Significar 'Elmo de Ferro.'"
+0876|5|"Perguntar quem és e por que estás aqui."
+0876|6|Estou perdido...
+0876|7|Eu sou o Avatar.
+0876|8|"Estar contente em te ver novamente, 
+0876|9|. Perguntar o que buscas das Gárgulas neste dia."
+0876|10|ajuda
+0876|11|informação
+0876|12|Cajado da Serpente
+0876|13|explicar teste
+0876|14|sair de Furnace
+0877|1|"Estar honrado em te ver, Avatar da Virtude! Ter certeza de que és o Herói com quem sonhamos."
+0877|2|"Ter certeza de que és o Herói com quem sonhamos, 
+0877|4|"Estar aliviado por teres vindo antes que a doença do sono se espalhasse. Ter temido que ninguém permanecesse acordado para te dar o anel. Agora ele é teu."
+0877|5|doença do sono
+0877|6|ajuda
+0877|7|informação
+0879|1|"Estar satisfeito... Ordenar que vás aos Pilares da Pureza."
+0879|2|"Pedir que te prepares na virtude. Então agarrar o Pilar de Fogo e deixar o Teste começar..."
+0879|3|"Admitir-te na Cidade Subterrânea."
+0879|4|@Um momento!@
+087B|1|"Cobro uma pequena quantia sobre o dinheiro trocado. Aceitas?"
+087B|2|"Quais moedas desejas?"
+087B|3|Moedas de Ouro
+087B|4|Filari
+087B|5|Guilders
+087B|6|Monetari
+087B|7|"O que desejas trocar por monetari?"
+087B|8|Nada
+087B|9|"Farias bem em não desperdiçar meu tempo assim no futuro! Sou um homem importante!"
+087B|10|"Posso te dar 1 monetari para cada 3 guilders que tiveres."
+087B|11|"Posso te dar 1 monetari para cada 4 filari que tiveres."
+087B|12|"Posso te dar 1 monetari para cada 2 moedas de ouro que tiveres."
+087B|13|"Concordas com minha cotação?"
+087B|14|"Que quantidade de 
+087B|15| gostarias de trocar?"
+087B|16|"Poderias por favor decidir!?"
+087B|17|"Deves oferecer pelo menos 
+087B|19| para trocar por 
+087B|21|"Minha taxa te deixará sem nada!"
+087B|22|"Hmmm..."~"Muito bem, receberei 
+087B|23| e em troca te darei 
+087B|24| Monetari, descontando minha taxa de 
+087B|25| Monetari, resultando na quantia final de 
+087B|26| Monetari entregue a ti."
+087B|27|"A transação está feita!"
+087B|28|"Poderias por favor te decidir!?"
+087B|29|"Não tens 
+087B|30|"Minhas cotações são as mesmas de qualquer outro cambista..."
+087B|31|"Qual moeda desejas trocar por guilders?"
+087B|32|"Posso te dar 3 guilders para cada 1 monetari que tiveres."
+087B|33|"Posso te dar 3 guilders para cada 4 filari que tiveres."
+087B|34|"Posso te dar 3 guilders para cada 2 moedas de ouro que tiveres."
+087B|35|"Concordas com minha cotação?"
+087B|36|"Poderias por favor tomar uma decisão!?"
+087B|37|Guilder
+087B|38| Guilders, descontando minha taxa de 
+087B|39|, resultando na quantia final de 
+087B|40| entregue a ti."
+087B|41|"Qual moeda desejas trocar por filari?"
+087B|42|"Posso te dar 4 filari para cada 1 monetari que tiveres."
+087B|43|"Posso te dar 4 filari para cada 3 guilders que tiveres."
+087B|44|"Posso te dar 2 filari para cada 1 moeda de ouro que tiveres."
+087B|45|Moeda de Ouro
+087B|46| Filari, descontando minha taxa de 
+087B|47| Filari, resultando na quantia final de 
+087B|48| Filari entregue a ti."
+087B|49|"Qual moeda desejas trocar por ouro?"
+087B|50|"Posso te dar 2 moedas de ouro para cada 1 monetari que tiveres."
+087B|51|"Posso te dar 2 moedas de ouro para cada 3 guilders que tiveres."
+087B|52|"Posso te dar 1 moeda de ouro para cada 2 filari que tiveres."
+087B|53|Pepitas de Ouro
+087B|54|"Posso te dar 20 moedas de ouro para cada 1 pepita de ouro que tiveres."
+087B|55| Moedas de Ouro, descontando minha taxa de 
+087B|56|"Desejas trocar mais moedas?"
+087B|57|"Não encontrarás outros cambistas com uma taxa tão baixa quanto a minha!"
+087C|1|"Preciso estar perto de um Portal da Serpente para que o Amuleto do Equilíbrio funcione."
+087C|2|"Ainda não se passou uma semana inteira. O Amuleto do Equilíbrio ainda não recarregou por completo."
+087C|3|"Não posso usá-lo por mais 
+087C|4| dias ainda."
+087C|5|"Preciso esperar mais 
+087C|6| horas."
+087C|7|"Preciso esperar mais uma hora."
+087F|1|Estou exausto, mas não consigo adormecer. Deve ser porque já estou no reino dos sonhos.
+087F|2|Não é hora de dormir! Levanta esses ossos!
+0887|1|"Para cima ou para baixo?"
+0887|2|Para baixo
+0887|3|Para cima
+088A|1|@Cessai e desisti!@

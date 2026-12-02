@@ -1,0 +1,1187 @@
+0425|1|@Crá!@
+0425|2|@Não vê nem ouve. Não vê nem ouve. Grasnido!@
+0425|3|@Biscoito!@
+0425|4|@Uala Uala!@
+0425|5|@Deixa o pássaro em paz!@
+0425|6|@Pássaro bonito.@
+0425|7|@Grasnido!@
+0425|8|@Criii!@
+0426|1|@Olá!@
+0426|2|@Sim, 
+0426|3|?@
+0426|4|@Queres uma bebida?@
+0426|5|@Estás com fome?@
+0426|6|@Canta-nos uma canção, Byrin!@
+0426|7|@Toma um pouco de cerveja.@
+0426|8|@Queres um quarto?@
+0426|9|@Sem brigas!@
+0426|10|@Não quebreis as cadeiras!@
+0426|11|"Saudações, colega lanceiro!" ~"Entra para fugir dessas tempestades estranhas e descansa um pouco..." *"Esta é a Estalagem do Touro Adormecido." *"E eu sou Argus, o estalajeiro."
+0426|12|"Saudações, forasteiro." *"Entra para fugir dessas tempestades estranhas e descansa um pouco..." *"Esta é a Estalagem do Touro Adormecido." *"E eu sou Argus, o estalajeiro."
+0426|13|"Que bom te ver de novo, 
+0426|14|."
+0426|15|adeus
+0426|16|quarto
+0426|17|bebida
+0426|18|comida
+0426|19|Touro Adormecido
+0426|20|tempestades
+0426|21|subornos
+0426|22|duelo
+0426|23|"Estas não são tempestades naturais... Ou nunca fui um Capitão Lobo." *"Se me perguntares, tendo vivido todos estes anos em frente a Moonshade, eu diria que nasceram de magia. E temo que nos levem à falência se durarem muito tempo."
+0426|24|falência
+0426|25|Moonshade
+0426|26|Capitão Lobo
+0426|27|"Vejo que também és do Comando Lobo, embora deva confessar que não me lembro de ter-te visto." *"Até meu pai desaparecer há seis meses, eu era Capitão no Comando Lobo de Monitor." *"Agora, porém, sou o estalajeiro e não vou me apegar às formalidades de patente. És bem-vindo aqui."
+0426|28|"Sinto muito, 
+0426|29|. Não percebi que não eras destas redondezas."
+0426|30|"Ha! Estavas pescando um jeito de contar tuas histórias!" *"Pensei que já tivesse te curado de mentir quando eras garoto..." *"Cuidado... Capitão... Ainda posso esquentar teu traseiro se me der na telha."
+0426|31|"E não duvido que ela pudesse... e que o faria!"
+0426|32|"Até meu pai desaparecer há seis meses, eu era Capitão no Comando Lobo de Monitor."
+0426|33|Comando Lobo
+0426|34|Monitor
+0426|35|pai desapareceu
+0426|36|"Sim, Angus desapareceu... E nem foi durante uma daquelas tempestades. Isso nós teríamos entendido." *"E minha mãe... digo, Devra... disse que um dos nossos hóspedes desapareceu na mesmíssima noite."
+0426|37|um dos hóspedes
+0426|38|"Terás de perguntar à minha mãe o que ela lembra daquela noite. Eu não estava aqui." *"Minha mãe ficou compreensivelmente aflita quando me chamou para casa." *"Ela esperava que Lord Wilfred viesse cuidar da estalagem como meu pai desejava, mas eu vim no lugar dele..." *"E, para ser honesto, não me lembro se ela mencionou o nome do hóspede."
+0426|39|Lord Wilfred
+0426|40|"Raios! Eu o chamei assim? Velhos hábitos custam a morrer..." *"Agradeceria se não repetisses isso diante de Devra, pois ela certamente arrancaria minhas orelhas." *"Wilfred é meu irmão mais novo. E, como a maioria dos irmãos, temos nossa cota de desavenças."
+0426|41|desavenças
+0426|42|"Cresci aqui na estalagem, esfregando panelas e fazendo o que fosse preciso." *"Mas eu sonhava em ver mais do mundo. Saí vagando quando era um rapazinho..." *"E Angus, nosso pai, criou Wilfred usando-me como mau exemplo. Mas em vez de fazer Wilfred seguir os desejos dele, Angus acabou empurrando Wilfred para os meus passos, determinado a superar tudo o que eu fazia."
+0426|43|superar
+0426|44|mau exemplo
+0426|45|"Meu pai dizia que eu era parecido demais com meu bisavô, Silverpate. Ele nunca achou que eu daria em muita coisa, mesmo depois de eu chegar a Capitão."
+0426|46|"Quase partiu o coração dele quando Wilfred fugiu para Monitor. É de lá que vem o tal @Lorde@ Wilfred..."
+0426|47|"Ele age como um nobre arrogante, com toda aquela sua ambição presunçosa."
+0426|48|Silverpate
+0426|49|"Silverpate era um pirata, não vou esconder isso. Ele construiu esta estalagem quando se aposentou do mar." *"O filho dele, Donal -- o pai do meu pai -- assumiu quando Silverpate desapareceu. Alguns acham que ele voltou para o mar. Outros dizem que seu passado maligno o alcançou... Ninguém nunca mais o viu. Mas houve muitos querendo caçar o tesouro dele."
+0426|50|tesouro
+0426|51|"A lenda da família diz que Silverpate usou parte do tesouro para construir a estalagem. Todos parecem achar que ele escondeu o que sobrou em algum lugar por aqui antes de desaparecer." *"Mas digo-te uma coisa: não existe tesouro nenhum. E eu deveria saber..."
+0426|52|"Sim, de fato! Tu e teus amigos xeretáveis tudo e caváveis buracos daqui até Monitor quando éreis jovens! Eu nunca te impedi... Achei que teu pai tinha feito o mesmo quando era jovem." *"Mas dei-te uma boa surra quando te peguei cavando no meu jardim!"
+0426|53|"Sim... Jantei de pé naquela noite. Eu me lembro."
+0426|54|"Tornei-me Capitão em Monitor, mas isso não bastava para Wilfred. Ele tinha que ser cavaleiro... e logo dos Ursos." *"É triste ver gente como ele e seus amigos zombando dos ideais de Monitor."
+0426|55|ideais
+0426|56|"Tu viste as mudanças, tenho certeza..."
+0426|57|"É triste dizer, 
+0426|58|..."
+0426|59|"Coragem e Valor se rebaixaram tanto que cavaleiros como Wilfred pouco passam de fanfarrões e mercenários! Onde outrora o ápice da honra era um cavaleiro de Monitor, agora o povo os vê como valentões vaidosos." *"Isso me enjoa... Eu quase havia decidido renunciar à minha patente quando minha mãe mandou notícias do desaparecimento do meu pai."
+0426|60|"O que posso te dizer que já não saibas?"
+0426|61|"Por onde começar?"
+0426|62|"Monitor é uma cidade ao sul daqui. É dedicada à Coragem e ao Valor. Os soldados de Monitor são chamados de lanceiros e usam uma tatuagem no rosto."
+0426|63|"Há três Comandos de lanceiros -- os lobos, os leopardos e os ursos. Sou Capitão no Comando Lobo. Cada Comando governa a cidade durante uma parte do ano."
+0426|64|governa a cidade
+0426|65|"O oficial mais graduado do Comando torna-se Lorde de Monitor durante a parte do ano daquele Comando. Isso garante o equilíbrio contínuo entre os Comandos."
+0426|66|"A ideia era manter ao mínimo as disputas por supremacia entre os Comandos." *"Se cada Comando sabe que terá chance de controlar a cidade durante o ano, dá-se mais atenção às funções militares do Comando do que às políticas."
+0426|67|"Um grupo resistente, não somos? Não tão esquentados quanto aqueles Ursos, e muito mais unidos que aqueles Leopardos."
+0426|68|"Somos um grupo resistente, 
+0426|69|. Não tão esquentados quanto aqueles Ursos, e muito mais unidos que aqueles Leopardos."
+0426|70|"Eu mesmo nunca estive lá, pois não aprecio muito feiticeiros e suas rixas. Mas se desejas feitiços ou itens encantados, aquele é o lugar para ir." *"Se pretendes ir à Cidade dos Magos, precisarás de um barco."
+0426|71|barco
+0426|72|rixas de magos
+0426|73|"Não há feiticeiro vivo que não conspire para se tornar Lorde Mago daquela cidade! O lugar inteiro é dividido em facções rivais que brigam constantemente entre si."
+0426|74|"As Tempestades Mágicas destruíram todos os barcos desta costa, exceto um. Essa embarcação pertence ao Capitão Hawk."
+0426|75|Capitão Hawk
+0426|76|"Não adianta pensar em contratá-lo. Ele se meteu numa briga aqui e quebrou algumas coisas." *"Os lanceiros arrastaram Hawk embora quando ele tentou acertar o comandante deles. Ele está preso na Torre do Touro até pagar a multa."
+0426|77|"Multa! Mais parece resgate, eu diria! Tu sabes tão bem quanto eu, Argus, que Hawk não pode pagar..." *"Não se não zarpar daqui. E ele jurou que não sairia até que essas tempestades parem."
+0426|78|lanceiros
+0426|79|"Eu não os chamei, 
+0426|80|. Conheço Hawk desde menino e, sendo eu mesmo um lanceiro, pouco tenho a temer com ele."
+0426|81|"Com certeza ele pode armar uma boa briga e quebrar coisas... Mas sempre paga pelos danos quando acorda. Outra pessoa deve tê-los trazido atrás dele."
+0426|82|outra pessoa
+0426|83|"Aposto minha espada que foi aquele mercador, Flindo. Ele ficou furioso quando Hawk se recusou a navegar para Moonshade até as tempestades acalmarem."
+0426|84|"Sim, pouca gente se arrisca a sair muito longe de abrigo hoje em dia." *"Até Hawk aportou aqui e se recusou a sair por causa das tempestades... Embora seus passageiros não estejam nada satisfeitos com a decisão dele." *"E todos os nossos ajudantes fugiram para as cidades, esperando estar mais seguros perto de todas aquelas construções."
+0426|85|passageiros
+0426|86|"Hawk tem dois passageiros hospedados aqui até zarpar de novo -- se é que ele algum dia vai pagar aos lanceiros. Um deles é o sujeito com o papagaio. Kane, acho que é o nome dele. O outro é um sujeito arrogante chamado Flindo. É mercador." *"Fiquei feliz de tê-los aqui, já que só temos outros quatro hóspedes."
+0426|87|hóspedes
+0426|88|"Sim... Há Ensorcio. Ele é um mago exilado de Moonshade." *"Há Selina, que não está aqui há muito tempo. Ela tem muito medo destas tempestades..."
+0426|89|"Bah! Ela não tem mais medo dessas tempestades do que tu! Ela te segue por toda parte bem tranquilamente, com tempestade ou sem!"
+0426|90|"Mãe!"
+0426|91|"Byrin está aqui, o que é uma bênção. É bom ter um menestrel para passar as horas cansativas entre as tempestades. E também há aquele sujeito novo, Miggim. Não sei muito sobre ele... Só está aqui há alguns dias e raramente sai do quarto."
+0426|92|"É um nome incomum, sem dúvida. Tem algo a ver com a vila que existia aqui outrora. Segundo contos da família, esta terra pertenceu a um mago que odiava todas as pessoas. Esse mago criou um enorme touro de pedra para matar invasores em suas terras."
+0426|93|"Foi a derrota do touro que deu nome à vila... E, por sua vez, tornou-se o nome da própria estalagem."
+0426|94|derrota do touro
+0426|95|"Um dia o mago ouviu o filho de um nobre local afirmar que conseguiria derrotar o touro. O mago disse ao rapaz que ele podia tentar à vontade, mas a morte seria a recompensa pelo fracasso."
+0426|96|"Quando o rapaz perguntou qual seria a recompensa pelo sucesso, o mago apostou suas terras. Naquela noite, o rapaz roubou o anel do focinho do touro, transformando-o de volta em pedra inanimada."
+0426|97|"A vila recebeu o nome do enorme touro de pedra que outrora ficava no centro da praça do mercado. Não sei o que aconteceu com o touro, se é que algum dia existiu um, pois o procurei quando era garoto e nunca o encontrei."
+0426|98|"Não vou te mentir... De fato matei um homem num duelo de honra. Como fui eu quem lançou o desafio, coube a ele ditar as condições." *"Ele era tão bem treinado e armado quanto eu, senão eu teria exigido cruzar espadas com os padrinhos dele. E eu lhe teria pedido que se rendesse, mas meu golpe resvalou no punho da espada dele e o atingiu em cheio na garganta."
+0426|99|lançou o desafio
+0426|100|"Ele me comparou ao meu antepassado, Silverpate -- em voz alta, e em público. Pedi que se desculpasse, e quando ele jogou ainda mais lama sobre o meu nome... eu o chamei para um duelo diante de testemunhas."
+0426|101|"Pelos chifres do touro de pedra! Gostaria de saber quem insiste em contar essas histórias falsas! Fui inocentado de todas as acusações pelo meu comandante e exijo tuas desculpas por espalhares tamanha mentira!"
+0426|102|"Vais te desculpar? Ou terei de cobrar minha reparação no teu couro?"
+0426|103|não me desculpar
+0426|104|desculpar-me
+0426|105|"Aceito tuas desculpas..." *"És sábio, pois eu não desejava te fazer mal. Mas não ficarei parado enquanto meu nome é difamado. Perdoa-me, mas preciso me retirar até ter mais controle sobre o meu gênio."
+0426|106|"Que assim seja, então!" ~"Prepara-te para levar uma surra!"
+0426|107|"Minha mãe faz toda a comida aqui... e ela cozinha muito bem."
+0426|108|"Que bom filho! Ele me elogia tanto!"
+0426|109|"E É verdade."
+0426|110|"Volta quando estivermos abertos, e te venderei uma refeição!"
+0426|111|"Tenho certeza de que nossa seleção vai te agradar, 
+0426|112|"Se voltares quando estivermos abertos, te venderei uma bebida!"
+0426|113|"O custo é de 8 moedas de ouro por pessoa. Gostarias de um quarto para a noite?"
+0426|114|"Aqui está a chave do quarto número 3."
+0426|115|"Os quartos ficam no andar de cima."
+0426|116|"Creio que não tens moedas de ouro suficientes para um quarto."
+0426|117|"Outra hora, então."
+0426|118|@Adeus!@
+0426|119|@Volta sempre!@
+0427|1|@Salve, menestrel!@
+0427|2|@Saudações, 
+0427|3|!@
+0427|4|"Eu me perguntava quando te encontraria aqui, Avatar. Gostarias de algumas respostas, sem dúvida." *"Ou talvez eu pudesse cantar uma canção para aliviar teu caminho."
+0427|5|"Boas-vindas, companheiro de sonhos! Sou Byrin, menestrel de ofício." *"Pareces perplexo. Aposto que gostarias de algumas respostas. Ou talvez eu pudesse cantar uma canção para aliviar teu caminho."
+0427|6|adeus
+0427|7|canção
+0427|8|respostas
+0427|9|"Ah, bem-vinda ao Touro Adormecido, nobre dama! Sou Byrin, um bardo... ou menestrel, se preferires. Conheço vários contos ou melodias que podem comover teu bravo coração."
+0427|10|"Bem-vindo ao Touro Adormecido, bravo lanceiro! Sou Byrin, um bardo... ou menestrel, se preferires. Conheço muitos contos e melodias de valor e aventura."
+0427|11|"És bem-vindo ao Touro Adormecido, companheiro viajante! Sou Byrin, um bardo errante... ou menestrel, se preferires. Conheço muitos contos e melodias para ajudar a passar as noites."
+0427|12|"
+0427|13|! Que prazer ver-te aqui... Eu sabia que não ficarias longe dos meus contos e melodias por muito tempo!"
+0427|14|melodias
+0427|15|contos
+0427|16|"Talvez descubras que as respostas apenas geram mais perguntas. Mas farei o melhor possível para te ajudar." *"Primeiro, precisas saber que caminhas na terra dos sonhadores. Há apenas dois modos de entrar ou sair daqui."
+0427|17|dois modos
+0427|18|"O primeiro modo de entrar neste reino é na segurança de tua cama... Em teu sono noturno." *"O segundo modo de entrar aqui é muito mais perigoso... Caindo presa dos encantamentos no Pântano de Gorlab."
+0427|19|Pântano de Gorlab
+0427|20|"Há muito tempo -- antes mesmo de o povo serpente fazer desta terra seu lar -- um feiticeiro chamado Rabindrinath jurou destruir a pacífica vila de Gorlab. Mas a curandeira da vila, Siranush, opôs-se a ele e o feitiço maligno saiu errado." *"Os habitantes da vila não foram destruídos, mas aprisionados no reino dos sonhos... Junto com o feiticeiro louco... E qualquer um que ouse entrar nos arredores de Gorlab."
+0427|21|Siranush
+0427|22|Rabindrinath
+0427|23|"Rabindrinath lutou poderosamente contra Siranush ao longo do tempo. Cada um de seus ataques foi repelido... Para grande desagrado dele."
+0427|24|desagrado
+0427|25|"Rabindrinath descarrega sua ira perturbando os sonhos daqueles que se aventuram aqui."
+0427|26|"Siranush é uma mulher de vontade firme que repeliu todos os ataques de Rabindrinath contra seu povo. Ela não é feiticeira, e temo que um dia suas forças falhem." *"Se Siranush for vencida, tenho certeza de que Rabindrinath voltará sua intenção maligna contra os sonhadores errantes. Sem a orientação de Siranush, aqueles que entrarem aqui talvez nunca saiam."
+0427|27|sair
+0427|28|"Como disse antes, há dois modos de entrar na terra dos sonhadores. Se vieste para cá do conforto de tua cama, podes simplesmente despertar e voltarás à terra dos homens acordados." *"Mas, se vieste para cá pelos encantamentos do Pântano, precisas morrer aqui para retornar ao teu corpo."
+0427|29|morrer
+0427|30|"Por morrer, não quero dizer que devas deixar de viver. Quero dizer que tua vida percebida aqui precisa terminar..." *"Tua morte aqui te devolve ao teu corpo. Enquanto Siranush prevalecer e teu corpo viver, poderás retornar ao mundo dos homens acordados." *"Mas se Siranush cair, ou teu corpo morrer... Ficarás aprisionado aqui por todo o sempre."
+0427|31|"Conheço muitas canções..." ~"Desejas ouvir uma que eu já tenha cantado?" ~"Ou desejas ouvir uma canção nova?"
+0427|32|canção nova
+0427|33|canção antiga
+0427|34|"Sinto muito... Já ouviste todas as minhas canções."
+0427|35|"Para os de espírito aventureiro, posso te falar sobre os selvagens do norte."
+0427|36|"Para quem deseja ouvir sobre uma civilização perdida, posso te falar do povo que deixou as ruínas neste continente."
+0427|37|"Para quem quer ouvir um conto de amarga bravura, posso te falar do rei perdido."
+0427|38|rei perdido
+0427|39|cultura perdida
+0427|40|selvagens do norte
+0427|41|"Assim que deixas as terras quentes dos Homens, entras no reino dos selvagens do norte. Essas criaturas têm rostos que lembram muito o de um homem comum, mas são cobertas da cabeça aos pés por um pelo espesso e felpudo."
+0427|42|"Alguns dizem que essas criaturas são alguma tribo perdida de Homens que se adaptou ao frio." ~"Outros ainda afirmam que os selvagens são uma raça criada por magos que guarda algum grande segredo místico."
+0427|43|"Ninguém sabe dizer se são inteligentes." ~"Eles não constroem estruturas nem falam uma língua reconhecível."
+0427|44|"Também há uma canção sobre os selvagens do norte." ~"Gostarias de ouvi-la?"
+0427|45|"Muito bem, então..."
+0427|46|"Talvez noutra ocasião, então."
+0427|47|"Há muito tempo, antes que qualquer das cidades que hoje conheces fosse construída, havia uma raça de Homens que adorava três grandes serpentes elementais. Alguns seguiam a do fogo. Outros seguiam a do gelo. E outros ainda seguiam a da terra."
+0427|48|"Como apenas a serpente da terra podia suportar tanto o fogo quanto o gelo das outras serpentes, ela possuía o maior poder. As serpentes do fogo e do gelo opunham-se violentamente uma à outra, mas eram contidas pela serpente da terra."
+0427|49|"Então a serpente da terra perdeu poder. As serpentes do fogo e do gelo guerrearam pela supremacia. Quando a batalha terminou, não importava qual serpente havia vencido... pois a terra estava destruída e todos os adoradores jaziam mortos."
+0427|50|"Ao norte daqui erguem-se dois castelos, aparentemente deixados vazios pelos estragos do tempo. Mas nenhum deles está realmente vazio, pois ambos guardam os fantasmas da confiança traída."
+0427|51|"Num castelo majestoso, uma dama espera por seu amante infiel que lhe jurou amor e nunca voltou. No outro, um pai e governante, levado à loucura pela perda da filha e do antigo amigo, levou seu povo para além das agruras do tempo."
+0427|52|"Todas as almas aprisionadas aguardam o retorno daquele cuja deserção mudou para sempre a terra que ele jurara proteger. Todos esperam o retorno do rei perdido... e vingança!"
+0427|53|"Espera! Do que estás falando? Parece... Mas não! Não pode ser!" *"Tens algo mais a dizer sobre esse @rei perdido@? Sabes o nome dele?"
+0427|54|"Poucos na verdade se aventuraram dentro daquele castelo, senhor. Eles temem a ira daquela que lá habita..." *"E ninguém jamais retornou do outro castelo. Mas o nome que se dá ao rei perdido é... Lord Shamino."
+0427|55|"Não pode ser!"
+0427|56|"Deve haver algum engano!"
+0427|57|"Há uma canção sobre a dama." ~"Gostarias de ouvi-la?"
+0427|58|"É de fato uma balada triste..."
+0427|59|"Noutra ocasião, então."
+0427|60|"Há também uma canção sobre o outro castelo." ~"Gostarias de ouvi-la?"
+0427|61|"Preparai-vos..."
+0427|62|"Para ti, brava dama, eu cantaria sobre sonhos, ou talvez sobre tragédia. Claro que, embora eu cante para entreter os outros, espero alguma pequena prova de apreço... se possível. Cantar dá muita sede."
+0427|63|tragédia
+0427|64|sonhos
+0427|65|"Para ti, nobre senhor, eu cantaria uma balada de partir o coração, ou talvez antiga sabedoria. Claro que, embora eu cante para entreter os outros, espero alguma pequena prova de apreço... se possível. Cantar dá muita sede."
+0427|66|sabedoria
+0427|67|balada
+0427|68|"Sinto que gostas de aventura. Para ti eu cantaria sobre seres estranhos e lugares estranhos. Claro que, embora eu cante para entreter os outros, espero alguma pequena prova de apreço... se possível. Cantar dá muita sede."
+0427|69|lugares estranhos
+0427|70|seres estranhos
+0427|71|"Creio que já ouviste essa." ~"Gostarias de ouvi-la de novo?"
+0427|72|"O prazer é meu..."
+0427|73|"Talvez eu possa encontrar outra canção para ti..."
+0427|74|"Espero que gostes..."
+0427|75|"Parece que me lembro de já ter cantado esta para ti antes..." ~"Gostarias de ouvi-la de novo?"
+0427|76|"Mais uma vez, então..."
+0427|77|"Relaxa e fica à vontade..."
+0427|78|"Tenho certeza de que já ouviste..." ~"Gostarias de ouvi-la de novo?"
+0427|79|"Como desejares..."
+0427|80|"Acho que me lembro dela..."
+0427|81|"Temo que já conheças esta..." ~"Gostarias de ouvi-la de novo?"
+0427|82|"Podes cantar junto se desejares..."
+0427|83|"Acho que este é o tom certo..."
+0427|84|"Já fiz esta para ti antes..." "~Gostarias de ouvi-la de novo?"
+0427|85|"Muito bem..."
+0427|86|"Vais gostar do ritmo desta..."
+0427|87|"Tu conheces esta..." "~Gostarias de ouvi-la de novo?"
+0427|88|"Fico animado que gostes dela..."
+0427|89|"Escuta com atenção..."
+0427|90|@Adeus, menestrel!@
+0427|91|@Que teu caminho seja suave!@
+0428|1|rapaz
+0428|2|moça
+0428|3|@Capitão?@
+0428|4|@Sim, marujo?@
+0428|5|"Poderíeis destrancar esta porta e me soltar?"
+0428|6|@Estou com frio...@
+0428|7|"Eu esperava te ver de novo, 
+0428|8|." ~"Minha saúde está me falhando, e eu queria ter certeza de que a Arabella ficasse com alguém em quem posso confiar para cuidar dela." *"Não tenho mais nenhum parente vivo..." ~"Então quero que tu fiques com ela."
+0428|9|"És de grande bravura, 
+0428|10|." ~"E te dispunhas a gastar um pouco do teu tempo ouvindo as histórias de um velho." *"Tu... és..." ~"Digno..."
+0428|11|@Ele está morto.@
+0428|12|@Ele está morto!@
+0428|13|"Que prazer te conhecer, 
+0428|14|." ~"Sou Hawk, capitão do bom navio Arabella."
+0428|15|"Um prazer te ver de novo, 
+0428|16|!"
+0428|17|"Bem que eu aceitaria uma bebida forte, 
+0428|18|."
+0428|19|"Podes falar comigo na taverna!"
+0428|20|@Preciso de uma bebida!@
+0428|21|"Então, o que posso fazer por ti, 
+0428|22|?"
+0428|23|"Agradeço-te por me libertares daquela cela!" ~"Nunca esperei parar na cadeia por não querer navegar nessas tempestades malditas!" *"Se houver algo que eu possa fazer por ti, deves me dizer." ~"O Capitão Hawk é homem de palavra!"
+0428|24|tempestades
+0428|25|cadeia
+0428|26|viagem
+0428|27|deixar a ilha
+0428|28|pinha
+0428|29|ovo azul
+0428|30|adeus
+0428|31|"Ora, se isso não é gratidão para ti!" ~"Aqui recusei arriscar a Arabella e aqueles passageiros num tempo tão medonho." *"E um deles vai lá e chama os lanceiros contra mim!"
+0428|32|lanceiros
+0428|33|passageiros
+0428|34|Arabella
+0428|35|"A Arabella é o meu navio, 
+0428|36|." ~"Tem o nome da minha querida esposa falecida..." ~"E é mais querida para mim do que uma boa bebida forte!"
+0428|37|"Eu tinha três passageiros para a travessia até Moonshade." ~"Há um rapaz chamado Kane, um mercador canalha chamado Flindo e uma bela moça chamada Selina."
+0428|38|Selina
+0428|39|Flindo
+0428|40|Kane
+0428|41|"Parece que ouvi dizer que ele era pastor de ovelhas ou algo assim." ~"Kane quer ir falar com alguns daqueles feiticeiros metidos lá de Moonshade..." *"Ver se eles podem ajudá-lo a descobrir o que aconteceu com seu irmão mais velho, que desapareceu há alguns meses." ~"Não tem como errar... Ele está sempre com um pássaro."
+0428|42|pássaro
+0428|43|"Esse pássaro deve ter sido marinheiro, 
+0428|44|!" ~"Nunca vi nada igual! O pássaro tem um gosto verdadeiro por bebida forte." *"E também fala muito bem."
+0428|45|"Aquele verme!" ~"Ele cuspiria na tua última caneca de grogue se achasse que podia ganhar dinheiro com isso!"
+0428|46|"Bela figura para falar, seu rato de porão!" ~"Tu manterias um mercador honesto refém das tuas bebedeiras!"
+0428|47|"Ora, seu besouro de esterco crescido!" ~"Eu te disse quando aportei que aqueles mares não eram lugar seguro para se estar com estas tempestades malditas!" *"E devias engolir maresia por dias a fio, seu mercador 'honesto'!" ~"Aí saberias a diferença entre um bêbado e um homem com sede!"
+0428|48|"És o fanfarrão que disse que podia navegar pelos fogos do inferno e voltar!" ~"E a única sede que tens é por mais dinheiro, seu ladrão!"
+0428|49|"Ladrão, é?! Quando recusei todas as ofertas que fizeste para me obrigar a sair ao mar de novo?" ~"E não temo nada que o mar possa jogar contra mim, sua craca!" *"Mas não vou lidar com coisas nascidas de magia, pois não sou tolo nem mago!" ~"E já te avisei antes sobre falares falso do meu nome..."
+0428|50|"Agora parai com isso, vós dois!" ~"É exatamente isto o que aconteceu antes!" *"Se quebrardes mais algum móvel meu, eu vos quebro a cabeça!"
+0428|51|"Quereis calar-vos os dois!" ~"Estais gritando alto o bastante para acordar os mortos..." ~"E já estou perdendo a paciência com ambos!"
+0428|52|"Flindo foi quem subornou os lanceiros para me arrastarem da briga que ele mesmo começou!"
+0428|53|subornou
+0428|54|"Sim, subornou!" ~"Ouvi alguns daqueles vermes..."
+0428|55|"...Digo, lanceiros. Desculpa, Argus."
+0428|56|"Conversando logo depois que acordei." ~"Parece que o Flindo pagou para me darem um susto, para eu desistir de ficar e voltar para Moonshade." *"Mas o saco de dinheiro do Flindo não contava que aqueles porcos ficassem gananciosos!"
+0428|57|gananciosos
+0428|58|"Eles acharam que podiam me fazer pagar pela minha soltura, mas eu não tenho dinheiro que preste..." ~"Então acharam que podiam convencer o Flindo a pagar minha saída, mas ou ele já tinha gastado todo o dinheiro subornando-os para me surrar, ou não quis pagar por puro despeito!"
+0428|59|"Coisinha bonita, 
+0428|60|... Trouxe-a de Moonshade há um tempo. Deve ter sido na viagem de volta depois de levar aquele sábio gordo, o Batlin."
+0428|61|"E um sujeito carrancudo e mandão ele era, também. Não teve nem a decência de erguer uma caneca comigo durante a travessia! Bah! Mas do que eu falava... Ah, sim, aquela moça adorável, Selina."
+0428|62|"Ela devia ser criada de alguém. Disse que queria voltar para casa fazer uma visita. Disse que ficaria por aqui para eu levá-la de volta."
+0428|63|casa
+0428|64|criada
+0428|65|"Selina certamente não é uma daquelas magas cheias de roupas finas, com certeza!" ~"É tímida demais para ser qualquer coisa além de criada."
+0428|66|"Acho que ela não disse, mas percebi que era em algum lugar como Monitor."
+0428|67|"Bem, em honra ao bom dono deste estabelecimento..."
+0428|68|"E a ti, é claro, 
+0428|69|..."
+0428|70|"Vou tentar ser gentil." ~"Então direi apenas que os melhores de Monitor já não são feitos do mesmo pano que Argus..." *"A julgar pelo que vi e ouvi, eu diria que os lanceiros se interessam mais por dinheiro do que por valor... e pelo meu tesouro."
+0428|71|tesouro
+0428|72|"Sim, tesouro... dos meus dias mais jovens e selvagens."
+0428|73|"Aqueles patifes dos lanceiros tentaram me convencer a dizer onde guardo meu mapa. Foi sorte minha Argus nunca os deixar revistar meu quarto. Nunca o carrego comigo... Escondo-o no meu quarto na maioria das vezes."
+0428|74|"Naveguei pelos mares quase todos os dias da minha vida, 
+0428|75|." ~"E te digo que não há nada na água que eu não consiga atravessar com um navio." *"Mas como um homem pode lutar contra algo que arranca um navio da água, ou transforma as velas de um navio em lajes de pedra?" ~"E não me acho covarde por te dizer que estas tempestades me deixaram bem ciente de quão fundos são esses mares!"
+0428|76|"Posso te levar para Moonshade, 
+0428|77|." ~"Espera-me lá fora na Arabella, e tentaremos fugir dessas tempestades malditas!"
+0428|78|A Arabella zarpa em dois minutos!
+0428|79|"Então ainda estás tentando sair desta ilha?"
+0428|80|"Bem, eu não queria mencionar antes, mas há cavernas nas montanhas do sul." ~"A lenda diz que levam ao continente, se conseguires achar o caminho certo..." ~"Mas nenhum dos que se aventuraram lá jamais voltou!" ~"Aposto que Julia tem posse de uma chave que te deixaria entrar lá embaixo, mas eu pensaria duas vezes no teu lugar antes de fazer tal viagem!"
+0428|81|"No meu navio não vais!" ~"É perigoso demais navegar nestas águas com estas tempestades!" *"Se queres viajar para outro lugar, por que não falas com os magos?" ~"Eles sabem se transportar com magia por curtas distâncias..." *"E ouvi dizer que o velho Erstam, o Mago Louco, pode viajar para onde bem entender!"
+0428|82|"Um ovo podre!" ~"Por que estás enfiando uma coisa dessas na minha cara?"
+0428|83|"Tira essa coisa daqui!" ~"Meus fregueses estão tentando comer!"
+0428|84|@Ufa!@
+0428|85|"Um ovo azul?" ~"
+0428|86|, nunca vi nem ouvi falar de tal coisa em todas as minhas viagens." *"Mas talvez devas perguntar a um erudito, como Fedabiblio, o Magíster."
+0428|87|@Mas ele nos mandou até ti!@
+0428|88|"Então estás sem sorte, marujo."
+0428|89|"Qualquer um vê que é uma pinha..." ~"Qual é a tua pergunta?"
+0428|90|@Onde posso encontrar pinhas?@
+0428|91|@Mas de onde ela vem?@
+0428|92|"Nos bosques do norte, é claro." ~"Mas não podes mais viajar para lá -- nenhum navio navegará até lá, e o Pântano de Gorlab não deixará homem algum passar!"
+0428|93|"Pinhas vêm dos bosques do norte." ~"Coisinhas bonitas, não são? Eu as coleciono e dou para moças doces como Bucia, lá no Cantão."
+0428|94|"Não dá para pegá-las agora." ~"Não vou mais navegar com meu navio, e um navio é o único jeito de passar pelo Pântano de Gorlab."
+0428|95|@Bons ventos, Capitão!@
+0428|96|@Mar calmo!@
+0429|1|dia
+0429|2|anoitecer
+0429|3|@Com licença...@
+0429|4|Bom 
+0429|7|@Gostarias de outra?@
+0429|8|@Mais uma?@
+0429|9|@Hospedagem disponível!@
+0429|10|@Quartos bons e limpos!@
+0429|11|@Precisamos de mais canecas limpas, filho!@
+0429|12|@Sim, mãe!@
+0429|13|@Minhas costas doem!@
+0429|14|@Suspiro...@
+0429|15|"Boas-vindas ao Touro Adormecido, 
+0429|16|! Entra antes que soframos outra tempestade." *"Sou Devra... Meu filho, Argus, e eu estamos tocando a estalagem desde que Angus desapareceu."
+0429|17|desapareceu
+0429|18|Argus
+0429|19|tempestade
+0429|20|"Que bom te ver de novo, 
+0429|21|. É tão bom te ver novamente, depois de todas essas tempestades. Argus ficará feliz em te ver."
+0429|22|adeus
+0429|23|trocar dinheiro
+0429|24|quarto
+0429|25|bebida
+0429|26|comida
+0429|27|"Moro aqui desde antes de me casar, e nunca vi nada parecido com estas tempestades nascidas de magia. Ora, uma pegou o velho Jothum no campo e transformou seu cavalo de arado numa cabra, bem diante dos olhos dele." *"Mas Jothum teve sorte, foi só o cavalo. Nunca descobrimos o que aconteceu com Theron."
+0429|28|Theron
+0429|29|mágicas
+0429|30|"Se fores atingido por um raio -- um raio normal, entende -- estás morto. Simples assim. Enterram teu corpo carbonizado no dia seguinte." *"Mas tempestades que mudam as coisas, ou as fazem desaparecer, ou as trocam por outra coisa, ora, parece-me que é magia, com certeza. Não preciso ser de Moonshade para conjurar essa resposta!"
+0429|31|Moonshade
+0429|32|"Bela cidade, embora esteja infestada de feiticeiros e magos. O lugar fede a feitiçaria." *"Ouviste algo mais sobre o que pode estar causando estas tempestades? Gostaria de saber se alguém já fez algo para detê-las."
+0429|33|"É obra de magia? Sabem quem é o responsável?"
+0429|34|"Maravilhoso! Espero que isso signifique que as tempestades vão acabar logo..."
+0429|35|"Eu esperava que as tempestades acabassem logo, antes que nos obriguem a fechar..."
+0429|36|"Bem, ainda acho que é obra daqueles magos! Nada de bom vem de controlar esse tipo de poder, digo-te..."
+0429|37|"Sim, mãe. E contarás a todos que quiserem ouvir! Não atormentes os poucos clientes que ainda temos..."
+0429|38|"Já ouviste um rapaz tão grosseiro a ponto de falar assim com a própria mãe?"
+0429|39|"Não sou nenhum rapaz, mãe. Por enquanto, sou o estalajeiro aqui e agradeço se lembrares que temos um mago hospedado conosco agora."
+0429|40|"Theron era um homem simples, não muito certo da cabeça, se é que me entendes. Trabalhou para mim e para Angus por quase três anos como lenhador... Até uma daquelas tempestades."
+0429|41|"Angus puxou Theron para dentro quando a tempestade bateu, mas Theron correu de volta lá para fora para buscar seu machado favorito... Logo depois houve um clarão cegante, e Theron havia sumido!"
+0429|42|"Argus é meu filho mais velho. É capitão dos lanceiros... Ou era, até voltar para casa assumir o lugar do pai." *"Meu marido sempre pensou que Wilfred, nosso caçula, seria quem assumiria a estalagem. Mas ele ficou metido e arrogante demais para ser um estalajeiro honesto!"
+0429|43|Wilfred
+0429|44|"Wilfred é cavaleiro de Monitor, 
+0429|45|. Sempre foi teimoso... E acho que o pai o cobrou demais." *"Fugiu para ser como o irmão... Só que melhor, dizia ele."
+0429|46|"Pareces uma pessoa honesta e trabalhadora. Talvez possas me ajudar a descobrir o que aconteceu com Angus." *"É um verdadeiro mistério. Ele desapareceu e depois minhas pantufas desapareceram..."
+0429|47|"Agora fiquei sem marido e com um par de botas velhas e fedorentas."
+0429|48|"Agora estou sem marido, mas ao menos tenho minhas pantufas..."
+0429|49|pantufas
+0429|50|mistério
+0429|51|"Elas estavam penduradas no varal para secar quando uma daquelas tempestades bateu. Quando saí para recolher a roupa depois, havia estas botas enormes penduradas onde estavam minhas pantufas." *"Eu daria estas coisas de bom grado, se ao menos tivesse minhas pantufas de volta!"
+0429|52|@Aquelas parecem minhas botas de pântano!@
+0429|53|@Avatar, aquelas parecem tuas botas de pântano!@
+0429|54|"Se tens minhas pantufas, 
+0429|55|, eu de bom grado trocaria estas botas por elas. Não tenho grande apego a elas, a não ser para manter meus pés secos."
+0429|56|"Aqui estão tuas botas então... E agradeço-te pelas minhas pantufas."
+0429|57|"Então espero que não te importes se eu ficar com estas... Não tenho como comprar pantufas novas, com essas tempestades e tudo." *"Se tornares a encontrar minhas pantufas, devolverei estas."
+0429|58|"Obrigada novamente, 
+0429|59|, por devolveres minhas pantufas favoritas."
+0429|60|"Na noite em que Angus desapareceu, eu tinha ido dormir e Angus ficara para varrer. Mas se me perguntares, ele ficou acordado para vigiar aquele mago estranho que estava hospedado aqui." *"Acordei de um sono pesado com o som de vozes lá embaixo no porão. Depois que ouvi um estrondo, desci para olhar, mas não vi ninguém. Pensei que o companheiro do mago tivesse tentado descer escondido para tomar mais uma bebida de graça, e não pensei mais nisso até de manhã."
+0429|61|companheiro do mago
+0429|62|porão
+0429|63|mago estranho
+0429|64|"Ele era um homem bastante corpulento, se bem me lembro. Já estivera aqui uma vez antes..."
+0429|65|"Não consigo me lembrar qual era o nome dele. Não era do tipo falante, ao menos não comigo."
+0429|66|"Poderias perguntar a Ensorcio, eles conversaram bastante. Ou... já sei... Podes olhar no livro de registros! Fica sobre o balcão."
+0429|67|Ensorcio
+0429|68|"Ainda não conheceste o grande Ensorcio? Dá graças por isso!"
+0429|69|"Ensorcio é a nuvem negra fumegante que fica sentada aqui dia após dia, bebendo até passar mal. Tudo o que faz é rosnar sobre como aqueles tolos de Moonshade o expulsaram, e como ele vai se vingar."
+0429|70|tolos de Moonshade
+0429|71|"Ensorcio é um mago exilado. Quem sabe o que ele fez? Tenho medo demais para perguntar..."
+0429|72|"Se ele foi expulso por aquela turma, podes apostar que não foi coisa boa. Embora Angus não confiasse em magos, permitiu que Ensorcio ficasse... Angus dizia que um mago precisava ter a cabeça limpa para lançar feitiços, e que deveríamos nos preocupar se Ensorcio algum dia ficasse sóbrio."
+0429|73|"Sim, o porão. Já tivemos um ou outro patife achando que podia descer escondido e pegar uma garrafa ou duas sem pagar." *"Mas Angus sempre parecia saber quando tentavam... Jogava-os para fora com alguns hematomas pelo trabalho."
+0429|74|"Por isso não me preocupei até de manhã... Quando encontrei tudo em desordem e Angus desaparecido."
+0429|75|desordem
+0429|76|"Os barris e tonéis estavam espalhados por todo o chão lá embaixo. Parecia que houvera uma luta, mas não vi nenhum sangue." *"Levei o resto do dia para pôr tudo em ordem lá embaixo. E garantir que nada estava faltando."
+0429|77|"Esperei cerca de uma semana antes de mandar avisar Wilfred e Argus de que o pai deles não havia retornado."
+0429|78|"Também não sei o nome dele... Que eu saiba, nunca falou com ninguém além do mago." *"Sempre andava com o capuz levantado, como se estivesse com frio ou algo assim. Sempre me dava calafrios."
+0429|79|calafrios
+0429|80|"Já estiveste num quarto de doente, 
+0429|81|? Um quarto onde alguém está prestes a morrer?" *"Há uma tensão no ar, uma quietude... E isso sempre parecia pairar em volta daquele companheiro grandalhão do mago." *"Provavelmente foi ele também quem roubou seja lá o que for de Ensorcio naquela noite."
+0429|82|roubou
+0429|83|"Lembro que Ensorcio entrou bufando naquela manhã, muito mais cedo que de costume, gritando que algo estava faltando. Admito que fui um pouco ríspida com ele, 
+0429|84|." *"Afinal, tive de arrumar todos aqueles barris sozinha, com Angus sumido e tudo. E aquele mago metido nunca se ofereceu para mover um dedo por nada além de outra caneca de cerveja!"
+0429|85|"Não acharás nossa cozinha chique como em Moonshade. Mas é comida farta e verás que as porções são generosas."
+0429|86|"Fiz toda a cozinha aqui desde que Donal me contratou, antes de eu me casar com Angus. Tive minha cota de elogios, se posso dizê-lo."
+0429|87|Angus
+0429|88|Donal
+0429|89|"Eu te venderei comida quando estivermos abertos!"
+0429|90|"Donal era o pai de Angus, filho de Silverpate, o pirata. Donal me contratou como cozinheira quando eu era apenas uma mocinha... Foi quando chamei a atenção de Angus." *"Donal nunca mostrou tendência de partir de repente, como seu pai irresponsável. Por isso disse a Angus que me casaria com ele... Achei que talvez aquele sangue aventureiro tivesse morrido com o velho pirata."
+0429|91|Silverpate
+0429|92|"Ainda não ouviste falar de Silverpate? Eu já estava começando a achar que as paredes gritavam isso, de tão rápido que os hóspedes ficam sabendo por aqui!" *"Segundo as histórias... e eram só histórias, entende... Silverpate foi um pirata que pegou seu tesouro e abriu esta estalagem aqui. Supostamente teria escondido o tesouro em algum lugar por aqui antes de desaparecer."
+0429|93|tesouro
+0429|94|"Quanta bobagem! Ora, já tivemos duas gerações inteiras de parentes e vizinhos procurando por toda parte imaginável." *"Eu mesma procurei um pouco... no começo. Mas se não foi encontrado depois de todo este tempo, 
+0429|95|, com tanta gente procurando... Eu te diria para não perderes tempo procurando!"
+0429|96|"Angus é meu marido. Ele era o estalajeiro aqui depois que Donal morreu." *"Criamos dois bons filhos e ele esperava passar a estalagem para um deles quando ficasse velho demais para tocar as coisas. Só que ele desapareceu... igual ao velho Silverpate."
+0429|97|"Vais gostar da nossa seleção, tenho certeza."
+0429|98|"Por favor, volta quando estivermos abertos!"
+0429|99|"O custo é de 8 moedas de ouro por pessoa. Gostarias de um quarto para a noite?"
+0429|100|"O quarto número 3 está disponível. Tenho certeza de que vais gostar. Aqui está a chave."
+0429|101|"Os quartos ficam no andar de cima. Se precisares de algo, basta chamar."
+0429|102|@Mas não temos dinheiro suficiente...@
+0429|103|"Não tenho coração para mandar nenhum de vós para fora nestas tempestades. Com todos os nossos ajudantes fugindo, preciso muito de auxílio." *"Mas não posso vos deixar ficar de graça. Tereis que tentar a sorte lá fora."
+0429|104|"Receio que não possas pagar pelos meus quartos." *"Com os ajudantes todos fugindo, eu te deixaria ficar de graça, mas logo faliríamos."
+0429|105|"Terás que tentar a sorte lá fora."
+0429|106|"Outra hora, então."
+0429|107|@Até mais!@
+0429|108|@Volta logo!@
+042A|1|@Podemos conversar?@
+042A|2|@Tenho pouco tempo!@
+042A|3|"Então ainda estás vivo!" ~"Fiquei intrigado quando teu companheiro chegou num estado tão estranho."
+042A|4|"Nunca pensei que viveria para ver a poderosa Moonshade humilhada, mas Shamino certamente conseguiu fazê-lo com bastante facilidade."
+042A|5|"Eu tomaria cuidado nas ruas aqui agora, 
+042A|6|. Está um tanto... inseguro. Ah, e o... caído Filbercio está à tua procura."
+042A|7|Filbercio caído
+042A|8|estado estranho
+042A|9|"Meu nome é Flindo. Tenho uma loja de provisões aqui em Moonshade e possuo muitas conexões importantes aqui."
+042A|10|"Meu nome é Flindo. Tenho uma loja de provisões em Moonshade e possuo muitas conexões importantes lá."
+042A|11|"De volta outra vez?"
+042A|12|"Então, és mais uma vítima encalhada de Hawk e seu medo infantil de tempestades? Ou estás aqui para investigar o curioso desaparecimento do bom marido da Senhora Devra?"
+042A|13|conexões
+042A|14|sumiço curioso
+042A|15|tempestades
+042A|16|Hawk
+042A|17|"Agora entendo por que Hawk não queria navegar em mar aberto. Não sei como sairás desta ilha... A menos que os contos sejam verdadeiros."
+042A|18|"Espero que gostes da nossa bela cidade de Moonshade."
+042A|19|"Se quiseres saber sobre qualquer lugar dentro da cidade, vem até mim."
+042A|20|qualquer lugar
+042A|21|Moonshade
+042A|22|contos
+042A|23|tua promessa
+042A|24|adeus
+042A|25|"Ele agora se chama Shamino, o Anarca."
+042A|26|"Por ordem dele, cima pode virar baixo, e dentro pode virar fora. E ai de quem discordar. Ele desfez totalmente as regras... Lá fora é um hospício mágico!"
+042A|27|"Quando Shamino, o Anarca, assumiu o poder, expulsou Filbercio do Palácio e o transformou em mendigo."
+042A|28|"Escusado dizer que o Lorde Mago não gostou nada disso. Filbercio gostaria de falar contigo... Talvez tu, tendo sido companheiro de Shamino, possas achar um jeito de superar os poderes dele."
+042A|29|"Procura Filbercio pelas ruas, 
+042A|30|. Shamino, o Anarca, decretou que ninguém pode abrigar Filbercio ou ajudá-lo de forma alguma."
+042A|31|"Aquele fanfarrão! Chama a si mesmo de marinheiro... Ha!"
+042A|32|"Agora, eu te pergunto... Que tipo de Capitão deixaria a mim e ao pobre e bobo Kane -- passageiros pagantes, repara -- encalhados nesta estalagem de fim de mundo por causa de uma... tempestade?"
+042A|33|"Então fui até os lanceiros..."
+042A|34|lanceiros
+042A|35|Kane
+042A|36|"Procura um rapazinho conversando com um papagaio. Será ele."
+042A|37|"O rapaz sem juízo não tem bom senso suficiente para manter distância de Ensorcio. Veio perguntar se Ensorcio era mago, e se Ensorcio ajudaria a ele e a Ale a encontrar seu irmão perdido!"
+042A|38|"Kane não tem a inteligência de um gato!"
+042A|39|Ale
+042A|40|Ensorcio
+042A|41|"Aí está alguém a evitar, se é que já houve algum!"
+042A|42|"Os magos estranharam quando Vasculio aceitou Ensorcio como aprendiz. Um gênio daqueles não faz bem a um mago. E quando consideras os interesses de Vasculio... Bem, é o bastante para preocupar qualquer um."
+042A|43|"E depois com o que aconteceu com a filha daquele Adepto... Ninguém ficou surpreso quando o Conselho dos Magos interveio e exilou Ensorcio -- exceto talvez o próprio Ensorcio!"
+042A|44|filha do Adepto
+042A|45|Vasculio
+042A|46|"Não me digas que nunca ouviste essa lenda!"
+042A|47|"Eu não estava por perto na época de nada disso, entende. Nem era nascido ainda... Ensorcio não é tão jovem quanto aparenta, sendo um mago e tudo. Mas meu pai falava bastante disso -- aconteceu quando ele era apenas um menino."
+042A|48|lenda
+042A|49|"Bem, anos atrás, havia experimentos a rodo entre os magos. Não havia nem de perto tantas restrições quanto há hoje."
+042A|50|"Vasculio se especializou em magia da morte. Não como Mortegro, entende. Não, Vasculio não queria falar com os mortos... Ele queria causar a morte."
+042A|51|"E não era nada exigente quanto a ser uma morte rápida ou não. Enfim, logo sua 'pesquisa' chocou até mesmo o Conselho dos Magos."
+042A|52|"Quando o Conselho foi entregar um ultimato a Vasculio, o flagrou em atos tão horrendos que se decidiu que ele não era mais humano."
+042A|53|"Eles o condenaram à morte... mas seu túmulo foi arrombado e estava vazio antes de passar uma semana. E dizem que, de algum modo, ele ainda vive para praticar suas artes sombrias."
+042A|54|Mortegro
+042A|55|restrições
+042A|56|"Bem, ora, há um bom número delas. E eu conheço apenas algumas... não sendo um mago."
+042A|57|"Vejamos... certas criaturas não podem ser invocadas dentro dos limites da cidade. Isso veio à tona depois que algum mago idiota invocou um dragão que incendiou metade da cidade!"
+042A|58|"Somente magos aprovados pelo Conselho dos Magos podem vender feitiços de morte. E o Conselho deve ser notificado de todas as pesquisas e experimentos."
+042A|59|"Pronto. É tudo o que consigo lembrar. Se desejas saber mais, deves falar com um mago."
+042A|60|"Mortegro é gente boa. Um pouco avoado às vezes, mas todos os magos são, se me perguntares."
+042A|61|"A verdadeira especialidade de Mortegro é falar com os mortos."
+042A|62|"Oh, farias bem em não perguntar muito de perto quem ela é, 
+042A|63|! Os magos são muito protetores de sua privacidade E de seu orgulho."
+042A|64|"Basta dizer que Ensorcio se engraçou com a moça e, quando ela não lhe deu atenção, usou sua magia para... persuadi-la... a encontrá-lo."
+042A|65|"Fiquei surpreso que o Conselho o punisse com simples exílio. Eu imaginaria que ele tivesse ido para as Montanhas da Liberdade pelo seu crime!"
+042A|66|Mont. da Liberdade
+042A|67|"Fala esse nome baixo, 
+042A|68|. E torce para nunca teres motivo para aprender demais sobre ele."
+042A|69|"Há muito tempo, aquelas montanhas eram cheias de minério e muitos passaram a vida minerando lá. Mas a maioria dos veios já estava vazia quando descobriram a Pedra-Coração..."
+042A|70|Pedra-Coração
+042A|71|"Psiu! Nunca repitas essa palavra em público, 
+042A|72|! Ou terás uma visão pessoal das Montanhas da Liberdade!"
+042A|73|"A Pedra-Coração pode ser usada para criar outro mineral, um reagente estranho que amplia o poder mágico, especialmente feitiços de morte. E é muito perigoso."
+042A|74|"Enfim, depois que isso foi encontrado lá, as minas foram seladas. Até Filbercio se tornar Lorde Mago, isto é."
+042A|75|Lorde Mago
+042A|76|Filbercio
+042A|77|"Filbercio é um homem ambicioso, 
+042A|78|. É também um homem de muitas... paixões, digamos assim."
+042A|79|"Nem todos em Moonshade ficaram felizes quando ele se tornou Lorde Mago. E Filbercio queria parecer um governante popular. E queria gozar dos poderes do cargo sem temer rivais."
+042A|80|"Então Filbercio encheu as minas com todo tipo de armadilhas mágicas e as transformou em prisão para seus inimigos. Dizem que se conseguires escapar das profundezas da pedra, estás livre e absolvido de quaisquer acusações contra ti."
+042A|81|"Mas, até hoje, ninguém provou ser inocente... Se é que me entendes."
+042A|82|"O Lorde Mago deve ser um Adepto, e governa toda Moonshade."
+042A|83|"Embora o poder do Lorde Mago seja grande, ele é contido pelos outros membros do Conselho dos Magos."
+042A|84|"Sendo os magos, por natureza, egocêntricos, o Conselho dos Magos só é aberto a outros Adeptos. Os pares do Lorde Mago. A presença deles no Conselho serve para impedir que o Lorde Mago se torne tirânico demais."
+042A|85|"Ale é como Kane chama aquele papagaio dele..."
+042A|86|"E certamente demonstra grande entusiasmo pela bebida, sem dúvida. Não é comum para um pássaro, entende, mas provavelmente um truque ensinado por algum marinheiro antes que o rapaz o encontrasse."
+042A|87|"Todo mundo sabe que os lanceiros guardam as estradas e cidades, 
+042A|88|."
+042A|89|"São conhecidos por sua honestidade. Pensei que talvez pudessem 'persuadir' Hawk a abandonar seu truque por mais dinheiro e zarpar para Moonshade como deveria."
+042A|90|"Fiz uma 'doação' adequadamente generosa aos cofres deles. Mas não esperava que emboscassem Hawk para apodrecer numa cela de cadeia!"
+042A|91|"Suponho que seja isso que acontece por não saber a diferença entre Leopardos, Ursos e Lobos..."
+042A|92|"Pensei que talvez os lanceiros pudessem... incomodar Hawk o bastante para abandonar seu truque por mais dinheiro. Achei que, se tornassem a vida dele difícil o suficiente aqui, Hawk zarparia para Moonshade -- como deveria ter feito desde o início!"
+042A|93|"Paguei-lhes muito bem! Mas não esperava que emboscassem Hawk para apodrecer numa cela de cadeia!"
+042A|94|Lobos
+042A|95|Ursos
+042A|96|Leopardos
+042A|97|"Sei o que qualquer pessoa de fora de Monitor sabe, 
+042A|98|"Os Leopardos são um dos três Comandos de Monitor. Controlam a torre mais próxima da própria Monitor. Sei que compartilham o governo de Monitor."
+042A|99|"Sei o que qualquer pessoa de fora de Monitor sabe..."
+042A|100|"Os Leopardos são um dos três Comandos de Monitor. Controlam a torre mais próxima da própria Monitor."
+042A|101|"Também ouvi dizer que, como todos os gatos, são um bando sorrateiro e ardiloso."
+042A|102|"Pouco sei sobre eles, 
+042A|103|"Os Ursos são um dos três Comandos de Monitor. Controlam a torre perto de Fawn, onde sua agressividade natural pode ser usada contra os goblins."
+042A|104|"Pouco sei sobre eles..."
+042A|105|"Também ouvi, de um mercador de Fawn, que muitos cidadãos de Fawn prefeririam enfrentar os goblins a enfrentar os Ursos."
+042A|106|"Não sendo de Monitor, receio estar lamentavelmente desinformado, 
+042A|107|"Os Lobos são um dos três Comandos de Monitor. Controlam a torre aqui perto, digo... do Touro Adormecido. Os Lobos são considerados os mais amigáveis de todos os Comandos..."
+042A|108|"Não sendo de Monitor, receio estar lamentavelmente desinformado..."
+042A|109|"Os Lobos são um dos três Comandos de Monitor. Controlam a torre aqui perto, digo... do Touro Adormecido. Dizem que os Lobos não passam de cães adestrados..."
+042A|110|"Acho difícil acreditar que um homem como Hawk, com um navio como a Arabella, temeria qualquer tempestade -- mágica ou não."
+042A|111|"Ouvi falar de eventos estranhos demais ligados a estas tempestades para descartar sua natureza incomum. Mas todos esses relatos falam de perigo em terra..."
+042A|112|"Acho que a relutância de Hawk em zarpar se encontra mais no fundo de uma caneca vazia e de um cofre vazio..."
+042A|113|Arabella
+042A|114|"A Arabella é um belo navio... Boas linhas e veloz diante de uma brisa forte."
+042A|115|"E ouvi dizer que Hawk mandou lançar algum tipo de encantamento sobre ela para que não possa ser navegada sem ele a bordo. Mas isso pode ser apenas mais uma de suas gabolas vazias."
+042A|116|"Ocorreu imediatamente após eu chegar aqui..."
+042A|117|"Lembro que numa manhã a Senhora Devra estava fora de si de preocupação porque Angus não era encontrado em lugar nenhum."
+042A|118|"Eu lhe disse para não se preocupar tanto, pois às vezes um homem se sente preso demais em casa e precisa vagar um pouco. Mas ela não se deixou dissuadir e mandou chamar Argus."
+042A|119|Argus
+042A|120|Angus
+042A|121|Devra
+042A|122|"A Senhora Devra é uma dama de natureza doce. Bondosa demais para ser estalajeira às vezes."
+042A|123|"Eu havia começado recentemente a fazer viagens com meu pai quando Donal a contratou para cozinhar. Isso foi antes de ela se casar com Angus."
+042A|124|"Pobre mulher, primeiro Theron e depois o marido..."
+042A|125|Theron
+042A|126|Donal
+042A|127|"Donal era o pai de Angus. Era um homem bom e trabalhador."
+042A|128|"Foi uma sorte Donal não ser nada parecido com o pai dele, Silverpate, ou duvido que a Senhora Devra tivesse dado uma segunda olhada para Angus."
+042A|129|"É difícil pensar que Angus desapareceu exatamente como seu avô..."
+042A|130|Silverpate
+042A|131|"Ora, Silverpate foi quem construiu esta estalagem!"
+042A|132|"Todos diziam que Silverpate era um pirata que ficou velho demais para o mar e saiu procurando um jeito de se tornar respeitável. Usou parte de seu tesouro para erguer este lugar..."
+042A|133|"Há rumores em Moonshade de que ele contratou um mago por algum motivo, mas nunca pude confirmar. Dizem que era um homem muito desconfiado..."
+042A|134|"De qualquer forma, Silverpate desapareceu quando Donal ainda era um jovem. Todos acham que o tesouro ainda está escondido aqui em algum lugar."
+042A|135|desapareceu
+042A|136|tesouro
+042A|137|"Não perguntes a mim! Silverpate era um pirata... Quem sabe o que tal homem teria escondido?"
+042A|138|"Pessoalmente, acho que se houve algum tesouro, já foi encontrado há muito tempo. E se nenhum foi encontrado, então nunca houve tesouro escondido nenhum!"
+042A|139|"Deverias perguntar à Senhora Devra sobre isso. Tudo o que sei é que um dia ninguém conseguiu encontrar Silverpate, e ele nunca mais foi achado."
+042A|140|"Donal assumiu a estalagem e nada mais de estranho aconteceu até Theron desaparecer."
+042A|141|"Theron era um empregado aqui. A Senhora Devra o acolheu e lhe deu trabalho e um lugar para ficar. Ele não era muito esperto..."
+042A|142|"Como eu disse, às vezes a Senhora Devra é boa demais para o próprio bem. Enfim, Theron foi pego numa daquelas tempestades e ninguém conseguiu encontrá-lo desde então."
+042A|143|"Angus era um homem grande. Não vejo como algum mal pudesse lhe acontecer sem alertar toda a estalagem."
+042A|144|"Acho que talvez tenha tido a ideia de partir para se aventurar. Tinha um senso de humor estranho e um gênio forte..."
+042A|145|"Quem sabe? Talvez tenha ficado zangado com a Senhora Devra e ido embora."
+042A|146|"Argus é o filho mais velho da Senhora Devra, 
+042A|147|"Ele herdou mais do que um pouco do gênio do pai, e sempre sonhou em ser guerreiro. Não foi surpresa quando viajou a Monitor para se tornar lanceiro."
+042A|148|"Nem tudo de bom veio disso, contudo. Ele se meteu em problemas lá embaixo, pelo que ouvi. E há mágoa entre ele e Wilfred desde que saiu daqui."
+042A|149|Wilfred
+042A|150|problemas
+042A|151|"Se não queres responder ao aço de Argus, 
+042A|152|, não deves mencionar isso a ele."
+042A|153|"Parece que o gênio de Argus lhe rendeu um duelo com um rapaz de outro Comando. Argus matou o rapaz, aparentemente sem lhe dar trégua. Assunto triste para um guerreiro."
+042A|154|"Wilfred é o irmão mais novo de Argus..."
+042A|155|"Depois que Argus partiu, Angus criou Wilfred com muita rigidez. Por isso Wilfred não tem Argus em grande estima."
+042A|156|"Wilfred sempre foi uma criança obstinada e esnobe. Na minha opinião, precisava levar uns cascudos de vez em quando para murchar aquele ego dele. Angus ficou arrasado quando Wilfred partiu para se tornar cavaleiro."
+042A|157|"Embora eu não seja mago, sou um homem influente em Moonshade porque minha loja fornece os mantimentos básicos para aquela ilha isolada! Ora, conheço até a amante do Lorde Mago."
+042A|158|"Como bem sabes, visto que consegui para ti uma audiência com o Lorde Mago. Quem mais poderia ter feito tal coisa?"
+042A|159|"E obterei para ti uma audiência com o Lorde Mago, não temas! Sou fiel à minha palavra."
+042A|160|"De fato, eis o que farei por ti! Já que tornaste possível que Hawk nos trouxesse até aqui, eu te recompensarei --"
+042A|161|"Arranjarei para que te encontres com o próprio Lorde Mago. Isso é uma grande honra, 
+042A|162|. Levará tempo, mas posso arranjar."
+042A|163|"Se algum dia sairmos desta estalagem abandonada, 
+042A|164|, talvez eu possa obter para ti uma audiência com o próprio Lorde Mago. Ele confia plenamente em mim. Pergunta-me de novo quando chegarmos."
+042A|165|"E talvez descubras que alguns dos magos são muito reclusos e não falarão contigo sem a devida apresentação."
+042A|166|amante
+042A|167|"Oh, sim! Filbercio é um grande conquistador. E que mulher não aproveitaria a oportunidade de conquistar o favor do Lorde Mago?"
+042A|168|"Por ora, Frigidazzi prende o olhar do Lorde Mago. E, pelo que vi, Filbercio parece ter achado um jeito de derreter os encantos daquela maga fria..."
+042A|169|"Embora eu tenha ouvido que Frigidazzi nem sempre é tão fria. E me disseram que Filbercio não tem sido... fiel... digamos assim."
+042A|170|fiel
+042A|171|ouviu dizer
+042A|172|Frigidazzi
+042A|173|"Pergunta-me sobre isso de novo, se algum dia navegarmos para Moonshade. Terei prazer em te contar mais então. Mas por ora, isso só me deixa mais furioso com Hawk por me deixar encalhado aqui!"
+042A|174|"Frigidazzi é especialista em feitiços ligados ao frio. Ela é uma grande beleza, mas é um tanto fria com todos."
+042A|175|"Talvez eu não devesse dizer isto, mas acho que Frigidazzi está usando Filbercio para ganhar prestígio entre os Adeptos."
+042A|176|"Ouvi dizer que Frigidazzi pode ser bem... calorosa, com aqueles que lhe agradam. E me contaram que ela pode ser muito persistente para conseguir o que quer."
+042A|177|"Embora eu ache que seria tolice chamar a atenção dela enquanto Filbercio tiver interesse nela... Se é que me entendes."
+042A|178|"Filbercio vem tentando coagir Columna a um caso há algum tempo. Mas ela não quer saber nada dele."
+042A|179|"Como Filbercio não lida bem com rejeições, contratou Stefano para roubar algo de Columna das mãos de Torrissio, para usar como chantagem. Assim o Lorde Mago poderá prevalecer nessa pretendida infidelidade -- se Frigidazzi não o descobrir."
+042A|180|"Claro que esta não é a única indiscrição do Lorde Mago... Pois ouvi essa história de Julia, que descobriu por Filbercio, durante uma noite de... ahem... paixão roubada."
+042A|181|Julia
+042A|182|Torrissio
+042A|183|Stefano
+042A|184|Columna
+042A|185|"Não há muito a dizer sobre Columna. É uma das magas mais reclusas de Moonshade. Acho que é isso que a torna tão atraente para Filbercio. Ela parece inatingível."
+042A|186|"Por que ela insiste em se envolver com aquele crápula do Torrissio, jamais saberei. Ela se daria melhor com o Lorde Mago... de qualquer ângulo que olhes."
+042A|187|"Stefano é um ladrão de certa habilidade, com um pouco de aptidão mágica. Costuma viver de um desastre para outro, embora gostasse de se ver como um grande lorde em algum lugar, algum dia."
+042A|188|"Stefano faria melhor praticando sua magia... Mas prefere ser um ladrão habilidoso a um mago novato."
+042A|189|"Odeio até pronunciar o nome dele... Deixa um gosto amargo na boca!"
+042A|190|"Torrissio é especialista em criar os autômatos mágicos que a maioria dos magos prefere como servos. Admito que é bastante habilidoso, mas tem a ética de uma serpente!"
+042A|191|"Foi bom Petra ter escapado das garras doentias dele e ter Rocco para protegê-la."
+042A|192|Rocco
+042A|193|Petra
+042A|194|"Petra é a autômata do Javali Azul. Torrissio a criou."
+042A|195|"Só ouvi parte do conto, então deves ir falar diretamente com Petra para saber a verdade. Em resumo, Torrissio tinha intenções vis para Petra. Mas ela escapou e Rocco a acolheu e cuida dela."
+042A|196|"Rocco é o estalajeiro do Javali Azul."
+042A|197|"Embora Rocco possa ser bem ranzinza, é devotado a Petra... Se me perguntares, eu diria que é o par perfeito -- Rocco e Petra. Ele pode reclamar o quanto quiser e ela continua cuidando dele."
+042A|198|"Julia é uma Patrulheira na Vinícola. É uma mulher bem vistosa. Do tipo muito prática."
+042A|199|"Como podes imaginar, Moonshade tem sua cota de histórias fantásticas e lendas. Na verdade, muitas delas são começadas pelos próprios magos em questão, para aumentar suas reputações!"
+042A|200|"Mas, se deres ouvidos aos contos, há passagens antigas que ligam às outras ilhas. Ou, por falar nisso, alguns dizem que o Mago Louco pode se teletransportar para onde quiser."
+042A|201|Mago Louco
+042A|202|passagens
+042A|203|"Não sei nada além do fato de que dizem que existem, e que supostamente estão cheias de perigos."
+042A|204|"Talvez se perguntares a Fedabiblio, ele possa confirmar... Ou até te dizer onde ficam."
+042A|205|Fedabiblio
+042A|206|"Fedabiblio é o Magíster de Moonshade. É dever dele testar as crianças por toda a terra e trazê-las a Moonshade para treinamento. Podes encontrá-lo no Seminarium."
+042A|207|"Até arrepia minha pele, 
+042A|208|, pensar no estrago que um mago sem instrução poderia fazer..."
+042A|209|Seminarium
+042A|210|"É onde todos os magos novatos são ensinados. Procura os jovens na rua e o encontrarás."
+042A|211|"O nome dele na verdade é Erstam. Mas todos aqui se referem a ele como o Mago Louco."
+042A|212|"É uma situação muito complexa, 
+042A|213|. Erstam treinou todos os Adeptos de Moonshade. E, como mestre deles, é uma ameaça para eles porque ainda é mais poderoso que eles."
+042A|214|"Como eu disse antes, os magos não são nada se não orgulhosos. Portanto, agora é proibido a qualquer um visitar Erstam... O que, pelo que me dizem, está ótimo para ele!"
+042A|215|"Se desejares tentar contatar o Mago Louco, podes tentar falar com Pothos. Acredito que eles ainda mantêm algum tipo de contato."
+042A|216|Pothos
+042A|217|"Pothos é o boticário. Ele tem alguma pequena aptidão mágica, mas não o bastante para entrar nas fileiras dos Adeptos. Assim, ganha a vida vendendo-lhes reagentes e poções..."
+042A|218|"Ele anda muito alegre ultimamente..."
+042A|219|"Há quem acredite que Erstam é pai de Pothos. Mas Pothos nunca fala sobre isso, então não sei."
+042A|220|"Moonshade, a cidade dos magos! Um lugar onde qualquer coisa que desejares pode ser tua... Se tiveres florins suficientes, e conseguires achar um mago com habilidade suficiente."
+042A|221|florins
+042A|222|"Florins são as moedas de Moonshade, 
+042A|223|"Nenhum dos artesãos ou lojistas negociará contigo se não tiveres florins. Podes trocar tuas outras moedas com Bucia, na minha loja."
+042A|224|"Há muitos lugares que vais querer visitar enquanto estiveres aqui."
+042A|225|"Podes encontrar hospedagem no Javali Azul. Deverias ver a Vinícola. E há o bazar dos artistas..."
+042A|226|bazar
+042A|227|Vinícola
+042A|228|Javali Azul
+042A|229|"O Javali Azul é uma taverna aqui. Oferece comida e hospedagem a um preço razoável... para Moonshade."
+042A|230|"Às vezes encontrarás lá alguns dos magos menos reclusos. Toma cuidado para não ofender nenhum deles, pois podem te desafiar para um duelo mágico!"
+042A|231|"Os Patrulheiros têm uma prensa de vinho mágica. Funciona sem necessidade de ajuda humana. Tenho certeza de que a acharás interessante."
+042A|232|"É onde muitos dos artesãos podem ser encontrados... Minha loja, o Cantão Capessi, fica perto da Estalagem do Javali Azul. Não deixes de passar e dizer olá a Bucia, que administra a loja para mim."
+042A|233|Bucia
+042A|234|"Às vezes não entendo por que a mantenho. Toda vez que entro na loja, lá está ela -- tagarelando com alguém. Faz-me perguntar se ela realmente faz algum trabalho..."
+042A|235|"E às vezes também duvido da sanidade dela. Ela desenvolveu umas noções bem absurdas, decerto. Ora, cismou que o pobre jovem Pothos tem alguma ligação com o Mago Louco! Podes imaginar?!"
+042A|236|"O quê? Não confias na minha palavra?"
+042A|237|"Vai cuidar dos teus assuntos, e o Lorde Mago certamente te convocará quando estiver pronto."
+042A|238|"Tenho boas notícias para ti, meu amigo! Como prometido, arranjei para que te encontres com o Lorde Mago Filbercio."
+042A|239|"Na verdade, ele planeja oferecer um banquete em tua honra. Tenho certeza de que acharás o meio dele de te convocar... muito incomum..."
+042A|240|"Vai cuidar dos teus assuntos e, no momento apropriado, o Lorde Mago te convocará."
+042A|241|"Estou trabalhando para garantir esse compromisso para te encontrares com o Lorde Mago, mas essas coisas levam tempo..."
+042A|242|"Pergunta-me de novo amanhã. Prometo-te que consigo realizar isso, mas não instantaneamente, não de imediato."
+042A|243|@Obrigado pela tua ajuda.@
+042A|244|@Seja como for...@
+042B|1|@Um momento, jovem senhor!@
+042B|2|@Quem, eu?@
+042B|3|"Não estou encrencado, estou?" ~"Eu não fiz nada!"
+042B|4|"Meu nome é Kane. Sou pastor de ovelhas..."
+042B|5|"Edrin voltou, 
+042B|6|!" ~"Edrin era o Ale!" *"Quer dizer, a tempestade trans... digo, mudou o Edrin naquele papagaio que eu achei!" ~"Esse tempo todo eu procurando por ele, e estava com ele bem ali comigo!"
+042B|7|"Eu sabia que um daqueles Magos podia me ajudar!" *"Vamos voltar para casa logo..." ~"Depois que Edrin achar um navio para voltarmos."
+042B|8|"Estou procurando um Mago para me ajudar a achar meu irmão que se perdeu nas tempestades, por obséquio."
+042B|9|tempestades
+042B|10|"Estou esperando passagem para Moonshade, por obséquio."
+042B|11|passagem
+042B|12|"Como posso te servir, 
+042B|13|?"
+042B|14|"Edrin voltou! Edrin era o Ale!" *"Quer dizer, a tempestade trans... digo, mudou o Edrin naquele papagaio que eu achei!" ~"Esse tempo todo eu procurando por ele, e estava com ele bem ali comigo!"
+042B|15|"Meu nome é Kane. Estou procurando um Mago para me ajudar a achar meu irmão que se perdeu nas tempestades, por obséquio."
+042B|16|"Meu nome é Kane. Sou pastor de ovelhas..." ~"Estou esperando passagem para Moonshade, por obséquio."
+042B|17|"Que bom te ver de novo, 
+042B|18|."
+042B|19|"Eu não te disse que um daqueles Magos podia me ajudar?" ~"Eu sabia!" *"Vamos voltar para casa logo..." ~"Depois que Edrin achar um navio para voltarmos."
+042B|20|"Não é maravilhoso este lugar, 
+042B|21|? Há tanta coisa para ver... Tudo é tão chique! Queria que Edrin estivesse aqui comigo. Tenho certeza de que ele saberia me mostrar tudo."
+042B|22|"Espero que algum destes Magos poderosos me ajude a encontrá-lo."
+042B|23|adeus
+042B|24|"Agora que estamos aqui em Moonshade, parece que não consegues encontrar passagem para ir a outro lugar. Nem mesmo o Capitão Hawk quer enfrentar aquelas Tempestades de Teletransporte de novo."
+042B|25|"A Senhora Devra me disse que eu podia comprar passagem com o Capitão Hawk para Moonshade." ~"Mas quando o Capitão veio ao cais, jurou que não sairia nessas tempestades de novo." *"Eu não o culpo, para te falar a pura verdade, 
+042B|26|." ~"Mas bem que eu queria que houvesse algum jeito de eu falar com os magos de lá."
+042B|27|Devra
+042B|28|Hawk
+042B|29|"Queria que Edrin e eu estivéssemos de volta com a Senhora Devra. Ela foi gentil comigo, e disse que eu podia voltar ao Touro Adormecido e ser ajudante dela. Eu gostaria disso."
+042B|30|"Oh, ela é uma senhora gentil, 
+042B|31|!" ~"A Senhora Devra me ajudou a contar meu dinheiro quando cheguei."
+042B|32|"Ela colocou parte dele num saquinho e me disse que eu devia dar ao Capitão Hawk para comprar passagem." ~"E quando ela contou o resto, eu não podia pagar para ficar aqui até o Capitão decidir que era seguro navegar." *"Mas ela disse que se eu ajudasse cortando lenha e tal, eu podia ficar como ajudante, assim." ~"Isso foi muito bondoso da parte dela."
+042B|33|"Depois daquela travessia terrível, Hawk jurou que ia beber Moonshade inteira até secar. Duvido que o encontres longe de uma caneca de bebida forte."
+042B|34|"O Capitão Hawk navega na Arabella, que é o navio no cais ali adiante." ~"Ele estava hospedado aqui até se meter numa briga e os lanceiros o levarem embora..."
+042B|35|"Não estás aqui para me levar também, estás?" ~"Eu não briguei, juro. Me escondi embaixo da mesa quando o Capitão Hawk e o Mestre Flindo começaram a gritar um com o outro."
+042B|36|"Eu não briguei, juro. Me escondi embaixo da mesa quando o Capitão Hawk e o Mestre Flindo começaram a gritar um com o outro." ~"Espero que não achem que eu fiz alguma coisa..."
+042B|37|Flindo
+042B|38|lanceiros
+042B|39|"Com o teu perdão, 
+042B|40|." ~"Não quero faltar com respeito..."
+042B|41|"Mestre Flindo entrou com vários lanceiros e disse algo ao Capitão Hawk que eu não ouvi." ~"Aí os dois começaram a berrar, e bem, aí alguém começou a dar socos..." ~"Não vi quem, estando embaixo da mesa e tudo."
+042B|42|"Alguém acertou o Capitão Hawk bem forte e então os lanceiros estavam arrastando ele embora." ~"Mestre Argus gritou para o deixarem em paz, mas, com teu perdão, disseram a ele para cuidar só da estalagem dele e de mais nada." *"Mestre Argus ficou muito bravo, e queria ir atrás deles. Mas a Senhora Devra o segurou." ~"Ele falou umas palavras que eu nunca tinha ouvido antes..."
+042B|43|"Mestre Flindo entrou com vários lanceiros e disse algo ao Capitão Hawk que eu não ouvi." ~"Aí os dois começaram a berrar, e bem, aí alguém começou a dar socos..." ~"Não vi quem, estando embaixo da mesa e tudo."
+042B|44|"Alguém acertou o Capitão Hawk bem forte e então os lanceiros estavam arrastando ele embora." ~"Mestre Argus berrou para o deixarem em paz, mas disseram a ele para cuidar só da estalagem dele e de mais nada." *"Mestre Argus ficou muito bravo, e queria ir atrás deles. Mas a Senhora Devra o segurou." ~"Ele falou umas palavras que eu nunca tinha ouvido antes..."
+042B|45|Argus
+042B|46|"Ele não é grande e forte, porém? Aposto que conseguiria erguer ainda mais que meu irmão." ~"E o Edrin consegue erguer duas ovelhas adultas sozinho!"
+042B|47|"Posso dizer que Mestre Argus é... ou era... um lanceiro." ~"Ele tem aquelas marcas no rosto." *"Mas não entendo por que aqueles outros sujeitos o trataram daquele jeito." ~"Talvez estivessem bravos com ele por falar daquele jeito na frente da mãe dele..."
+042B|48|"Primeiro este Flindo estava infeliz por não navegarmos para Moonshade, agora está infeliz por não navegarmos de volta! Já me fartei dele e dessa gana por comércio. Vamos mudar de assunto."
+042B|49|"Mestre Flindo é algum tipo de mercador, acho." ~"Ele não é muito simpático."
+042B|50|"Tudo o que ele faz é reclamar de o Capitão Hawk não querer navegar para Moonshade." ~"Diz que o Capitão Hawk só quer mais dinheiro... Mas o Capitão recusou todas as ofertas dele de mais dinheiro."
+042B|51|"Acho que o Capitão só não quer colocar nenhum de nós em perigo, isso sim." ~"E Mestre Flindo não ficou muito feliz quando os lanceiros levaram o Capitão Hawk embora."
+042B|52|"É estranho o que essas tempestades podem fazer, 
+042B|53|. Pensar que puderam transformar meu próprio irmão num pássaro -- estranho demais!"
+042B|54|"Estou muito feliz por ter o Edrin de volta."
+042B|55|"Senti medo durante aquela tempestade quando o Edrin desapareceu. Mas não foi nada comparado àquela travessia no navio do Hawk."
+042B|56|"Não estou ansioso para navegar de novo, posso te dizer."
+042B|57|"De gelar o sangue de um homem, 
+042B|58|!" ~"Ora, num momento Edrin não estava a mais de cinco passos de mim, e então não estava em lugar nenhum." *"Claro que levou um ou dois minutos para meus olhos clarearem e meus ouvidos pararem de zunir, depois daquele raio." ~"Mas saí procurando na mesma hora, e não achei nem sinal dele."
+042B|59|Edrin
+042B|60|"Ele está passando bem agora que não é mais um papagaio. Embora diga que anda tendo pesadelos ultimamente. Eu não o culpo."
+042B|61|"Aposto que ser um pássaro daria pesadelos a qualquer um..."
+042B|62|"Ainda não falei com nenhum daqueles Magos. Admito que eles me assustam..."
+042B|63|"Mas sei que tenho que fazer isso algum dia. Eles são minha única esperança de achar Edrin de novo."
+042B|64|"Edrin é meu irmão mais velho, 
+042B|65|." ~"Estávamos recolhendo as ovelhas no curral uma noite quando uma dessas tempestades estranhas caiu do nada de um céu limpo." *"Procurei e procurei e procurei, mas ninguém o viu." ~"Tudo o que achei foi este papagaio aqui, que trouxe junto para fazer companhia até Moonshade."
+042B|66|Moonshade
+042B|67|papagaio
+042B|68|"Eu estava procurando o Edrin fazia pouco mais de um dia, acho, quando achei este papagaio sentado debaixo de uma árvore, todo coitado." ~"Bem, eu estava tão solitário, então perguntei ao pássaro o que fazia na floresta em vez de em casa numa gaiola." *"Quase pulei fora da pele quando o bicho grasnou 'Ale!'." ~"Mas o Capitão Hawk disse que é o jeito desses pássaros."
+042B|69|"Ainda assim, acho que Ale -- é o nome dele agora -- é mais esperto que algumas pessoas que conheço." ~"E ele tem um gosto danado por cerveja." *"Espero que Edrin me deixe ficar com o Ale..." ~"Afinal, ele tem o cristal dele e eu não tenho nada."
+042B|70|cristal
+042B|71|"Quando eu não era muito velho, Papai levou o Edrin a Moonshade com ele." ~"Lembro que chorei e chorei, mas Mamãe disse que eu era novo demais para ir. Prometeu que eu poderia ir da próxima vez."
+042B|72|"Só que não houve próxima vez porque Papai morreu naquele outono, e Edrin e eu estivemos ocupados demais com as ovelhas para ir desde então." ~"Mas às vezes, quando eu tinha medo à noite, Edrin me deixava segurar o cristal até eu pegar no sono..." *"E eu nunca tinha sonhos nenhum então." ~"Quem diria que eu viajaria sozinho até Moonshade assim um dia?"
+042B|73|"Bem, 
+042B|74|, pelo que posso imaginar, se essas tempestades não são naturais então quer dizer que devem ser coisa de magia." ~"E todo mundo sabe que se queres algo de magia, deves ir a Moonshade." *"Se essas tempestades levaram o Edrin e são de magia, então um daqueles magos deve poder me dizer como encontrá-lo." ~"Tudo o que tenho que fazer é ir lá e perguntar..."
+042B|75|"A Senhora Devra me disse que eu podia perguntar a Mestre Ensorcio se ele podia me ajudar." ~"Ela disse que ele era um daqueles magos." *"Fiquei um pouco na dúvida sobre isso... porque todo mundo sabe que todos os magos moram em Moonshade." ~"Mas perguntei mesmo assim..."
+042B|76|Ensorcio
+042B|77|"Não gosto de falar mal de ninguém, 
+042B|78|." ~"Mas Mestre Ensorcio tem o pior gênio que já vi!" *"Tudo o que fiz foi perguntar se ele era mago e se podia me ajudar..." ~"E ele ameaçou me transformar num sapo!"
+042B|79|"Tudo o que ele precisava fazer era me mandar ir embora e deixá-lo em paz." ~"E eu não o teria incomodado mais." ~"Agora sei por que Papai costumava dizer que se fôssemos maus os magos viriam nos levar embora..." ~"Talvez Mestre Ensorcio nunca tenha tido um pai para lhe ensinar boas maneiras."
+042B|80|@Boa sorte, Kane!@
+042B|81|@Sorte para ti também!@
+042B|82|@Uau!@
+042C|1|@Olá.@
+042C|2|@Com licença, moça...@
+042C|3|@Sim, 
+042C|4|?@
+042C|5|"Quero ficar sozinha."
+042C|6|partir
+042C|7|"Se tens estômago para enfrentar grande perigo, então talvez possamos retomar a busca pelo ouro perdido."
+042C|8|retomar busca
+042C|9|"Permite-me apresentar. Meu nome é Selina. E ouvi dizer que estás precisando de... recursos financeiros, digamos assim."
+042C|10|"Acredito que posso ajudar..."
+042C|11|"Ouvi dizer que estás precisando de... recursos financeiros, digamos assim."
+042C|12|ajudar
+042C|13|finanças
+042C|14|"É um prazer conhecer-te, 
+042C|15|. Sou Selina."
+042C|16|"É tão maravilhoso que uma mulher como tu tenha vindo à nossa terra!"
+042C|17|"Há tanto que podes nos ensinar."
+042C|18|ensinar
+042C|19|"Perdoa-me, 
+042C|20|... Meu nome é Selina."
+042C|21|"Pareces ser corajoso e digno de confiança."
+042C|22|"Preciso de tua proteção."
+042C|23|proteção
+042C|24|"Então, nos encontramos de novo, 
+042C|25|!"
+042C|26|"Parece que estamos destinados a ficar juntos..."
+042C|27|"Que bom que voltaste."
+042C|28|"Ainda tens muito a nos ensinar."
+042C|29|"Eu ainda ficaria grata pela tua proteção."
+042C|30|"Sobre o que desejas falar, 
+042C|31|?"
+042C|32|meias arrastão
+042C|33|meias de Sedalua
+042C|34|anel perdido
+042C|35|gorro de pele
+042C|36|Pedra-Coração
+042C|37|pertences
+042C|38|Já chegamos?
+042C|39|adeus
+042C|40|leste
+042C|41|oeste
+042C|42|sul
+042C|43|norte
+042C|44|"Ainda temos um longo caminho pela frente."
+042C|45|"Este é o lugar!"
+042C|46|@Devemos achar o ouro!@
+042C|47|"Estamos muito perto!"
+042C|48|"Precisamos seguir a costa para o norte e depois virar para o leste."
+042C|49|"Precisamos ir mais para o 
+042C|50|. Esta aventura não é empolgante, 
+042C|51|@Por aqui!@
+042C|52|"Direi simplesmente que um passarinho me contou que precisas desesperadamente navegar até Moonshade."
+042C|53|"Agora, com o Capitão Hawk prisioneiro dos guardas da Torre, certamente deves estar tentando juntar um resgate suficiente para saciar aqueles rufiões gananciosos."
+042C|54|"Tudo é tão óbvio, se pensarmos bem..."
+042C|55|"Mas concordamos em ser parceiros. De agora em diante, tu e eu somos inseparáveis!"
+042C|56|"Não faz muito tempo, uma daquelas tempestades estranhas levou o farol que ficava subindo a costa, a norte e leste daqui."
+042C|57|"No lugar dele há uma construção estranha, trancada a sete chaves e supostamente cheia de monstros hediondos e grande tesouro!"
+042C|58|"Alguém que eu considerava meu amado achou uma chave numa criatura do lado de fora da construção. Ele me deu essa chave por certos... favores... e prometeu me encontrar aqui para buscarmos o tesouro juntos."
+042C|59|chave
+042C|60|amado
+042C|61|"Ele não está aqui, e não dá sinal algum de cumprir sua palavra. Homens!"
+042C|62|"Francamente, faríamos muito melhor se nos livrássemos dos Homens por completo! Que irmandade formaríamos..."
+042C|63|"Sinto-me péssima, pois desta vez eu havia entregado meu coração, e agora ele está partido..."
+042C|64|"Juras ir diretamente ao local do ouro desta vez?"
+042C|65|"Se estiveres disposto a permitir que eu me junte a ti, posso te guiar até um tesouro suficiente para nós dois."
+042C|66|"Tenho a chave e as instruções, mas não sou páreo para o que pode estar adiante. Vens comigo em busca do tesouro?"
+042C|67|"Vou cobrar tua palavra!"
+042C|68|"Eu sabia que terias interesse!"
+042C|69|"A julgar pelo que me contaram, seria melhor se apenas dois fossem. O perigo para mais de dois é grande. Aceitas deixar teus companheiros aqui para a segurança deles?"
+042C|70|"És um amigo verdadeiro para eles, 
+042C|71|! Poderás consolar o orgulho ferido deles com parte do tesouro que trouxermos de volta."
+042C|72|@Preciso de uma bebida!@
+042C|73|"Espero que não vivas para te arrepender de tua decisão, 
+042C|74|. Eles são teus amigos e não te agradecerão se os levares para a morte..."
+042C|75|"Este grupo está ficando grande demais para o meu gosto. Acho que vou ficar na Estalagem por um tempo..."
+042C|76|@Até mais...@
+042C|77|"Ficaremos bem sem aquela encrenqueira, 
+042C|78|@Avante!@
+042C|79|"Aqui está a chave que prometi."
+042C|80|"Mas como conseguirei o ouro, se não me ajudares?"
+042C|81|@Ah!@
+042C|82|"Eu pensava que terias interesse! Ah, bem, azar o dele por comprar meus... favores tão barato! E azar o teu por não me acompanhares!" *"Mas não guardarei rancor de ti, 
+042C|83|. Se ainda estiveres aqui e precisando de dinheiro quando eu voltar... Talvez eu te empreste um pouco!"
+042C|84|"Em Monitor, as mulheres podem ser guerreiras... Mas ao custo de sua feminilidade."
+042C|85|"Em Fawn, as mulheres são valorizadas por sua beleza... Ao custo de sua independência e inteligência."
+042C|86|"E em Moonshade, as mulheres podem ser magas... Mas o verdadeiro poder está nas mãos dos homens."
+042C|87|"Assim, tu vês... És brava, inteligente e bela. Não és uma coisa nem outra... És todas essas coisas ao mesmo tempo."
+042C|88|Moonshade
+042C|89|Fawn
+042C|90|Monitor
+042C|91|"Monitor fica logo ao sul daqui... É controlada por lanceiros que colocam a destreza em combate acima de tudo." *"Poucos lá valorizam a beleza e menos ainda possuem inteligência. Faria bem a eles uma dose de humildade."
+042C|92|lanceiros
+042C|93|"Se os únicos lanceiros que eu tivesse tido o prazer de encontrar fossem tu e Argus, eu diria diferente. Mas muitos dos lanceiros que vi são fanfarrões vaidosos que se deleitam em intimidar qualquer um mais fraco que eles." *"E a ideia de honra deles se compra barato em resgates e @pedágios@ sobre os viajantes que juraram proteger! Sinto muito, 
+042C|94|, mas acho os lanceiros, no geral, desprezíveis!"
+042C|95|"Se o único lanceiro que eu tivesse tido o prazer de encontrar fosse Argus, eu diria diferente. Mas muitos dos lanceiros que vi são fanfarrões vaidosos que se deleitam em intimidar qualquer um mais fraco que eles." *"E a ideia de honra deles se compra barato em resgates e @pedágios@ sobre os viajantes que juraram proteger! Os lanceiros são, com exceção de Argus, desprezíveis!"
+042C|96|"Fawn fica a noroeste daqui... Têm uma mulher como governante, mas ela governa apenas no nome." *"Os Grandes Capitães e o dinheiro controlam a cidade de fato, e dão valor da boca para fora à Beleza apenas quando convém. Bem feito seria para eles se as mulheres se revoltassem e fossem a Monitor aprender a lutar."
+042C|97|Grandes Capitães
+042C|98|"Nunca estive em Fawn, 
+042C|99|, então só posso repetir o que ouvi ou me contaram. Os Grandes Capitães mantêm a Dama de Fawn na ignorância, preferindo uma figura decorativa bonita a uma governante inteligente!"
+042C|100|"Moonshade fica a leste daqui, em outra ilha... São governados por Adeptos, que desprezam pessoas comuns como abaixo de sua atenção." *"Cada mago tem sua própria versão da realidade a tal ponto que deves peneirar tudo o que dizem em busca de um grão de verdade. Às vezes queria que os magos fossem parar no convés da frota pesqueira de Fawn e trabalhassem honestamente por apenas alguns dias... Talvez aí aprendessem quem são de fato as pessoas importantes."
+042C|101|Adeptos
+042C|102|"Pelo que ouvi dizer, ser um Adepto é tanto resultado de um acidente de nascimento quanto de qualquer grande treinamento. Cada Adepto se especializa em alguma habilidade..." *"Assim, um mago que poderia matar todos em sua mansão com um único feitiço bem pode ser incapaz de buscar suas pantufas da frente da lareira mesmo com uma série de feitiços! Os Adeptos são cheios demais de si mesmos, 
+042C|103|."
+042C|104|"Sim, proteção... Pessoas estão desaparecendo por aqui." *"Não sei se são essas tempestades misteriosas, ou se há algo mais sinistro agindo. Tudo o que sei é que estou com medo."
+042C|105|mudar de assunto
+042C|106|tormentas estranhas
+042C|107|desaparecimentos
+042C|108|"Podemos discutir o que desejares discutir, 
+042C|109|"Primeiro houve alguém chamado Silverpate... E agora Angus sumiu." *"Um construiu a estalagem e o outro era o estalajeiro aqui... E esses outros desaparecimentos me fazem perguntar se este lugar é amaldiçoado ou algo assim!"
+042C|110|outros
+042C|111|"Bem, Ensorcio me contou que Theron, um dos empregados, desapareceu não faz muito tempo. E então, na noite em que Angus desapareceu, dois hóspedes também desapareceram."
+042C|112|dois hóspedes
+042C|113|Ensorcio
+042C|114|"Ele é o mago que está hospedado aqui... Parece sinistro, mas é gentil comigo. Não tão gentil quanto Argus... Mas gentil, para um mago." *"Parece beber muito. E também tem um gênio ruim."
+042C|115|Argus
+042C|116|"Argus é muito gentil comigo. Ele elogia meu vestido ou meu cabelo, mesmo eu sabendo que pareço um desastre." *"É muito mais gentil quando Devra não está por perto... Não acho que ela goste de mim."
+042C|117|Devra
+042C|118|"Ela está sempre me observando... Isso me deixa nervosa. Talvez eu seja a próxima a desaparecer." *"Se ela não fosse tão velha, eu poderia achar que tinha algo a ver com essas pessoas desaparecendo. Ou talvez saiba mais do que admite..."
+042C|119|"Não os conheci, mas Ensorcio me contou sobre eles. Ele disse algo sobre um deles ser um mago, e o outro ser um homem muito grande." *"Então agora entendes por que estou tão preocupada... Se algo pôde acontecer a um mago, ou a um homem grande e forte, que chance eu tenho?"
+042C|120|"Todos sabem que estas não são tempestades naturais, 
+042C|121|! Ora, até os magos de Moonshade estão preocupados..." *"O velho Gustacio está praticamente arrancando os poucos cabelos que tem tentando descobrir o que as está causando. E se os magos estão preocupados, 
+042C|122|, pessoas como nós deveriam ficar muito cautelosas mesmo."
+042C|123|Gustacio
+042C|124|"Gustacio é especialista em magia climática, 
+042C|125|. É tudo muito confuso, se me perguntares..." *"Sei que o Conselho dos Magos o interrogou de perto depois que estas tempestades começaram. Mas pareceram achar que ele não tinha dedo nelas e deram a ele a tarefa de tentar detê-las."
+042C|126|Conselho dos Magos
+042C|127|"O Conselho dos Magos supervisiona todos os magos em Moonshade. Não sei muito mais sobre eles além disso." *"Deverias perguntar a Ensorcio se desejas saber mais."
+042C|128|"Oh, olha! Que pitoresco... Meias arrastão! Ouvi dizer que algumas pessoas acham atraente, mas são ásperas demais para o meu gosto. Eu nunca usaria nada assim."
+042C|129|"Parecem pitorescas, 
+042C|130|. Talvez possas mostrá-las para mim algum dia."
+042C|131|"Meias de Sedalua! Oh, como desejei um par só meu!"
+042C|132|"Não precisas realçar tua beleza, 
+042C|133|... Tu as darias para mim?"
+042C|134|"Maravilhoso! Eu sabia que outra mulher entenderia!"
+042C|135|"Suspiro... Não podes culpar uma moça por sonhar, 
+042C|136|"Tu as darias para mim, 
+042C|137|? Eu as guardaria com carinho para sempre..."
+042C|138|"És maravilhoso! Pensarei em ti toda vez que as usar!"
+042C|139|"As meias parecem maravilhosas, 
+042C|140|. Se encontrares mais como elas, lembra-te de mim."
+042C|141|"Um anel de noivado!"
+042C|142|"Parabéns, 
+042C|143|! Quem é o homem de sorte?"
+042C|144|@Não é meu...@
+042C|145|@De fato, jovem senhorita!@
+042C|146|"Perdoa-me, 
+042C|147|... Fiz uma suposição antes de examinar o anel."
+042C|148|"Eu deveria ter percebido que não era teu. Vê como é grosseira a filigrana, e como as pedras se encaixam mal?"
+042C|149|"É claramente uma peça inaceitável de qualidade inferior. Parece que pode ter vindo de um dos artesãos menores de Moonshade."
+042C|150|"Suponho que seria esperar demais que fosse para mim..."
+042C|151|@Francamente, jovem senhorita!@
+042C|152|. Estava apenas gracejando... Eu deveria ter percebido que não era teu, 
+042C|153|"Vê como é grosseira a filigrana, e como as pedras se encaixam mal? É claramente uma peça inaceitável de qualidade inferior."
+042C|154|"Parece que pode ter vindo de um dos artesãos menores de Moonshade."
+042C|155|"Se tornares a encontrá-lo, 
+042C|156|, eu adoraria vê-lo."
+042C|157|"Que fofo! Mas não achas que faz um pouco de calor aqui para um gorro de pele?" "E... não sei... Parece um pouco pequeno para ti..."
+042C|158|"Talvez possas mostrá-lo para mim mais tarde."
+042C|159|"Eu... hum... não entendo de... uh... pedras, 
+042C|160|. Guarda isso... por favor."* "Deverias procurar outra pessoa para perguntar."
+042C|161|"Não sei nada sobre pedras, 
+042C|162|. Deverias procurar outra pessoa para perguntar."
+042C|163|outra pessoa
+042C|164|"Poderias perguntar a um erudito ou algo do tipo... Talvez até um mago consiga ajudar. Não sei."
+042C|165|@Adeus, Selina!@
+042C|166|@Até nos encontrarmos de novo...@
+042C|167|"Agora escuta aqui, 
+042C|168|. Juraste me levar ao tesouro, mas esta é a direção errada!"
+042C|169|"Vais me levar ao tesouro, ou não?"
+042C|170|"Muito melhor."
+042C|171|@Rumo ao ouro!@
+042C|172|"Então vou embora!"
+042C|173|@Tolo!@
+042C|174|"Ainda estás indo para o lado errado. Vou embora!"
+042C|175|"Regozija-te se quiseres! Mesmo que me mates aqui, não me derrotaste de verdade!"
+042C|176|"Neste exato momento em que falamos, Batlin está abrindo a Muralha de Luzes na sala ao lado! Com a ajuda do Guardião, ele e eu nos encontraremos no Vazio Eterno para conquistar novos reinos juntos!"
+042C|177|"Batlin! Guardião! Aguardo-vos no Vazio!"
+042C|178|"Não me acharás presa tão fácil, poderoso Avatar!"
+042C|179|"Quando menos esperares, acharás em mim uma oponente à altura!"
+042C|180|"Preciso recuar para a segurança do Touro Adormecido. Não te preocupes -- nos encontraremos de novo, Avatar!"
+042C|181|@Nos encontraremos de novo!@
+04AA|1|Eu sou 
+04AA|3|dele
+04AA|4|dele
+04AA|5|ele
+04AA|6|dela
+04AA|7|ela
+04AA|8|Para entrar no nosso reino...
+04AA|9|@Buscar os Pilares!@
+04AA|10|Ir em Virtude!
+04AA|11|@Que a Virtude esteja contigo!@
+04AA|12|@Saudações, nobre Gárgula!@
+04AA|13|@Dizer saudações.@
+04AA|14|"Dizer-te para buscar o Pilar de Fogo. Segurá-lo e entrar no Teste dos Antigos."
+04AA|15|"Não tardar mais."
+04AA|16|@O Pilar!@
+04AA|17|explicar teste
+04AA|18|"Estar preso na indecisão!"
+04AA|19|"Dizer que retornaste do Teste, como o Sonho disse que o Herói faria."
+04AA|20|"Contudo não obtiveste sucesso no Teste. Falhaste em mostrar Virtude. Ter pensado que passarias em todos os testes se fosses o Herói!"
+04AA|21|deixa para lá
+04AA|22|segunda chance
+04AA|23|"Perguntar se me trouxeste o Cálice. Saber que isso provará que és o Herói do Sonho."
+04AA|24|@Estou com o Cálice...@
+04AA|25|@Trouxemos o Cálice!@
+04AA|26|"Ser verdade! Pedir desculpas sinceramente por duvidar de ti..."
+04AA|27|"Guardar o Cálice, Herói de Outro Mundo. Esperar que ele tenha poderes para te auxiliar em tua missão."
+04AA|28|@Não temos o Cálice!@
+04AA|29|"Indagar se gracejas. Dizer que não tens o Cálice. Não estar disposto a tratar contigo até que o tenhas obtido."
+04AA|30|@Não antes disso.@
+04AA|31|@Mas nós temos o Cálice!@
+04AA|32|"Dizer que estás confuso, mas dar-te o anel como prometido. Dizer que tenho certeza de que és o Herói do nosso sonho."
+04AA|33|"Estar descontente por não teres o Cálice. Não estar disposto a tratar contigo até que o tenhas obtido."
+04AA|34|"Perguntar se reconsideraste. Os Pilares Gêmeos aguardam o Herói do Sonho."
+04AA|35|"Desperdiçar nosso precioso tempo! Partir agora!"
+04AA|36|adeus
+04AA|37|"Temer que sejas como outros da tua raça, que vêm aqui para matar meu povo e roubar nossos tesouros."
+04AA|38|"E contudo... indagar se és o Herói do Sonho."
+04AA|39|"Ser mulher como o Herói era no sonho..."
+04AA|40|Estou perdido...
+04AA|41|Sou o Avatar.
+04AA|42|sonho
+04AA|43|tesouros
+04AA|44|outros da tua raça
+04AA|45|ponte levadiça
+04AA|46|"Ser proteção contra nossos inimigos. Ser baixada e erguida por alavancas antigas."
+04AA|47|"Saber que apenas gárgulas são fortes o bastante para puxar as alavancas!"
+04AA|48|"Dizer tristemente que Homens vêm para nos fazer mal. Não entender por que nos chamam de Demônios..."
+04AA|49|"Dizer que são guerreiros musculosos em armadura robusta. Deleitar-se em derramar nosso sangue. Odiar-nos grandemente."
+04AA|50|"Lamentar que não possamos fazer paz com eles."
+04AA|51|Demônios
+04AA|52|"Dizer-te que não existe tal coisa como demônio. Ter certeza de que Demônios são criaturas de histórias, usadas para assustar os jovens."
+04AA|53|"Descrer que Homens possam nos julgar Demônios. Ser Gárgulas."
+04AA|54|"Dizer que muitos Homens vieram aqui para roubar as riquezas da Cidade Perdida."
+04AA|55|"Estar disposto a partilhar... Ficar irado que os Homens de Armadura não queiram partilhar. Querer apenas nos matar."
+04AA|56|"Ser tão ignorantes quanto gananciosos."
+04AA|57|Cidade Perdida
+04AA|58|ignorantes
+04AA|59|"Dizer que esses invasores não suportam o calor deste lugar! Morrer depressa."
+04AA|60|"Achar graça de vê-los vir repetidas vezes, apenas para morrer. Sobreviver o bastante para nos importunar com suas armas, antes de suas mortes."
+04AA|61|"Dizer que várias gerações de gárgulas habitaram aqui. Assegurar-te de que este lugar era antigo antes de virmos."
+04AA|62|"Olhar ao redor e saber que o povo que aqui habitava reverenciava serpentes. Dizer que também sofreu uma grande calamidade."
+04AA|63|"Indagar o que aconteceu àqueles que outrora habitaram aqui..."
+04AA|64|"Dizer-te que nosso sono é preenchido por um único Sonho, uma visão de um Herói de outro mundo..."
+04AA|65|"Dizer que o Herói é muito parecido contigo..."
+04AA|66|"Dizer que o Herói é um Homem, muito parecido contigo."
+04AA|67|@Deves ser tu, 
+04AA|68|!@
+04AA|69|@O Avatar é o Herói... Sem dúvida alguma!@
+04AA|70|"Indagar se és o Herói."
+04AA|71|conta-me mais
+04AA|72|Não sou o Herói
+04AA|73|"Seguir teu caminho! Deixar meu povo ao seu sono e ao destino que os agarra na noite."
+04AA|74|"Esperar que o Herói venha logo..."
+04AA|75|@Logo...@
+04AA|76|"Dizer que o Sonho fala de grandes desastres -- tempestades que desintegram com seus raios, doenças que matam os mansos, e uma Trindade espectral que espalha o Mal."
+04AA|77|"Declarar que um Herói virá de além deste mundo. Ter visto que este guerreiro matará a Trindade e triunfará pela virtude."
+04AA|78|"Ser necessário dar a este Herói um artefato antigo, que guiará os passos 
+04AA|79|."
+04AA|80|"Reconhecer o Herói por este sinal -- 
+04AA|81| deverá se submeter ao Teste da Pureza, e provar-se digno retornando em virtude."
+04AA|82|nada
+04AA|83|Trindade Maligna
+04AA|84|doenças
+04AA|85|tempestades
+04AA|86|artefato antigo
+04AA|87|Teste da Pureza
+04AA|88|"Dizer-te que esta cidade é antiga. Ter uma longa história antes de os gárgulas a encontrarem."
+04AA|89|"Saber pouco sobre os antigos habitantes, mas acreditar que não eram Malignos. Ter visitado seus lugares sagrados em meio às ruínas."
+04AA|90|"Saber que o Sonho diz que o Herói irá ao Lugar dos Pilares Gêmeos, onde 
+04AA|91| deverá enfrentar a provação dos antigos."
+04AA|92|"Assegurar a teus companheiros que nenhum mal acontecerá a ti ou a eles durante o Teste. Acreditar nisso eu mesmo."
+04AA|93|Pilares Gêmeos
+04AA|94|"Ter visitado este lugar dentro da Cidade Subterrânea. Ficar nas câmaras nordeste da cidade."
+04AA|95|"Ter visto dois pilares de pedra de grande tamanho, à semelhança de serpentes."
+04AA|96|"Dizer que o Pilar de Gelo está quebrado. Dizer que o Pilar de Fogo ainda permanece de pé."
+04AA|97|"Ter sonhado com o Herói segurando a serpente ardente com as mãos 
+04AA|98|, e assim iniciando o Teste."
+04AA|99|"Ter um grande tesouro entre os Gárgulas, um artefato descoberto entre as ruínas. Não saber seus poderes."
+04AA|100|"Ter visto pelo Sonho que devemos confiar este dispositivo ao Herói que há de vir."
+04AA|101|"Dizer que este Anel da Serpente será o meio de guiar o Herói em sua luta contra o Desequilíbrio."
+04AA|102|"Ter detectado uma mudança na estrutura do mundo, por meio de um Desequilíbrio de Essências."
+04AA|103|"Saber que esta é a razão pela qual grandes tempestades agora uivam pela face deste mundo, lançando seus raios."
+04AA|104|"Saber que isto não é tudo -- piorar com o tempo, até o Fim do Mundo. A menos que o Herói prevaleça."
+04AA|105|"Chorar pelas criaturas que sucumbem mais facilmente à enfermidade deste mundo."
+04AA|106|"Ter sonhado com crianças morrendo, com mentes entorpecidas ou enlouquecidas, e com seres que simplesmente definham devido ao Desequilíbrio."
+04AA|107|"Desesperar-se pelo meu povo, pois estão perdidos em sonos e no Sonho. Apenas eu resto."
+04AA|108|"Ter visto os Três Fantasmas rondando a terra, através do Sonho."
+04AA|109|"Declarar que um tem o Brilho Maligno. Um tem os olhos assombrosos que zombam. Um tem a Cabeça da Serpente."
+04AA|110|"Saber que isto ainda não é, mas logo será. Estes são os Inimigos do Herói."
+04AA|111|"Não atrasar mais o meu propósito..."
+04AA|112|"Perguntar se estás disposto a fazer o Teste. Para provar que és o Herói com quem sonhamos."
+04AA|113|"Estar triste... Saber que estamos desvanecendo rapidamente. Esperar que o Herói venha logo."
+04AA|114|@Partir...@
+04AA|115|"Não ter ouvido falar de nenhum Avatar..."
+04AA|116|"Temer que sejas como outros Homens, e esperar que não estejas aqui para roubar nossos tesouros."
+04AA|117|@O Avatar é o Campeão da Virtude, caro gárgula.@
+04AA|118|"Ser possível? Ser o Herói com quem sonhamos?"
+04AA|119|"Parecer te reconhecer, como da visão dos meus sonos... Indagar se és o Herói do Sonho..."
+04AA|120|"Achar que desejas nos fazer mal, como todos da tua raça. Achar que estás aqui para roubar nossos tesouros. Exigir que partas agora!"
+04AA|121|@Partir!@
+04AA|122|mal dos sonhos
+04AA|123|"Estar preocupado. Haver um desequilíbrio na terra. Ter afetado os gárgulas e os lançado em sonhos indefesos." *"Ser o único que permanece acordado para conter os trolls..."
+04AA|124|trolls
+04AA|125|"Ser criaturas incivilizadas! Gostar de matar... Estar nos atormentando há gerações." *"Ser aconselhável ter cautela se ouvires tambores."
+04AA|126|tambores
+04AA|127|"Ser considerado a comunicação dos trolls. Ser problema para todos ao alcance do som dos tambores."
+04AA|128|anel
+04AA|129|"Ser uma relíquia dos humanos que outrora habitaram aqui... Ter sonhado que é algo de grande poder." *"Ter visto no sonho que receberás grande assistência do anel."
+04AA|130|assistência
+04AA|131|"Ter sido pouco claro. Ter visto apenas duas serpentes lutando... Saber que o anel é importante na batalha. Não saber mais nada."
+04AA|132|Cajado da Serpente
+04AA|133|"Ter possuído outrora o Cajado da Serpente. Ter sido tomado pelo rei troll."
+04AA|134|rei troll
+04AA|135|"Pensar que o cajado trará aos trolls o poder de destruir os gárgulas. Ter certeza de que terás de matar o rei troll para recuperar o cajado." *"Lamentar que os sonhadores precisem permanecer guardados. Desejar ir contigo..."
+04AA|136|informação
+04AA|137|"Ter pouco a te dizer..."
+04AA|138|"Apenas dizer que o Desequilíbrio está piorando. Temer que logo não restem gárgulas sem sonhar."
+04AA|139|ajuda
+04AA|140|"Estar lutando contra o sonho. Lamentar que não haja ajuda a dar enquanto o Desequilíbrio existir!"
+04AA|141|"Precisar de uma última tarefa de ti. Para ficar sem dúvidas. Para ser feita antes de te entregar o artefato."
+04AA|142|@O Avatar fez teu teste de bom grado! Nada foi dito sobre passar em todos os testes!@
+04AA|143|"Ter certeza de que teus amigos são apressados em teu favor."
+04AA|144|"Não estar disposto a deixar o anel cair em mãos erradas. Dizer que o Sonho adverte sobre a falsidade da Trindade Espectral."
+04AA|145|"Impor-te este teste: Mostrar Virtude arriscando tua vida para entrar na Conjuração dos Antigos e obter o Cálice da Água Renovadora."
+04AA|146|Conjuração
+04AA|147|cálice
+04AA|148|"Ter sido um salão poderoso dentro da cidade dos Antigos. Ser reconhecido pelos ladrilhos de ouro e preto que cobrem o chão da câmara. Ficar nas câmaras ao norte da cidade."
+04AA|149|"Manter seus segredos bem guardados. Ter matado todos os nossos guerreiros que entraram."
+04AA|150|"Ter ouvido as palavras finais de um explorador, e ouvido falar de um Cálice Mágico que jaz nesta sala."
+04AA|151|"Acreditar que apenas o mais nobre Herói poderia recuperar tal objeto."
+04AA|152|"Recusar-se a te dar o Anel da Serpente. Pedir que apresentes mais provas de tua Virtude."
+04AA|153|@Prova!@
+04AA|154|deixar Fornalha
+04AA|155|"Abrir o portão de latão, para que possas alcançar a superfície."
+04AA|156|@Esperar.@
+04AA|157|"Saber que a única saída é no portão de latão onde nos encontramos pela primeira vez. Saber que os Homens são fracos demais para puxar as alavancas para abri-lo."
+04AA|158|"Ir agora ao portão de latão, Herói. Encontrar-te lá e deixar-te retornar à superfície."
+04AA|159|@Encontrar-te lá...@
+04AA|160|@Vejo-te no portão...@
+04AA|161|"Revelar que os apelos emocionais para que fugisses deste mundo moribundo eram um teste de tua Lógica. Como todos os mundos estão conectados, de nada te teria adiantado fugir."
+04AA|162|"Louvar-te pela tua Ética diante da coerção de outros. Ficar animado que não buscaste te beneficiar da servidão deles."
+04AA|163|"Ver que és o Herói, pois és Virtuoso e capaz de completar uma tarefa -- não importa quão tediosa. Sentir alívio por teres vindo finalmente..."
+04AA|164|"Dar-me tua resposta -- trarás para mim o Cálice da Conjuração?"
+04AA|165|"Nada a temer, se és o Herói. Meditar para te dar força."
+04AA|166|@Ser forte!@
+04AA|167|"Saber que o tempo é curto. Desejar que o verdadeiro Herói venha logo."
+04AA|168|@Bem encontrado!@
+04AA|169|@Desejar-te sorte!@
+04D1|1|meu filho
+04D1|2|minha filha
+04D1|3|@Fica em silêncio...@
+04D1|4|@Um momento, monge!@
+04D1|5|@Sim, 
+04D1|6|?@
+04D1|7|"Meu nome é Miggim. Sou o bibliotecário na Ilha dos Monges."
+04D1|8|"Eu estava aguardando tua chegada..."
+04D1|9|chegada
+04D1|10|Ilha dos Monges
+04D1|11|bibliotecário
+04D1|12|"Então, tu és aquele cuja chegada estávamos aguardando."
+04D1|13|"Sou Miggim, o bibliotecário aqui na Ilha dos Monges."
+04D1|14|"Boas-vindas à Ilha dos Monges, 
+04D1|15|. Sente-te à vontade para me visitar na biblioteca enquanto estiveres aqui."
+04D1|16|biblioteca
+04D1|17|"Tenho este estranho pressentimento..."
+04D1|18|pressentimento
+04D1|19|"Oh! Um dos teus amigos teve um fim prematuro. Isto não deveria acontecer..."
+04D1|20|"Se estás pronto para ver teu amigo de novo, basta pedir e eu o devolverei a ti."
+04D1|21|ressurreição
+04D1|22|Amuleto Equilíbrio
+04D1|23|adeus
+04D1|24|ajuda
+04D1|25|"Foi um belo achado, 
+04D1|26|! Venho descobrindo muitas coisas pequenas ao longo dos anos nas passagens sob a abadia. Mas é a primeira vez que encontro algo do tamanho de um baú.
+04D1|27|"Foi uma pena que o pergaminho que acompanhava o Amuleto estivesse tão frágil. Era um dos mais antigos que já encontrei. Tudo o que consegui distinguir antes de ele se desintegrar foi o nome do amuleto e que era usado perto dos portões da Serpente.
+04D1|28|"Talvez isto signifique que há mais ainda a ser descoberto. Certamente continuarei minha busca."
+04D1|29|"Devo ser cauteloso ao te auxiliar, 
+04D1|30|. Mas posso dizer que deves te esforçar para manter teus três companheiros leais ao teu lado."
+04D1|31|"Teu amigo -- o mestre da canção e da alegria -- precisa ser encontrado antes que sigas adiante."
+04D1|32|. Mas fica tranquilo que te darei todas as dicas possíveis."
+04D1|33|"Vejo que conquistaste a inimizade do líder dos guerreiros, 
+04D1|34|. Sem o favor dele, e o poderio de Monitor, não podes esperar levar tua missão adiante."
+04D1|35|"Apenas renunciando ao teu amigo e patrono, o governante que te enviou aqui, poderás esperar continuar."
+04D1|36|"Ora, isso é impensável! Nunca ouvi coisa tão absurda!"
+04D1|37|@Bobagem!@
+04D1|38|"É meu dever transcrever e cuidar das profecias de Xenka."
+04D1|39|"Fui eu quem encontrou as passagens que falavam da tua vinda."
+04D1|40|passagem
+04D1|41|Xenka
+04D1|42|"Ela foi uma mulher muito sábia, 
+04D1|43|."
+04D1|44|"Ela previu as tempestades que te trouxeram à nossa terra, e viu o fim do mundo."
+04D1|45|"Aqueles que acreditaram em suas visões se uniram para estudar suas palavras, a fim de ajudar a evitar o destino que ela previu."
+04D1|46|fim do mundo
+04D1|47|"Nos escritos sagrados de Xenka há a passagem -- 'Quando enfim as grandes balanças se soltarem, o mundo sobrecarregado será rasgado em pedaços pelas forças opostas.'"
+04D1|48|forças opostas
+04D1|49|grandes balanças
+04D1|50|"Pode significar qualquer coisa, 
+04D1|51|. Escalas musicais, escalas de mapa, escamas de cobra ou balanças de peso..."
+04D1|52|"Não sei... Embora eu arriscasse um palpite de que se refere às forças do bem e do mal."
+04D1|53|"Infelizmente, os escritos de Xenka não seguem ordem alguma e são intrincados e vagos."
+04D1|54|"Passamos os anos desde o desaparecimento dela tentando decidir se alguma passagem já aconteceu ou se um evento sucederá a outro."
+04D1|55|evento
+04D1|56|desaparecimento
+04D1|57|"Xenka não era uma mulher jovem, 
+04D1|58|. Depois que ela desapareceu do nosso meio, encontramos uma passagem recém-escrita que prometia seu retorno quando o fim estivesse próximo."
+04D1|59|"Sempre achei que ela havia descoberto algum meio de garantir que viveria para ver suas profecias reveladas. Embora não saiba como."
+04D1|60|"Os eventos nas profecias são desordenados e ligados por nenhuma estrutura que tenhamos conseguido descobrir..."
+04D1|61|"'Grandes tempestades, os recipientes da esperança despedaçados, amor perdido perdoado e restaurado' -- ainda buscamos seus significados."
+04D1|62|"A Ilha dos Monges é onde habitam os seguidores de Xenka, 
+04D1|63|"Restam apenas poucos crentes para estudar e contemplar o mistério de suas palavras. Poucos agora estão dispostos a devotar a vida a esperar eventos que podem levar séculos para se desenrolar. A fé não é coisa fácil..."
+04D1|64|"Sim, 
+04D1|65|, está escrito que um herói de outro mundo virá endireitar a desordem em nossa terra. Esse és tu..."
+04D1|66|"Também está escrito que a traição espreitará teus passos no início de tua missão. Por isso estou aqui..."
+04D1|67|"Nem todos os seguidores de Xenka acreditam que devemos tomar ação direta para te auxiliar. Contudo, Thoxa e eu discordamos."
+04D1|68|ação
+04D1|69|"Acredito que tentarão tirar tua vida em breve. Talvez, sendo avisado com antecedência, possas evitar."
+04D1|70|"Não posso te dizer quem evitar aqui, 
+04D1|71|. Cheguei aqui há apenas alguns dias e permaneci no celeiro na maior parte do tempo. Achei prudente chamar o mínimo de atenção possível."
+04D1|72|"Mas, agora que estás aqui, fica tranquilo que permanecerei vigilante contra qualquer coisa que possa te desviar de teu destino."
+04D1|73|destino
+04D1|74|"Não tenho autoridade para te contar mais sobre a missão que te aguarda. Se eu te contasse, poderias ser influenciado por minhas palavras e deixar passar um evento crucial."
+04D1|75|"Temos uma bela coleção de livros e pergaminhos diversos -- todos destinados a nos ajudar a te auxiliar em tua missão."
+04D1|76|"Sente-te à vontade para olhar qualquer coisa na biblioteca, mesmo que eu esteja cuidando de minhas tarefas."
+04D1|77|tarefas
+04D1|78|livros e pergaminhos
+04D1|79|"Poesia, observações astronômicas, tábuas de marés e mapas... Tudo o que possa fornecer alguma luz sobre o significado das profecias."
+04D1|80|mapas
+04D1|81|"Não temos mapas para te auxiliar, receio. Mas sei que há um livro descrevendo os antigos templos aqui na abadia."
+04D1|82|"Está escrito nas runas ofidianas, é claro. Mas podes usar a Lente Tradutora para te ajudar a lê-lo."
+04D1|83|"Vai e encontra-o. Tenho certeza de que te ajudará."
+04D1|84|"Não temos mapas para te auxiliar, receio. Mas sei que há um livro descrevendo os antigos templos na abadia."
+04D1|85|Lente Tradutora
+04D1|86|"É o grande aparelho que fica no centro da biblioteca. Usá-lo te permitirá decifrar as difíceis runas ofidianas, mas apenas por um curto período de tempo."
+04D1|87|"Somos uma comunidade autossuficiente, 
+04D1|88|. Dividimos o trabalho no cultivo de tudo o que precisamos para comer. Portanto estou tanto no campo quanto na biblioteca."
+04D1|89|cultivo
+04D1|90|"Temos frutas silvestres, abóboras e outros legumes. Podes pegar alguns, se desejares."
+04D1|91|@Até mais!@
+04D1|92|@Passa bem!@

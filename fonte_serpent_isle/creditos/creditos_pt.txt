@@ -1,0 +1,323 @@
+\P3
+
+\CSERPENT ISLE:
+\CTHE SILVER SEED
+
+
+\CTraduzido por
+\CVINONI
+
+
+\CProdutor:
+\CWARREN SPECTOR
+
+\CLíder do Projeto:
+\CBRUCE ADAMS
+
+\CProgramador-Chefe:
+\CPHIL SULAK
+
+\CProgramação de Usecode, Texto e Design:
+\CBRIAN ADAMS
+\CBRUCE ADAMS
+\CDAVE BEYER
+\CLISA SMITH
+\CPHIL SULAK
+
+\CArte Nova do Jogo:
+\CBOB FRYE
+\CMICAEL PRIEST
+\CBRIAN ADAMS
+\CBRUCE ADAMS
+
+\CArte da Capa:
+\CDICKO MATHER
+
+\CDocumentação:
+\CROSWITHA SHOEMAKE
+\CDAVID LADYMAN
+
+\CDocumentação e Design da Caixa
+\CAL CARNLEY
+\CJENNIFER DAVIS
+
+\CLíder de Controle de Qualidade:
+\CMARSHALL ANDREWS
+
+\CControle de Qualidade:
+\CSTARR LONG
+\CBRIAN WACHHAUS
+\CDAN ORZULAK
+
+\CAgradecimentos Especiais a:
+\CBILL ARMINTROUT
+\CPHIL BROGDEN
+\CKEN DEMAREST
+\CBRENDAN SEGRAVES
+
+
+
+\CULTIMA VII PART TWO: SERPENT ISLE
+\CAGRADECIMENTOS
+
+
+\CProdutor
+\CWARREN SPECTOR
+
+\CLíder do Projeto
+\CBILL ARMINTROUT
+
+\CDiretor de Criação
+\CRICHARD GARRIOTT
+
+\CProdutor Executivo
+\CDALLAS SNELL
+
+\CAssistentes do Produtor
+\CALISON CAMPBELL, BETH LOUBET
+
+
+\CEQUIPE DE PROGRAMAÇÃO
+
+\CEngenheiros de Sistema
+\CBRENDAN SEGRAVES & PHIL SULAK
+
+\CGuru das Cenas e Mago Extraordinário
+\CPHILIP BROGDEN
+
+\CCódigo de Som e Usecoder-Chefe
+\CPHIL SULAK
+
+\CPaperdolls e Código Geral do Sistema
+\CBRENDAN SEGRAVES
+
+\CUsecoders
+\CERIC BROWN, TODD HARTMANN
+\CJUSTIN LEE McKINNERNEY, HERMAN MILLER
+\CBRENDAN SEGRAVES, MARK VITTEK
+\CJOHN WATSON
+
+\CInstalação
+\CREY CASTRO, KEN DEMAREST III
+
+\CMestre da Morte
+\CTODD HARTMANN
+
+\CSistema de Som AIL
+\CJOHN MILES
+
+\CCaçadores de Bugs e Otimizadores
+\CKEN DEMAREST III, ZACK SIMPSON
+\CTONY ZUROVEC
+
+\CProgramadores Convidados
+\CTONY BRATTON, CHARLES CAFRELLI
+\CJEFF EVERETT, MIKE McSHAFFRY
+\CJEFF WILSON
+
+
+\CASSISTENTES DE DESIGN
+
+\CConstrução do Mundo
+\CBRIAN ADAMS, DAVID BEYER
+\CSTEVE POWERS, MARK VITTEK
+
+\CMestre dos Tipos
+\CBRIAN ADAMS
+
+\CMestre dos Gráficos
+\CSTEVE POWERS
+
+\CMestre de Tudo Mais
+\CMARK VITTEK
+
+\CHomem dos Ovos
+\CDAVID BEYER
+
+
+
+\CEQUIPE DE TEXTO
+
+\CConceito Inicial
+\CSHERI HOBBS, BILL ARMINTROUT
+
+\CConversas
+\CJACK HERMAN, ANDREW MORRIS
+\CLISA SMITH, JOHN WATSON
+\CRAYMOND BENSON
+
+\CEdição
+\CBETH LOUBET, BRUCE ADAMS
+\CJOYE McBURNETT
+
+\CLivros e Pergaminhos
+\CBRIAN ADAMS, JEAN-MARC CHEMLA
+\CROSWITHA SHOEMAKE
+
+\CCódigo das Lojas
+\CBRUCE ADAMS
+
+
+\CEQUIPE DE ARTE
+
+\CCenários
+\CBOB COOK
+
+\CItens
+\CKARL DOLGENER, GLEN JOHNSON
+
+\CRetratos
+\CBOB FRYE, MICAEL PRIEST
+
+\CAnimação de Criaturas e Figuras
+\CGLEN JOHNSON, STEVE POWERS
+
+\CCenas
+\CDENIS LOUBET
+
+
+\CEQUIPE DE ÁUDIO
+
+\CMúsica Composta, Arranjada e Regida por
+\CDANA GLOVER
+
+\CMúsica Adicional de
+\CMARC SCHAEFGEN, RAYMOND BENSON
+\CKATHLEEN JONES, HERMAN MILLER
+\CDAVID WATSON, KIRK WINTERROWD
+
+\CVoz da Grande Serpente da Terra e de Dupre
+\CDENIS LOUBET
+
+\CVoz do Guardião
+\CBILL JOHNSON
+
+\CVoz de Lord British
+\CRICHARD GARRIOTT
+
+\CVoz da Serpente do Caos
+\CERIC BROWN
+
+\CVoz da Serpente da Ordem
+\CPHIL SULAK
+
+\CGravação e Tratamento de Voz
+\CRANDY BUCK
+
+\CEfeitos Sonoros
+\CMARC SCHAEFGEN
+
+\CSom Adicional
+\CKIRK WINTERROWD
+
+
+\CEQUIPE DE CONTROLE DE QUALIDADE
+
+\CDiretor de Qualidade
+\CJEFF J. SHELTON
+
+\CSupervisor de Testes
+\CSCOTT SHELTON
+
+\CLíder do Projeto
+\CMICHAEL CHENAULT
+
+\CTestadores
+
+\CKEVIN ARMSTRONG, MARSHALL ANDREWS
+\CCHARLES ANGEL, DAVID BRANDT
+\CRUSSELL BYRD, DON DEROUEN
+\CANDREW HOFMANN, BILL LACOSTE
+\CSTARR LONG, ALVARO MORENO
+\CBEN POTTER, TOBY SHELTON
+\CJASON SMITH, DEE R. STARNS
+\CPERRY STOKES
+
+
+\CDIVULGAÇÃO
+
+\CMIKE HARRISON, WAYNE BAKER
+\CJENNIFER DAVIS, CRAIG MILLER
+\CGALEN SVANAS
+
+
+\CAs Letras Miúdas...
+
+\CBanda Oficial de Serpent Isle
+\CCULTURE SHOCK
+
+\CInspiração Musical Adicional
+\CKEVIN GANT
+
+\CComida fornecida por
+\CGREEN MESQUITE BBQ, CHINATOWN
+\CT.G.I. FRIDAY'S, LITTLE CAESARS PIZZA
+\CROPPOLO'S PIZZA, JASON'S DELI
+\CCONAN'S PIZZA, POPEYE'S FRIED CHICKEN
+\CBABY ACAPULCO
+
+\CSe Foram Mas Não Foram Esquecidos
+\CRAYMOND BENSON, MARY-MARGARET IPSER
+\CPREM KRISHNAN, JEFF GEORGE
+
+\CDe Volta do Além
+\CWILL McBURNETT
+
+\CAgradecemos a Arthurian Legends,
+\CUltima VIII, Bounty Hunter e Privateer
+\Cpela generosa doação de
+\Ctempo, pessoal e compreensão.
+\C(Não ganhamos nada do Strike Commander,
+\Cmas o amamos mesmo assim.)
+
+\CComo tantas equipes sobrecarregadas
+\Cantes de nós, a equipe de Serpent Isle
+\Cagradece também às
+\Cesposas, maridos, namoradas, namorados,
+\Cfamílias e colegas que nos apoiaram
+\Ce sofreram conosco durante esta
+\Cprodução. Sem eles nunca
+\Cteríamos sobrevivido.
+
+
+\CEsta é uma obra de ficção. Qualquer
+\Csemelhança com pessoas vivas ou mortas
+\Cé mera coincidência (exceto os
+\Cvencedores dos concursos de ULTIMA e os
+\Cfuncionários da ORIGIN que gentilmente
+\Cnos deixaram pôr seus rostos no jogo).
+
+\CO CD da trilha sonora NÃO está à venda
+\Cna ORIGIN, então não liguem!
+
+\P1
+
+\P2
+
+\P0
+
+\CUma produção da ORIGIN SYSTEMS, INC.
+\C#2 MCMXCIII
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

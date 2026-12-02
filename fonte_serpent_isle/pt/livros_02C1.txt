@@ -1,0 +1,302 @@
+02C1|1|~~SABEDORIA DE PHILIPHUS ~~  ~~por Philiphus*
+02C1|2|~~Um discurso esclarecedor sobre o enigma da programação.
+02C1|3|~Começando pelos mistérios até então irresolvidos das variáveis globais...
+02C1|4|O caminho da sabedoria está diante de ti. Se teus atos forem tão virtuosos quanto tuas palavras, não falharás.
+02C1|5|~~TEMPLO DO EQUILÍBRIO*
+02C1|6| Só quem alcançou equilíbrio neste templo será livre para buscar maior equilíbrio rumo ao Grande Santuário.~ Quem busca plenitude deve usar o fogo do caos e o gelo da ordem para restaurar o equilíbrio. ~   Só uma verdadeira serpente de fogo e outra de gelo te trarão ao equilíbrio.
+02C1|7|~~INSTRUMENTOS DO EQUILÍBRIO*
+02C1|8|  O devoto conhece o verdadeiro rumo ao Equilíbrio. Deves dominar as artes para alcançá-lo. Aos de vós que esquecestes vossas lições -- atentai:~~   O Fogo encarna a força do Caos, ~   O Gelo encarna a força da Ordem.~ ~   O Diamante de Gelo e o Rubi de Fogo são precisos para o equilíbrio no santuário.*
+02C1|9|~   Discípulo do Equilíbrio, sabe que se equilibra fogo com gelo, e gelo só com fogo. Usando tuas velas de fogo e sólidos de gelo alcançarás o Equilíbrio e o Santuário.
+02C1|10|~~DIÁRIO DE ISKERISS*
+02C1|11|  O Grande Hierofante, temendo que adeptos do Caos tentassem entrar na Biblioteca Sagrada, ordenou aos Adeptos da Conjuração que criassem um acesso seguro. Eles ponderaram por longas noites, descartando ideias inviáveis. Foi a sugestão de um mero aprendiz, Kethiss, que todos enfim aceitaram. Nosso Amado Líder logo soube que haveria um só meio de entrar na Biblioteca. Os Adeptos, em conjunto, lançaram um feitiço de teleporte em nosso Portal. Porém, o Grande Hierofante exigiu acesso exclusivo. Assim, teceram o feitiço para que só ativasse ao usar a Varinha da Serpente no Portal. *  O Grande Hierofante, que viva mil anos, entrou com êxito na Biblioteca Sagrada usando a Varinha da Serpente e pisando no Portal da Serpente...
+02C1|12|~  Antes de ir ao santuário principal, o devoto deve rever os seis santuários do Templo, dedicados às forças de: ~Disciplina, Tolerância, Ética, Entusiasmo, Emoção e Lógica.*  Alcança-se a iluminação pelo Equilíbrio.~ ~Tolerância é o elo que une o todo. ~Ética é um farol a guiar nossos atos. ~Entusiasmo é a rosa que embeleza nosso despertar. ~Disciplina é arma contra a hesitação. ~Emoção é o coração que guarda nossos sentimentos. ~Lógica são verdades calculadas contra a ignorância. ~Tolerância equilibrada com Ética traz Harmonia.~ ~Entusiasmo com Disciplina confere Dedicação.~ ~Emoção unida à Lógica, e Lógica equilibrada com Emoção, geram Racionalidade.~~ ~Só com Harmonia, Dedicação e Racionalidade se acha o caminho ao Grande Santuário do Equilíbrio. O Equilíbrio é a chave do Santuário.
+02C1|13|~~ARTEFATOS DA COMUNHÃO*
+02C1|14|Antes da Guerra do Desequilíbrio, nossos sacerdotes forjaram três artefatos: a Teia do Destino, o Olho da Lua e uma Lente Mágica. Cada qual feito para um templo.
+02C1|15|A Teia do Destino ficou no Templo da Tolerância. O Olho da Lua, no Templo da Emoção, e a Lente Mágica, no Templo do Entusiasmo.
+02C1|16|Nossos santos pais usavam tais artefatos para comungar com o Poder do Vazio -- respondendo questões além da mente mortal.
+02C1|17|A Guerra do Desequilíbrio mudou tudo! Os artefatos falharam; as perguntas ficaram sem resposta -- suas vozes roucas ecoavam nos templos desertos.
+02C1|18|O único poder restante nos santos artefatos era adivinhar onde estavam os Flagelos do Caos. Cada artefato vigiava um Flagelo distinto.
+02C1|19|~~ ~~ DIRETRIZES DA VIDA por Shaushauna~~
+02C1|20|1: Tolerância é o elo que une a solidariedade ao todo.~
+02C1|21|2: Ética é um farol a guiar nossos atos.~
+02C1|22|3: Entusiasmo embeleza nosso despertar.~
+02C1|23|4: Disciplina é arma contra a hesitação.~
+02C1|24|5: Emoção é um coração batendo forte e altivo.~
+02C1|25|6: Lógica é um guia reto em que podemos confiar...
+02C1|26|PINGUINS DO NORTE ~~Observações de Ssashartha~~
+02C1|27|     Falando das criaturas de nossa amada Serpent Isle, não podemos esquecer os pinguins. Esses seres desajeitados são aves, embora não voem. Vivem no norte desta ilha. São ótimos mergulhadores. As asas curtas dos corpos fortes servem de leme. Fora d'água andam eretos como homens, usando a cauda para manter o equilíbrio. Conforme a espécie, superam três pés de altura. Seja qual for a espécie, todos os pinguins vivem em sociedade e procriam em colônias pacíficas. As fêmeas orgulham-se de construir ninhos. Pelo tamanho, os ninhos facilmente abrigam mais que meros ovos...
+02C1|28|PRECEITOS DA DISCIPLINA ~~Normas de Shushuro~~
+02C1|29|1: "Não se domina o mundo ao redor sem antes dominar a si mesmo."~
+02C1|30|2: "Tarefa inacabada é tarefa fracassada."~
+02C1|31|3. "O meio para vencer advém da disciplina."~
+02C1|32|4. "Disciplina gera obediência. Obediência gera ordem."~
+02C1|33|5. "A mente disciplina o corpo."
+02C1|34|~~ ~~ TEMPLOS DA ORDEM~~ ~~por Shrithos*
+02C1|35|Peregrinos, visitar os três Templos da Ordem é grande jornada. Não deixes que obstáculos te desviem, pois embora árduo o caminho, vastas são as recompensas.
+02C1|36|Busca as Fontes, pois sua Água é a essência da Força do santuário. Sorve as Águas e bebe do fruto de tua busca.
+02C1|37|O Templo da Ética fica perto da costa, ao sul das Montanhas Quebra-Espinha. Foi erguido para inspirar visitantes com a vista. É o primeiro Templo na Peregrinação da Ordem.
+02C1|38|Segue depois ao Templo da Disciplina, escavado no ramo oeste das Montanhas Quebra-Espinha. Busca a grande baía e segue a costa leste até as montanhas. Avança a leste e acharás a entrada.
+02C1|39|Por fim, o Templo da Lógica jaz nas Montanhas Glaciais, com entrada na ponta sul da cadeia. Há muitas passagens até achares os Testes da Lógica que levam ao sacrário.
+02C1|40|Acima de tudo, não confundas um Templo do Caos com um santuário da Ordem, pois ali jaz a Loucura. Só a Ordem merece estudo; o caos corrompe tudo que toca.
+02C1|41|~~ ~~A IMPORTÂNCIA DA MEDITAÇÃO~~ ~~Manual de Zazanush*
+02C1|42|    A importância da meditação nota-se quando pessoas de toda idade admitem viver melhor e em paz desde que buscaram comunhão com a Serpente da Ordem. Para aplicá-la à tua vida, jovem aluno, obedece às regras deste manual. Reuni diretrizes simples para iniciares estes exercícios relaxantes sem precisar investigar além.
+02C1|43|1: Acha um lugar onde nada nem ninguém te perturbe.~
+02C1|44|2: Estende o Tapete de Meditação no chão com cuidado. Usa só os tapetes preparados, imbuídos de poder para auxiliar a meditação.~
+02C1|45|3: Ajoelha-te e fecha os olhos.~
+02C1|46|4: Concentra-te em respirar bem devagar e fundo.~
+02C1|47|5: Começa a repetir o mantra "Issit."~
+02C1|48|6: Não fales.~
+02C1|49|7: Não deixes nada te interromper.~
+02C1|50|8: Continua os mantras até sentires total paz de espírito.~
+02C1|51|Estas lições te levarão a um nível maior de meditação e te prepararão para o clímax do Teste da Disciplina.
+02C1|52|~~ ~~HISTÓRIA DE SERPENT ISLE ~~ ~~por Harashash*
+02C1|53|   Na Primeira Era, o mundo dividia-se em quatro continentes -- as TERRAS DE LORD BRITISH, dos SENHORES FEUDAIS, do DESCONHECIDO SOMBRIO e do PERIGO E DESESPERO. Derrotado o mago maligno Mondain, só restaram as Terras do Perigo e Desespero -- os demais ruíram.
+02C1|54|As Terras do Perigo e Desespero tornaram-se Serpent Isle, em honra à Grande Serpente da Terra, nossa guia. Ela nos chamou do Vazio e, atendendo às súplicas, ensinou os caminhos da Serpente -- o Caminho do Equilíbrio.
+02C1|55|A população cresceu. Cidadãos ajudavam-se e confiavam uns nos outros. Sem crimes, seguiam suas tradições. Pais ensinavam aos filhos as Virtudes da Ordem e do Caos por gerações. Os ritos eram presididos pelo Grande Hierofante. Só ele podia abrir a Muralha de Luzes e entrar no Vazio -- lugar mágico que liga dimensões e talvez o tempo! Pelo grande perigo, só o Grande Hierofante opera a Muralha. Requer vasto saber e posse dos Artefatos da Serpente.
+02C1|56|~~ ~~O TESTE DA PUREZA~~ ~~por Larushash*
+02C1|57|Na vida devemos nos medir em provas diversas. Este tratado destina-se aos que farão o teste da pureza. Ela importa para uma alma livre e exige disciplina, lógica e ética do ser obediente. Obediência exige pôr os outros antes e a si por último.~
+02C1|58|Pôr os outros antes exige disciplina; terminar tarefas sem se distrair.~
+02C1|59|Pôr os outros antes exige lógica que bloqueie a emoção que te peça o contrário.~
+02C1|60|Pôr os outros antes exige ética que faça crer no respeito às regras de conduta.~
+02C1|61|Disciplina, Lógica e Ética em estado puro e sempre obedecidas dão alma livre, não escrava do materialismo, egoísmo e males afins. Darão uma vida dedicada, em harmonia e compreensão do mundo ao redor. Quem vive por estas regras será recompensado....
+02C1|62|~~O PODER DA MAGIA~~ ~~ por Rossinoss~~
+02C1|63|Muitos aprenderam a duras penas o que significa perder um bem precioso. Quase sempre sumiram à força -- por roubo! Foi preciso proteger cidadãos bravos e seus bens. Criaram seus próprios 'protetores'! Alguns eram perigosos e feriam quem deviam proteger. Outros foram úteis e eficazes. Eis técnicas avançadas para proteger a ti e teus bens.
+02C1|64|     Para proteger tua casa contra fogo, requerem-se certos itens: 1 barril de pó lunar e 1 barril de formigas-de-gelo assadas. Espalha a mistura em círculo ao redor da casa. Infelizmente, este método ainda não se provou infalível.~
+02C1|65|    Para proteger gado e bichos de predadores ferozes, ajuda esta ração: 1 balde de milho vermelho, 1 de ovas de peixe, 1 de chifre de gárgula moído e 1 de água da fonte prateada. Dá aos animais cerca de uma vez por semana antes do alvorecer.~
+02C1|66|    O meio mais eficaz de proteger portas contra intrusos provou-se ser um segredo de combinação na fechadura.
+02C1|67|~~CERIMÔNIAS FÚNEBRES~~por Javallaja~~
+02C1|68|O dia mais sombrio chega quando um Grande Hierofante fecha os olhos para sempre. A dor do país é quase palpável. Cada devoto, até a menor criança, sente o vazio da perda. O único modo digno de prestar último tributo é uma cerimônia que mostre o quanto era importante e fará falta.~
+02C1|69|O corpo será velado por três dias inteiros. Após bênçãos, vestirá trajes santos e flores sagradas para que o povo o saúde pela última vez, em silêncio. Prantos altos e ranger de dentes não serão tolerados; a dor deve ser contida até sair do santuário. O povo pode deixar pequenas oferendas de gratidão. Decreta-se luto nacional de sete dias. Todo templo e santuário ficará aberto dia e noite para o povo partilhar sua dor.~
+02C1|70|Um aviso aos que nunca seguiram o Grande Hierofante de coração: rebelião, interrupções e distúrbios serão punidos. Nenhum crime passará impune. Lembra-te: 'A Serpente Tudo Vê!'
+02C1|71|~~ ~~ GUERRA CIVIL OU AS FORÇAS MALIGNAS DO CAOS ~~ por Lorick~~
+02C1|72| Toda manhã fica mais claro para mim e muitos outros: as Forças do Caos não podem ser a crença certa. O que fazem é mau e errado. Levarão nosso país à ruína. Seus atos destroem a fé dos cidadãos nos líderes. Algo deve ser feito para encerrar esta Guerra Civil. Milhares de bravos devotos foram vitimados pelo Caos, e milhares mais cairão se isto não cessar logo. Alguém precisa salvar nosso povo da Tolerância desenfreada e da Anarquia DAQUELA gente, raiz desta guerra. Há de haver um meio, há de haver....
+02C1|73|~~ ~~Diário das Armadilhas Diabólicas~~
+02C1|74| Eu, Seliashor, acompanho uma vintena de soldados e estudiosos enviados para reaver o Orbe Dourado. Fui escolhido por conhecer armadilhas; saber vital em terras desconhecidas regidas por uma mente como a do Demônio.~
+02C1|75|Primeiro Nível--A primeira armadilha! Um soldado entrou numa alcova e ficou isolado por campos de veneno! Tive a sorte de olhar na hora em que a acionou; é claramente mágica. Se for só isto que enfrentaremos, o anel será nosso.~
+02C1|76|Segundo Nível--O Demônio elevou a aposta! Achamos grande caverna com várias estátuas de harpias e armaduras decorativas. Logo deduzimos que golpeariam quem chegasse perto, mas a armadilha real ocultava-se melhor! Estrepes pintados da cor do chão sangraram os soldados enquanto evitavam as estátuas óbvias. Astuto.*
+02C1|77|Segundo Nível--Achamos a próxima armadilha. Alguns baús agrupados provaram-se explosivos se mexidos. Amador--notei a armadilha antes que os soldados tolos tocassem nela.~
+02C1|78|Terceiro Nível--Três soldados entraram numa caverna vazia e acionaram uma armadilha diabólica. Ao atingirem o centro, ouvimos um sino. Segundos tensos se passaram. Quando relaxamos, um feitiço destrutivo disparou. Chamas surgiram do nada, sumiram e reapareceram noutros pontos, consumindo os soldados. Tivessem fugido, viveriam. Havia um corpo lá, e ainda vejo a luz das tochas brilhar num objeto dourado em suas mãos. Se era o orbe, perdeu-se, pois ninguém ousa enfrentar as chamas. Creio que era só uma estátua de ouro; melhor dizendo, espero que fosse.*
+02C1|79|Terceiro Nível--enviamos outro soldado à morte, na boca estreita de uma caverna. Eu sabia que não voltaria. Ao entrar, um campo de energia surgiu na abertura! Nem eu nem nosso mago tínhamos Dissipar Campo nos grimórios; ficou para morrer. Era um dos últimos vivos; nossas chances são sombrias.*
+02C1|80|~~ ~~Habitantes das Cavernas~~ ~~por Isstherios~~
+02C1|81| Durante nossa estada neste posto remoto, fomos atacados por criaturas tão singulares e variadas que decidi criar um bestiário.~
+02C1|82| Aracniano: Criatura terrível com corpo, cabeça e patas da aranha gigante comum na ilha, e torso, cabeça e braços humanos crescendo logo atrás da cabeça aracnídea. Especula-se sua origem; uns dizem que servos loucos do Caos o criaram num experimento tolo, outros que foi obra de um mago lunático antigo. Como quer que seja, o Aracniano é talvez o mais mortal inimigo em Presa da Serpente.*
+02C1|83| Lich: Não é mera criatura, mas um ser digno de nota. O povo na fortaleza é reticente sobre o lich, mas reuni isto: ele já estava aqui antes da fortaleza. É morto-vivo; outrora vivo, entrou em "não-vida" que ampliou seu poder mas anulou sua humanidade. Comanda mortos-vivos e lança feitiços devastadores.~
+02C1|84| Naga: Ser temível com metade inferior de serpente gigante e superior de mulher humana, capaz de disparar saraivadas mortais de flechas contra intrusos. Sua origem, como a do Aracniano (vide acima), é duvidosa. Ao avistar uma Naga, convém fechar distância logo, antes que suas flechas te derrubem sem fuga. Além disso, usam cobras na linha de frente enquanto abatem intrusos a flechadas.*
+02C1|85| Shasrajah: Aberrações escamosas ameaçadoras; com pescoços longos de serpente, projetam a cabeça, cravam dentes cortantes e arrancam carne com a força do pescoço. Embora errem muito, são rápidos e resistentes a golpes. Porém, são estupendos tolos, incapazes até de abrir portas. Atacam em grupos, ficando perigosos, mas caem fácil em armadilhas. Assim repelimos seus ataques.~
+02C1|86| Tenho dados sobre sua origem: foram tentativa do Caos de fundir víbora e homem. Os Senhores da Disciplina (soldados cujas mentes foram postas em autômatos) deram vantagem à Ordem na guerra, e os Shasrajah visavam equilibrar. Felizmente, os soldados sacrificados enlouqueceram nos novos corpos, fugiram do laboratório e espalharam sua raça imunda pelos reinos subterrâneos da ilha...
+02C1|87|~~ ~~Os Orbes Perdidos~~ ~~Compilado por Isstherios~~
+02C1|88| Compilei esta obra para que, quando houver homens para buscar os quatro orbes perdidos, toda informação esteja disponível ao buscador.~
+02C1|89|  O primeiro orbe, dourado, ficava secreto na fortaleza até um soldado do Caos roubá-lo. Bebeu poção de invisibilidade e seguiu o comandante ao cofre. Lá, atacou o comandante incauto e tomou o orbe. Porém, ao fugir, a invisibilidade acabou e guardas o viram. Perseguiram-no até encurralá-lo a sudeste da fortaleza; sua única fuga era mergulhar no Domínio do Demônio. Assim fez, e nunca mais foi visto. Presumimos que esteja com o Demônio, que tentará usá-lo.~
+02C1|90|  O orbe roxo, supostamente guardado nos aposentos do Comandante, também foi furtado por um caosita, não soldado. Os poucos que o viram jamais esquecerão; não sabem se era homem, fera ou ambos. Bípede e algo humanoide, tinha pelo, orelhas grandes, rosto felino e garras de gato. Estava preso na fortaleza, mas um guarda indisciplinado descuidou da vigia e o homem-gato fugiu. Não sei como achou os aposentos do Comandante; talvez por mero acaso na fuga. Achado o orbe, roubou-o e correu para o Labirinto. Ninguém mais viu a criatura ou o orbe.*
+02C1|91|  O orbe vermelho não foi roubado, mas também está fora de nosso alcance. Antes do fechamento da ala sudoeste do posto, o Subcomandante Gareth foi encarregado de levar o orbe até lá; presumimos que cumpriu a missão, mas nunca voltou. Logo depois a área foi cedida às criaturas que lá reinam. Presumo que o orbe ainda repouse nessa catacumba.
+02C1|92|  O orbe azul tem a história mais estranha, mas seu dono é conhecido: jaz nas mãos pútridas do lich Aram-Dol. Como chegou lá é o caso singular. Na mesma época do orbe vermelho, o azul iria a local que só Gareth conhecia. Os seis autômatos da missão sofreram emboscada perto do posto; vigias viram a luta mas não puderam socorrer a tempo. Presumiram-se espiões do Caos, mas suas identidades são incógnitas. Superavam os autômatos em uma vintena inteira; a luta foi breve e fugiram depressa. Depois, um mercador vindo de Shasavrah contou tê-los visto numa vilazinha a oeste, mas o orbe e provisões lhes foram roubados à noite. O orbe reapareceu com autoridades de Thiriastith, apreendido de um receptador. Sem saber seu valor, leiloaram-no como bugiganga a um mago que o conhecia. Esse mago, chamado apenas de Áspide, aspirava roubar a semente prateada. Veio a Presa da Serpente como aventureiro e soube que os outros orbes sumiram. Deduziu pistas disso, mas o que lhe disseram era falso, pois partiu direto ao covil de Aram-Dol. Tolamente, levou seu único orbe para aqueles túneis imundos. Os mortos que lá vagam logo forçaram o Áspide a se unir a eles na não-vida. Esse novo soldado entregou o orbe ao lich, pausando sua longa jornada.*
+02C1|93|~~ ~~Sobre o Acesso ao Portal da Serpente~~ ~~por Shalsaraiah~~
+02C1|94|  Embora a maioria dos Portais da Serpente fique no centro das cidades que servem, aqui não é assim. Por segurança, tornamos nosso Portal inacessível a quem não tenha permissão do Hierofante, pois ele guarda as chaves. Traz consigo a Chave de Fogo e confia a um conselheiro (secreto fora do clero) a Chave de Gelo.*
+02C1|95|Postas no altar do Grande Templo, as duas chaves fundem-se na chave de rocha negra. Com ela o Hierofante abre a porta do Portal da Serpente: simples porta de latão na sacada do templo. Dali o viajante é teleportado a um grande salão, cruzando belas pontes até o Portal. Eu mesmo já portei a Chave de Gelo, mantendo-a comigo até no banho público. Garanto-te que o Hierofante a guardava junto ao peito até em passeios pelo parque...
+02C1|96|~~ ~~RELATÓRIO SOBRE OS SHASRAJAH~~ ~~por Jaljashram~~
+02C1|97|  Ó Grande Hierofante, pesa-me informar que nossa grande esperança, os Shasrajah, não poderá cravar presas venenosas da vitória no pescoço dos inimigos. Nosso experimento falhou.~
+02C1|98|  Como já te foi dito, achamos um meio de fundir mentes de ótimos guerreiros a corpos de cobras, causando estrago na Ordem e trazendo sua justa ruína. No início tudo foi bem; unimos Víbora e Homem em cinco de sete voluntários. A forma era humanoide, com pele verde resistente como escamas de serpente.*
+02C1|99|  As mentes pouco mudaram e, somadas à rapidez e faro da víbora, os Shasrajah eram temíveis em luta. Seus longos pescoços davam enorme alcance e mordiam com mandíbulas fortes. Animados, aceitamos oitenta e três guerreiros na metamorfose, sobrevivendo setenta e um. Julgamos ter vencido os autômatos que a Ordem criara.~
+02C1|100|  Porém, para nosso desgosto, tudo desandou. Testando-os em batalha, notamos traço inquietante -- ficavam mais sedentos de sangue e indomáveis a cada triunfo! Logo se rebelaram. Não tivemos escolha senão exterminá-los e recomeçar, mas quinhentos soldados enviados contra nossos monstros não os venceram. Selamos a área com portas robustas nos corredores.*
+02C1|101|  Só posso supor que morreram. Ó Grande Hierofante, recomendo nunca repetir tais experimentos; são mais perigosos que úteis...
+02C1|102|  Em memória dos incontáveis soldados que deram a vida na Guerra do Desequilíbrio
+02C1|103|~~Servos da Ordem~~ por Isstherios~~
+02C1|104| Ao longo dos anos, nós da Ordem criamos servos engenhosos. O mais antigo é a "Armadura Animada". Embora autômatos as tenham tornado curiosidades, algumas ainda operam (ex. no Domínio do Demônio, mas suplico-vos que não o exploreis só para vê-las). Ganharam apelidos como "Latas", "Cabeças-de-Latão", "Bonecos", etc. São muito limitadas, entendem poucas palavras e esquecem ordens com mais de três palavras. Serviam como guardas, pois suportam mais dano que humanos e são mais fáceis de repor se abatidas.*
+02C1|105| O avanço seguinte foi o "Autômato de Latão". Ainda são usados (sobretudo em postos como Presa da Serpente) por serem bem mais inteligentes que armaduras animadas e mais baratos que autômatos de ferro (vide próx. página). Seu revés é não poderem ser reutilizados após abatidos.*
+02C1|106| Os mais comuns são os "Autômatos de Ferro". Sendo o padrão atual, chamam-se apenas autômatos. São algo mais fortes, rápidos e resistentes que os de latão, além de mais inteligentes. A maior vantagem é que, se abatido, pode ser reativado. O feitiço Criar Autômato consta em quase todo grimório. Tais vantagens têm custo: custam mais para criar de início e drenam mais mana e reagentes que servos menores.*
+02C1|107| Os maiores autômatos não são servos. Os Senhores da Disciplina têm mentes dos maiores guerreiros transferidas aos corpos. Insuperáveis em força, velocidade, intelecto e vigor, têm sido decisivos na guerra. Com este ápice do nosso saber, nós, devotos da Serpente da Ordem, triunfaremos sobre os iludidos do Caos.
+02C1|108|FORÇA PELA ÉTICA~~ por Sheshemenien~~
+02C1|109|   Caro leitor, que este ensaio te sirva de guia. Pois és o que fazes. Fazes o que julgas melhor. Mas teu juízo é claro como céu de verão? Eis a questão. Se não respondes sem dúvida, precisas de luz. O fim deste ensaio é crescer tua força pela iluminação. A Ética te iluminará.*
+02C1|110|   A força é ao aventureiro o que o leite é ao recém-nascido.
+02C1|111|Sem ela não há crescer, só declínio e perda da Vida.
+02C1|112|O caminho à plenitude é longa subida ao cume do maior monte.
+02C1|113|Aqui mostrarei que não há atalhos, e os prêmios são fartos.
+02C1|114|Sê frugal e sê pródigo.
+02C1|115|Para receber, precisas dar, dar e tornar a dar. Deixa-me explicar. Não entendas mal. Não esperes troca pela dádiva. Ela deve vir do coração. Se esperas que o outro te agradeça, erras o rumo. Tu deves agradecer a quem recebe.
+02C1|116|Medita nestas palavras sábias e tua força crescerá contigo.*
+02C1|117|Respeita toda forma de vida. Salvo se te atacar, poupa-a.
+02C1|118|Sê irrepreensível e reto. Ser sincero e justo em teus tratos dará mais poder do que jamais tiveste. Eras forte, serás mais. Tua força será exaltada na verdade.
+02C1|119|Sê grande entre teus irmãos. Ampara os humildes e busca seu bem.
+02C1|120|Sê humilde. Não fales com soberba, nem deixes arrogância fluir da boca como saber das fontes de Quebra-Espinha.
+02C1|121|Não uses tua língua para enganar. Pratica o que pregas.
+02C1|122|Qualidade seja tua regra: no ofício se és artesão, no tempo com irmãos, nas palavras que dizes, em teus atos. A qualidade garante tua ascensão acima da multidão.
+02C1|123|Sê paciente em tudo. Isso te enriquecerá, pois cada minuto é gema sem preço.
+02C1|124|Lembra que água e gelo são faces do mesmo elemento. Sê esse elemento. Como água, contorna montes. Como gelo, forma ponte sólida entre margens. Corre como água para apagar fogo. Evita o fogo como ao gelo.
+02C1|125|Força nutre-se da Ética e a Ética da força.
+02C1|126|Na angústia e aflição, a Ética te dará força para vencer.
+02C1|127|Com isso vencerás.
+02C1|128|~~ ~~ A ESTRUTURA DA ORDEM
+02C1|129|~Coletânea dos Princípios da Ordem~
+02C1|130|~~compilada por Shaashaanna*
+02C1|131| A Filosofia da Ordem baseia-se nas Três Forças da Ordem.
+02C1|132|A Filosofia da Ordem é um conjunto de princípios para guiar-te
+02C1|133|no caminho à força pela iluminação.
+02C1|134|As Três Forças são:~
+02C1|135|- Ética~
+02C1|136|- Disciplina~
+02C1|137|- Lógica~*
+02C1|138|    ~Justo leitor, examinemos a estrutura da Ordem através das Forças da Ordem e dos princípios subjacentes à sua filosofia.~
+02C1|139|    ÉTICA
+02C1|140|    ~O que é Ética?
+02C1|141|Ética é crer em seguir regras de conduta.
+02C1|142|Elas devem estar em tua boca, mente e coração sempre. Assim entenderás que és essas regras.
+02C1|143|As regras são as Forças. Não são parte de ti: são tu, e tu és elas.*
+02C1|144|Quando essas regras, ou Forças, forem uma contigo, só então as seguirás em qualquer situação.
+02C1|145|Tais regras não são difíceis nem distantes. Estão ao teu alcance e são necessárias para não seres rasgado e morto por feras.
+02C1|146|Cuidado, caro leitor, pois feras do Caos vigiam cada passo teu.
+02C1|147|Cumprirás as palavras da Filosofia da Ordem aqui escritas para viveres como homem.*
+02C1|148|      DISCIPLINA
+02C1|149|    ~O que é Disciplina?
+02C1|150|Disciplina é terminar o que se começou e não
+02C1|151| se distrair.
+02C1|152|Persevera, caro leitor, persevera!
+02C1|153|Ouve atento estas palavras e guarda estes princípios.
+02C1|154|Ouve o silêncio e ele te falará.
+02C1|155|Disciplina é reconstruir paciente a casa levada pela cheia do solstício. Ou seja, é não desistir da busca ainda que bens preciosos se percam ou destruam.*
+02C1|156|    LÓGICA
+02C1|157|    ~O que é Lógica?
+02C1|158|Alguns dirão que Lógica é 'um passarinho cantando no prado' ou 'uma guirlanda de flores fedorentas'. Não dês ouvidos a esses enganos.
+02C1|159|Dizemos, caro leitor, que a Lógica trata de dois estados na Terra do Pensamento: verdadeiro e falso.
+02C1|160|Compreenderás que:
+02C1|161|Lógica é mais forte que magia.
+02C1|162|Lógica torna trevas em plena luz do dia.
+02C1|163|Lógica iluminará o túnel da ignorância para ti, trazendo confiança e saber.
+02C1|164|Lógica é pensar claro e raciocinar até concluir, sem viés emocional.
+02C1|165|Lógica é o poder interior que infalivelmente te guiará
+02C1|166|por vários reinos através do tempo e das águas.*
+02C1|167|Com as Três Forças da Ordem, saber e poder estão contigo, caro leitor.
+02C1|168|Tendo as Forças da Ordem na vida, não deves ter medo.
+02C1|169|Tendo as Forças da Ordem na vida, não deves ter dúvida.
+02C1|170|Tendo as Forças da Ordem na vida, não deves ter emoção.
+02C1|171|Além disso, nem viés nem vaidade te afetam.~
+02C1|172|  Irá tudo bem contigo quando fores posto à prova ou
+02C1|173|deixarás o Caos vencer-te?
+02C1|174|O Caos é errado e não tem lugar em nossa filosofia.
+02C1|175|Não tentes mistura alguma, pois contarás
+02C1|176|o Equilíbrio como teu inimigo.
+02C1|177|  Respeita estas palavras, pois são sábias.
+02C1|178|  Honra a Grande Serpente, que nos ensinou este sistema para bem de todos.
+02C1|179|~~ ~~LIVROS SAGRADOS DOS OFIDIANOS ~~*
+02C1|180|Nossos Livros Sagrados revelarão o que deves saber para viver
+02C1|181|como um verdadeiro Ofidiano.
+02C1|182|Respeita Os Livros, pois foram escritos com dor, sangue e
+02C1|183|esperanças de teus ancestrais.
+02C1|184|Lê nossos Livros para conheceres a ti mesmo.
+02C1|185|Estarás limpo ao tocar Os Livros.
+02C1|186|Estarás puro ao ler Os Livros.
+02C1|187|Lerás Os Livros em voz alta.
+02C1|188|Não dirás com tua língua o que não cumpririas com teus atos.
+02C1|189|Agora, podes prosseguir.*
+02C1|190|~Eis aqui o conto dos Ofidianos.
+02C1|191|Os Ofidianos habitam este continente.
+02C1|192|Na Primeira Era, o mundo tinha quatro continentes. Não havia magia na terra, e dois Reis reinavam em paz. Isso antes da Iluminação.
+02C1|193|Veio então grande guerra, e as Quatro Terras se separaram. Ficamos sós.
+02C1|194|A Destruição foi imensa. Um Reino caiu quando seu soberano morreu fora. A loucura tomou o Rei do Dragão Branco.*
+02C1|195|Então a Grande Serpente da Terra falou conosco! Nosso povo ergueu belas cidades seguras sob a terra. Seis templos e três Santuários especiais foram feitos. As Serpentes viviam entre nós.
+02C1|196|Esse era nosso mundo.*
+02C1|197| Foi após a derrota de Mondain, quando o Grande Hierofante dos Ofidianos explicou as mudanças do Universo pela filosofia do Equilíbrio e suas propriedades gêmeas, Ordem e Caos. A Serpente falava por ele. Só ele abria a Muralha de Luzes, entrada para o Vazio, onde entrava para falar às Serpentes.
+02C1|198|Templos e santuários organizavam-se assim:
+02C1|199|~Os Três Grandes Santuários
+02C1|200|~Os Templos do Caos
+02C1|201|~Os Templos da Ordem
+02C1|202|Nove ao todo.*
+02C1|203|Os Três Grandes Santuários dividiam-se em Equilíbrio, Caos e Ordem.
+02C1|204|  Os Templos do Caos dividiam-se em Emoção, Entusiasmo e Tolerância.
+02C1|205|  Os Templos da Ordem dividiam-se em Ética, Disciplina e Lógica.
+02C1|206|  Os seis templos tinham sublíderes:~Mestre da Ética, ~Mestre da Disciplina, ~Mestre da Lógica, ~Mestre da Emoção, ~Mestre do Entusiasmo e ~Mestre da Tolerância.
+02C1|207| Nos ritos, o Grande Hierofante era assistido pelos Hierofantes da Ordem e do Caos. Usavam joias ricas e armaduras brilhantes. Tivemos vários sucessores nos cargos. Os Grandes Hierofantes falecidos repousavam na Ilha das Criptas.*
+02C1|208|Veio então o Desastre. A Grande Serpente da Terra foi tirada do Vazio, cessando de falar conosco! Ficamos obcecados pela luta entre Ordem e Caos. Fim do Equilíbrio!
+02C1|209| O Grande Hierofante foi morto e seus artefatos sacros saqueados por fanáticos do Caos.
+02C1|210|A rivalidade corrompeu corações e mentes. Facções beligerantes tomaram o poder. Estourou a guerra. Exércitos marcharam, cidades caíram e lava jorrou das profundezas. O Caos foi vencido. A Serpente do Caos foi trazida do Vazio e partida em três Forças, presas nos três Templos da Ordem para não vagarem.*
+02C1|211| Os flagelos da guerra, terremotos e erupções com rios de lava reduziram a ilha a terra desolada.
+02C1|212|  Então o povo da Ordem deixou a terra ancestral de Serpent Isle em busca de lugar melhor. Busca tola.
+02C1|213|Só eu, servo do Equilíbrio, resto. Logo morrerei. Tudo é Morte, e a terra abandonada.
+02C1|214|~~ ~~MINHA VIDA E CRENÇAS~~ ~~por Svenjaja~~
+02C1|215|Não me resta muito tempo. Espero conseguir escrever tudo antes que ELES venham. E ELES virão...~
+02C1|216|Vim a este Templo cheio de amor e inspiração. Só queria ler textos de verdade artística. Os sábios falavam comigo e eu queria ouvi-los. Mas então aconteceu...~
+02C1|217|Fiz tudo certo, segui as regras, mas ainda me confundi. Após dois dias de jejum na sala de meditação olhando o piso vermelho e negro, ainda esperava um sinal do caminho certo.~
+02C1|218|Enfim pude alegrar-me. Achei meu chamado e fui levado à Fonte da Dedicação. Mas vieram os soldados e destruíram tudo. Mataram o Grande Hierofante do Caos no jardim. De algum modo salvaram o Cetro da Iluminação e o esconderam sob o púlpito...~
+02C1|219|Espero que meu irmão Sethys esteja salvo, pois tem a chave do Altar da Tolerância. O Grande Hierofante lha confiara antes dos soldados chegarem...
+02C1|220|Não espero salvar-me, pois aguardo minha morte aqui sentado. Os fanáticos da Ordem virão logo e com eles meu fim...
+02C1|221|~~ ~~E HAVERÁ LUZ~~por Sasoshi, o Mago~
+02C1|222|Os Ofidianos vivem há tempo demais no escuro. Testei vários compostos e ingredientes buscando criar luz mais duradoura que a artificial. Custou-me anos de vida. Houve muitos acidentes ao acender as Velas Mágicas. Elas anunciarão esta celebração pelo céu.~
+02C1|223|Quem segue os Caminhos do Equilíbrio brilhará.~
+02C1|224|Quem brilhar passará nas Provas de Fogo e Gelo.~
+02C1|225|Quem passar nas Provas entrará na Antecâmara do Grande Santuário.
+02C1|226|~~ ~~A DOUTRINA DO CAOS~~por Vessuvius~
+02C1|227|Creio nas Forças e Poderes do Caos.
+02C1|228|Creio nos caminhos da Tolerância, Entusiasmo e Emoção.
+02C1|229|Creio que esses caminhos me ensinarão a melhorar a mim e à minha vida.
+02C1|230|Creio que crer na Tolerância me ensinará a aceitar tudo.
+02C1|231|Creio que crer no Entusiasmo me dará a fonte de energia para grandes feitos.
+02C1|232|Creio que crer na Emoção me fará perceber sentimentos do coração, não da mente.
+02C1|233|~~ ~~DEVOÇÃO~~por Eshrashardt~~
+02C1|234|É preciso deter a Ordem. Não aguentamos mais assim. Esperamos que nossa fé no Caos nos salve. Se sobrevivermos, nossa devoção ao Entusiasmo terá prêmio além desta vida. Ouvimos o Vazio chamar nossos nomes. Sabemos que devemos ir, mas ainda não estamos prontos. Precisamos deter a Ordem antes. Esse é nosso propósito aqui. Se vencermos, partiremos sem culpa e nossas vidas não terão sido vãs. Cumprir a tarefa provará nosso valor. Só nisso vemos como mostrar real gratidão.
+02C1|235|ASSINADO: Iljosha
+02C1|236|ASSINADO: Shamshellar
+02C1|237|ASSINADO: Eshrashardt
+02C1|238|~~ ~~OS POSTES DA SERPENTE~~por Sivashvos~~
+02C1|239|Estas esculturas majestosas, cada qual uma grande cobra erguida triunfante com sua presa fictícia, um globo mágico brilhante na boca, são marcas de nossas cidades. Devemos tais monumentos luminosos ao mago Eshalveras. Foi ele quem primeiro pôs um globo de luz numa estátua de serpente, unindo lembrança sagrada de nossa origem e utilidade urbana. Tive a honra de entrevistar este brilhante mago para registrar sua notável criação à posteridade.
+02C1|240|Eshalveras revelou-me que só três reagentes fundidos formam o mineral luminoso que alimenta os postes por muito tempo. Todos -- Agnium, Serpentinium e Zerina -- acham-se em laboratórios de magos, e decerto no de Eshalveras na Conjuração. A real magia está no pedestal, comum à vista mas poderoso. Postos no pedestal, os reagentes fundem-se no mineral de luz para os postes. Eshalveras é homem notável; contou-me empolgantes histórias da magia de hoje...
+02C1|241|~~OS GRANDES HIEROFANTES~~por Zavajorish~
+02C1|242|O primeiro Hierofante a encomendar um par de Templos foi Sheshevra, eleito por sua liderança e profundo senso de Harmonia. Encomendou os Templos da Tolerância e da Ética. Os Ofidianos precisavam de tal líder espiritual para ensinar o Equilíbrio. Cuidava dos Templos e crenças, e oficiava todas as grandes cerimônias do Povo Serpente, os Ofidianos.
+02C1|243|O último Hierofante a encomendar um par de Templos foi Sessessej, eleito por sua liderança e profundo senso de Racionalidade. Encomendou os Templos da Emoção e da Lógica. Os Ofidianos precisavam de tal líder espiritual para ensinar o Equilíbrio. Cuidava dos Templos e crenças, e oficiava todas as grandes cerimônias do Povo Serpente, os Ofidianos.
+02C1|244|~~A VOZ~~por Shavazoss~~
+02C1|245|Com este livro expresso meu orgulho. Sou dos poucos autorizados a servir nosso Grande Hierofante. É um dos poucos que hoje sabem o sentido da vida. Sua sabedoria e liderança mostraram-me meu propósito. Servi-lo é grande honra e sou grato pela bênção. Contou-me muitos eventos da vida que partilho contigo. Certa vez visitou a Ilha do Equilíbrio, também chamada Ilha do Amanhecer, e escalou seu monte até o cume. Ali viveu o mais espantoso relato: no topo ouviu a voz da Grande Serpente da Terra, que lhe ordenou erguer os Portais da Serpente e os três Grandes Santuários...
+02C1|246|Crê-me, leitor, ao ouvir isto estremeci de assombro...
+02C1|247|Ainda custa crer que fui escolhido para servi-lo. Que bênção...
+02C1|248|~~DESCANSAR~~Manual do Oficial~~por Sharzshov~
+02C1|249|Este manual ajuda o Oficial a saber lidar com as massas de soldados rasos. Só um exército bem treinado vence guerras, e isso só vem pelo Oficial, responsável por treino, dedicação e devoção da tropa. Não é manual de treino; apenas frisa o valor da autoridade. Só o líder forte e rigoroso obtém o respeito devido. Só tropas dispostas a obedecer são boas tropas, e só seguem ordens de líder forte que respeitam. Conclusão: há uma única regra para treinar massas: mostrar força e autoridade aos subalternos, as tropas não comissionadas. Só o Oficial firme e rigoroso levará suas tropas à vitória em combate...
+02C1|250|~~DISCIPLINANDO SOLDADOS~~por Sethmantih~
+02C1|251|~ Tornou-se preciso criar um meio de disciplinar nossa soldadesca. Embora os soldados sejam em geral obedientes e disciplinados, às vezes surge um indisciplinado nas fileiras. Seria tolice dispensar um homem apto, pois em guerra toda mão que empunha espada faz falta. Não, dispensa não é resposta.
+02C1|252|~ Que fazer, então, com quem resiste à disciplina? Como salvar esse soldado do engodo do Caos e torná-lo instrumento útil contra as forças caóticas?
+02C1|253|~ Com tais questões nosso Mestre desafiou os sábios do Templo. Eu, Sethmantih, resolvi esses desafios...
+02C1|254|~~MINHA JORNADA~~por Shartmannah~
+02C1|255|Em minha jornada à Fonte da Serpente, muitas vezes duvidei da busca. Fazia o certo? Seguia a trilha certa? Quanto tempo resistiria ao desejo de aceitar a derrota?
+02C1|256|Vasculhei os aposentos do mestre, fitei os caixões dos antigos guardiões e busquei na biblioteca chaves e itens necessários. O Mestre só me disse duas coisas: que não teria razão para sair do templo, e que no caminho minha disciplina seria provada.
+02C1|257|Falo de modo vago para não ser lido por olhos indisciplinados. Não duvido que tal pessoa morreria rumo à água, mas há proteções contra a morte em toda forma.
+02C1|258|Minha disciplina foi duramente provada. A chave foi perseverar. Busquei no mesmo lugar várias vezes sem ceder; disciplinei a mente para não vagar. O pior trecho ficava logo antes da fonte, e tenho cicatrizes nos pés, mas como ensinam aqui, se disciplinar a mente, o corpo se treina. Expulsei a dor da mente para não sentir o ácido queimando minha carne. Ao alcançar a fonte, a prova seguia -- para voltar ao templo, enfrentei o ácido outra vez.
+02C1|259|A prova deixou-me forte, obediente, disciplinado. Tivesse falhado, seria como aqueles cujo coração busco trespassar: caótico e indisciplinado. Pelas lições aprendidas, não só expulsei a dor quando o ácido corroía minhas pernas, mas calejei a carne de modo que hoje só as solas dos pés guardam leves marcas...
+02C1|260|~~ ~~O LIVRO DA IRMANDADE~~ ~~por Batlin de Britain.*
+02C1|261|     Bom dia, gentil amigo e viajante! Seja qual for a hora em que lês isto -- não importa o relógio -- digo-te bom dia pois este instante traz a vinda da aurora. A aurora, todos sabem, é o momento em que chega a luz. Marca o fim da longa noite escura e um novo começo. É minha humilde esperança que estas palavras sejam para ti uma aurora, ou ao menos um despertar...
+02C1|262|~~ ~~LORD BRITISH~~Biografia do antigo regente de Britannia~~ ~~ por K.Bennos*
+02C1|263|     ...Embora muitos lembrem que Lord British foi só um entre oito monarcas (quando as terras chamavam-se Sosaria), poucos sabem que nem sequer nasceu em nossa bela Britannia. Veio de outro mundo através de um portal lunar vermelho. (Aliás, é por portal similar que o Avatar lendário entra em Britannia.) Como rei de um dos oito reinos, foi decisivo ao escolher um campeão contra Mondain, Minax e Exodus.~
+02C1|264|     Derrotada a terrível máquina Exodus, foi sob Lord British que todo o povo de Sosaria se uniu. A terra unificada chamou-se Britannia, com ele como único monarca. Jamais se diga, porém, que reina com tirania. Seu governo sempre foi de Verdade, Amor e Coragem, apoiado nas oito virtudes.~
+02C1|265|     Foi Lord British quem teve a visão de lançar a busca pelo Avatar (que também fora o campeão dos tempos de Sosaria), trazendo prosperidade e alegria ao povo.~
+02C1|266|     Veio então seu sumiço misterioso, quando o Forasteiro tornado Avatar foi chamado pelos companheiros na busca ao rei perdido. Vede como Lord Blackthorn, sob os Senhores das Sombras, logo tornou Britannia num lugar de terror. Mas o Avatar achou nosso nobre Lorde, restaurando a paz.~
+02C1|267|     Vieram então os Gárgulas, e nosso honrado soberano sabiamente pediu o retorno do Avatar...
+02C1|268|~~A GUERRA DA ORDEM E DO CAOS~~por Ssanettess~~
+02C1|269|Ninguém sabe ao certo o que causou a guerra entre Caos e Ordem há cerca de 300 anos. Ninguém garante saber que pensamentos diabólicos levaram irmãos a lutar quando deviam amar-se e respeitar-se. Todos pagam desde o fim da guerra. A Ordem venceu e aprisionou o Caos. Mas o que venceram de fato? Parecem sentir falta dos irmãos agora. Quem dirá se a Ordem gostou de confinar o Caos. Voltar aos dias antes da guerra, vivendo em paz com o Caos, seria um sonho para mim...
+02C1|270|~~O SÍMBOLO DA DISCIPLINA~por Sharless~~
+02C1|271|O Símbolo da Disciplina lembra o que nós, Iniciados da Disciplina, devemos buscar. Suas três pontas simbolizam: Mente, Corpo e Ambiente. A mente é o primeiro nível; sem Disciplina da Mente, não se dominam os demais. Disciplina do Corpo é o segundo nível, pois não se domina o entorno sem dominar a si mesmo. A terceira ponta representa Disciplina do Ambiente e justifica a presença militar: dominando a si mesmo, domina-se o mundo e expulsa-se o Caos do ambiente.
+02C1|272|Os símbolos neste templo não são mera inspiração. O Altar ante a estátua da serpente tem duas fendas. Para proteger o templo, os autômatos contam com defesa contra profanadores -- raios disparam do altar salvo se o símbolo de quartzo estiver na fenda esquerda. Uma ponte sobre a água até a estátua surge se o símbolo de obsidiana estiver na fenda direita; sem ele, ninguém alcança a Água da Disciplina.
+02C1|273|~~O LIVRO DA DISCIPLINA~por Shrosvitash~
+02C1|274|A sabedoria suprema da vida só se alcança pela disciplina. Exige força e foco seguir suas regras. Logo, a mente fraca e distraída falhará, sem poder para vencer. Só esse poder te levará ao topo. Mas não há espaço para o fraco no topo. Só a mente forte achará lugar lá.
+02C1|275|~NOSSOS GRANDES LÍDERES~por Shilonar~~
+02C1|276|A religião de nossa grande nação requer líderes dignos. Há atos e ritos que exigem grande confiança. A nação elege gente confiável para esses cargos e postos. Com respeito chamamos o líder do Santuário do Equilíbrio de Grande Hierofante. Só ele realiza os ritos maiores no Grande Santuário, assistido pelos líderes dos Santuários da Ordem e do Caos: o Hierofante da Ordem e o do Caos. Todos têm assistentes de alta patente, os sublíderes, com o título de Mestre. São os líderes de nossos Templos, autorizados a celebrar ritos em seu próprio Templo.
+02C1|277|NOSSA ABENÇOADA SERPENT ISLE~por Shovaresh~
+02C1|278|Nossa amada Serpent Isle é o país mais belo que existe, o mais aprazível à humanidade. É tão pacífica! Não há ira nem desconfiança no povo. Tudo é equilibrado e todos convivem bem. Não há lugar em dimensão alguma mais pacífico ou belo. Só o equilíbrio garante esse bem-estar, permite viver em paz e traz boas colheitas com fartura. Quem tem o bastante para comer é feliz e não teme o amanhã. O equilíbrio é o caminho supremo à liberdade e paz. Sua beleza não cabe em palavras; é preciso ir vê-la.
+02C1|279|HÁ ESPERANÇA?~por Shovaughana~
+02C1|280|Já não sei o que fazer. Estou desesperada. Vamos todos morrer, eu sei. Eu e meus filhos vamos morrer e não há como proteger meu próprio sangue...~
+02C1|281|Tudo começou quando os soldados invadiram a cidade. Sem aviso, nos atacaram, matando logo idosos, crianças e nós mulheres. Esses desalmados frios não se importam...
+02C1|282|Minha única esperança é nossos homens voltarem a tempo de nos defender. Os mantimentos estão baixíssimos. Logo passaremos fome. Já como o mínimo. Dou minhas rações aos filhos na esperança de sobreviverem até o resgate. Preciso ampará-los como puder; são nosso futuro -- minha vida. Não me perdoaria se algo lhes ocorresse...
+02C1|283|Não sei se terei forças para esperar o resgate. Se não houver chance de sobrevivermos até lá, terei de escolher entre deixar esses assassinos se divertirem conosco -- ou então...
+02C1|284|GUERRA DO DESEQUILÍBRIO~por Suranniss~~
+02C1|285|Este será meu último registro antes de seguir meus parentes a vida melhor. Acho próprio usar livro novo do mais fino pergaminho; afinal, pode levar uma Era até ser achado -- se for.~ Antes de seguir, direi algo de minha pátria -- Serpent Isle.~
+02C1|286|Antes da Guerra do Desequilíbrio, que dilacerou nossa amada terra, Serpent Isle era bela.~ Havia Harmonia: nosso povo vivia em paz -- seguro nas gloriosas cidades subterrâneas. As artes floresciam sob o patronato do amado Hierofante, bendito seja, e ninguém passava fome nem ficava sem lar. Éramos felizes e não suspeitávamos que a alegria findaria. Éramos ingênuos.~ A Guerra começou simples, mas ao fim quase todo o povo foi chacinado, as cidades arrasadas e a terra devastada.~
+02C1|287|Tive sorte de sobreviver para narrar a tragédia. Não digo o mesmo de muitos amigos -- todos morreram.~ Enquanto escrevo, os Adeptos apressam-se preparando a grande cerimônia que ativará a Muralha de Luzes. Logo eu e os sobreviventes deixaremos nossa terra partida para nunca voltar. Temo o futuro, mas sei que não posso viver no passado, só lembrá-lo. Tentarei recordar as alegrias e esquecer as amargas cinzas da guerra.~ Os Adeptos estão prontos; começaram o rito. Sinto enorme onda de poder! A luz! Cega! Eles venceram. A Muralha de Luzes é tão bela...
+02C1|288|TRATADO SOBRE A CONSTRUÇÃO DE GEMAS VIVAS~~ por Ssyorsik~~
+02C1|289| A construção de gemas vivas requer vários componentes além de Pura Disciplina.
+02C1|290|Este Tratado traz fórmulas e encantos exatos para teres êxito ao criar gemas vivas.
+02C1|291|Fica avisado sobre a feitura mágica de gemas. Para ti e os teus, não tentes se duvidares de teu poder mágico.
+02C1|292|Devem-se achar Vermes de Gelo, destruí-los e arrancar-lhes o coração do corpo. O Coração de Verme é frio e duro.
+02C1|293|A alma de bravos guerreiros que lutam com glória na Lua da Colheita ou num equinócio deixa o campo e pode ser contida nessa gema. Daí o nome 'gema viva'.
+02C1|294|Infusa com a alma de um guerreiro glorioso, a gema vai dentro dos autômatos. É isso que lhes dá vida real.
+02C1|295|~~OS VERDADEIROS FIÉIS~ por Sschadams*
+02C1|296|Os verdadeiros fiéis não estão só nos ritos e cerimônias. Há pobres almas fingindo não crer em encontros religiosos, querendo mostrar que não precisam de ninguém para a alma. Estão errados e no fundo sabem. Cedo ou tarde irão aos ritos. Muitos somem por um tempo, mas aquela visita desperta curiosidade para voltar. É preciso coragem para admitir que todos precisam de alguma fé. Entendo e não forço sua confiança. Sei que sob tanta ruína há uma alma querendo resgate. Leva tempo, mas tenho todo tempo. Posso esperar e esperarei. Sei que meu dia chegará, e abrirei os braços para acolhê-los em nossa comunidade. Há lugar para todos, ninguém será rejeitado nem pressionado.
+02C1|297|~~ ~~Transferência Corporal~~  ~~O Guerreiro Supremo~~
+02C1|298|~    Quando um guerreiro prova Disciplina inabalável, o Hierofante da Ordem pode aprovar a criação do Guerreiro Supremo.
+02C1|299|~    O candidato deve aceitar deixar o próprio corpo pelo de um autômato imortal. É a maior honra da Ordem... servir como seu guerreiro por todo o tempo.
+02C1|300|~    O candidato irá à câmara com toda pompa. No estrado esquerdo ficará a carcaça inanimada do autômato. O candidato subirá ao estrado direito após premirem o botão de transferência.
+02C1|301|~    Transferidos os corpos, o Teste Final da Disciplina deve ser cumprido: o candidato deve abater a carcaça vazia que antes era seu corpo. Enquanto a carcaça orgânica não for destruída, a transferência não se completa e o processo reverterá.
+02C1|302|~    Raros candidatos não suportam a transferência, o que seria falha. Mas o Hierofante da Ordem ordena que nenhum estigma recaia sobre tal fraqueza. O candidato viverá o resto da vida servindo à Ordem, exemplar em tudo salvo no Teste Final da Disciplina.

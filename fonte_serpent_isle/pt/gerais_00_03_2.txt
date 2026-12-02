@@ -1,0 +1,1152 @@
+02DA|1|@É trágico que alguém tão jovem pereça na alvorada da vida.@
+02DA|2|@É horrível encontrar alguém tão jovem que pereceu tão cedo na vida.@
+02DF|1|@Creio que aquilo é para uso dos instrutores. Se precisas de prática, deves procurar um instrutor.@
+02E4|1|@Parece-me que deverias colocar um balde vazio na base, Avatar.@
+02E4|2|@Hummmm. Aposto que eu conseguiria encher um balde vazio se colocasse um na base...@
+02E6|1|@Agradeço-te...@
+02E6|2|@Adeus!@
+02E6|3|@Sim!@
+02E6|4|@Oh, céus!@
+02E6|5|@Depressa!@
+02E6|6|@Só um momento...@
+02E6|7|@Que bela manhã!@
+02E6|8|@Devo me vestir...@
+02E6|9|"Mais uma vez, provaste ser o amor da minha vida. Quando eu escrever meu livro, hei de dedicá-lo a ti, meu amor."
+02E6|10|"És o homem dos meus sonhos! Nunca me senti tão realizada. Que experiência..."
+02E6|11|"Como sinal de meu apreço e grande afeto por ti, por favor aceita este presente. É o meu maior tesouro."
+02E6|12|"Mantos Gwani são raríssimos, e são usados pelos goblins como símbolo de grande bravura. Meu pai matou o chefe que outrora vestiu este manto!"
+02E6|13|"Por favor, usa-o e lembra-te sempre de mim."
+02E6|14|@Sempre...@
+02E6|15|@Onde estou?@
+02E6|16|@Estou pronto...@
+02E6|17|@Eu também!@
+02E6|18|"Já estou pronta agora! Vem para a cama, meu amor!"
+02E6|19|@Er, hum, acho que preciso de um pouco de ar fresco...@
+02E6|20|@Adeus...@
+02E6|21|@Vem, meu amor!@
+02E6|22|"Oh, querido! Encontra-me no meu quarto..."
+02E6|23|@Estou com tanto sono...@
+02E8|1|@Arriscaste tua vida...@
+02E8|2|@És verdadeiramente ético!@
+02F8|1|@São belas. Tenho certeza de que renderiam 
+02F8|2|um bom preço.@
+0303|1|At... at... CHIM!
+0303|2|Saúde!
+0303|3|Estou atrasado de novo! Oh, não!
+030D|1|@As velas devem ser recolhidas antes de baixar as pranchas.@
+030D|2|@Creio que a prancha está bloqueada.@
+0313|1|@Vou acionar a outra alavanca...@
+0313|2|@A alavanca não se move.@
+0316|1|@Esta embarcação pertence a outro.@
+0316|2|@Esta embarcação não nos pertence.@
+0319|1|@Todos mortos...@
+0319|2|@Oh, Britannia...@
+0319|3|@Se ao menos o Avatar...@
+0319|4|@Maldito seja o Guardião!@
+0319|5|@Ah, aí estás, Avatar!@
+0319|6|"Este pesadelo tornou-se pesado demais para suportar! O próprio Avatar voltou-se contra mim!" *"Os atos vis do Guardião corromperam até nosso último bastião de virtude. Britannia está perdida sem seu herói! Preciso acordar..."
+0319|7|"Avatar! Finalmente vieste. Ver-te novamente trouxe-me forças."
+0319|8|"Sabes que eu esperava encontrar-te aqui, em meus sonhos? Quisera que estivesses realmente aqui para me aconselhar...
+0319|9|adeus
+0319|10|ofício
+0319|11|nome
+0319|12|"Tens mesmo de perguntar meu nome? Sofreste com as aflições recentes como toda Britannia? Não consegues reconhecer teu velho amigo?"* "Sou eu, Lord British, soberano de toda Britannia. Ou ao menos do que restou dela após todos os desastres..."
+0319|13|desastres
+0319|14|"Precisas mesmo perguntar? Ora, sou o soberano de Britannia, caso não te lembres." ~"É triste. Sem dúvida estás sofrendo de algum mal, como os desequilíbrios que assolam toda a terra. Temo que a natureza esteja tentando se despedaçar." ~"Minha única esperança é que estejas mesmo com boa saúde e que este pálido reflexo teu em meu sonho seja apenas um engodo sobre teu verdadeiro destino."
+0319|15|sonho
+0319|16|"Claro que isto é um sonho! Ainda não retornaste da Serpent Isle para onde te enviei." *"Em certos dias temo que jamais retornes... As tempestades começaram logo após partires."
+0319|17|tempestades
+0319|18|"São tempestades como ninguém jamais viu. Os eruditos não encontram menção a tais tempestades em nenhum dos arquivos." *"Como pode um simples raio arrancar toda a casa da moeda real..."
+0319|19|perturbação
+0319|20|casa da moeda
+0319|21|"Certamente me julgas tolo. Mas eu mesmo vi com meus próprios olhos..." *"A casa da moeda real sumiu. Em seu lugar ergue-se um estranho farol."
+0319|22|farol
+0319|23|"Estava bem claro o que era... Sua luz ainda brilhava após a tempestade." *"Mas nenhum dos marinheiros o reconheceu."
+0319|24|"Não sei o que significam... Mas nenhum dos magos de Britannia parece capaz de prever o resultado dos feitiços mais simples."
+0319|25|resultado
+0319|26|"Um mago pode encontrar sua casa inteira reduzida a cinzas após tentar apenas acender uma vela com magia. Ou outro mago pode, no mesmo instante, ver-se incapaz de acender uma vela com um poderoso feitiço de chamas." *"Os magos afirmam que o éter está instável..."
+0319|27|éter
+0319|28|"Éter, aquilo que os magos invocam para moldar seus feitiços. Os magos dizem que a instabilidade é um péssimo sinal." *"Segundo os magos, tal desequilíbrio poderia facilmente destruir o mundo -- se continuar a se agravar."
+0319|29|"Se fossem apenas as tempestades estranhas, ou apenas a instabilidade da magia, eu estaria menos preocupado. Mas quando consideras isso junto aos terremotos, aos emps e às gárgulas, temo que o mundo esteja mesmo chegando ao fim."
+0319|30|gárgulas
+0319|31|emps
+0319|32|terremotos
+0319|33|"Os terremotos começaram pouco depois do início das tempestades. No começo eram bem pequenos e raros, mas agora ficam mais fortes e ameaçam o próprio castelo."
+0319|34|castelo
+0319|35|"Ainda hoje de manhã um guarda encontrou uma rachadura na base dos alicerces do castelo. Ela se alargou durante o dia..." *"Se o castelo cair, não haverá mais volta. Nada poderei fazer para conter a destruição."
+0319|36|"Deves te lembrar dos emps, Avatar. Salvaste suas árvores antes de eu te enviar para encontrar Serpent Isle." *"Temo que este cataclismo os esteja afetando mais duramente que a todos."
+0319|37|cataclismo
+0319|38|"Os emps vivem em maior harmonia com o mundo natural do que os homens, Avatar. As tempestades e terremotos trouxeram uma grande doença sobre eles."
+0319|39|doença
+0319|40|"Muitos dos emps já morreram. Tenho pouca esperança de que algum dessa raça gentil sobreviva, mesmo que o mundo não se desfaça." *"Tenho certeza de que a doença se espalhará aos humanos, se nada for feito para deter esses desastres."
+0319|41|"As gárgulas também sucumbiram a essas aflições. Elas caíram em um profundo estado de devaneio."
+0319|42|sono
+0319|43|"Poucas gárgulas conseguem resistir à compulsão de dormir, Avatar. Seu sono parece agitado, porém. Elas se debatem e murmuram dormindo." *"Mas quando tentamos acordar uma gárgula adormecida, para ver se seus sonhos guardavam respostas, ela nos atacou. Temo que não teremos respostas dos sonhos..."
+0319|44|respostas
+0319|45|"Não há respostas, Avatar. Nenhuma resposta para os que dormem. Preciso acordar e buscar as respostas que puder sem ti aqui." *"Não sei se poderias nos salvar estando aqui, mas eu teria mais esperança se retornasses..."
+0319|46|"Sim, sim. De todo modo, eu não deveria falar sozinho. Com Britannia tomada por esses eventos sombrios, seria melhor que o povo não temesse que eu também fui afligido. Agradeço-te, Avatar. Embora sejas apenas um sonho, deste-me esperança de que Britannia ainda sobreviverá a estes dias sombrios."
+031F|1|@Olá, cabeça.@
+031F|2|@Quem disse isso?@
+0320|1|@Armadilha!@
+0320|2|@Arrrgh!@
+0320|3|@Ai! 
+0320|4|Tinha armadilha!@
+0320|5|@Tinha armadilha!@
+0320|6|@Corram!@
+0320|7|@Aagh! Veneno!@
+0326|1|"Para onde me levaste, Avatar?!"
+0326|2|"Servi-te bem na Ilha do Fogo! Por que me trouxeste a este lugar frio?"
+0326|3|"Dei-te o poder da vida e da morte sobre teus inimigos! E vê como me retribuíste?! Continuo preso nesta joia... Em uma terra onde não posso me alimentar! Os veios de poder foram rompidos! Liberta-me! Liberta-me..."
+0326|4|"Oferecerei minha ajuda mais uma vez, Avatar... Não possuis perícia nem poder suficientes para vencer o louco Lorthondo que deves enfrentar. Eu possuo, mas não dentro dos limites desta gema na qual me aprisionaste."
+0326|5|"Liberta-me e ajudar-te-ei a escapar deste lugar!"
+0326|6|"Livre! Livre! Livre enfim!"
+0326|7|"És um tolo, Avatar! Não fazes ideia do que perdeste!"
+0326|8|"Agradeço-te por tua ignorância..."
+0326|9|"Cuidado! A energia das pedras aqui está drenando teu poder para me manter aprisionado..."
+0326|10|"Mas ainda aceitarás minha oferta..."
+0326|11|@Não, espera!...@
+0326|12|"Avatar! Porque cumpriste tua promessa de me libertar"
+0326|13|"agora retribuirei o favor."
+0326|14|"Este feiticeiro sombrio não te incomodará mais..."
+0326|15|@Não, espera! Por favor...@
+0326|16|"Avatar, deves me libertar agora! O poder da pedra está diminuindo depressa, e este bruxo maligno te derrotará em breve." ~"Se ao menos me libertares desta prisão de cristal, servir-te-ei mais uma vez antes de partir do teu lado..."
+0329|1|@Não! Tem que funcionar!@
+0329|2|@Sumiu!@
+0329|3|@O que aconteceu?@
+032C|1|@AAAAAHHHHH!!!!!!@
+032C|2|@...uunnhhhh...@
+032D|1|@Quem quer isto?@
+032D|2|@Eu quero!@
+032D|3|@Eu o farei!@
+032D|4|@Eu! Eu! Eu!@
+032E|1|dele
+032E|2|ele
+032E|3|ele
+032E|4|homem
+032E|5|ela
+032E|6|ela
+032E|7|mulher
+032E|8|dia
+032E|9|noite
+032E|10|"E pensar que ela já foi uma jovem e bela feiticeira, antes que suas ambições a tornassem fria e sem coração..."
+032E|11|@Com licença...@
+032E|12|"Vê bem, Rotoluncia! Este forasteiro pode ter segredos -- como todos nós temos! Mas não admitirei que tratem um convidado do Conselho como um criminoso!"
+032E|13|"Ousas interferir nos meus feitiços! Lorde Mago, exijo que repreendas este feiticeiro."
+032E|14|"Minha cara, acalma-te. Talvez nosso visitante nos conte tudo, sem o uso da força..."
+032E|15|"Se há algo que não suporto é ser impedida por politicagem mesquinha. Não és nem metade do homem que já foste, Filbercio..."
+032E|16|"Desejo a todos vós um bom jantar. Perdi o apetite e estou partindo. Mas gravai minhas palavras -- hei de fazer à minha maneira!"
+032E|17|@Adeus, bruxa...@
+032E|18|@Já vai tarde!@
+032E|19|@Como ousas!@
+032E|21|@Para com isso!@
+032E|23|@É mesmo preciso?@
+032E|25|@Socorro!@
+032E|26|@Quanta grosseria...@
+032E|27|@Chega disso!@
+032E|28|@Não!@
+032E|29|"Bons Magos, este é o aventureiro de uma terra distante cuja chegada foi prevista em nossas conjurações!"
+032E|30|"Poderia 
+032E|31| ser responsável pelas tempestades que assolam a terra? Ou pelas estranhezas crescentes que afligem nossa magia?"
+032E|32|"Espero, minha cara, que 
+032E|33| seja a solução para nossos problemas, e não a causa..."
+032E|34|"És um tolo, Lorde Mago! Nosso convidado é com certeza parte das perturbações sobrenaturais que ameaçam nosso mundo. Interroguemos a 
+032E|35| agora!"
+032E|37|"Sê bem-vindo. Essas malditas tempestades de teletransporte tornaram as viagens tão difíceis que estamos ficando isolados! Isso perturbou a todos, mas é bom ver um rosto novo."
+032E|38|"A Filbercio nunca faltam boas maneiras, 
+032E|39|. Agora, se ao menos ele se dedicasse aos problemas de Moonshade como se dedica às suas amantes. Falando nisso..."
+032E|40|"Aham--! Também presente, como minha acompanhante no jantar, está a encantadora Frigidazzi. Ela também é uma Maga."
+032E|41|"Não precisas te preocupar, 
+032E|42|. Trouxemos-te aqui contra tua vontade, mas apenas para que possamos te conhecer. Estás livre para partir assim que este jantar terminar."
+032E|43|"Isso mesmo, Gustacio... e aqui está a Adepta Rotoluncia, que creio já teres conhecido."
+032E|44|"Por favor, senta-te. Estávamos esperando por ti. Sou o Lorde Mago Filbercio."
+032E|45|"Permite-me apresentar os demais. Primeiro, meus colegas membros do Conselho dos Magos. Adepto Gustacio..."
+032E|46|"Peço-te perdão, Lorde Mago Filbercio, mas tenho uma mensagem urgente para ti."
+032E|47|"Lamento informar que minhas tentativas de localizar qualquer quantidade significativa do reagente Musgo de Sangue fracassaram."
+032E|48|"Pothos! Eu deveria te mandar para as masmorras e deixar os ratos se fartarem da tua carcaça!"
+032E|49|"Caros convidados, receio que terei de encerrar este agradável banquete."
+032E|50|"Pothos e eu devemos falar em particular sobre assuntos importantes de Estado. Agradeço a todos vós por virdes!"
+0336|1|@Isso é para bebês.@
+0336|2|@Isso é para fraldas sujas.@
+0337|1|@Estás pintando com os dedos de novo?@
+0337|2|@Isso está muito bom!@
+0337|3|@Não troques teu ofício pelo de pintor.@
+0337|4|@Quase não consigo 
+0337|5|enxergar os números.@
+0337|6|@Deverias permanecer dentro das linhas.@
+0337|7|@O que é isso?@
+0337|8|@Tatuando?@
+0337|9|@A mancha nunca mais vai sair.@
+0337|10|@Deves usar pigmentos!@
+033B|1|@Não parece haver necessidade de atadura.@
+033B|2|@Muito melhor.@
+033B|3|@Ah, muito melhor!@
+033B|4|@Agradeço-te!@
+033B|5|@Está com aspecto melhor.@
+033B|6|@Não sujes as ataduras.@
+033D|1|@
+033D|2|, receio que sim.@
+033D|3|@Não te preocupes,@
+033D|4|@Tudo deve@
+033D|5|@...ficar bem...@
+0345|1|@Deverias usar o pincel e os pigmentos, 
+0345|2|.@
+0346|1|@Cerveja? Onde estás?@
+0353|1|@Parece ser um tecido muito fino. 
+0353|2|Talvez possas cortá-lo em ataduras com uma tesoura.@
+0355|1|"Quem ousa perturbar o repouso inquieto do Hierofante do Caos!"
+0355|2|"Espera -- eu te conheço! O Vazio sussurrou-me sobre tua vinda, Herói de uma Terra Distante. Mas ousas ouvir as respostas às tuas perguntas?"
+0355|3|adeus
+0355|4|perguntas
+0355|5|sussurros do Vazio
+0355|6|repouso inquieto
+0355|7|"O fiel Sethys não te contou meu destino? Fui morto neste exato lugar há séculos, pelas mãos dos Soldados da Ordem."
+0355|8|"Meu espírito permaneceu aqui, pois meus deveres finais ainda estão inacabados..."
+0355|9|"Assim que eu te transmitir meu conhecimento, estarei livre para ascender ao Vazio. Contudo, minha alma não terá descanso até que a Serpente do Caos seja restaurada."
+0355|10|"Não brinques comigo, Herói! Embora nossos propósitos possam ser os mesmos, nossas filosofias não são -- sei que não és amigo do Caos!"
+0355|11|"Ainda assim, ambos podemos sentir as mensagens do Vazio Entre os Mundos. A sabedoria da Grande Serpente da Terra..."
+0355|12|"Julgávamo-la morta, ou deposta, mas ela volta a falar aos Homens -- embora seu poder seja uma pálida imitação de sua antiga glória."
+0355|13|mudar de assunto
+0355|14|"É mesmo necessário? Pois bem..."
+0355|15|nada mais
+0355|16|"Se tens certeza..."
+0355|17|"Sei o que buscas, Herói, e oponho-me a isso. O Caos deve reinar supremo, e não ser atrelado de forma desigual à Ordem na prisão conhecida como Equilíbrio!"
+0355|18|"Contudo, até a servidão seria melhor do que a danação que o Caos agora suporta, com suas Forças separadas e despedaçadas."
+0355|19|"Ouve com atenção -- dar-te-ei minha ajuda esta única vez, mas seremos inimigos para todo o sempre depois disso!"
+0355|20|danação
+0355|21|ajuda
+0355|22|"Contempla o mistério do Equilíbrio! Quando a Ordem abateu a Serpente do Caos, o ato desfez a tapeçaria do Equilíbrio."
+0355|23|"Assim, tanto o Caos quanto a Ordem foram condenados!"
+0355|24|"Quando a Serpente foi despedaçada, as três Forças do Caos foram levadas à loucura -- mas também a Serpente da Ordem..."
+0355|25|Serpente da Ordem
+0355|26|Forças do Caos
+0355|27|"As Forças do Caos -- a encarnação sagrada das filosofias do Caos -- foram corrompidas e tornaram-se os Flagelos contra os quais lutaste!"
+0355|28|"Supuseste que os Flagelos fossem malignos por natureza? Falsa suposição!"
+0355|29|"Os Flagelos só enlouqueceram por causa do Desequilíbrio. Restaura o Equilíbrio, e eles serão curados!"
+0355|30|"A Serpente da Ordem julgou-se vitoriosa na Guerra do Desequilíbrio, mas o ato de destruir a Serpente do Caos trouxe desespero!"
+0355|31|"Com a Grande Serpente da Terra perdida e a Serpente do Caos abatida, apenas a Serpente da Ordem resta para governar no Vazio."
+0355|32|"Contudo, devido ao Desequilíbrio, a Serpente da Ordem perdeu a razão! Ela flutua sem rumo no Vazio, capaz de formar um pensamento apenas com o mais supremo esforço!"
+0355|33|"Dir-te-ei agora o modo de restaurar a Serpente do Caos. Enquanto não o fizeres, o Equilíbrio não poderá ser restaurado."
+0355|34|"Não tenho amor pelo Equilíbrio, mas também sei que o Caos não pode reinar no Desequilíbrio..."
+0355|35|"Pergunta-me estas coisas: onde deves ir, o que deves trazer e o rito que deves realizar."
+0355|36|o rito
+0355|37|o que devo trazer
+0355|38|onde devo ir
+0355|39|"O Santuário do Caos jaz no coração das Montanhas Esmaga-Crânios. Sei que estiveste nessa masmorra, mas encontraste as passagens secretas?"
+0355|40|"Vejo a sombra de uma visão -- uma poderosa detonação, estilhaçando os grandes portões de bronze. Isto é do futuro, ou já o fizeste no passado?"
+0355|41|"O rito deve ser realizado nos recintos mais sagrados do Santuário, diante da Muralha de Luzes."
+0355|42|"O rito não terá êxito a menos que tragas a Serpente de Blackrock, para abrir a Muralha de Luzes e deixar entrar a energia do Vazio."
+0355|43|"Qualquer uma das três Serpentes servirá, embora a Serpente do Caos seja a mais apropriada."
+0355|44|"Deves também trazer os Flagelos, aprisionados dentro dos Prismas que forjaste."
+0355|45|"Deves começar abrindo a Muralha de Luzes, pois isso fornece a fonte de energia que o Rito exige. Isso se faz colocando a Serpente de Blackrock na fenda de pedra no chão."
+0355|46|"Em seguida, deves colocar os Flagelos sobre os altares do Caos. Deves colocar cada Flagelo sobre o altar dedicado à sua Força de origem!"
+0355|47|"Quando tiveres posicionado cada um corretamente, uma chama do Caos surgirá como sinal."
+0355|48|"O momento é propício para restaurar a Serpente do Caos à sua plenitude. Recita este mantra..."
+0355|50|"Espera, Herói -- só posso falar contigo esta única vez! Compreendes tudo o que eu disse?"
+0355|51|"Então pergunta-me novamente, e explicarei mais uma vez."
+0355|52|"Não creio em ti, mortal. Toma este pergaminho. Ele trará nossa conversa à tua lembrança, na tua hora de necessidade."
+0355|53|"Devo confessar, Avatar, que há um mistério que nem mesmo eu consigo explicar."
+0355|54|"O Rito não terá êxito sem uma força aliada forte o bastante para unir os Flagelos de volta na Serpente. É tarefa maior restaurar do que destruir."
+0355|55|"Busca a resposta para este mistério, ou não terás êxito! Agora, devo partir..."
+0355|56|@Muito obrigado!@
+0355|57|@Ao Vazio!@
+0357|1|@Ai!@
+0357|2|@Ui!@
+0357|3|@Isso doeu!@
+0357|4|@Ugh...@
+0357|5|@Droga!@
+0357|6|@Eita!@
+0357|7|@Está emperrado.@
+0357|8|@Sim, Mestre?@
+0357|9|@O Oráculo fala!@
+0357|10|@Ops...@
+0357|11|@Cuidado!@
+0357|12|@Para!@
+0357|13|@Por favor, Mestre...@
+0357|14|@Oh!@
+0357|15|@O que foi isso?@
+0357|16|@Ouço alguma coisa...@
+035F|1|@Não derrames farinha nisso!@
+035F|2|@Raios! Isso doeu!@
+035F|3|@Não deixes passar do ponto!@
+035F|4|@Creio que o pão está pronto.@
+035F|5|@Mmm... Que aroma maravilhoso.@
+0362|1|@Iolo, sobre aquele ouro...@
+0362|2|@que tu me deves...@
+0362|3|@Avatar, que ouro?@
+0362|4|@Só brincando...@
+0363|1|meu filho
+0363|2|minha filha
+0363|3|Saudações, herói de outro mundo!"
+0363|4|"Eu profetizei que nos encontraríamos novamente, embora não esperasse por ti no reino dos sonhos." *"Aquilo que vês diante de ti é o Olho da Lua. É teu objetivo no mundo desperto."
+0363|5|"Procura o verdadeiro Olho da Lua no Templo dos Antigos, nas terras gélidas ao norte. Ele te mostrará o que precisas saber..."
+0363|6|@Procura o Olho da Lua...@
+0363|7|@Espera...@
+0363|8|"Tal como foi profetizado! Viajei uma grande distância para encontrar-te. Meu nome é Thoxa."
+0363|9|"Mas espera! Avanço depressa demais. Talvez não sejas o Herói prometido... Preciso testar-te, para não prestar minha assistência por engano."
+0363|10|"És verdadeiramente quem procuro! Eis a Ampulheta do Destino. Guarda-a sempre contigo, pois por meio dela os Monges de Xenka podem ajudar-te."
+0363|11|Ampulheta
+0363|12|assistência
+0363|13|Herói prometido
+0363|14|profetizado
+0363|15|adeus
+0363|16|"Enquanto a Ampulheta do Destino estiver contigo, se fores morto, serás ressuscitado na Ilha dos Monges."
+0363|17|"E se um de teus companheiros for morto, poderás invocar um de nós para ressuscitá-lo ou ressuscitá-la, usando a Ampulheta."
+0363|18|"O monge virá logo, quando estiveres num lugar seguro, sem estranhos ou distrações."
+0363|19|"Sou uma monja de Xenka, 
+0363|20|. Como tal, dediquei minha vida a estudar as profecias de Xenka."
+0363|21|"Os escritos são claros: o Herói virá nos últimos dias, com Três Companheiros, para batalhar contra o Mal que há na terra."
+0363|22|"Além disso, o Herói receberá orientação de um Poder que habita no Vazio."
+0363|23|Poder
+0363|24|Companheiros
+0363|25|"Os escritos de Xenka falam dos Três que viajarão contigo. Sem eles, não poderás ter êxito."
+0363|26|"Eles serão teus amigos mais antigos e confiáveis, e cabe a eles partilhar tua aventura contigo."
+0363|27|"Precisas encontrá-los, Herói! E então nunca deixes que se afastem do teu lado..."
+0363|28|"Os escritos são vagos neste ponto, de modo que não é certo se o Poder vive no Vazio agora, ou se apenas veio daquele lugar."
+0363|29|"Contudo, sei que precisarás buscar três artefatos -- um Anel, um Colar e um Brinco."
+0363|30|"Por meio desses antigos objetos, o Poder se comunicará contigo. Mais do que isso, não sei."
+0363|32|"Como posso explicar Xenka no pouco tempo que temos? Xenka é a profetisa que recebe sabedoria de além do Vazio..."
+0363|33|"A terra precisa desesperadamente de um Herói, pois o fim do mundo se aproxima!"
+0363|34|"Há tempestades que açoitam com relâmpagos mágicos, e doenças estranhas que afligem os inocentes."
+0363|35|"Por fim, há uma crescente sensação de que algo está errado na terra..."
+0363|36|errado
+0363|37|doenças
+0363|38|tempestades
+0363|39|"As tempestades são um dos sinais de que o fim do mundo está próximo. Não sei o que as causa, nem como podem ser detidas."
+0363|40|"A maioria dos navios deixou de navegar, pois as tempestades atingem qualquer embarcação que saia do porto."
+0363|41|"Os relâmpagos têm o poder de matar ou de teletransportar, e às vezes mudam a natureza daquilo que atingem."
+0363|42|"As profecias mencionam que uma praga virá sobre nós, para adoecer os mansos e os inocentes."
+0363|43|"Notaste os pássaros morrendo? São apenas as primeiras vítimas. Primeiro a doença atingirá as raças mais selvagens e, por último, a raça dos Homens."
+0363|44|"Não posso explicar mais. Não sentes? A sensação de que algo... não está certo?"
+0363|45|"Xenka refere-se a estes dias como o Tempo do Desequilíbrio."
+0363|46|"Meu tempo contigo é curto, portanto atenta bem para meu conselho --"
+0363|47|"Há uma caverna mais ao sul, junto a um grande arbusto vermelho -- sua entrada é invisível. Se conseguires entrar, ela pode fornecer mais pistas."
+0363|48|"Segue a costa até chegares a uma grande cidade. O nome da cidade é Monitor. Um velho amigo teu espera por ti lá."
+0363|49|ajuda
+0363|50|"Com ela, saberás quanto tempo tens para concluir tua missão antes que todos estejamos condenados! E enquanto as areias correrem na Ampulheta do Destino, poderemos interceder se fores morto antes de tua missão se cumprir -- Serás ressuscitado na Ilha dos Monges."
+0363|51|Areias do Tempo
+0363|52|"Dentro da Ampulheta do Destino jazem as Areias do Tempo. A cada grão que cai, mais um instante nos apressa rumo à nossa ruína."
+0363|53|ruína
+0363|54|"Se falhares em tua missão, nosso mundo acabará... despedaçado pelos terremotos que logo o assolarão."
+0363|55|"Devo ir agora, antes que os que se opõem a mim descubram que estive aqui."
+0363|56|@Adeus!@
+0363|57|@Não!@
+0363|61|@Ela vive!@
+0363|62|@Uma impostora!@
+036A|1|@Cain, cain, cain!@
+036A|2|@Auaaoouuu!@
+036A|3|@Vem cá, garoto!@
+036A|4|@Au!@
+036A|5|@Au au?@
+036A|6|@O cão parece confuso.@
+036A|7|"Au!"
+036A|8|adeus
+036A|9|atacar
+036A|10|farejar
+036A|11|truque
+036A|12|@Ruf ruf ruf!@
+036A|13|"Au?"
+036A|14|"Au."
+036A|15|"Au!!"
+036A|16|@Au! Au!@
+036A|17|@Ruf!@
+036A|18|@Grrr!@
+0370|1|"Tu me venceste, humano vil. Lembrar-me-ei deste dia!"
+0373|1|@Mestre!@
+0373|2|@Para lutar, essas serpentes!@
+0373|3|@Para vencer, se em Equilíbrio!@
+0373|4|@Para perder, se sem Equilíbrio!@
+0373|5|@Para acabar o tempo, esta luta!@
+0373|6|@Para perder a esperança, esta luta!@
+0373|7|@Para buscar ajuda, para esta luta!@
+0373|8|@Para arriscar tudo, um herói!@
+0373|9|@Para findar o mundo, esta luta!@
+0373|10|@Para voltar ao lar, essas serpentes!@
+0373|11|@Para precisar de união, essas serpentes!@
+0373|12|@Para ficar separadas, essas serpentes!@
+0373|13|@Para acabar tudo, esta luta!@
+0373|14|@Para ter esperança, esta luta!@
+0375|1|"Avatar! Que bom ver-te! Quanto tempo faz desde a última vez que nos encontramos?"
+0375|2|"Ahhhh... Errrr... Bem...."
+0375|3|"Não me digas que não me reconheces? Vamos lá, Avatar, não faz tanto tempo assim."
+0375|4|"Beeem... Talvez..."
+0375|5|"Sou eu! Smith, o Cavalo! Simplesmente o melhor corcel de toda Britannia."* "Oh, suponho que não me reconhecerias assim como estou. Esta é a aparência que assumo aqui no Reino dos Sonhos."* "Ah, isto sim é vida. Meu próprio forte, quanto feno eu quiser, nenhum inseto para me incomodar... Quem poderia pedir mais?" *"Onde está minha cabeça! Avatar, tenho algo importante para te contar. Mas o que era mesmo?"
+0375|6|"Oh, sim! Avatar, precisas levar a varinha de Rudyom até a Ilha do Avatar!"* "Lá encontrarás um monólito feito de blackrock que Batlin está usando para criar um portal e trazer o Guardião ao nosso mundo!"* "O futuro de Britannia está em tuas mãos, Avatar!"
+0375|7|"Ahh, Smith, o Guardião foi detido. Tudo está seguro."
+0375|8|"Oh..." *"Sinto que fiz papel de mula. Deixa para lá..." *"Agora me lembro! Partiste de Britannia e viajaste para Serpent Isle em busca de Batlin!" *"Pobre Iolo, deve estar arrasado por ter descoberto que Gwenno partiu naquela viagem com aquele demônio. Espero que a encontres antes que aquele homem maligno faça algo contra ela. Ela, ao menos, sempre foi gentil comigo." *"Espera! Avatar, tenho uma informação que podes usar!" *"Batlin e seu bando de mercenários estão esperando por ti em..." *"Hummm! Aí vem alguém com mais feno..."
+038A|1|"Derrotado! Por um mero mortal!"
+038A|2|"Mortal insignificante!"
+0395|1|"Argh! Pensas que podes salvar teus preciosos Gwani me matando? Tolo! Tens o cérebro de um sem-cabeça!" *"Rio de ti, mesmo enquanto jazo aqui morrendo no meu próprio sangue. Os Gwani estão condenados, eu te digo, condenados como um frágil coelho em minha armadilha, hahaha..."
+0395|2|@Prova meu aço, caçador!@
+0395|3|@Resiste, caçador!@
+0395|4|@Não me pegarás!@
+0395|5|@Resiste, Caçador!@
+0395|6|@Enfim!@
+0395|7|"Já nos perseguimos por tempo suficiente!"
+0395|8|adeus
+0395|9|És o Caçador?
+0395|10|"Deixa de fingimento, sou Hazard, o Caçador, como já sabes muito bem a esta altura."
+0395|11|Assassino!
+0395|12|"Essa acusação é muito injusta! Os Gwani são apenas animais! Mato-os como mataria um urso ou um leopardo."* "Suas peles mantêm muitos homens aquecidos quando se aventuram nestas regiões gélidas. Ora, eu mataria um homem se ele ousasse roubar as minhas."* "Sim, as peles deles também são as mais lucrativas."
+0395|13|Gwani
+0395|14|lucro
+0395|15|animais
+0395|16|"Sim, as melhores peles que tiro são aquelas que arranco dessas bestas enquanto ainda vivem. Faz anos que não mato um Gwani antes de esfolá-lo, e não vou parar até que o último desapareça!"
+0395|17|"Pegá-los em armadilhas é fácil demais. É um espanto que sobrevivam aqui fora! Ora, são tão dóceis quanto ovelhas!"* "Um leopardo ao menos dá desafio. Arrancaria meu braço se eu desse chance. Massacrar os Gwani é fazer-lhes um favor."
+0395|18|Para a matança.
+0395|19|"Eles me garantem um bom sustento. És louco por te preocupares com a laia deles!"* "E se tens algum plano para me impedir, acho melhor partires agora, antes que eu te esfole vivo também!"
+0395|20|"Ninguém me diz o que posso ou não matar! Prepara-te para te juntares aos teus amigos Gwani na minha parede, Avatar."
+0395|21|"Pelo olhar em teus olhos, vejo que isto está longe de acabar. Verdadeiramente, isto é um adeus, Avatar."
+03A6|1|@Está quebrado...@
+03A6|2|@Não funciona!@
+03B0|1|Ptu!
+03B1|1|ele
+03B1|2|ela
+03B1|3|@Posso falar contigo?@
+03B1|4|@Certamente, 
+03B1|5|.@
+03B1|6|"Então vieste como o Hierofante da Ordem profetizou. Devo admitir que, mesmo dedicado como sou, duvidei que pudesse haver outro Campeão do Equilíbrio.
+03B1|7|"Sou Isstanar, Comandante da Presa da Serpente e de sua guarnição.
+03B1|8|"Perdoar-me-ás se eu permanecer cético por mais um pouco. Não se alcança um posto como o meu confiando demais."
+03B1|9|"Alegra-me ver-te, 
+03B1|10|.
+03B1|11|"Como posso ajudar o Campeão do Equilíbrio a cumprir teu dever?"
+03B1|12|desculpar-se
+03B1|13|. Tua sobrevivência contínua faz muito para me convencer de que és mesmo o Campeão do Equilíbrio.
+03B1|14|"Como posso ajudar-te a cumprir teu dever?"
+03B1|15|adeus
+03B1|16|Presa da Serpente
+03B1|17|Campeão Equilíbrio
+03B1|18|Hierofante da Ordem
+03B1|19|"Agora estou convencido de que és o Campeão do Equilíbrio, 
+03B1|20|. Peço desculpas por duvidar de ti.
+03B1|21|"Agora que tens a Semente de Prata, deves plantá-la. Nossa única esperança é que a Árvore do Equilíbrio cure a terra.
+03B1|22|"Por favor, 
+03B1|23|, peço-te humildemente que a plantes logo."
+03B1|24|"Peço desculpas por duvidar de ti, Campeão do Equilíbrio.
+03B1|25|"Embora seja tarde demais para deter a guerra, talvez a Árvore do Equilíbrio acelere a cura das feridas da terra depois que este assunto sombrio terminar."
+03B1|26|"Será que desconheces Calithiss, a Vingadora, e nossa cruzada sagrada?
+03B1|27|"Mas, se és o Campeão do Equilíbrio, talvez tenhas passado a vida como um Acólito na Ilha das Criptas.
+03B1|28|"Honrarei teu título contando-te a história. Se fores um impostor, isso ficará claro bem depressa... Pois jamais sobreviverás ao que há adiante."
+03B1|29|o que há adiante
+03B1|30|Ilha das Criptas
+03B1|31|cruzada sagrada
+03B1|32|Vingadora
+03B1|33|"Antes de começar a Guerra do Desequilíbrio, Calithiss era conhecida como a Firme. Mas após o vil assassinato de Ssithnos ela deu a si mesma o nome de Vingadora."
+03B1|34|nada mais
+03B1|36|Guerra Desequilíbrio
+03B1|37|"Os que serviam ao Equilíbrio sempre foram poucos em número, 
+03B1|38|. Não consigo imaginar como alguém poderia trilhar o caminho luminoso, sem se deixar pender nem para a Ordem nem para o Caos. Não vejo como isso seja humanamente possível.
+03B1|39|"Mas sempre houve aqueles poucos chamados a servir todos os Ofidianos, e eles seguiam o Grande Hierofante. Porém seguidores do Caos mataram o último Grande Hierofante e lançaram a terra na guerra, pois não havia ninguém para manter o Equilíbrio."
+03B1|40|Ofidianos
+03B1|41|caminho luminoso
+03B1|42|"Estás testando meu conhecimento, Campeão do Equilíbrio? Pensas encontrar falhas num guerreiro da Ordem do meu porte?
+03B1|43|"Não sou seguidor do Equilíbrio, mas até eu sei que apenas o Grande Hierofante pode entrar em segurança no Vazio para comungar com as Serpentes, e que ele caminha por uma senda luminosa para receber a sabedoria Delas.
+03B1|44|"Todos os outros que ousassem aventurar-se no Vazio não teriam caminho para guiá-los e estariam condenados à morte por sua arrogância."
+03B1|45|"Tuas perguntas são muito desconcertantes, 
+03B1|46|. És o Campeão do Equilíbrio, e ainda assim perguntas sobre coisas que todo povo sabe...
+03B1|47|"Estás tentando descobrir o quanto decaímos desde que Ssithnos pereceu? Então podes julgar a Ordem por mim, um de seus guerreiros supremos.
+03B1|48|"Somos Ofidianos, seguidores do Equilíbrio, da Ordem e, infelizmente, do Caos. Reverenciamos as Serpentes que habitam o Vazio, pois Delas é a sabedoria que guia a todos nós.
+03B1|49|"Aí vês que a Ordem não esquece os ensinamentos. É por isso que a Ordem deve triunfar nesta guerra. Demônios do Caos mataram o Grande Hierofante. Foram eles que se desviaram do caminho, não a Ordem."
+03B1|50|"Ssithnos foi o último Grande Hierofante. Ele era um homem santo, 
+03B1|51|. A sabedoria da Grande Serpente da Terra brilhava nele.
+03B1|52|"Foi minha honra conhecê-lo uma vez quando eu era um jovem guerreiro, quando ele veio ao Templo da Disciplina. Isso foi muito antes de seu fim trágico."
+03B1|53|Templo da Disciplina
+03B1|54|jovem guerreiro
+03B1|55|Grande Serpente
+03B1|56|"Por que me perguntarias? És o Campeão do Equilíbrio. Como eu poderia instruir-te em tal matéria?
+03B1|57|"Mas ousaria fazer-te uma pergunta, 
+03B1|58|. Não leves a mal, pois não pretendo menosprezar-te. Mas...
+03B1|59|"Que esperança tens tu, o Campeão do Equilíbrio, de restaurar o Equilíbrio se o Grande Hierofante está morto? Sem ele para dar voz à vontade da Grande Serpente da Terra, como podes esperar ter êxito?"
+03B1|60|Não há esperança.
+03B1|61|Tudo será revelado.
+03B1|62|Não sei.
+03B1|63|"Ah, eu esperava que soubesses o que haveria de acontecer. Agora não sei se acredito que não és o Campeão do Equilíbrio, ou se és apenas ignorante do teu destino.
+03B1|64|"Devo ponderar isto... Não é incomum um guerreiro ser enviado à batalha sem saber o que enfrentará, mas eu esperava que um peão da profecia fosse mais... informado."
+03B1|65|"Respondes à minha pergunta com uma evasiva fácil. Isso significa ou que não sabes, ou que não queres me contar.
+03B1|66|"Se não sabes, significa que ou não és o Campeão do Equilíbrio, ou ignoras teu destino.
+03B1|67|"Se não és o Campeão do Equilíbrio, tenho pena de ti, pois não viverás muito tempo. Se ignoras teu destino, não é motivo de vergonha. Muitos guerreiros vão à batalha incertos do seu destino.
+03B1|68|"Se, por outro lado, sabes e escolhes não me revelar, respeito tua escolha. O Campeão do Equilíbrio é o peão da profecia, e posso esperar para sempre pela verdadeira resposta à minha pergunta."
+03B1|69|"És verdadeiramente digno do título de Campeão do Equilíbrio. Só um verdadeiro guerreiro entende que o dever é tudo o que resta quando a esperança se perde.
+03B1|70|"Saúdo-te, 
+03B1|71|, pois teu caminho é árduo, mas teu nome será honrado entre os guerreiros."
+03B1|72|"Nem sempre fui como me vês agora. Passei uma vida inteira tornando-me digno desta honra."
+03B1|73|honra
+03B1|74|"Outrora fui carne e osso, como tu, um guerreiro da Ordem. Fui escolhido para ser testado pouco antes do início da guerra."
+03B1|75|testado
+03B1|76|"Apenas os guerreiros que possuem Disciplina inabalável, Eticidade impecável e a mais fina Lógica são selecionados para os testes.
+03B1|77|"De todos os levados diante do Hierofante da Ordem, apenas algumas mãos dentre esse número resistem aos testes. Desse número, menos de uma mão faz o sacrifício final.
+03B1|78|"Sou um da elite... O Guerreiro Supremo da Ordem. Troquei meu corpo pelo serviço eterno à Ordem."
+03B1|79|"O Templo já foi meu lar, 
+03B1|80|. Foi meu privilégio servir como guarda do Mestre da Disciplina. Foi lá que começou a longa estrada até esta fortaleza.
+03B1|81|"O Templo é a principal área de preparação e treinamento para nossos esforços nesta guerra maldita. É o quartel-general do Alto Comando."
+03B1|82|Alto Comando
+03B1|83|"Todo respeito a eles!
+03B1|84|"O Alto Comando é formado pelos oficiais de mais alta patente da Ordem que respondem diretamente ao Hierofante da Ordem. São eles os encarregados de cumprir a vontade da Serpente da Ordem para unir o mundo sob a Eticidade e a Disciplina da Ordem."
+03B1|85|"Os seguidores do Caos quebraram o Ensinamento e lançaram a terra na guerra. Foram eles que assassinaram o Grande Hierofante. Foram eles que mataram milhares de pacíficos seguidores da Ordem.
+03B1|86|"Os seguidores do Caos devem ser responsabilizados por seus crimes. Não há Grande Hierofante para zelar pela justiça, então cabe à Ordem garantir que o derramamento de sangue seja pago na mesma moeda até que o Caos se curve diante da Ordem e o Equilíbrio seja restaurado."
+03B1|87|Ensinamento
+03B1|88|"Antes de Ssithnos ser assassinado, esta terra prosperava em Equilíbrio. Ordem e Caos conheciam cada um seu dever, seu lugar no esquema da vida. Ambas as facções eram iguais, contidas pela autoridade do Grande Hierofante.
+03B1|89|"Todo povo era ensinado que sempre fora assim e assim deveria permanecer. Essa era a vontade da Grande Serpente da Terra, para que todo povo colhesse a fartura da paz do Equilíbrio.
+03B1|90|"Mas o Grande Hierofante foi assassinado e agora não há paz. Não há fartura... apenas guerra e derramamento de sangue. Foi o Caos que nos trouxe a esta encruzilhada, e serão eles que pagarão."
+03B1|91|"Como podes ser o Campeão do Equilíbrio e não saber da Ilha das Criptas?! Suspeito que sejas um impostor a cada pergunta que proferes!
+03B1|92|"Mas foi-me ensinado que é dever de todo povo ajudar um peão da profecia. Devo me apegar à crença de que, se fores falso, cairás num destino pior do que qualquer um que eu possa aplicar.
+03B1|93|"Portanto, contar-te-ei o pouco que um guerreiro da Ordem sabe. Espero que te instrua bem, se fores mesmo o Campeão do Equilíbrio, pois és lamentavelmente ignorante do teu dever."
+03B1|94|Conta-me.
+03B1|95|"A Ilha das Criptas é o próprio coração do Equilíbrio. Acredita-se que a ilha já foi a morada da Grande Serpente da Terra, antes de Ela viajar ao Vazio para trazer Equilíbrio ao universo.
+03B1|96|"É sabido que esse solo sagrado é o local de descanso final de todos os Grandes Hierofantes... embora eu não saiba se isso vale para o pobre Ssithnos.
+03B1|97|"Diz-se também que a ilha é o lar dos Acólitos do Equilíbrio, embora eu achasse que soubesses mais sobre isso do que eu."
+03B1|98|Onde fica a ilha?
+03B1|99|"Certamente não és o que eu esperava do Campeão do Equilíbrio. Mas não cabe a mim julgar um peão da profecia.
+03B1|100|"Lamento informar-te que não sei a localização exata da Ilha das Criptas. Fica em algum lugar ao noroeste, mas além disso não sei.
+03B1|101|"Sempre esperei que um dia pudesse fazer uma peregrinação até lá, mas agora terá de esperar até depois da guerra."
+03B1|102|"Se és verdadeiramente o Campeão do Equilíbrio, do que começo a duvidar mais fortemente, então precisas da Semente de Prata para restaurar o Equilíbrio ao mundo.
+03B1|103|"Embora eu te diga livremente que ela está escondida aqui nesta fortaleza, não te direi onde. Precisas estar verdadeiramente iluminado antes de encontrares a Semente... *Contudo, dir-te-ei que os orbes mágicos foram perdidos ou espalhados.
+03B1|104|"Caberá a ti superar os perigos desta região para obter esses orbes. Se sobreviveres a essas tentativas, estarei mais disposto a acreditar que és o Campeão do Equilíbrio."
+03B1|105|orbes mágicos
+03B1|106|Semente de Prata
+03B1|107|"A Semente de Prata é a bolota da Árvore do Equilíbrio. Apenas uma vez a cada cem séculos a Árvore do Equilíbrio dá uma bolota. É nossa honra sermos os guardiões da Semente.
+03B1|108|"Quando o Grande Hierofante foi assassinado, a Árvore do Equilíbrio que existia desde tempos imemoriais murchou e morreu. Quando esmagarmos o Caos, Calithiss, a Vingadora, tomará um novo nome -- a Renovadora, e plantará a semente para que o Equilíbrio cure nossa terra."
+03B1|109|"Sinto muito, 
+03B1|110|. Minha consciência não me permite dizer mais nada sobre este assunto. Ainda não consigo acreditar que sejas o Campeão do Equilíbrio. Logo, deves encontrar tuas próprias respostas. Já te ajudei o bastante.
+03B1|111|"A única coisa que te direi é que deves vasculhar as áreas adjacentes a esta fortaleza em busca dos orbes. Eles foram espalhados por toda parte... E toma cuidado, pois essas áreas são perigosas."
+03B1|112|perigoso
+03B1|113|"Não estou na fortaleza há muito tempo, 
+03B1|114|, portanto ainda não posso confirmar nenhuma dessas histórias. Continuarei investigando sua veracidade, mas não vejo motivo para que os guerreiros aquartelados aqui mintam.
+03B1|115|"Diz-se que há um dragão e um lich nas proximidades. Isso parece improvável, pois um normalmente mataria ou expulsaria o outro de imediato... a menos que estejam conluiados de alguma forma.
+03B1|116|"Há também um posto abandonado que se julga habitado por criaturas do Caos. E, claro, há o labirinto inacabado... do qual Issik, o arquiteto, nunca retornou para revelar o segredo de seu interior.
+03B1|117|"Disseram-me que há um louco que habita uma das cavernas aqui perto. Os guerreiros o chamam de o Demônio. Dizem que ele se alimenta de carne humana."
+03B1|118|"Usa cautela, mas temo que terás de vasculhar essas áreas em busca dos orbes que procuras."
+03B1|119|"Possuis o Amuleto do Equilíbrio perdido, 
+03B1|120|. Segundo a lenda, apenas o Campeão do Equilíbrio pode portá-lo... todos os outros pereceriam. Contudo, não sou Mago. Não sei se isso é verdade.
+03B1|121|"Diz-se que o Campeão restaurará o Equilíbrio e curará nossa terra. Como parece que és esse Campeão há muito aguardado, tenho algo que deve te ajudar."
+03B1|122|O que é?
+03B1|123|"Espero que estejas achando o chaveiro útil, 
+03B1|124|. Precisarás de toda a ajuda que encontrares antes que tua missão termine."
+03B1|125|"É um chaveiro, 
+03B1|126|. Embora possa parecer uma oferta humilde, não é mera bugiganga. É um item mágico.
+03B1|127|"Qualquer chave que colocares nele desaparecerá. Ele nunca pesará mais do que pesa agora. E se qualquer das chaves que puseste nele servir numa porta que desejas abrir, uma das chaves que vês no chaveiro agora a abrirá.
+03B1|128|"Espero que o aches útil."
+03B1|129|Por que dar a mim?
+03B1|130|Quem o forjou?
+03B1|131|"Não sei quem o forjou, 
+03B1|132|. É muito antigo, e outrora pertenceu ao Hierofante da Ordem.
+03B1|133|"Quando fiz o sacrifício final, Calithiss disse: @Entrega isto a 
+03B1|134| que curará nossa terra.@
+03B1|135|"Agora sei que ela se referia a ti, Campeão. Como ela sabia que eu te encontraria, nunca saberei. Mas, como sempre, sua sabedoria é infalível."
+03B1|136|"Diz-se que o Campeão precisará das chaves da terra antes que o Equilíbrio seja restaurado. Acho que isso era dito de forma simbólica, mas o chaveiro foi feito para ti mesmo assim. Desse modo, a Ordem reconhece o que farás por todos nós."
+03B1|137|"Presa da Serpente é o nome desta fortaleza, 
+03B1|138|. Foi assim designada porque outrora era a fortaleza de onde todos os ataques da Ordem contra o Caos eram lançados.
+03B1|139|"O Comandante Ardiniss, a quem agora substituo, era um estrategista brilhante. Ele manteve esta fortaleza e seus arredores durante alguns dos combates mais sangrentos que esta guerra já viu. Foi nessa época que os guerreiros começaram a chamar a fortaleza de Vigia da Morte.
+03B1|140|"A perda de Ardiniss foi um duro golpe quando a maré da guerra virou. Agora a Presa da Serpente segura a linha de recuo, não a linha de frente da guerra, e Vigia da Morte ganhou outro sentido... vigiar pela queda do Caos."
+03B1|141|"Como desejares... Sobre o que mais falaremos?"
+03B1|142|"Desejo-te sorte em tuas jornadas, Campeão do Equilíbrio. Tenho certeza de que tua estrada será longa..."
+03B1|143|"Ainda não estou convencido de que sejas o Campeão do Equilíbrio. Suponho que só o tempo dirá. Estás livre para partir, mas estarei te vigiando..."
+03B1|144|@Adeus!@
+03B1|145|@Zela pelo teu dever!@
+03B2|1|dia
+03B2|2|entardecer
+03B2|3|@Saudações, senhor.@
+03B2|4|@Saudações a ti.@
+03B2|5|"Quem diria que o humilde Surok estaria falando com o Campeão do Equilíbrio? Sinto-me honrado.
+03B2|6|"Como posso ajudar-te, 
+03B2|7|?"
+03B2|8|"Ah, um rosto novo! E quem és tu, forasteiro, que arriscas a morte vindo aqui à Presa da Serpente? Um servo do Caos? Hummm... Creio que não."
+03B2|9|"Sou Surok, o Curandeiro da Presa da Serpente, e percebo que estás perdido. Talvez eu possa ajudar-te, se assim desejares."
+03B2|10|"Que sorte a tua uma patrulha ter-te encontrado, forasteiro! Estavas inconsciente e sangrando por muitos ferimentos... Ah, mas esqueço minhas maneiras!"
+03B2|11|"Sou Surok, o Curandeiro da Presa da Serpente, e curei tuas feridas."
+03B2|12|"Retornaste? Talvez para me deleitar com histórias de tuas façanhas?"
+03B2|13|"Ah, 
+03B2|14|, despertaste. Bom. Foste reanimado pela minha arte. Já podes retomar tuas aventuras agora."
+03B2|15|adeus
+03B2|16|informações
+03B2|17|cura
+03B2|18|"Ah, um de teus companheiros foi morto. Está dentro do meu poder curar teu amigo se desejares..."
+03B2|19|ressurreição
+03B2|20|"Precisas de cura?"
+03B2|21|"Como desejares."
+03B2|22|"Estou aqui na Presa da Serpente há mais tempo que a maioria. Talvez eu possa ajudar-te com informações. Sobre o que desejas saber?"
+03B2|23|nada mais
+03B2|24|itens estranhos
+03B2|25|lugares
+03B2|26|pessoas
+03B2|27|"Preciso cuidar de meus deveres. Talvez possamos discutir isso noutra ocasião, meu amigo."
+03B2|28|"Há muito poucos de nós aqui, 
+03B2|29|. Posso contar-te o que sei, mas não é muito. Sobre quem aqui na Presa da Serpente desejas saber?"
+03B2|30|Forasteiros
+03B2|31|Guardas
+03B2|35|"Conheço muitos lugares, 
+03B2|36|. Sobre qual desejas saber?"
+03B2|37|Covil de Aram-Dol
+03B2|38|O Labirinto
+03B2|39|Posto Abandonado
+03B2|40|"Mostra-me teus itens, dir-te-ei o que sei, se souber de algo."
+03B2|41|Presente de Loriel
+03B2|42|Manoplas
+03B2|43|Machado
+03B2|44|Anel
+03B2|45|Elmo
+03B2|46|"Hummm... Estas são obviamente encantadas para te ajudar a desferir golpes com rapidez, mas nunca vi nada igual. Têm mesmo a aparência de um armeiro da Ordem, é verdade, contudo o fedor do mal paira sobre elas. Serias sábio em não confiar nessas luvas, 
+03B2|47|!"
+03B2|48|"É mesmo uma arma maravilhosa, 
+03B2|49|! Onde conseguiste tal coisa? Não sei exatamente o que faz, mas tenho certeza de que a usas bem..."
+03B2|50|"Correste grande risco ao adquirir este anel, 
+03B2|51|. É o próprio anel de Shal. Aposto que enfrentaste muitas criaturas vis no Covil do Demônio... mas conheces o verdadeiro poder deste anel? Ele permite lançar feitiços sem reagentes! Tens talvez um dos artefatos mais potentes já feitos!"
+03B2|52|"Ora, usas o Cinto da Força! Foi feito pela esposa do Comandante Ardiniss, Loriel, há muitos anos. Se bem me lembro, ela fez o cinto com pelos de Gigantes e depois o encantou. Loriel era uma maga talentosa, mas infelizmente foi mais uma vítima desta maldita guerra contra o Caos! Ao usares sua obra, deves te lembrar dela, 
+03B2|53|..."
+03B2|54|"Possuis o Elmo da Luz! Foi usado por Issik, o Arquiteto, quando criou o Labirinto. Descobriste o segredo do Labirinto, 
+03B2|55|"És mesmo o Campeão do Equilíbrio! Ninguém além de Issik conseguia navegar por aquele Labirinto da Morte. Pelo que conversei com Issik, o Elmo jamais deixará de emitir luz e a única maneira de apagar seu brilho é cobri-lo ou guardá-lo numa bolsa."
+03B2|56|"Então como conseguiste o Elmo? Issik desapareceu dentro de sua criação e nunca voltou. *Ah, não importa. Não dês ouvidos aos devaneios de um velho, 
+03B2|57|."
+03B2|58|"Ele é o Comandante do nosso posto avançado, embora não o fosse há um ano. Não o contraries, 
+03B2|59|, pois é terrível em sua fúria! Ele acredita que aqueles que não deram suas vidas pela causa da Ordem não são verdadeiramente dignos. Ele se tornou o @Guerreiro Supremo da Ordem@ e abandonou seu corpo humano para virar metal. Creio que sua alma se tornou tão endurecida quanto seu exterior."
+03B2|60|"Ela é nossa Maga. Se tiveres ouro suficiente, tenho certeza de que ela estará disposta a ensinar-te feitiços. Embora seja jovem, nada gostaria mais do que permanecer jovem -- para sempre."
+03B2|61|"Tsandar é um amigo, e não falarei mal dele. Embora eu desejasse que ele me confiasse o que o incomoda ultimamente. Ele anda perturbado e talvez com boa razão. Não falarei mais sobre este assunto, 
+03B2|62|"Os Autômatos que vês pelo nosso Posto são nossos servidores. Atuam como guardas, como sem dúvida já sabes, mas também servem de outras formas. Cozinheiros, alfaiates, ferreiros... todas essas tarefas braçais podem ser feitas por nossos homens de metal."
+03B2|63|"Além de ti mesmo, 
+03B2|64|, houve poucos corajosos o bastante para entrar em nossa Fortaleza. Há três mulheres que professam estar do lado da Ordem, mas duvido da palavra delas. Na verdade, creio serem agentes do Caos, mas não nos atacaram aqui na Presa da Serpente, e lutaram contra as criaturas do Caos que saem dos túneis ao redor. Elas esperam, mas pelo quê, não tenho certeza."
+03B2|65|"Nove meses atrás, nosso Comandante era Ardiniss. Ele liderou uma expedição ao nosso posto avançado a sudoeste para limpá-lo de agentes infiltrados do Caos e montar armadilhas místicas para matar os que certamente viriam de novo. Sabíamos que ele teve sucesso ao criar os fossos, mas nunca retornou. Presumimos que foi morto por aqueles que buscava matar. Era um bom homem. Se encontrares o corpo dele em tuas andanças, seria bondade tua trazê-lo de volta à Presa da Serpente."
+03B2|66|"Hah! Foi construído por um arquiteto extremamente astuto, sem dúvida! Um item de importância foi escondido lá, e isso é tudo o que direi sobre o assunto."
+03B2|67|"Aram Dol é uma coisa vil que deveria ser destruída! Existe apenas para destruir e temo que, se nossas forças não retornarem logo, aquela criatura de caos repugnante continuará a testar nossas defesas e enviar seus servos profanos ao nosso portão! Aram Dol é um feiticeiro poderoso e controla itens de grande poder. Se destruísses esse demônio, tenho certeza de que Isstanar te recompensaria!"
+03B2|68|"Usas o Cinto da Força?! Como o conseguiste? Ele era dado como perdido há muitos meses. Não... não, não quero saber, 
+03B2|69|, embora eu não mostrasse o Cinto aos outros. Eles não seriam tão compreensivos quanto eu e talvez exigissem que o devolvesses."
+03B2|70|"Como desejares..."
+03B2|71|"Há algo mais em que eu possa ajudar-te?"
+03B2|72|@Bom 
+03B2|73|!@
+03B2|74|@Tem cuidado!@
+03B3|1|@Perdoa-me, Meu Senhor.@
+03B3|2|@Perdoa-me, Subcomandante.@
+03B3|3|@Diriges-te a mim?@
+03B3|4|"Quem és tu?! Mas espera -- Tu usas o Amuleto do Equilíbrio!
+03B3|5|"Não sou senhor, forasteiro. Sou apenas um guerreiro. Podes dirigir-te a mim pelo nome ou patente. Sou o Subcomandante Tsandar."
+03B3|6|"É uma honra ver-te novamente, Campeão do Equilíbrio."
+03B3|7|Parabéns
+03B3|8|"Perdoa minha grosseria, 
+03B3|9|. Receio ainda não estar acostumado ao título de Subcomandante."
+03B3|10|adeus
+03B3|11|Amuleto do Equilíbrio
+03B3|12|Subcomandante
+03B3|13|Treinar
+03B3|14|"Foi preciso um guerreiro poderoso para recuperar aqueles Orbes, 
+03B3|15|. És verdadeiramente digno de portar a Semente de Prata.
+03B3|16|"Planta-a depressa, 
+03B3|17|. Pode ser a única esperança que nosso mundo devastado tem de sobreviver a esta guerra."
+03B3|18|"Agora que a Árvore do Equilíbrio volta a agraciar nosso mundo, talvez possamos encerrar esta guerra em breve.
+03B3|19|"És verdadeiramente o Campeão do Equilíbrio."
+03B3|20|"Quando fui designado para esta guarnição, eu era Líder de Fila Sênior. Então, nove meses atrás, quando aqueles demônios do Caos levaram o Comandante Ardiniss, fui feito Comandante da Guarnição.
+03B3|21|"Naturalmente, agora que Isstanar está aqui, tornei-me o Subcomandante."
+03B3|23|Comandante Ardiniss
+03B3|24|demônios do Caos
+03B3|25|Líder de Fila Sênior
+03B3|26|"A patente indica por quantos guerreiros se é responsável. É sempre um número par de homens, medido em mãos -- ou grupos de cinco."
+03B3|27|número par
+03B3|28|patente
+03B3|29|"Um Guerreiro Sênior comanda uma mão de guerreiros, e responde ao Líder de Fila Júnior.
+03B3|30|"Um Líder de Fila Júnior fica encarregado de duas mãos de guerreiros, e responde ao Líder de Fila.
+03B3|31|"Um Líder de Fila supervisiona quatro mãos de guerreiros, e responde ao Líder de Fila Sênior."
+03B3|32|"Um Líder de Fila Sênior controla dez mãos de guerreiros, e responde ao Subcomandante da Guarnição. O Subcomandante atua como ajudante do Comandante da Guarnição."
+03B3|33|"Claro que par! Não tens duas mãos? Não há duas forças continuamente em guerra dentro do Vazio -- a Ordem e o vil Caos?
+03B3|34|"Todos sabem que os seguidores do Caos praticam atos antinaturais! Pelas duas mãos da Ordem, varreremos a abominação do Caos da face da terra!"
+03B3|35|"O Comandante Ardiniss era um homem corajoso, 
+03B3|36|. Ele foi responsável por conquistar esta fortaleza em território hostil do Caos.
+03B3|37|"Nenhum guerreiro igualava a mente do Comandante para a Lógica. Mas nem mesmo a Lógica é páreo para o número avassalador de seguidores do Caos que caiu sobre nós naquele dia...
+03B3|38|"Lamento não termos conseguido arrancar o corpo dele daqueles vis assassinos. Ardiniss merecia um funeral digno de guerreiro."
+03B3|39|número avassalador
+03B3|40|Que lugar é este?
+03B3|41|"O Alto Comando da Ordem designou esta fortaleza como Presa da Serpente. Mas nossas tropas a chamam de Vigia da Morte.
+03B3|42|"As batalhas há muito avançaram para além de nós. É nosso triste dever continuar mantendo a Vigia da Morte contra quaisquer lacaios do Caos em retirada.
+03B3|43|"Anseiamos por notícias de como anda a Guerra do Desequilíbrio."
+03B3|44|batalhas
+03B3|45|Alto Comando
+03B3|46|"Todo respeito a eles!
+03B3|47|"O Alto Comando são os oficiais que respondem diretamente ao Hierofante da Ordem. É a sabedoria deles que cumprirá a vontade da Serpente da Ordem de unir o mundo sob a Eticidade e a Disciplina da Ordem."
+03B3|48|Disciplina
+03B3|49|Eticidade
+03B3|50|Serpente da Ordem
+03B3|51|Hierofante da Ordem
+03B3|52|"A Hierofante da Ordem é nossa líder espiritual. Ela é a Voz da Serpente da Ordem. Eu seguiria suas ordens até mesmo diante da própria morte.
+03B3|53|"Depois que aqueles... aqueles... monstros do Caos assassinaram o Grande Hierofante, era natural que o comando da terra caísse sobre a Ordem. Faremos todos eles pagarem por seu crime!"
+03B3|54|Grande Hierofante
+03B3|55|"Ssithnos foi o último Grande Hierofante, 
+03B3|56|. Ele foi assassinado quando eu era apenas um menino, há mais de três mãos de anos agora.
+03B3|57|"O Grande Hierofante era a Voz da Grande Serpente da Terra... Somente a vontade da Grande Serpente da Terra podia manter sob controle a animosidade entre Ordem e Caos.
+03B3|58|"Somente a sabedoria do Grande Hierofante mantinha o Equilíbrio na terra. Os últimos Acólitos do Equilíbrio levaram o corpo de Ssithnos às escondidas, e os guerreiros da Ordem juraram vingança contra o Caos...
+03B3|59|"Estamos em guerra desde então."
+03B3|60|"A Serpente da Ordem habita no Vazio, batalhando eternamente contra a Serpente do Caos. Apenas a força da Grande Serpente da Terra podia separar essas antigas inimigas.
+03B3|61|"Mas algo aconteceu dentro do Vazio... Não sei o quê. O poder da Grande Serpente da Terra não é mais sentido, e não temos mais a sabedoria de Ssithnos para nos guiar.
+03B3|62|"Nossa terra está condenada a menos que possamos restaurá-la à Ordem."
+03B3|63|"Eticidade é um dos principais dogmas da Ordem, 
+03B3|64|. Ao forçar aqueles depravados seguidores do Caos a se conformarem aos padrões morais aceitos pela Ordem, poremos fim à decadência que a Tolerância espalhou."
+03B3|65|Tolerância
+03B3|66|"Permitirias que um ladrão ou assassino entrasse em teu lar, para habitar junto aos teus entes queridos?
+03B3|67|"Pois é essa a loucura que o Caos prega! Eles querem fazer crer que até aqueles que praticam atos antinaturais devem ser aceitos como parte do tecido da vida!
+03B3|68|"Melhor que tal tecido seja desfiado ou queimado!"
+03B3|69|"Disciplina é o que dá sentido à minha vida! Uma vez que tenhamos submetido os seguidores relapsos do Caos à Disciplina da Ordem, haverá paz na terra!
+03B3|70|"Não importa se alguém não tem Entusiasmo por suas ordens. Os que estão no comando sabem o que deve ser feito, e isso basta para um verdadeiro guerreiro."
+03B3|71|Entusiasmo
+03B3|72|"Imagina o que aconteceria se todos saíssem por aí fazendo apenas o que lhes agradasse, apenas o que lhes atraísse! Nada jamais funcionaria bem de novo, pois há sempre tarefas desagradáveis a serem cumpridas.
+03B3|73|"Ainda assim, os seguidores do Caos acham que ninguém deve ser obrigado a fazer algo que não deseje! Quem então cavaria latrinas, recolheria o lixo ou enterraria os mortos?
+03B3|74|"A terra logo seria tomada por doenças e pragas!"
+03B3|75|"Por mais de duas mãos de anos, a Ordem travou apenas uma batalha de contenção contra as forças do Caos. Nada do que fazíamos nos dava vantagem sobre o número deles.
+03B3|76|"Mas agora que temos os autômatos, nada pode ficar no nosso caminho! A Vigia da Morte ficava na ponta da lança no confronto... Agora guardamos as linhas de recuo.
+03B3|77|"Só queria que soubéssemos mais do que o Comandante Isstanar teve a nos dizer quando chegou há algumas semanas."
+03B3|78|Vigia da Morte
+03B3|79|autômatos
+03B3|80|"Não são uma maravilha?! Olha como cumprem suas tarefas sem reclamar! Não têm preocupações, não têm anseios... apenas o dever que lhes foi designado.
+03B3|81|"Desde que nossos magos descobriram como imbuir vida em seus corpos de metal, o Caos ficou sem esperança! Com guerreiros de metal abrindo caminho, a vitória logo será nossa!"
+03B3|82|"Desculpa. Eu deveria me referir à fortaleza como Presa da Serpente, mas penso nela como Vigia da Morte... mesmo assim."
+03B3|83|"Não consegui contar todos eles, 
+03B3|84|. Eles enchiam todos os corredores. Foi tudo o que conseguimos fazer para manter nossa posse da fortaleza."
+03B3|85|"O epítome dos guerreiros da Ordem, 
+03B3|86|! Isstanar abandonou os anseios da carne e assumiu o corpo de um autômato!
+03B3|87|"Vida eterna e serviço à Ordem são seus. É uma grande honra tê-lo designado como nosso novo Comandante. Orgulho-me de que ele tenha permitido que eu me tornasse seu ajudante.
+03B3|88|"Talvez um dia eu também seja digno do posto de Comandante... E não tenha mais de fazer estas rondas sem fim por uma guarnição quase vazia!"
+03B3|89|assumiu o corpo
+03B3|90|"Não sei como isso é realizado. É um segredo guardado a sete chaves pela Hierofante da Ordem e pelo Alto Comando. Poderias perguntar a Isstanar se desejares, mas duvido que te diga algo.
+03B3|91|"Na verdade, há uma arrogância fria nele. Ele não fala com ninguém do comando a menos que seja no cumprimento do dever. Seu compromisso com a Disciplina é absoluto, mas pouco faz para tranquilizar nossas mentes."
+03B3|92|"Não sabes o que estás usando?! Poderias mesmo ser o guerreiro da profecia e não saber o que é isto que usas?
+03B3|93|"Talvez eu deva enviar-te para falar com Surok. Ele é o mais próximo que temos de um Guardião do Conhecimento. Posso dizer-te o que sei, mas temo que pouco te adiantará."
+03B3|95|guerreiro profecia
+03B3|96|"Quando o Grande Hierofante foi abatido, histórias se espalharam pela terra dizendo que um guerreiro surgiria para vingar a morte de Ssithnos.
+03B3|97|"O Amuleto que usas é um que somente o Campeão do Equilíbrio poderia usar. Não sei como poderias usá-lo e viver, se não fosses o Campeão escolhido.
+03B3|98|"Mas não entendo como poderias não saber do teu dever, se és o Campeão escolhido. Isso é muito desconcertante... Minha Lógica não parece à altura da tarefa. Fala com Isstanar ou Surok."
+03B3|99|Campeão Equilíbrio
+03B3|100|"Na história do nosso povo, houve tempos em que um grupo de descrentes se recusou a aceitar a autoridade do Grande Hierofante.
+03B3|101|"Seria impróprio para um homem tão santo pegar em armas contra quem quer que fosse. Então um guerreiro era escolhido dentre os Acólitos do Equilíbrio para sair e subjugar os renegados. Esses guerreiros não tinham igual e nunca falhavam, não importavam as chances."
+03B3|102|"Surok é nosso curandeiro. Ele é muito velho, e temo que sua firmeza esteja fraquejando. Ele ainda não falhou em seu dever, mas mesmo assim aconselhei Isstanar a vigiá-lo de perto.
+03B3|103|"Não podemos permitir qualquer lapso na Disciplina. Suspeito que ele perdeu a noção da Eticidade absoluta."
+03B3|104|perdeu a noção
+03B3|105|firmeza fraquejando
+03B3|106|"Surok foi um guerreiro destemido em seu tempo, além de curandeiro. É sinal da sua velhice, com certeza, mas ele parece... bem, menos seguro da justiça da nossa causa.
+03B3|107|"Espero morrer em batalha, para que ninguém duvide de minha dedicação à Ordem!"
+03B3|108|"Capturamos um monstro do Caos espreitando nos arredores da fortaleza há quase um mês. Era uma fera medonha -- um cruzamento impossível entre um homem e um gato.
+03B3|109|"Foi meu pensamento imediato que essa criatura poderia ser a resposta do Caos aos nossos autômatos. Então levei a fera a Surok para dissecá-la.
+03B3|110|"Não tenho como provar isto, claro, senão teria ido até Isstanar. Mas acredito que Surok se deixou levar pela piedade pela fera e permitiu que ela escapasse.
+03B3|111|"A fera fugiu para o Labirinto Infinito, e não conseguimos recapturá-la. Não podia me dar ao luxo de arriscar guerreiros para caçá-la, e não vimos o monstro de novo."
+03B3|112|Labirinto Infinito
+03B3|113|"Issik, o Arquiteto, veio à fortaleza antes do início da guerra. Era seu dever criar um labirinto impossível para proteger os tesouros da Ordem.
+03B3|114|"Mas quando a guerra começou, disseram a Issik que ele só tinha três meses para concluir a obra. Ninguém sabe o que lhe aconteceu, pois nunca mais saiu.
+03B3|115|"Os três socorristas que tentaram encontrá-lo nunca voltaram. A entrada do Labirinto ficou trancada... até a fera roubar a chave durante sua fuga."
+03B3|116|@Adeus!@
+03B3|117|@Tem Disciplina!@
+03BB|1|@O quê?@
+03BB|2|@Por que isto não está funcionando?@
+03BD|1|@Ajuda!@
+03BD|2|@Yurel com fome!@
+03BD|3|@Oh, desgraça!@
+03BD|4|@Yurel quer ir para casa!@
+03BD|5|@Fica longe de Yurel!@
+03BD|6|@Deixa Yurel em paz!@
+03BD|7|@Para, monstro!@
+03BD|8|@Olá, Yurel!@
+03BD|9|@Não sou monstro!@
+03BD|10|@Que bom te ver.@
+03BD|11|"Sou Yurel. Yurel não é monstro. Yurel não quer fazer mal a ninguém.
+03BD|12|"Yurel só quer ficar em paz... e ir para casa."
+03BD|13|"Já pararam de procurar monstros? Yurel pode ir para casa em paz agora?"
+03BD|14|comida
+03BD|15|adeus
+03BD|16|lar
+03BD|17|paz
+03BD|18|monstro
+03BD|19|"Yurel não sabe como ficou assim... tão diferente dos outros. Disseram a Yurel que foi um... experimento que deu errado há muito tempo.
+03BD|20|"Yurel não se importa. Yurel respira. Yurel teme. Yurel ama. Isso faz de Yurel igual aos outros, tenha Yurel pelos ou não."
+03BD|21|experimento
+03BD|22|"Yurel não sabe quem fez tal coisa, nem por quê. O Mestre da Tolerância disse que o Caos não fez tal coisa. Disse que foram os da Ordem.
+03BD|23|"Yurel não se importa. Yurel está aqui agora, e precisa achar um jeito de voltar para casa. Yurel só quer viver... Os outros não sentem o mesmo?"
+03BD|24|Ordem
+03BD|25|Caos
+03BD|26|"O Mestre da Tolerância contou a Yurel que seu lar era um lugar dedicado ao Caos. Yurel não tinha certeza do que isso queria dizer. Yurel só ficava feliz por poder ficar lá e ser útil.
+03BD|27|"Yurel não entende por que os outros se odeiam tanto. Não são iguais? Eles não têm pelos, como Yurel tem. Yurel está confuso... e com fome."
+03BD|28|"Yurel via frequentemente guerreiros da Ordem quando Yurel saía para caçar. Yurel aprendeu rápido a evitá-los, pois espancavam Yurel se conseguissem pegar Yurel.
+03BD|29|"Agora mataram os amigos de Yurel. Mataram o Mestre da Tolerância que acolheu Yurel. Yurel gostaria que eles fossem embora. Era melhor antes de eles tomarem conta."
+03BD|30|"Yurel lembra da paz. Yurel deseja viver até o fim dos seus dias sem dor nem medo. Yurel deseja o que os outros desejam, ver esta luta acabar.
+03BD|31|"E comida... Comida seria bom. Yurel está com muita fome."
+03BD|32|luta
+03BD|33|"Há luta há muito, muito tempo agora. Algo aconteceu quando Yurel estava caçando. Yurel não sabe o quê.
+03BD|34|"Os da Ordem que capturaram Yurel chamaram Yurel de assassino. Mas Yurel nunca feriu os outros. Yurel caçava para trazer comida aos outros. Yurel não sabe por que dizem essas coisas."
+03BD|35|capturado
+03BD|36|"Guerreiros da Ordem acharam Yurel caçando. Bateram em Yurel e arrastaram Yurel até o lugar cruel além destes muros. Queriam retalhar Yurel... Então Yurel fugiu. Yurel não é burro.
+03BD|37|"Yurel esperava que, se Yurel pegasse a bola deles, ficariam ocupados demais procurando por ela para caçar Yurel. Yurel devia ter razão... Ainda não vieram atrás de Yurel, e Yurel ainda tem a bola."
+03BD|38|bola
+03BD|39|"Yurel não sabe o que ela tem de tão especial. É bonita. Ficava sobre um pedestal. Então devia ser importante."
+03BD|40|"Yurel agradece pelo queijo.
+03BD|41|" Yurel ama queijo."
+03BD|42|"Yurel está com tanta fome. Yurel não come há muitos dias. Yurel aceitaria trocar a bola de Yurel por queijo.
+03BD|43|"Yurel ama queijo..."
+03BD|44|"Tens queijo que darias a Yurel?"
+03BD|45|"Oh, Yurel está tão feliz! Tu és gentil, gentil, gentil! A bola é tua... Mas toma cuidado com os guerreiros, eles estão procurando por ela."
+03BD|46|"Tu provocas Yurel! Não tens queijo!
+03BD|47|"Mas se encontrares algum, Yurel ainda troca."
+03BD|48|"Se mudares de ideia, Yurel ainda troca."
+03BD|49|"O lar de Yurel era o Templo da Tolerância. Lá aceitavam Yurel. Não atiravam pedras em Yurel. Deixavam Yurel ajudar, caçar comida para os outros. Ensinaram Yurel a comer sem assustar os outros.
+03BD|50|"Yurel tinha amigos. Yurel tinha um lugar seguro para dormir. Yurel trabalhava duro e se divertia. Yurel quer ir para casa..."
+03BD|51|Templo da Tolerância
+03BD|52|"O Templo da Tolerância era o lar daqueles que os outros não queriam. Yurel era amigo de muitos lá.
+03BD|53|"Yurel não se importa se não eram espertos, ou se tinham aparência diferente... Yurel tem aparência diferente de todos os outros. Yurel não entende por que os outros expulsam os próprios filhos por parecerem diferentes. Eles parecem bastante parecidos para Yurel.
+03BD|54|"Talvez Yurel nunca saiba. Talvez Yurel nunca viva para ver o lar outra vez. Yurel está sozinho... e com fome."
+03BD|55|@Adeus.@
+03BD|56|@Cuida-te.@
+03BE|1|@Talvez eu possa descer?!@
+03BE|2|@Talvez possamos descer?!@
+03BE|3|@Mas com o quê?@
+03BE|4|@Preciso da corda!@
+03BE|5|@Precisamos da corda!@
+03C0|1|@Uau. Cogumelos estragados.@
+03CA|1|@Sou maaaau!@
+03CA|2|@Isso é maaaau!@
+03CA|3|@Isso foi bom!@
+03CA|4|@Tu és DOENTE!@
+03CF|1|@Preciso falar contigo!@
+03CF|2|@Serão tuas últimas palavras.@
+03CF|3|adeus
+03CF|4|nome
+03CF|5|"Que bom.  Retornaste a mim.  Trouxeste o anel?"
+03CF|6|"Excelente.  Serviste-me bem, peão.  Infelizmente, vou matar-te do mesmo jeito."
+03CF|7|"Ousas mentir para mim!  Vou fazer-te pagar!"
+03CF|8|"Maldito sejas!  Vou assar tua carne!"
+03CF|9|"Bem-vindo, Simplório.  Não esperes ficar muito tempo, pois estou ficando com bastante fome e já faz meses desde que comi carne humana."
+03CF|10|"Sou a manifestação das imagens horripilantes dos recantos mais sombrios da tua mente!  Ha!  Sou o Caos Irrestrito!  Aqueles covardes na fortaleza me chamam de Demônio!"
+03CF|11|orbe
+03CF|12|irrestrito
+03CF|13|"Tolo!  Pensas que aquelas portas frágeis são minha prisão?  Que as armadilhas medíocres e os guardas insignificantes me seguram aqui?  Tolice!"
+03CF|14|Por que ficar?
+03CF|15|"O anel!  Sou prisioneiro do meu antigo eu, pois sem o anel não posso corrigir o mundo!"
+03CF|16|corrigir o mundo
+03CF|17|anel
+03CF|18|antigo eu
+03CF|19|"Mestre dos reagentes!  Bruxo sem igual!"
+03CF|20|mestre
+03CF|21|"Não espero que compreendas, simplório!  O Anel! Criador do Anel!"
+03CF|22|"Deves conhecer o Anel de Shal.  Até o Rei dos Tolos conhece os poderes dele.  Qualquer idiota vê a importância que ele tem para minhas ambições."
+03CF|23|poderes
+03CF|24|ambições
+03CF|25|"A Ordem é loucura!  O mundo se cegou para esta verdade, e vou forçá-los a ver!"
+03CF|26|ver
+03CF|27|"Levarei a morte aos hierofantes para trazer Caos e liberdade.  Não mais os homens se enfraquecerão com a razão! Libertarei o mundo inteiro!"
+03CF|28|"Salvarei o mundo.  Tirarei dele sua ordem assim como foi tirada de mim.  Assim mostrarei ao mundo a verdade."
+03CF|29|"Tolo!  Ignorante!  Eu deveria matar-te e juntar teus ossos à minha coleção!  Conheces bem os poderes do anel!  Se eu tivesse reagentes de sobra, abater-te-ia com um feitiço terrível!  Se eu tivesse o anel..."
+03CF|30|reagentes
+03CF|31|"Não estás apenas fingindo estupidez, estás?  Com ele no meu dedo, nunca precisarei usar reagentes, pois ele simula suas propriedades mágicas!  Foi por isso que criei o anel!  Foi por isso que me devotei ao Caos!"
+03CF|32|criou
+03CF|33|"Sim, seu tolo.  Eu era Shal.  Mas Shal não tinha o conhecimento para realizar o objetivo de sua vida, então invocou poderes maiores que ele para concluir sua obra.  A Serpente do Caos concedeu-lhe esse poder, mas havia um preço."
+03CF|34|poderes maiores
+03CF|35|preço
+03CF|36|"Sim!  Poderes maiores!  Ele clamou às Serpentes da Ordem e do Caos.  Falou com Demônios.  Apenas a Serpente do Caos o ouviu!"
+03CF|37|"Preço?  Foi-lhe mostrado o erro de seus caminhos!  Foi uma dádiva! Concedeu-se a ele o prazo de um ano para concluir sua obra, ao fim do qual seria transformado... em mim.  Bendita seja a Serpente do Caos por sua Sabedoria!"
+03CF|38|prazo
+03CF|39|transformado
+03CF|40|"Meu caro imbecil, foi mostrada a Shal a sabedoria do Caos!  Todos os vestígios de Ordem foram removidos dele; ele se tornou um modelo do Caos."
+03CF|41|modelo
+03CF|42|"Sim, um modelo do Caos--eu.  Houve alguns Caóticos que disseram que minhas palavras eram as de um fanático; que sou extremo demais.  Ha!  Estão todos mortos agora.  Aquele esqueleto no canto era Selioas; perto de ti, Ajalsarthis. Agora enfrentam a ira da Serpente do Caos por me desafiarem."
+03CF|43|"A Serpente do Caos foi generosa demais ao conceder-lhe um ano inteiro.  Tivesse concedido apenas um mês, eu já teria salvado o mundo!"
+03CF|44|generosa
+03CF|45|"Shal teve tempo para esconder o anel de mim. Ele entregou o anel a uma armadura animada, com ordens de escondê-lo e guardá-lo, até mesmo dele próprio.  Ainda não consegui recuperá-lo."
+03CF|46|armadura
+03CF|47|recuperar
+03CF|48|"Os predecessores dos autômatos.  Não falam e mal conseguem seguir ordens.  Fazem idiotas como tu parecerem inteligentes."
+03CF|49|ordens
+03CF|50|"Não me surpreenderia se a armadura tivesse se esquecido completamente dele."
+03CF|51|esquecido
+03CF|52|"A maldita coisa pode tê-lo notado dias depois e pensado ser uma pedra!  Pode estar num monte de entulho!  Pode ainda estar com o anel na mão!  Maldito seja este mundo!"
+03CF|53|"Meu único pensamento até agora tem sido ver teus ossos espalhados pelo meu chão, mas ainda podes me ser útil.  Deixar-te-ei viver se recuperares o anel e o trouxeres para mim.  Concordas?"
+03CF|54|"Ha!  Excelente!  Vai então!  Traz-me o anel!  Não me traias ou me saciarei matando-te devagar!"
+03CF|55|"Tolo!  Simplório!  Idiota!  Condenaste-te à morte!"
+03CF|56|"Não tão depressa, verme!  Desenvolvi apetite por ti!"
+03CF|57|"Não possuo esse orbe, imbecil, nem tenho desejo algum por ele. Recordo-me, contudo, de uma distração divertida há cerca de um ano.  Um soldado enlouquecido do Caos o roubou e trouxe-o para meu domínio."
+03CF|58|soldado
+03CF|59|"Suponho que tenha sido descoberto e, em vez de encarar os iniciados persuasivos da Disciplina, buscou asilo no meu domínio.  Caiu vítima de uma das minhas armadilhas mais vistosas. Tenho certeza de que ele ainda guarda o orbe em seu corpo carbonizado!"
+03D0|1|@Cuidado!@
+03D0|2|@Crá!@
+03D0|3|@Foi um arremesso desgovernado.@
+03D0|4|@Belo arremesso!@
+03D0|5|@Outra partida?@
+03D2|1|"Um humano. Que interessante. O que queres?"
+03D2|2|adeus
+03D2|3|Quem és tu?
+03D2|4|"Saudações, 
+03D2|5|. Como posso servir-te?"
+03D2|6|enigmas
+03D2|7|informações
+03D2|8|"Ora, que filhote insolente. Tens o desplante de marchar para minha casa, aproximar-te de minha presença sobre tuas perninhas minúsculas e ridículas, e ousar perguntar meu nome?!"
+03D2|9|"Acho que eu é que farei as perguntas. Começaremos perguntando como te chamas e por que vieste ao meu domínio."
+03D2|10|Eu sou 
+03D2|11|Eu sou o Avatar
+03D2|12|"Que interessante."
+03D2|13|"Entendo."
+03D2|14|"Não te pareces com aqueles humanos que se chamam Ofidianos, mas posso sentir o cheiro deles em ti."
+03D2|15|"És um emissário oficial da Presa da Serpente?"
+03D2|16|"Hummm. Suponho que posso tolerar tua presença por alguns instantes."
+03D2|17|"Bem que achei! Não tens aquele olhar irracional nos olhos como têm aqueles Ofidianos mal-educados."
+03D2|18|"Pois bem, por que vieste ao meu domínio?"
+03D2|19|Estou perdido
+03D2|20|Estou procurando algo
+03D2|21|Sem motivo
+03D2|22|"Entendo. Pois bem, 
+03D2|23| 
+03D2|24|, faz muitos anos que alguém da tua espécie ousa entrar no meu domínio."
+03D2|25|"Sim, bem... não somos todos nós? Aham. Suponho que não deva entediar-te com minha filosofia imatura."
+03D2|26|"Bem, não te perguntarei o que estás procurando. Contudo, se estiveres disposto a ficar um pouco, talvez eu me incline a ajudar-te a encontrar o que quer que busques."
+03D2|27|ajuda
+03D2|28|"Sinto muito ouvir isso. Eu mesmo raramente me aventuro longe do meu domínio."
+03D2|29|raramente
+03D2|30|"Agora que sei algo sobre ti, é justo que eu te diga que meu nome é Draxinar. Meus amigos, porém, chamam-me de 'Stumpy'."
+03D2|31|"Se desejares ficar por um tempo não te impedirei. Na verdade, tua companhia seria muito bem-vinda."
+03D2|32|"E talvez, se estiveres disposto, eu te desafie com meus enigmas."
+03D2|33|"Pois bem, como posso ajudar-te?"
+03D2|34|Stumpy?
+03D2|35|companhia
+03D2|36|"Como já disse antes, sou muito bom com enigmas. Tens certeza de que queres jogar?"
+03D2|37|"Não gosto de me gabar, mas ouso dizer que não há melhor mestre de enigmas do que eu! Tens certeza de que queres jogar?"
+03D2|38|"Excelente! Começaremos com um enigma simples."
+03D2|39|"Se responderes corretamente, dar-te-ei um enigma mais difícil."
+03D2|40|"Resolveste meu primeiro enigma. Devo contar-te um enigma ligeiramente mais difícil?"
+03D2|41|"Que assim seja. Talvez gostes de um enigma mais tarde."
+03D2|42|"Resolveste meus dois primeiros enigmas. Queres ouvir outro enigma?"
+03D2|43|"Resolveste meus três primeiros enigmas. Desejas tentar um mais difícil?"
+03D2|44|"Muito bem. Vê se consegues resolver meu último enigma!"
+03D2|45|"Resolveste todos os meus enigmas. Desejas ouvi-los novamente?"
+03D2|46|"Como desejares. Começarei outra vez com Rhys..."
+03D2|47|"Entendo perfeitamente. Por que tu, que já resolveste meus enigmas, irias querer ouvi-los novamente?"
+03D2|48|"É uma pena. Eu esperava deixar-te sem saída com meus enigmas. Mais tarde, talvez, mudes de ideia."
+03D2|49|"E o que desejas saber?"
+03D2|50|coisas
+03D2|51|lugares
+03D2|52|pessoas
+03D2|53|"Como provavelmente já adivinhaste, meus amigos começaram a me chamar de 'Stumpy' porque eu adorava deixá-los atordoados com meus enigmas."
+03D2|54|@Esse é um dos piores apelidos que já ouvi!@
+03D2|55|"É meu apelido. Talvez quando eu te conhecer melhor, eu te conte o motivo de ter recebido esse apelido..."
+03D2|56|"Faz anos desde a última vez que conversei com alguém. Não acreditarias em quão solitária pode ser a vida de um dragão."
+03D2|57|solitário
+03D2|58|"Todos nos temem. A nós, dragões. No processo de me defender de incontáveis ataques, matei muitos homens. Os que vieram antes de ti deixaram suas armas falarem por eles."
+03D2|59|"De fato. Sei que não pareço, mas tenho vários séculos de idade. Embora viva nesta área há meras doze décadas, consegui aprender algumas coisas..."
+03D2|60|"Minha caverna ficou confortável. Vejo poucos motivos para vagar pelas regiões remotas como um filhote qualquer, especialmente quando se consideram os muitos perigos desta área."
+03D2|61|perigos
+03D2|62|"Já mencionei a guerra civil dos Ofidianos, mas não acho que estejas ciente do lich conhecido como Aram-Dol."
+03D2|64|"Verdadeiramente não és destas bandas se não estás ciente da guerra civil que os Ofidianos travam entre si, ou dos perigos do domínio de Aram-Dol!"
+03D2|65|guerra civil
+03D2|66|Ofidianos
+03D2|67|"Sim, já ouvi falar desse povo e não gosto particularmente deles."
+03D2|68|não gosta deles
+03D2|69|O Demônio
+03D2|70|"Ouvi uma história sobre um humano louco que é conhecido como 'O Demônio'. Aparentemente ele é muito perigoso."
+03D2|71|"Não te parece estranho que as criaturas mais malignas nestas cavernas sejam humanas?"
+03D2|72|@Suponho que nunca tenha existido um dragão maligno, hein?!@
+03D2|73|@Maldito Verme!@
+03D2|74|"Já mencionei esta guerra a ti. Devo repetir o que disse?"
+03D2|75|"Muito bem."
+03D2|76|"A tribo de humanos conhecida como os Ofidianos trava guerra uns contra os outros. Não sei muito sobre esses humanos."
+03D2|77|"Eles parecem adorar os poderes da Ordem e do Caos."
+03D2|78|"Sim. A tribo de humanos conhecida como os Ofidianos trava guerra uns contra os outros. Não sei muito sobre esses humanos. Eles parecem adorar os poderes da Ordem e do Caos."
+03D2|79|"Já te descrevi o lich. Devo contar-te sobre o lich outra vez?"
+03D2|80|"Criatura mais maligna ou astuta não encontrarás! Felizmente, o lich raramente sai de seu covil.
+03D2|81|"Se tens apreço pela tua vida, aconselho-te a não te aventurares no domínio de Aram-Dol."
+03D2|82|@O Avatar já enfrentou os mortos-vivos antes e triunfou!@
+03D2|83|@<PCName> não tem medo!@
+03D2|84|"Não é fácil chegar até Aram-Dol. O lich cercou seu covil com muitas criaturas."
+03D2|85|"Se eu fosse tu, evitaria o domínio dele... Embora eu tenha ouvido que o lich possui dois tesouros fabulosos."
+03D2|86|criaturas
+03D2|87|tesouros fabulosos
+03D2|88|"Muito bem. O que discutiremos a seguir?"
+03D2|90|"Longtooth é filho da minha tia. Dragão mais lamentável jamais encontrarás! Claro, o que lhe aconteceu não foi culpa dele."
+03D2|91|o que aconteceu?
+03D2|92|"Longtooth já foi esperto, bonito e muito feroz. Muitos filhotes o admiravam, e muitas fêmeas queriam acasalar com ele. Então um dia apareceu algum guerreiro humano vestido de ferro e tentou matá-lo."
+03D2|93|"Longtooth achou engraçada a ideia de um humano desafiá-lo, um exemplo perfeito da espécie dracônica. Então Longtooth aceitou o desafio e a luta começou."
+03D2|94|"O que meu primo não sabia era que o humano tinha amigos escondidos. Quando Longtooth imobilizou o guerreiro, os chacais atacaram de emboscada. Longtooth conseguiu escapar, mas nunca mais foi o mesmo."
+03D2|95|"Ora, ele não consegue vencer nos enigmas nem de um goblin!"
+03D2|96|"Um desses tesouros, ouvi dizer, é uma arma -- um machado, creio -- de poder inimaginável. O outro tesouro é um par de manoplas que supostamente pertenceu a um ladrão conhecido como 'Karas, o Veloz'."
+03D2|97|"Não ouvi dizer que poder as manoplas possuem."
+03D2|98|"O lich usa humanos mortos que reanimou como guardiões. Para alcançar Aram-Dol, é preciso atravessar uma verdadeira barreira de criaturas mortas-vivas."
+03D2|99|"Há também as abominações chamadas 'Aracnídeos'."
+03D2|100|Aracnídeos
+03D2|101|"Em anos passados, Aram-Dol fez muitos humanos prisioneiros. Por meio da mais negra feitiçaria, Aram-Dol fundiu os torsos de homens aos corpos bulbosos de aranhas gigantes."
+03D2|102|"Essas criaturas são lutadoras ferozes. São astutas e malignas. Reza a quaisquer deuses que adores se fores apanhado pelos Aracnídeos. Eles devoram suas presas vivas..."
+03D2|103|@Pelas virtudes! Tais criaturas vis deveriam ser exterminadas!@
+03D2|104|@Devorado vivo. Eca!@
+03D2|105|tesouro
+03D2|106|"Faz muitos anos que alguém da tua espécie se aventurou em meu domínio. Os que vieram antes acharam que podiam matar-me com seus pedaços de ferro e roubar meu tesouro!
+03D2|107|"Estavam errados. Pagaram por sua tolice e ganância com suas vidas."
+03D2|108|"Sim, é verdade. Tenho um tesouro. Que dragão que se preze não tem um monte de tesouro?"
+03D2|109|"Claro, há o filho da minha tia, Longtooth. Dragão mais lamentável jamais encontrarás! Claro, o que lhe aconteceu não foi culpa dele."
+03D2|110|"Pessoas! Hrrmphh. Tu compreendes, espero, que nem toda criatura senciente gosta de ser caracterizada em termos humanos."
+03D2|111|@És um verme insuportável!@
+03D2|112|@Quanta arrogância!@
+03D2|113|"Para responder à tua pergunta, contudo, conheço ou ouvi falar de muitas 'pessoas'. Em quem, em particular, estavas interessado?"
+03D2|114|não humanos
+03D2|115|"Sim. Esse novo comandante é algum tipo de constructo mágico. Creio que os Ofidianos chamam essas criaturas de 'autômatos'. Ouso dizer que provavelmente é uma melhora..."
+03D2|116|autômatos
+03D2|117|@Ora, vê lá! Não há motivo para insultos!@
+03D2|118|@Dragão insolente!@
+03D2|119|@Vou encarar isso como um elogio!@
+03D2|120|"Em que lugar estás interessado?"
+03D2|121|lar
+03D2|122|O Labirinto
+03D2|123|Presa da Serpente
+03D2|124|"Conheço muito bem minha própria caverna, embora duvide que a achasses tão encantadora quanto eu..." Estás realmente interessado em saber sobre meu humilde domicílio?"
+03D2|125|"És um humano muito incomum."
+03D2|126|"Mudei-me para esta caverna há cento e doze anos. Não foi fácil encontrar a caverna perfeita -- tenho meus padrões, afinal. E não acreditarias em quão difícil é achar uma boa caverna."
+03D2|127|"De todo modo, eu havia passado semanas procurando e estava prestes a desistir da busca quando, por mero acaso, vaguei para dentro desta caverna."
+03D2|128|caverna
+03D2|129|"Eu compreendo. Não posso culpar-te por não estares interessado. Não é um assunto particularmente fascinante."
+03D2|130|"Presa da Serpente é como os Ofidianos chamam aquela Fortaleza deles. Não sei muito sobre o lugar, exceto que o comandante dos poucos humanos que restam não é humano."
+03D2|131|"Francamente, não faço questão de saber muito sobre aquele lugar."
+03D2|132|"Enquanto aqueles humanos ficarem fora do meu domínio, retribuirei não invadindo o deles."
+03D2|133|"Minha nossa! És bem curioso! Suponho que deva informar-te sobre os numerosos perigos que se encontram em nosso reino subterrâneo."
+03D2|134|"Ouvi dizer que esses constructos são absolutamente obedientes aos seus mestres Ofidianos, que nunca se cansam e que não precisam de comida!"
+03D2|135|"Os Ofidianos são os humanos mal-educados que construíram a grande Fortaleza não muito longe desta caverna. Apenas alguns deles restam naquela Fortaleza, contudo."
+03D2|136|Fortaleza
+03D2|137|mal-educados
+03D2|138|"Os Ofidianos chamam sua fortaleza de 'Presa da Serpente'. Não sei muito sobre o lugar, exceto que o comandante dos poucos humanos que restam não é humano."
+03D2|139|"Antes de os Ofidianos virem a estas cavernas havia um equilíbrio natural entre as criaturas que viviam aqui. Havia conflitos, sem dúvida, mas existia um ritmo na vida."
+03D2|140|"Havia espaço e comida bastantes para todos. A chegada dos Ofidianos rompeu o equilíbrio. Expulsaram muitas criaturas de seus lares. E agora travam uma guerra entre si mesmos."
+03D2|141|"De fato. Acho que jamais entenderei os humanos."
+03D2|142|conflito civil
+03D2|143|"Sim, esses amantes de cobras pegaram em armas uns contra os outros. Passaram a se massacrar com a mesma facilidade com que um filhote começa a cuspir fogo..."
+03D2|144|"Estão lutando há pelo menos um ano, acho."
+03D2|145|amantes de cobras
+03D2|146|por quê
+03D2|147|"Não sei dizer por que vós, humanos, fazeis as coisas que fazeis: sois criaturas peculiares, com costumes estranhos e rituais bizarros."
+03D2|148|"Tudo o que sei é que esses Ofidianos começaram a se massacrar há cerca de um ano."
+03D2|149|"Como eu disse, sei pouco dos vossos rituais humanos, mas sei que esses Ofidianos adoram cobras."
+03D2|150|"Agora que penso nisso, lembro-me de ter ouvido que eles adoram as forças da Ordem e do Caos, ainda que sob a forma de cobras."
+03D2|151|Ordem e Caos?
+03D2|152|"É uma filosofia tola, se me perguntas. Os Ofidianos, porém, acreditam tão bem em suas doutrinas que pegaram em armas uns contra os outros!"
+03D2|153|"Estas cavernas são bastante grandes, um fato que me convinha porque eu mesmo sou bastante grande."
+03D2|154|"Esta caverna era perfeita para mim. Eu podia ir e vir como bem entendesse, ao menos até Aram-Dol começar a expandir seu território."
+03D2|155|território
+03D2|156|"Muitos anos atrás Aram-Dol criou as criaturas Aracnídeas. O lich soltou essas criaturas nestas cavernas. As feras vis matavam tudo em seu caminho. As criaturas imundas até conseguiram me atacar em massa! Por pouco não fui morto. Felizmente para mim, os Aracnídeos têm uma fraqueza."
+03D2|157|fraqueza
+03D2|158|"Sim, os insetos têm uma fraqueza: são especialmente vulneráveis ao fogo. Fritei dezenas dos monstros antes que quebrassem fileiras e fugissem!"
+03D2|159|"Após aquela batalha, desabei algumas passagens perto da minha caverna e movi grandes pedregulhos para bloquear outras entradas até minha caverna."
+03D2|160|"A tática parece ter funcionado, pois tive poucos problemas com as criaturas desde que ergui as barreiras."
+03D2|161|"Os Ofidianos construíram outras estruturas nestas cavernas além daquela Fortaleza deles. Uma dessas estruturas é um labirinto. Embora não tenha ido lá, ouvi dizer que é extremamente difícil."
+03D2|162|"Não quero ofender-te, mas acho que qualquer labirinto concebido pela mente do homem poderia ser facilmente resolvido por qualquer dragão sensato!"
+03D2|163|@Até mais!@
+03D2|164|@Passa bem!@
+03DC|2|@Não creio que funcione.@
+03DC|3|@Está quebrado?@
+03DC|4|@Aquela direção?@
+03DC|5|@Tenta de novo.@
+03DC|6|@Mostra o caminho!@
+03DC|7|@Vamos!@
+03E6|1|@Muito melhor...@
+03F7|1|@Posso falar contigo?@
+03F7|2|@Certamente, 
+03F7|3|.@
+03F7|4|"Alegra-me ver-te, Campeão do Equilíbrio.
+03F7|5|"Como posso servir-te?"
+03F7|6|serviço
+03F7|7|"Não creio ter tido o prazer de conhecer-te, 
+03F7|8|. Acho que seria sensato da tua parte provar que não és um vil espião do Caos.
+03F7|9|"Não faças movimentos suspeitos, aviso-te, pois sou Elissa, Maga da Ordem do Primeiro Posto."
+03F7|10|Maga Primeiro Posto
+03F7|11|espião do Caos
+03F7|12|provar
+03F7|13|"Ah, falaste com nosso Comandante! Muito bem. O que posso fazer por ti?"
+03F7|14|"Sai da minha vista, patife!"
+03F7|15|"Que bom ver-te de novo, 
+03F7|16|! Como posso servir-te hoje?"
+03F7|17|adeus
+03F7|18|"A menos que possas provar-me que não desejas mal à Vigia da Morte, terei de entregar-te a Isstanar. Acharias a experiência bastante desagradável."
+03F7|20|Vigia da Morte
+03F7|21|"Não é assim que nosso Alto Comando a chama, mas eles não estão aqui. Para eles esta é a fortaleza da Presa da Serpente. Para nós, que contivemos as hordas irracionais do Caos, esta é a fortaleza Vigia da Morte...
+03F7|22|"Ou, agora que a guerra passou por nós, talvez devêssemos chamá-la de Espera da Morte.
+03F7|23|"Mas preciso ter garantias de tua identidade, 
+03F7|24|, ou as coisas vão ficar ruins para ti."
+03F7|25|garantias
+03F7|26|"Precisas ter alguma prova de tua identidade..."
+03F7|27|Amuleto
+03F7|28|Eu sou o Avatar!
+03F7|29|Não devo provas!
+03F7|30|"
+03F7|31| é o Avatar! Não precisas de nenhuma prova além do fato de que o Amuleto nos trouxe aqui!"
+03F7|32|@Velha intrometida!@
+03F7|33|"Que tal o Amuleto que Karnax te deu, Avatar? Ele nos trouxe aqui. Talvez esta Maga o reconheça."
+03F7|34|@Modos, Iolo!@
+03F7|35|@Estou farto destas regras!@
+03F7|36|"Cuidado com o modo como falas com o Avatar!
+03F7|37|"Avatar, vamos usar o Amuleto para voltar aonde estávamos. Já temos preocupações bastantes nesta missão sem mulheres tão presunçosas!"
+03F7|38|@Mulher arrogante!@
+03F7|39|"Não faço ideia do que teus amigos falam, 
+03F7|40|. Não pretendo faltar ao respeito, mas nunca ouvi falar @do Avatar@ antes.
+03F7|41|"Mas se eu puder ver o Amuleto de que falam, talvez possa encerrar este interrogatório agora."
+03F7|42|interrogatório
+03F7|43|"És membro do Alto Comando? És um Hierofante? Creio que não!
+03F7|44|"Tua atitude põe seriamente em risco tua liberdade. Sugiro que a mudes depressa."
+03F7|45|"Não pretendo faltar ao respeito, mas nunca ouvi falar @do Avatar@ antes."
+03F7|46|"Não, não pode ser! Não há um Campeão do Equilíbrio desde antes de Ssithnos ser assassinado!
+03F7|47|"Mal posso acreditar nos meus olhos! Mas o item é autêntico, disso tenho certeza...
+03F7|48|"Perdoa minhas dúvidas, 
+03F7|49|. Dei pouco crédito às histórias. Achei que não passavam de lendas populares nascidas às vésperas da guerra. Não quis ofender-te."
+03F7|50|histórias
+03F7|52|Campeão Equilíbrio
+03F7|53|"A lei exigia que o Grande Hierofante permanecesse um juiz imparcial do povo. Não importava a ofensa, ele não podia erguer a mão para dispensar justiça.
+03F7|54|"Apenas quatro vezes na história houve alguém que ousasse desafiar a palavra do Grande Hierofante. Como essas pessoas viviam fora da Ordem e do Caos, nenhum dos grupos podia agir contra elas sem usurpar o poder do Equilíbrio.
+03F7|55|"Então coube ao Grande Hierofante escolher um dentre seus Acólitos para ir e combater esses fora da lei. Ao Campeão era dado todo o poder do Equilíbrio e ele jamais falhava em restaurar a harmonia à terra."
+03F7|56|"Ssithnos foi o último Grande Hierofante do Equilíbrio. Mas foi vilmente assassinado pelos seguidores do Caos.
+03F7|57|"Ele não pôde escolher um Campeão, mas apenas o Grande Hierofante sabia a localização do Amuleto. Embora sejas ignorante do teu dever, és certamente o Campeão do Equilíbrio."
+03F7|58|"Com a morte do Grande Hierofante, a terra logo caiu em confusão. A Ordem jurou vingança contra o Caos, e os seguidores do Caos fugiram em pânico para grande parte do interior.
+03F7|59|"Durante esse tempo, o povo começou a falar da vinda de um Campeão do Equilíbrio que faria justiça e restauraria o Equilíbrio ao mundo.
+03F7|60|"Achei que era tagarelice de covardes que desejavam evitar a guerra iminente. Mas agora que vi a ti e ao Amuleto, estou incerta."
+03F7|61|"Se não responderes a mim, serei forçada a enfeitiçar-te e levar-te ao Comandante da fortaleza.
+03F7|62|"Assumes demais sobre ti mesma, mulher!"
+03F7|63|"Duvido que seja tão fácil quanto imaginas. Não falas a um guerreiro comum...
+03F7|64|"Este é o Avatar que interrogas!"
+03F7|65|"Se ela tentar algo, Avatar, cortarei com prazer a cabeça dela pela ousadia!"
+03F7|66|"Este é um tempo de guerra! Não podes pensar em vagar por aí sem ser interpelado. Seria uma falha de dever se eu não te parasse e interrogasse."
+03F7|67|"Peço desculpas, boa Maga. Tens toda razão."
+03F7|68|@Minhas desculpas.@
+03F7|69|"Somos estranhos aqui. Fazes bem em nos interrogar. Cometemos um erro ao exigir não prestar contas."
+03F7|70|@Permanece vigilante.@
+03F7|71|"Deves honrar teu dever. Peço desculpas por falar mal de uma guerreira honrada como tu."
+03F7|72|@O dever é nossa honra...@
+03F7|73|"Tu o conhecerias, se o tivesses encontrado. Ele é o guerreiro supremo da Ordem! Nada o afeta. Ele está preso apenas ao seu dever."
+03F7|74|nada o afeta
+03F7|75|guerreiro supremo
+03F7|76|"Isstanar é invencível! Ele não pode morrer. Não precisa de comida nem descanso. Sua força torna até uma arma desnecessária.
+03F7|77|"Que exército, se repleto de guerreiros como Isstanar, não marcharia facilmente rumo à vitória? Logo esta guerra maldita acabará, e eu me retirarei para uma vida de pesquisa.
+03F7|78|"Quem sabe, talvez algum dia -- quando eu tiver certeza de que ainda teria o uso da minha magia -- eu faça o sacrifício final e me torne alguém como Isstanar."
+03F7|79|sacrifício final
+03F7|80|Como pode ser?
+03F7|81|"Oh, não! Mesmo que eu soubesse como isso é realizado, o que não sei, não te contaria!
+03F7|82|"Minha honra vale mais do que isso! Não deixarei que digam que traí a Ordem!"
+03F7|83|"Abandonar as necessidades e desejos do corpo, o que mais perguntas?
+03F7|84|"Não sei nada além do que te contei. Ainda não atingi esse nível."
+03F7|85|"Isstanar transcendeu as limitações do corpo. Tudo o que resta é sua vontade de ferro e a fina Lógica de sua mente.
+03F7|86|"Nada pode distraí-lo de seu dever. Ele não teme, não se preocupa. Ao contrário do resto de nós aqui, ele não é consumido pelo tédio ou pela impaciência. Ele apenas... é."
+03F7|87|"Todos sabem que a maré da batalha virou desde que o Alto Comando soltou nossa arma secreta. O Caos faria qualquer coisa para aprender como neutralizar nossa vantagem."
+03F7|88|neutralizar
+03F7|89|arma secreta
+03F7|90|"Se fores observador, saberás a resposta para tua pergunta. Se não fores, não te ajudarei... Não importa quem sejas."
+03F7|91|"O único segredo que espiões precisam aprender é que não há como neutralizar nossa vantagem. A Ordem não pode falhar agora... Quanto mais cedo esses miseráveis seguidores do Caos perceberem isso, mais cedo esta guerra acabará!"
+03F7|92|"Podes sempre saber a qualidade de um Mago pelo quão elevado é seu posto... Podes sentir sua superioridade a léguas!
+03F7|93|"Mas eu não deveria gracejar assim... És um estranho e podes me entender mal. Na verdade, o posto de um Mago reflete sua habilidade.
+03F7|94|"Os de Primeiro Posto dominaram todos os feitiços. Os de Segundo Posto dominaram o nível logo abaixo de feitiços, e assim por diante.
+03F7|95|"Embora nossos títulos sejam diferentes, sou igual em patente ao Subcomandante Tsandar."
+03F7|96|Subcomandante Tsandar
+03F7|97|"Tsandar agora é o ajudante de Isstanar, embora tenha comandado a guarnição após a morte do Comandante Ardiniss. Tsandar não aceitou muito bem sua substituição, receio.
+03F7|98|"A devoção de Tsandar à Ordem é forte, sem dúvida. Mas como ele poderia esperar comandar agora que Isstanar está aqui?"
+03F7|99|Comandante Ardiniss
+03F7|100|"Ardiniss era um homem velho, 
+03F7|101|. Foi ele quem fundou esta fortaleza. Era um servo leal da Ordem, mas não mantinha a Disciplina como deveria.
+03F7|102|"Felizmente, foi honrado com uma morte limpa em batalha antes que alguém pudesse questionar a rigidez de seu comando."
+03F7|103|"Tenho pouco o que fazer hoje em dia. Não sei se anseio por estar na linha de frente, ou se apenas desejo ser transferida para outro lugar. É bem deprimente ficar numa fortaleza quase deserta.
+03F7|104|"Percebo que és Mago, embora não consiga discernir de que Posto. Se desejares, ensinar-te-ei alguns feitiços... por uma pequena taxa, é claro.
+03F7|105|"Ou, se não desejas feitiços, talvez eu possa treinar-te no uso da magia... por uma pequena taxa, naturalmente. Ajudará a passar o tempo."
+03F7|106|"O que desejas?"
+03F7|107|Treinamento
+03F7|108|Feitiços
+03F7|109|Nada
+03F7|110|"Noutra ocasião, talvez. De todo modo, devo ir fazer minha ronda agora..."
+03F7|111|@Até mais tarde...@
+03F7|112|"Se fosses Mago, eu estaria disposta a ensinar-te alguns feitiços. Ou poderia ter-te treinado no uso da magia... Tudo por uma pequena taxa, naturalmente. Teria ajudado a passar o tempo.
+03F7|113|"Ah bem, terei de me contentar em fazer rondas. Suponho que seria pedir demais encontrar um monstro do Caos desta vez..."
+03F7|114|@O dever chama!@
+03F7|115|@Adeus!@
+03F7|116|@Passa bem!@
+03FD|1|@Sem mais frutinhas...@
+03FD|2|@Foi tudo colhido.@
+03FD|3|@Peguei uma fruta!@
+03FD|4|@Colheste uma fruta!@
+03FD|5|@Não tenho espaço para frutas...@
+03FD|6|@Mas tuas mãos estão cheias!@

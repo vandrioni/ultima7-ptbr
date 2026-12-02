@@ -1,0 +1,944 @@
+042E|1|@Psiu!@
+042E|3|@Posso falar contigo?@
+042E|4|@Com certeza, 
+042E|7|, descobri onde teu companheiro 
+042E|8| está preso. Ele está bem abaixo do Templo, numa cela trancada."
+042E|9|"Um dos guardas do Templo simpatiza com nossa Causa. Ele me deu esta chave, que te levará às partes ocultas do Templo."
+042E|10|"Se explorares o Templo hoje à noite, posso dar um jeito de os guardas estarem ausentes. Agora preciso ir, antes que Zulith me veja falando contigo!"
+042E|11|@Boa sorte!@
+042E|13|@O que estás fazendo?@
+042E|14|"É sempre uma honra servir aos lanceiros." *"Sou Alyssand, filha de Delin. Sou tecelã de ofício."
+042E|15|"Sou Alyssand, filha de Delin. Sou tecelã de ofício." *"Como posso ajudar?"
+042E|16|"De novo nos encontramos, 
+042E|17|. Talvez a esta altura tuas experiências tenham te dado motivos para mudar tua resposta..."
+042E|18|"Precisamos de ti. A Causa precisa de ti!"
+042E|19|resposta
+042E|20|"É um prazer ver-te de novo, 
+042E|22|meias arrastão
+042E|24|meias de seda lunar
+042E|25|anel de noivado
+042E|26|a Causa
+042E|27|manoplas
+042E|28|provisões
+042E|29|adeus
+042E|30|goblins
+042E|31|tempestades
+042E|32|"Ajudo meu pai na loja quando ele está... indisposto. O que desejas comprar?"
+042E|33|"Terei prazer em te vender se vieres à loja do meu pai quando estivermos abertos."
+042E|34|"As tempestades não têm sido generosas conosco, 
+042E|35|. Sem nossa frota, Fawn não pode esperar sobreviver por muito tempo."
+042E|36|frota
+042E|38|"Fawn, a cidade da Beleza. Fawn, a cidade que perdeu o Amor na vaidade e na busca pelo poder."
+042E|39|"Mas há uma nova esperança em Fawn, pois Lady Yelinda agora governa por si mesma. É um novo alvorecer para a Beleza e o Amor."
+042E|40|"A Beleza alimenta os sentidos, 
+042E|41|. Mas o Amor alimenta a alma. A alma de Fawn murchou há muito tempo..."
+042E|42|Amor
+042E|43|Beleza
+042E|44|"As consequências do julgamento de teu amigo tiveram grande alcance. Acho que o povo de Fawn voltou a ver a Beleza como a luz divina que ela pode ser."
+042E|45|"O povo de Fawn se contenta em deixar o mundo acabar... Contanto que isso não estrague sua Bela visão das brasas moribundas!"
+042E|46|"O Amor e a Beleza eram outrora vistos como aspectos de uma mesma entidade. Quem amava era belo. Quem cultivava a beleza da verdade era amado."
+042E|47|"Com a ajuda de Lady Yelinda, esses costumes serão restaurados em Fawn. São tempos tão gloriosos..."
+042E|48|"Agora os dois foram separados, e Fawn não se importa com ninguém além de si mesma."
+042E|49|"As tempestades nos despojaram de nossos navios, um por um."
+042E|50|"Alguns foram arrancados diante de nossos olhos. Outros deixaram o porto e nunca voltaram. E a Beleza é um consolo frio para quem perdeu seus entes queridos."
+042E|51|"Não viste as tempestades caírem, nem observaste algo desaparecer bem diante dos teus olhos?"
+042E|52|"Então agradece pelas tuas bênçãos, 
+042E|53|"Os goblins têm ficado ousados ultimamente. Vieram muitas vezes se lançar contra nosso portão. Felizmente, resistimos firmes até agora."
+042E|54|"Felizmente, Leon e seus seguidores receberam permissão para entrar na cidade de novo. Já não temo pela segurança deles."
+042E|55|"Os ataques deles me fazem temer por Leon e seus companheiros. Lady Yelinda lhes proibiu a entrada na cidade, mesmo que permanecer lá fora fosse morte certa."
+042E|56|mudar de assunto
+042E|57|Lady Yelinda
+042E|58|companheiros
+042E|60|"De que falaremos, então?"
+042E|61|Causa
+042E|62|"Agora que já expliquei, teu dever deve estar evidente. Queres unir-te a nós nesta Causa?"
+042E|63|"Tua coragem alegra a alma de uma rebelde cansada como eu."
+042E|64|"Lamento que não queiras ajudar a Causa. Ainda assim, não desistiremos da nossa busca para salvar esta sociedade."
+042E|65|"Se os acontecimentos te fizerem mudar de ideia, procura-me."
+042E|66|"Fica preparado a qualquer momento, pois não se sabe quando chegará a hora de agir."
+042E|67|"Uma vez tentamos entrar no Templo durante a noite, enquanto Kylista estava com um de seus amantes... mas os guardas frustraram nossa tentativa."
+042E|68|"Mesmo assim -- olha em toda parte, fala com todos, vê se consegues achar a pista que nos escapou!"
+042E|69|Anel
+042E|70|"Só mais um momento do teu tempo, por favor, 
+042E|71|"Alguém como tu, corajoso e aventureiro, poderia ser útil em tempos como estes..."
+042E|72|"Estarias disposto a nos ajudar a libertar esta cidade de falsas tradições e planos malignos?"
+042E|73|talvez
+042E|74|não
+042E|75|sim
+042E|76|"Teu pensamento é mais avançado do que eu esperava! Mas certamente tens perguntas...?"
+042E|77|"Se apenas me deixares explicar os conceitos, tenho certeza de que te unirás à nossa Causa."
+042E|78|planos malignos
+042E|79|falsas tradições
+042E|80|"Não brinques com minhas expectativas -- reconsideraste?"
+042E|81|"Queres nos ajudar a libertar esta cidade de falsas tradições e planos malignos?"
+042E|82|"Eu sabia que perceberias a retidão desta Causa, com o tempo. Se tiveres perguntas, terei prazer em respondê-las."
+042E|83|"Suplico-te, deixa-me explicar os conceitos que movem a Causa. Quando compreenderes, certamente te unirás a nós..."
+042E|84|"Persevera, 
+042E|85|, pois não se pode dizer quando chegará a hora de agir."
+042E|86|"Continua a arrancar segredos dos moradores -- às vezes, um estranho descobre mais do que um velho amigo."
+042E|87|"Vai a lugares onde não és bem-vindo e procura as coisas ocultas. Certamente encontrarás uma pista."
+042E|88|"Tens de encontrar a prova que nos escapou, para que Fawn possa ser libertada!"
+042E|89|"Ouvi dizer que teu amigo foi feito prisioneiro, para ser julgado diante do Oráculo."
+042E|90|"Não tenho fé na verdade do Oráculo, mas talvez surja uma oportunidade para fazer a Causa avançar."
+042E|91|"Deverias submeter-te ao julgamento, por ora. Esse é o meu conselho."
+042E|92|"Por que demoras? Pega a chave que te dei e entra nos lugares ocultos dentro do Templo."
+042E|93|"Talvez possas libertar teu companheiro -- ou desenterrar o segredo do Oráculo!"
+042E|94|"Volta ao Templo! A sala secreta que viste deve ter alguma influência sobre o Oráculo."
+042E|95|"Agora que o julgamento recomece! Kylista e seus canalhas hão de se arrepender do dia em que nasceram..."
+042E|96|"Acho que eu poderia amar um homem como tu, 
+042E|98|"Esqueceste teus aliados, 
+042E|99|? Não basta coagir o Oráculo a libertar teu amigo..."
+042E|100|"Tens de encontrar um meio de fazer aquela coisa denunciar Kylista e os Grandes Capitães, e derrubar este sistema maligno!"
+042E|101|"A Causa está condenada, 
+042E|102|. Fico feliz que teu amigo tenha sido libertado da prisão..."
+042E|103|"Mas creio que de algum modo perdemos a última chance de expor Kylista e seus lacaios como os hipócritas que realmente são!"
+042E|104|"Tua parte está feita. Segue teu caminho, continua tua busca -- nós da Causa lutaremos sem ti."
+042E|105|"A Causa triunfou, 
+042E|106|! Lady Yelinda pôs fim ao exílio da Irmandade. Os Grandes Capitães caíram em desgraça, e Lady Yelinda agora governa por si mesma."
+042E|107|"Se houver algo que eu possa fazer por ti, volta a Fawn e eu te ajudarei."
+042E|108|Beija-me.
+042E|109|"Hum, 
+042E|110|... quando eu disse que te amava, foi um momento de fraqueza..."
+042E|111|"Certamente não te aproveitarias de uma moça por umas poucas palavras impensadas?"
+042E|112|"Além disso, há tanto por fazer pela Causa e por Lady Yelinda. Tenho esperança de me tornar conselheira da Senhora! Não há tempo para amor, não agora..."
+042E|113|"Segundo a lenda, o Oráculo foi trazido por nossos antepassados de Sosaria, nossa terra natal. Hoje ele fica no Templo da Beleza."
+042E|114|"Nossas tradições ensinam que a estátua é um guia infalível para a Verdade e a Beleza."
+042E|115|"Mas suspeitamos que as lendas sejam falsas."
+042E|116|guia da Verdade
+042E|117|Nós?
+042E|118|"A maioria dos jovens da cidade pertence à Causa -- mas não tem coragem de dizê-lo em público, por medo do exílio."
+042E|119|"Também tenho prazer em dizer que Leon nos apoia, assim como os outros membros da Irmandade."
+042E|120|"O Oráculo realmente fala -- todos nós já o ouvimos. Ele fala em resposta à Sacerdotisa da Beleza."
+042E|121|"A Estátua da Beleza só fala em certas ocasiões, como durante os festivais da primavera ou quando a cidade precisa de orientação especial."
+042E|122|"Segundo a tradição, ela também responde a quem governa Fawn. Contudo, nunca vi Lady Yelinda falar com a estátua. Ela deixa esses deveres para Kylista."
+042E|123|"O Oráculo deveria falar apenas a Verdade, mas com frequência demais repete como papagaio as palavras da Sacerdotisa e dos Grandes Capitães."
+042E|124|"Não acreditamos que a verdade sirva apenas aos que estão no poder... achamos que alguém corrompeu o Oráculo!"
+042E|125|Grandes Capitães
+042E|126|Sacerdotisa
+042E|127|"Kylista é o pior exemplo dessa doutrina perniciosa da Beleza..."
+042E|128|"Ela acredita que sua atratividade a coloca acima de todos os outros, e que sua sensualidade é um dom divino para influenciar a mente dos homens."
+042E|129|"Kylista é lasciva e gananciosa, mas também astuta. Ela é muito perigosa para nós."
+042E|130|"Segundo todas as nossas tradições, apenas mulheres são capazes de governar em Fawn -- pois apenas mulheres são capazes da Verdadeira Beleza."
+042E|131|"A posição mais alta que um homem pode esperar alcançar é servir como um dos Grandes Capitães. Esses homens servem como conselheiros de Lady Yelinda."
+042E|132|"Mas eles fazem muito mais do que apenas aconselhar. São três ao todo -- Garth, Joth e Voldin."
+042E|136|"Por ser o mais jovem dos Capitães, esperávamos achar um jeito de persuadir Garth a apoiar nossa Causa."
+042E|137|"Quando um dos nossos falou com ele, ele afirmou simpatizar com a Causa. Mas Garth diz ter medo de confrontar Voldin com nossas suspeitas."
+042E|138|"Eu não confio nele..."
+042E|139|"Os marinheiros confiam em Joth e o respeitam. No fundo do meu coração, não consigo acreditar que ele faça parte de alguma conspiração para controlar o Oráculo."
+042E|140|"Pensamos em pedir ajuda a Joth, mas ele não é mais o mesmo desde as tempestades."
+042E|141|"Ele vive em suas lembranças e fica olhando para o mar. Acho que não consegue parar de ansiar por voltar ao mar tempo suficiente para ser de grande ajuda."
+042E|142|"Voldin é quem realmente controla os Grandes Capitães. Acho que ele se faria governante de Fawn, se encontrasse um meio."
+042E|143|"Voldin é um homem cruel que no íntimo despreza as mulheres. Se há um plano maligno, então Voldin deve ser o mentor."
+042E|144|"Aquele verme tem te seguido? Então ele suspeita que estejas aliado à Causa..."
+042E|145|"Cuidado onde pisas, para que não sejas exilado como o pessoal da Irmandade. Sem ti para nos ajudar, nossa Causa estaria perdida."
+042E|146|"Não ouviste Leon falar? Oh, devias ouvir!"
+042E|147|"Ele fala de algo maravilhoso, em que todas as pessoas são iguais e capazes de pensar por si mesmas. Algo chamado Irmandade."
+042E|148|"Podes encontrá-lo no acampamento do lado de fora dos portões da cidade."
+042E|149|@Eu pensava que já tínhamos nos livrado dessa praga.
+042E|150|@Mas parece que ela está seguindo os passos de Batlin.@
+042E|151|Irmandade
+042E|152|"Imagina, 
+042E|153|! Imagina como seria o mundo se apenas confiássemos uns nos outros, trabalhássemos juntos e buscássemos merecer aquilo pelo que lutamos!"
+042E|154|"Imagina se as mulheres não fossem mimadas nem consideradas inferiores! Como seria o mundo se todos ouvíssemos nossa Voz Interior?"
+042E|155|@O mundo ficaria cheio de tolos frustrados, 
+042E|156|tenho certeza.@
+042E|157|@Mais uma que caiu nas promessas vazias 
+042E|158|da Irmandade, Avatar.@
+042E|159|"Os companheiros de Leon são os marinheiros que o trouxeram até aqui. Seus nomes são Scots, Ruggs e Kalen."
+042E|163|"Scots não é exatamente um marinheiro, suponho. Na verdade, ele é cartógrafo."
+042E|164|"Passa quase todo o tempo com suas penas e tintas, desenhando linhazinhas intrincadas..."
+042E|165|linhas
+042E|166|"Imagino que todas essas linhas formem um mapa, não sei. Mas tampouco sei como ele poderia estar fazendo um mapa. Não pode ir a lugar algum por causa das tempestades."
+042E|167|"Ruggs é marinheiro, sem dúvida. Embora pareça ter se adaptado bem à jardinagem agora que está em terra firme."
+042E|168|"Não há como confundir qual dos três é Ruggs. Seu rosto é medonho de se ver, embora fale com bastante gentileza."
+042E|169|"Dos três companheiros de Leon, é sobre Kalen que sei menos, e não tenho nenhum desejo de saber mais."
+042E|170|"Ele parece estar sempre rondando por perto, me encarando. Nunca parece estar fazendo nada pelo acampamento."
+042E|171|"Ela também é prisioneira da Beleza! Yelinda não pode se esforçar, para não macular sua aparência perfeita com qualquer sinal de cansaço."
+042E|172|"Por isso, os Grandes Capitães usurparam muitos dos deveres dela, sob o pretexto de poupar Yelinda do tédio."
+042E|173|"Não acho que a Senhora seja a criatura fútil e sem fibra que alguns julgam. Acho que ela é vítima deste sistema."
+042E|174|"Lady Yelinda é a governante de Fawn. Sua palavra é lei... Geralmente transmitida por sua pequena sombra, Zulith."
+042E|175|"O título oficial de Zulith é Chanceler. Mas ele não passa de um mensageiro pomposo."
+042E|176|"Eu não esperava que um forasteiro soubesse do meu pequeno ofício. Eu teço redes e costuro na loja do meu pai."
+042E|177|"Isso me ajuda a manter um olho atento no meu pai... Ele não anda bem da cabeça desde que minha mãe, Elissia, morreu."
+042E|178|"Tenho poucos clientes, mas talvez as pessoas estejam começando a se interessar."
+042E|179|clientes
+042E|180|"Bem, para dizer a verdade, tenho apenas um cliente habitual. Flindo, um mercador de Moonshade, acabou de sair daqui depois de encomendar vários outros pares."
+042E|181|"Ao que parece, um dos magos tomou gosto por elas. Eles são os únicos que ainda podem pagar por tais luxos."
+042E|182|"És uma mulher de sorte por possuir um par tão fino de meias!"
+042E|183|"Eu sabia que um trabalho tão fino era possível. Mas nunca tinha visto de perto as meias que vendem em Moonshade."
+042E|184|"Isso me faz perguntar por que alguém na cidade dos Magos compraria as meias grosseiras que eu faço, quando pode comprar umas tão macias."
+042E|185|"Farás alguma mulher feliz com um par tão fino de meias!"
+042E|186|"Isso me faz perguntar por que alguém na cidade dos Magos compraria as meias grosseiras que eu faço, quando pode comprar umas tão macias."
+042E|187|"Já ouvi falar das meias que vendem em Moonshade. Então sei que um trabalho tão fino é possível."
+042E|188|"Sem vê-las, não posso ter certeza de que as meias que tens são de Moonshade. Podem ser apenas caseiras, como as que eu faço..."
+042E|189|"Ouvi dizer que andaste perguntando por mim. Que estavas interessado no meu anel de noivado desaparecido... Ou talvez nas manoplas que ficaram no lugar dele."
+042E|190|"É este mesmo, de fato. Agradeço por me contares... Mas podes ficar com ele, se quiseres."
+042E|191|"Agradeço por me contares que o viste... Mas se estiver contigo, podes ficar com ele."
+042E|192|Ficar com ele?
+042E|193|"Se quiseres a pura verdade, não creio que meu amado Keth vá voltar algum dia de onde quer que aquela tempestade o tenha levado."
+042E|194|"Portanto, este anel só me traz lembranças melancólicas. Esta joia se tornou amarga para mim."
+042E|196|"Suponho que as manoplas sejam tuas... Claramente foram feitas para alguém mais aventureiro do que uma simples tecelã."
+042E|197|"Gostarias de tê-las de volta?"
+042E|198|"Então serão tuas. Toma!"
+042E|199|"Se mudares de ideia, avisa-me. Não tenho serventia para elas, e não conheço ninguém mais que teria."
+042E|200|"Fico feliz por ter podido te devolver tuas manoplas. Eu não tinha uso para elas, e tenho certeza de que sentiste falta da proteção delas."
+042E|201|"Keth e eu íamos nos casar, mas não era para ser."
+042E|202|"Ele era imediato de um dos maiores navios mercantes. Em uma de suas viagens, comprou o anel de noivado -- de um artesão em Moonshade, pelo que me lembro."
+042E|203|"Mas então vieram as tempestades, e os navios começaram a desaparecer. E por fim foi o navio de Keth que nunca mais voltou."
+042E|204|@Adeus!@
+042E|205|@Passa bem!@
+042F|1|@Com licença, senhor.@
+042F|2|@Por acaso eu te conheço?@
+042F|3|"A menos que tragas notícias do meu filho, não vou perder tempo contigo! Volta para Fedabiblio e dize-lhe que não tenho nada a ver com assuntos de Magos!"
+042F|4|carta
+042F|5|"Não consigo entender por que os monitorianos preferem suas mulheres cheias de cicatrizes."
+042F|6|"Perdoa-me... estou me esquecendo das coisas. Eu sou... ah..."
+042F|7|"Sou Delin, o fornecedor de Fawn. Como posso servi-la, dama lanceira?"
+042F|8|"Não me lembro de ter visto teu rosto entre a guarnição da Torre de Fawn. Já nos conhecemos? Lamento não conseguir lembrar..."
+042F|9|"Sou Delin, o fornecedor de Fawn. Perdoa-me se já me conheces..."
+042F|10|"Como posso servir-te, nobre lanceiro?"
+042F|11|"Ah... és amigo da minha filha? Parece que não consigo me lembrar de ti..."
+042F|12|"Sou Delin, o fornecedor de Fawn. Há algo que eu possa fazer por ti?"
+042F|13|"Precisas dos meus serviços, 
+042F|14|? Ou estás aqui para cortejar minha filha? Temo não conseguir me lembrar..."
+042F|15|"Sou Delin, fornecedor de Fawn. Caso ainda não tenhamos sido apresentados."
+042F|16|gorro de pele
+042F|17|sapatilhas
+042F|18|provisões
+042F|21|goblins
+042F|22|tempestades
+042F|23|adeus
+042F|24|"É um belo gorro de pele, 
+042F|25|. Se desejares mais, temo que terás de ir até Monitor por conta própria. Embora eu tenha esquecido o nome do fabricante neste momento..."
+042F|26|"Faz vinte dias que não recebo carroça de suprimentos trazendo armas ou peles. São as tempestades!"
+042F|27|"Temo não ter mais gorros de pele em estoque, 
+042F|28|. Temo que terás de ir até Monitor por conta própria, se quiseres um. Embora eu tenha esquecido o nome do fabricante neste momento..."
+042F|29|"Belas sapatilhas, embora bem gastas. Não é algo que encontrarias por aqui, 
+042F|31|"Coisas tão frágeis se arruinariam depressa no frio e na umidade daqui de Fawn... Assim como minha pobre Elissia..."
+042F|32|"Nunca vendi sapatilhas, 
+042F|33|, embora minha pobre Elissia tanto as desejasse."
+042F|35|"Abasteço Fawn com suprimentos para aventuras... Embora lamente que meu estoque não esteja grande no momento. Estas tempestades tornaram raras as carroças de suprimentos das outras cidades." *"O que desejas comprar?"
+042F|36|"As tempestades... ah, sim. São muito interessantes de observar. Embora minha filha não me deixe ir lá fora onde posso ver melhor." *"Tantas cores bonitas, e resultados tão incomuns..."
+042F|37|"Pai, o senhor VAI ficar dentro de casa quando essas tempestades passarem pela cidade!"
+042F|38|"Ah... acho que preciso obedecer se tu o dizes, minha querida."
+042F|39|mudar de assunto
+042F|40|resultados
+042F|41|cores
+042F|42|filha
+042F|43|"Claro. Hum, do que estávamos falando mesmo...?"
+042F|44|"Conheceste minha filha? Eu tinha esquecido, desculpa. Alyssand é muito bonita, mas se preocupa demais comigo." *"Ela não acredita que eu ficaria bem sem ela."
+042F|45|"O senhor precisa de mim, pai. Seu negócio é complexo demais para o senhor tocar sozinho!"
+042F|46|"Ah, er... eu me viro muito bem sem ti, minha querida."
+042F|47|"Hum... o que estávamos discutindo, 
+042F|50|"Alyssand está por aí em algum lugar... Ou pelo menos estava. Ela nunca me deixa sozinho por muito tempo." *"Ela fica em cima de mim o tempo todo desde que Keth desapareceu... Alyssand é minha filha. Sabias?"
+042F|51|"Pai, isso é assunto meu!"
+042F|52|"Er... desculpa, filha."
+042F|54|"Viste Keth? Se sim, devias dizer a ele que Alyssand ainda tem o anel de noivado... Ou tinha... Acho que ela disse algo sobre tê-lo perdido." *"Não é direito dizer que vais te casar com alguém e depois não voltar..."
+042F|55|não voltou
+042F|56|anel de noivado
+042F|57|"Keth tinha um orgulho imenso daquele anel. Encomendou-o especialmente de alguém em Moonshade..." "Minha Elissia era de Moonshade. Oh, minha pobre Elissia... Ela se foi. Se foi."
+042F|58|@Enlouqueceste, velho!@
+042F|59|"Elissia... Querida, doce Elissia..."
+042F|60|@Sê gentil com ele. Temo que esteja um pouco confuso.@
+042F|61|"Desculpa... sinto muito, 
+042F|62|. Ainda lamento a perda da minha esposa."
+042F|63|"Agora, perguntaste sobre o anel de Alyssand... Eu a chamaria para pedir que to mostrasse, mas Alyssand perdeu seu anel não faz muito tempo."
+042F|64|anel
+042F|65|"Não posso saber se o anel que achaste é o da minha filha sem vê-lo. Talvez, se o trouxeres até mim, eu possa confirmar se deves falar com Alyssand."
+042F|66|"Ora, certamente se parece com ele... Alyssand vai ficar tão feliz!"
+042F|67|"Eu te recompensaria por devolvê-lo a ela, 
+042F|68|, mas outro dia uma tempestade levou todo o dinheiro da minha caixa."
+042F|69|"Fui abrir minha loja na manhã seguinte e havia um embrulho de comida no lugar dos Filari que Alyssand tinha guardado lá na noite anterior."
+042F|70|@Foi isso que aconteceu com nossa comida!@
+042F|71|Filari
+042F|72|"Eu tinha esquecido que eras de Monitor, 
+042F|73|"Deves ser um forasteiro..."
+042F|74|"Filari são a moeda de Fawn... Um pequeno disco de prata com uma gema colorida no centro."
+042F|75|"Sim... sim. Esses são Filari."
+042F|76|"Isso é tanto quanto a tempestade levou de mim..."
+042F|77|@Então essas devem ser as moedas dele, Avatar!@
+042F|78|"Aceitarei teu dinheiro se quiseres comprar alguma coisa."
+042F|79|"Se vieres à minha loja quando eu estiver aberto, terei prazer em te vender algo, 
+042F|81|"É claro que Keth não voltou! Ele teria vindo ver Alyssand no instante em que pusesse os pés em terra." *"Ninguém mais o viu nem a seus tripulantes desde uma daquelas tempestades."
+042F|82|"Ah, sim! Devias assistir a uma dessas tempestades qualquer hora. Os relâmpagos são de todas as cores..." *"Claro que, se te afastares demais para assistir, podes não gostar tanto."
+042F|83|"Resultados? Resultados de quê? Do que estávamos falando..." *"Agora me lembrei! As tempestades! Há duas razões pelas quais essas tempestades são divertidas de ver."
+042F|84|duas razões
+042F|85|"Às vezes dá um CLARÃO!, e algo que estava bem na tua frente desaparece."
+042F|86|"Mas às vezes dá um CLARÃO!, e algo que estavas olhando vira uma grande abóbora laranja."
+042F|87|"Gosto mais da última... É divertido adivinhar o que haverá lá depois do clarão."
+042F|88|@Parece que ele tem um senso de humor igual ao teu, Iolo!@
+042F|89|@Este homem é bem jovial!@
+042F|90|"É uma visão tão incrível. Ho ho hi!"
+042F|91|@Não tem muita graça se o que foi atingido era uma pessoa!@
+042F|92|"Por que irias querer falar deles? As tempestades são muito mais divertidas..."
+042F|93|@Não temos tempo para isso!@
+042F|94|"Ah, está bem! Não fiques irritado!"
+042F|95|"Não precisas fechar a cara assim. Todo mundo anda tão sério hoje em dia! Não faz bem, sabes." *"Os goblins são grandes, maus e odiosos. Preferem comer humanos e tornam perigoso viajar. Mas eu nunca viajo desde que levaram meu filho, Freli..."
+042F|97|inseguro
+042F|98|"Nada é seguro... Nem mesmo a vida. Perdi minha querida Elissia depois do parto..."
+042F|99|amigos estão
+042F|100|amigo está
+042F|101|@Se pudesses voltar ao assunto em questão, 
+042F|102|Delin, ficaríamos muito gratos.@
+042F|103|@Temo que meu grupo esteja ficando um pouco impaciente.@
+042F|104|"Divaguei de novo, não foi? O que eu estava dizendo...?" *"Os goblins mataram nosso curandeiro, e agora temos de nos contentar com uma horticultora. Imagina só! E, claro, os goblins atacaram a Torre de Fawn."
+042F|105|Torre de Fawn
+042F|106|horticultora
+042F|107|curandeiro
+042F|108|"Oh, ela era uma verdadeira beleza, digo-te! Cabelos dourados macios e os olhos mais brilhantes que já viste." *"Embora viesse de Moonshade, ninguém tinha motivo para temê-la. Ela não tinha uma gota de magia..."
+042F|109|"Além do sorriso dela."
+042F|110|"Nosso amigo Iolo partilha da tua dor, milorde. A esposa dele está perdida em algum lugar destas terras."
+042F|111|"Para teu bem, espero que ela esteja viva, forasteiro Iolo."
+042F|112|"Se Gwenno estivesse perdida para mim para sempre, talvez eu também ficasse um pouco confuso."
+042F|113|"Condolências a ti, Delin, e desculpas se fomos insensíveis."
+042F|114|"Dizem que logo vou me sentir melhor..."
+042F|115|"Mas não acredito nisso."
+042F|116|"O nome dele era, ah... Seth, creio. Bom curandeiro, mas tinha um gênio ruim." *"Tenho certeza de que os goblins acharam ele uma refeição amarga. Ha!"
+042F|118|"Seth? Oh, o curandeiro! Tu também o conhecias?" *"Sempre insistia em sair para colher ervas sozinho... Foi o que acabou matando-o. Não aceitava levar guardas consigo, nem depois que os ataques dos goblins aumentaram."
+042F|119|"Eu disse algo sobre uma horticultora? Pensei que estivéssemos falando de curandeiros..." *"Quando Seth foi morto, Delphynia tomou seu lugar. Não conseguimos obter um substituto de lugar nenhum por causa das tempestades."
+042F|121|"Delphynia é uma ótima horticultora, sem dúvida. Mas teve pouca ou nenhuma formação como curandeira."
+042F|122|"E não parece certo ter uma mulher como curandeira. As mulheres deviam ocupar-se com os deleites da vida, não com as tristezas."
+042F|123|"Mas tu já sabes tudo sobre a traição dos goblins, sendo um lanceiro e tudo."
+042F|124|"Todos estão tão aliviados por teus bravos companheiros lanceiros terem retomado a Torre de Pomdirgun. Mas não entendem que é só questão de tempo até morrermos... Contudo, admito que quase qualquer morte seria melhor do que virar jantar de goblin."
+042F|125|"Todos estão tão preocupados, agora que Pomdirgun tomou a Torre dos teus companheiros lanceiros. Mas não entendem que é só questão de tempo até morrermos... Mas pretendo tentar a sorte com as tempestades, em vez de virar jantar de goblin."
+042F|126|"Todos estão tão aliviados por a Torre ter sido retomada de Pomdirgun. Mas não entendem que é só questão de tempo até morrermos... Contudo, admito que quase qualquer morte seria melhor do que virar jantar de goblin."
+042F|127|"Todos estão tão preocupados, agora que Pomdirgun domina a Torre." ~"Mas não entendem que é só questão de tempo até morrermos... Mas pretendo tentar a sorte com as tempestades, em vez de virar jantar de goblin."
+042F|129|"Tenho certeza de que Pomdirgun ficaria muito decepcionado ao saber que não o conheces. Ele se esforçou muito para garantir que nós em Fawn saibamos o nome do líder goblin que vai nos pôr de joelhos..."
+042F|130|"...Ou dentro do caldeirão dele."
+042F|131|"Freli... Disseste Freli? Tu o viste? Não o vejo desde que o Magister o levou embora." *"Eu daria tudo para poder vê-lo de novo, ou ter alguma notícia dele. Elissia morreu ao trazê-lo a este mundo... Ele é tudo que me resta para lembrar dela, fora Alyssand, é claro. Mas Freli puxou mais à mãe."
+042F|132|Magister
+042F|133|"O Magister vem como um ladrão na noite, para testar as crianças da terra em busca de talento mágico. Se descobre uma Criança Maga, o Magister rouba a criança."
+042F|134|"Assim como roubou meu pequeno Freli..."
+042F|135|"Tu não trabalhas para o Magister, trabalhas?"
+042F|136|"Não tens motivo para me espionar! Não vi nem tive notícias do meu filho desde que partiu daqui! Não sou responsável por nada que ele possa ter feito!" *"Dize ao teu patrão que ele levou Freli, que ele seja responsável!"
+042F|137|@Não me espiones!@
+042F|138|"Ótimo! Porque o Magister não tem direito algum de me espionar."
+042F|139|"Não tive contato algum com Freli desde que foi levado embora. Nenhum mortal pode vencer uma luta contra feiticeiros..."
+042F|140|"Moonshade é de onde minha esposa veio... Ela era a mais paciente das mulheres." *"Moonshade é governada por Magos. Para eles, se não és um Mago, não és nada. Os Magos não derramaram lágrimas quando minha Elissia deixou a cidade. Ela não era nada aos olhos deles... Mas era tudo aos meus."
+042F|141|"Morcegos? Que morcegos?"
+042F|142|@Não morcegos! B-A-T-L-I-N!@
+042F|143|"Não precisa gritar. Não sou surdo."
+042F|144|"Batlin... ah, lembro que ele veio aqui perguntando sobre algum tipo de escultura de pedra ou coisa assim. Pedra negra..."
+042F|145|"Disse-lhe que sou um simples mercador. Não trabalho com tais luxos. Mandei-o para Monitor. Há um escultor lá."
+042F|147|"E as pessoas me acusam de ser esquecido! És um Cavaleiro, e me perguntas sobre Monitor?"
+042F|148|"Monitor fica ao sul de nós, 
+042F|149|, na costa. Os soldados deles, os lanceiros, atuam como guardas das estradas, e como salteadores para os cofres de Monitor..."
+042F|150|salteadores
+042F|151|"Sim, salteadores! Cobram de cada viajante e mercador que quiser usar a estrada que vigiam!" *"Uma quantia exorbitante vai para Monitor todo ano, tenho certeza. E ainda temos de alimentá-los em sua Torre, e oferecer nossas mercadorias com desconto!"
+042F|152|"Uma carta de Freli! Oh, que alegria!"
+042F|153|"Deixa-me vê-la! Alyssand tem de saber disto."
+042F|154|"Estou aqui, pai! Dize-me como está Freli. Ele se tornou um Mago?"
+042F|155|"Um momento, um momento... Vai levar um instante. A letra dele é horrível!"
+042F|156|"Oh, por este bom trabalho, 
+042F|157|, deves receber uma recompensa!"
+042F|158|"Deixa-me ver... ah, sim! Que tal um desconto em qualquer coisa na loja? Sim, sim... metade do meu preço normal -- mas só desta vez!"
+042F|159|"Estás zombando de mim, forasteiro! Não vejo carta nenhuma."
+042F|160|@Fora daqui, vós!@
+042F|161|@Obrigado pela tua ajuda!@
+042F|162|@Volta sempre que quiseres!@
+0430|1|@Um momento, por favor.@
+0430|2|@A teu serviço, 
+0430|4|"Vai-te! Não desejo ser vista contigo! Tu te associas a criminosos e blasfemos."
+0430|5|@Deixa-me em paz!@
+0430|6|"Sou Delphynia, horticultora e curandeira. Dize o que queres ou segue teu caminho. Não lido com idiotas e canalhas."
+0430|7|"Sou Delphynia, horticultora e curandeira. Bem-vindo, nobre lanceiro. Tua presença me honra."
+0430|8|"Sou Delphynia, horticultora e curandeira. Em que posso ser útil, 
+0430|10|"É sempre um prazer ver-te, Avatar. Em que posso ser-te útil?"
+0430|11|adeus
+0430|12|comprar
+0430|13|tempestades
+0430|14|curandeiro
+0430|15|goblins
+0430|16|aparato
+0430|17|pedra-pomes
+0430|18|ovo azul
+0430|19|pedra brilhante
+0430|20|carta
+0430|21|folhas de Varo
+0430|22|Iolo, o Louco
+0430|23|"Quem dera nunca mais ouvir falar dessas criaturas horríveis! É por causa delas que agora sou a curandeira de Fawn, embora não tenha formação adequada." *"A sombra de Pomdirgun lançou uma praga sobre toda esta terra!"
+0430|25|"Sou horticultora de ofício. O pouco que sei de ervas me trouxe uma responsabilidade que eu não queria. Amaldiçoo o dia em que Seth recusou escolta de guardas para colher suas ervas!"
+0430|26|"Desejas cura?"
+0430|27|"Detesto dizer isto, mas fico aliviada em ouvir isso!"
+0430|29|"Seth era dois anos mais velho que os céus, e teimoso em seus hábitos, sem dúvida. Mas era um bom curandeiro. Recusou escolta de guardas para colher suas ervas. Disse a Jorvin que os guardas pisoteavam as plantas que ele queria colher."
+0430|30|"Mas acho que ele simplesmente queria poder escapar sozinho por um tempo. Não tens ideia de quão pouco tempo sobra quando se vive à disposição de todo mundo com algum mal imaginário!"
+0430|32|"Jorvin é o Capitão da Guarda. Foi ele quem saiu à procura de Seth perto do crepúsculo quando o velho não voltou à cidade." *"Jorvin encontrou sinais de que os goblins tinham levado Seth e liderou a perseguição. Mas era tarde demais. Quando os guardas alcançaram os monstros imundos, Seth já estava sendo preparado para a próxima refeição deles!"
+0430|33|"Iiieeee! Esse próprio nome me dá calafrios na espinha! Pomdirgun uniu todos os goblins como sua arma. Ele nunca vai parar até nos expulsar a todos desta terra... Ou nos devorar até a última criança." *"Ele é um demônio atraído para destruir nossa Beleza!"
+0430|34|"Minha única esperança é que agora que a conspiração de Kylista e Voldin foi exposta, a maldição que pesa sobre esta terra possa ser erguida."
+0430|35|"Pode uma Cidade erguida sobre o conceito da Beleza Pura permanecer amaldiçoada? Espero que não..."
+0430|36|"Que imundície anda por esta terra! Ter recebido um dos arautos da ruína de Fawn mancha minha Beleza! Até os céus atacam para queimar a verdade vil que guardo no meu coração!"
+0430|37|verdade vil
+0430|38|arautos
+0430|39|"Quando aqueles marinheiros -- aqueles falsos profetas -- desembarcaram pela primeira vez em nossas costas, dois deles vieram me procurar. Um era uma espécie de mago que veio atrás dos reagentes que cultivo."
+0430|40|"O outro... como sabes, era Ruggs."
+0430|41|mago
+0430|42|falsos profetas
+0430|43|"O outro... Era um ladrão com um rosto que ninguém poderia amar. Ele roubou meu coração!"
+0430|44|ladrão
+0430|45|"Mas agora estou tão confusa... Foi Kylista quem nos disse que a Irmandade era falsa, mas agora ela é acusada de heresia..."
+0430|46|"E a Irmandade foi novamente admitida abertamente na cidade! Não sei o que pensar."
+0430|47|"É assim que a Sacerdotisa da Beleza os chama. Eles falam de algo chamado Irmandade, e afirmam que isso tornará nossas vidas completas."
+0430|48|"Todos sabem que o caminho verdadeiro segue pela trilha da Beleza. Ao buscar a Beleza, atraímos todas as coisas boas para nós." *"Amaldiçoo o dia em que o vi pela primeira vez!"
+0430|49|Irmandade
+0430|50|"Não posso te dizer nada. Nada! Eu não ouviria tal blasfêmia. Já basta que um deles tenha me enfeitiçado e roubado meu coração..."
+0430|51|"Acho que seu companheiro o chamou pelo nome de Batlin." *"Ele ficou decepcionado com o pouco que eu tinha a oferecer em termos de reagentes. Disse-lhe que procurasse Pothos em Moonshade para uma seleção melhor."
+0430|52|"Ele também perguntou sobre entalhes ou esculturas de pedra negra, não me lembro exatamente. Disse-lhe que perguntasse a Delin, que conhece artesãos em Monitor e Moonshade."
+0430|54|"O que desejas comprar?"
+0430|55|"Terei prazer em te vender vegetais ou reagentes quando eu estiver aberta, 
+0430|56|. Vem ao Salão dos Curandeiros ou à estufa durante o dia."
+0430|57|"Delin é o comerciante de artigos secos de Fawn, coitado. Desejei sorte a Batlin para discutir qualquer coisa com ele."
+0430|58|"Delin não anda bem desde que a esposa morreu no parto. A filha dele, Alyssand, sempre cuidou dele, embora ela mesma tenha seus próprios problemas agora."
+0430|60|"Não soubeste? Lady Yelinda recorre à jovem como sua principal conselheira!"
+0430|61|"Alyssand nunca esteve tão ocupada, nem tão sobrecarregada de preocupações. Trabalha até a exaustão, mas acho que está feliz."
+0430|62|"Alyssand sempre foi uma moça teimosa. Era de se esperar de alguém com as responsabilidades dela. Todos achávamos que Keth cuidaria dela, que a manteria sob controle. Mas então Keth se perdeu numa daquelas tempestades terríveis."
+0430|63|"Alyssand jurou que enquanto tivesse o anel dele ainda havia esperança de que ele voltasse. Quando o anel sumiu há pouco tempo, ela pareceu enlouquecer! Parece ter se juntado àqueles blasfemos e afirma que o Oráculo é uma farsa."
+0430|64|Oráculo
+0430|65|anel
+0430|66|"Não posso te dizer muito sobre ele. Temo que apenas passei os olhos nele... Mas o reconheceria se o visse de novo."
+0430|67|"Eu não juraria diante do Oráculo que este é mesmo o anel de Alyssand. Mas certamente se parece com ele..." *"Devias procurar Alyssand e perguntar a ela, para ter certeza."
+0430|68|"Não conheces o Oráculo de Fawn? O Oráculo é o instrumento da Beleza aqui em Serpent Isle. Ele recebe mensagens dos céus, que Kylista torna claras para que todos compreendam."
+0430|70|"Kylista é a Sacerdotisa da Beleza, toda honra a ela. É ela quem nos instrui a todos na verdade da Beleza, que recebe em revelações do Oráculo." *"Até Lady Yelinda honra a sabedoria de Kylista."
+0430|71|Lady Yelinda
+0430|72|"Lady Yelinda, honra a ela, é a governante de Fawn. É a mulher mais bela da cidade, a própria personificação da Beleza."
+0430|73|"Ladrão, sim, é o que ele é! O nome dele é Ruggs, e ele me enfeitiçou. Talvez seja algum tipo de mago, como seu companheiro." *"Ele roubou meu coração e não sei o que fazer."
+0430|74|"Devo confessar, sou a causa destas tempestades. Sei que sou. Tenho de viver com a verdade vil que guardo no fundo do coração." *"Estou apaixonada por um daqueles que trouxeram esta ruína sobre minha cidade! Embora eu não tenha abraçado as crenças dele, meu coração o abraçou." *"Sou tão culpada quanto Alyssand! Não entendo como ela suporta tamanha vergonha..."
+0430|75|"Isso é uma peça de equipamento de mago, 
+0430|77|"Dizes que não é teu? Hum... Então terás de perguntar em Moonshade para descobrir a quem pertence."
+0430|78|"O equipamento de cada Mago é diferente do de qualquer outro Mago... Tanto por orgulho quanto por qualquer outra coisa. Sinto muito não poder te ajudar mais."
+0430|79|"Parece ser uma peça de equipamento de mago, 
+0430|80|. Mas não posso ter certeza sem ver. Pelo que sei, pode ser um simples equipamento de destilaria."
+0430|81|"Poderias perguntar em Moonshade, para ver se algum dos Magos está sentindo falta de algum equipamento. Sinto muito não poder te ajudar mais."
+0430|82|"Ora, isso é pedra-pomes, 
+0430|83|. É muito incomum ver algo assim aqui em Fawn... Não há atividade vulcânica em lugar nenhum por perto."
+0430|84|"O único lugar de onde tal rocha poderia ter vindo, que eu saiba, é algum lugar além de Moonshade."
+0430|85|"Uma rocha acinzentada? Leve para a massa que tem?"
+0430|86|"Isso me parece pedra-pomes. O único lugar de onde tal rocha poderia ter vindo, que eu saiba, é algum lugar além de Moonshade... Onde há atividade vulcânica."
+0430|87|"Que cheiro pútrido!"
+0430|88|"Tira isso daqui imediatamente!"
+0430|89|@Leva isso embora!@
+0430|90|"Um ovo azul? Nunca ouvi falar de um ovo azul."
+0430|91|"Talvez possas tentar perguntar a alguém em Moonshade. Disseram-me que os Magos têm uma grande biblioteca na ilha deles, cheia de coisas incomuns."
+0430|92|"Não é nenhum reagente que eu conheça, 
+0430|93|. Mas é fascinante..."
+0430|94|"Tenho certeza de que é mágico, mas não sei como. E por algum motivo sinto que devo pedir que o leves embora daqui e esqueças que o vi..."
+0430|95|"Sinto muito não poder ajudar mais."
+0430|96|"Não é nenhum reagente que eu conheça, 
+0430|97|. Mas parece fascinante..."
+0430|98|"Tenho certeza de que é mágico, se brilha e é frio o bastante para segurar. Mas nunca ouvi falar disso antes."
+0430|99|"Uma carta de Ruggs? Oh, preciso vê-la!"
+0430|100|"Estou à deriva! Estou partida até a alma e não sei o que fazer. Tens de me ajudar."
+0430|101|"Ruggs me falou muitas vezes do amor que sente por mim. Na verdade, seria mentira dizer que não me importo com ele. Mas ele é tão... deformado... tão feio, que não sei o que pensar."
+0430|102|"Tudo que me ensinaram diz que as feições de Ruggs são o sinal exterior do mal interior. Mas não consigo achar nenhum vestígio disso nele... Se isso está errado, o que mais pode ser falso?" *"Estou abalada até o âmago, mas não posso negar meu coração."
+0430|103|"Aceitarias levar uma carta de volta para Ruggs por mim?"
+0430|104|"Não há mais ninguém em quem eu possa confiar tal segredo." *"Se houver um jeito, algum dia irei até ele."
+0430|105|"Talvez seja melhor assim... Não sei como olhar para o rosto dele e não me perguntar se há algum mal escondido ali."
+0430|106|"Estás mentindo! Não vejo carta nenhuma!"
+0430|107|@Mentiroso!@
+0430|108|"Harnna não teria te mandado se não tivesses grande necessidade das folhas de Varo. Eu te ajudaria se pudesse. Mas minhas habilidades como curandeira são limitadas. Leva estas folhas de volta para Harnna depressa, antes que piore."
+0430|109|"Só podes ser curado permanentemente da tua infecção por uma pomada especial feita de folhas de Varo. Porém, não sei preparar a pomada eu mesma. Leva estas folhas de volta para Harnna em Monitor depressa, antes que piore. Ela é uma verdadeira curandeira e saberá te ajudar."
+0430|110|@Muito obrigado.@
+0430|111|@Anda na Beleza.@
+0431|1|@Um momento, senhor.@
+0431|2|@A teu serviço.@
+0431|3|"Ora, és o confidente da acusada de blasfêmia! Não posso ser visto falando contigo..."
+0431|4|@Fora daqui!@
+0431|5|"Ah, uma doce salvadora! Jamais um guerreiro ostentou rosto mais belo."
+0431|6|"Bem-vinda a Fawn, querida 
+0431|7|. Sou o Grande Capitão Garth, mas podes me chamar de Garth."
+0431|8|"Bem-vindo a Fawn, nobre lanceiro. Estamos honrados com tua presença." *"Sou o Grande Capitão Garth. Chama-me de Garth."
+0431|9|"Bem-vinda a Fawn, belíssima 
+0431|10|! Agora que estás aqui, podemos verdadeiramente dizer que esta é a cidade da Beleza."
+0431|11|"Sou o Grande Capitão Garth, mas podes me chamar de Garth."
+0431|12|"És uma visão bem-vinda, nobre 
+0431|13|." ~"Precisamos desesperadamente de mais guerreiros capazes nesta hora mais sombria de Fawn." *"Sou o Grande Capitão Garth. Chama-me de Garth."
+0431|14|"Agora posso descansar meus olhos cansados no teu belo rosto. És sempre uma visão bem-vinda, 
+0431|16|"Que bom ver-te, 
+0431|17|. Espero que estejas bem."
+0431|18|adeus
+0431|19|goblins
+0431|20|tempestades
+0431|21|"Sem dúvida, estas tempestades são antinaturais. Se não cessarem logo, Fawn perecerá!" ~"Nosso sustento já nos foi tomado." ~"E as mulheres choram pela perda daqueles que outrora navegavam em nossa frota. Não temos ideia do que foi feito deles."
+0431|22|frota
+0431|23|sustento
+0431|24|"Como podes ver, Fawn é construída sobre a água. Somos... ou éramos... pescadores de ofício."
+0431|25|"Era assim que alimentávamos nosso povo, e como comerciávamos com as outras cidades."
+0431|26|"Mas somos um povo resistente." ~"Vamos suportar estas tempestades malignas e reconstruir o que foi destruído."
+0431|27|"Talvez eu fale com Lady Yelinda de novo. Certamente ela precisa do meu conselho se esta cidade há de ser salva..."
+0431|28|"Lady Yelinda me encarregou da tarefa de encontrar um meio de sustentar o povo até que as tempestades passem."
+0431|29|Lady Yelinda
+0431|30|"Perdemos a maior parte dos nossos homens para o mar e as tempestades." ~"Não sabemos se se afogaram ou foram transformados."
+0431|31|"Que a Beleza conceda descanso às almas deles..."
+0431|32|"Agora Lady Yelinda me encarregou da tarefa de encontrar um meio de sustentar nosso povo até podermos reconstruir nossos navios." ~"Para dizer a verdade, não tenho muita esperança..."
+0431|33|"Lady Yelinda governa Fawn, auxiliada por Joth, Voldin e por mim." ~"Muitos dizem que ela é a mulher mais bela da cidade." ~"Outros, como Zulith, dizem que Kylista é mais bela."
+0431|34|"Agora que te vi, acho que estão todos errados." ~"És a beleza mais prodigiosa que já vi."
+0431|35|"Lady Yelinda é governante de Fawn, ao menos no nome." ~"Zulith vai e vem por ela, e a faz se sentir importante." *"Mas a verdade é que o poder real de Fawn está nas mãos de Joth, Voldin e Kylista."
+0431|40|"Ele é o mensageiro entre os Grandes Capitães e Lady Yelinda." ~"Cumpre ordens bem o bastante, se amaciares bastante o ego dele." *"Mas, se o menosprezares, cuidado!" ~"Ele tem os ouvidos tanto de Yelinda quanto de Kylista."
+0431|41|"Joth era um ótimo marinheiro, antes de seu ferimento. Mas não tem paciência para a política dos que vivem em terra." *"Ele faz o possível para defender os interesses da frota. Mas está claro que seu coração ainda está no mar."
+0431|42|"Sem o apoio dele no Conselho, fico travado contra Voldin e tenho de ceder à antiguidade dele." ~"Se Joth despertasse para a vida como ela é, Fawn estaria em situação muito melhor."
+0431|43|ferimento
+0431|44|"Antes de uma daquelas tempestades anômalas cair, havia um belo farol perto da cidade para guiar a frota de volta à noite." ~"Durante uma tempestade muito forte, sua luz se apagou e os marinheiros não conseguiam enxergar o caminho de volta às docas."
+0431|45|"Joth ordenou que seu navio ficasse perto dos baixios e ateou fogo às velas para que o resto da frota encontrasse a entrada." ~"Todos os navios atracaram em segurança naquela noite, exceto o dele."
+0431|46|"Uma mudança súbita do vento jogou o navio dele contra o fundo e ele ficou preso no cordame."
+0431|47|"Os curandeiros dizem que as costas dele nunca mais serão as mesmas. Ele nunca mais poderá voltar ao mar."
+0431|48|farol
+0431|49|"O ânimo pareceu abandonar os marinheiros quando as tempestades trocaram nosso farol por um prédio assombrado." ~"Eles acreditaram que era um mau presságio..." *"Tinham razão."
+0431|50|prédio assombrado
+0431|51|"Joth liderou um grupo de marinheiros e guardas para verificar o que aconteceu ao farol." ~"Suspeitávamos de alguma armadilha dos goblins, para nos atrair para fora da cidade."
+0431|52|"O grupo voltou pálido e abalado. Tudo que conseguiram nos dizer foi que o farol tinha sumido." ~"No lugar dele havia um estranho prédio assombrado!"
+0431|53|"Não sei mais do que isso. Preciso me ocupar tentando fornecer comida a Fawn."
+0431|54|"Voldin é o membro mais antigo dos Grandes Capitães." ~"É um homem muito ambicioso, de opiniões fortes e sem grande apreço pelos nossos capitães de pesca."
+0431|55|capitães de pesca
+0431|56|opiniões
+0431|57|"Direi apenas que as ideias de Voldin são muito antiquadas, 
+0431|58|." ~"Ele acredita firmemente na santidade da Beleza e na proteção de todas as coisas belas."
+0431|59|"Voldin tem uma opinião muito limitada da inteligência de uma mulher." ~"Ele não acredita que elas sejam capazes de tomar decisões mais difíceis do que escolher o que vestir pela manhã." *"Temo que Lady Yelinda se deixe levar com facilidade demais pelos desejos de Voldin."
+0431|60|"Voldin sempre foi um valentão -- desde seus dias de guarda até seus dias de capitão no mar." ~"Poucos marinheiros aceitavam servir sob ele por muito tempo."
+0431|61|"Quando abriu a vaga no Conselho, suplicaram a Lady Yelinda que nomeasse Voldin para o cargo. Disseram-lhe que era para honrar seus anos de serviço." ~"Mas Voldin sabe, como sabe qualquer outro marinheiro, que foi para tirá-lo do mar." *"Isso foi um erro maior do que qualquer um poderia prever."
+0431|62|"Kylista é a Sacerdotisa da Beleza." ~"Ela preside sobre o Oráculo e assegura que Fawn siga os preceitos da Beleza." *"É dever dela aconselhar Lady Yelinda em assuntos espirituais."
+0431|63|"Kylista é a Sacerdotisa da Beleza." ~"É uma mulher muito ambiciosa que não hesita em usar seus encantos femininos ou as palavras do Oráculo para conseguir o que quer."
+0431|64|"Kylista mantém Zulith sob seu domínio, eu sei." ~"Acho que ela procura usar Voldin para ganhar poder próprio. Mas Voldin pensa em usá-la como seu próprio peão." ~"É um jogo monumental, e temo que Fawn seja o prêmio."
+0431|65|Oráculo
+0431|66|"O Oráculo é um estranho engenho mágico construído há muito tempo como instrumento da verdade." *"Mas ultimamente suas revelações tornaram-se ecos de Kylista e Voldin." ~"Não sei como conseguem isso, mas tenho certeza de que suas tramas não têm nada de divino."
+0431|67|revelações
+0431|68|"Quando eu era rapaz, o Oráculo era chamado para resolver disputas e revelar a verdade." ~"Agora ele decreta casamentos baseados mais em riqueza e poder do que em amor." ~"O Oráculo tornou-se uma ferramenta política, e não faço ideia de como."
+0431|69|"Depois que o farol se perdeu, a frota só navegava durante as horas de luz do dia. Não havia outra escolha." ~"Mas as tempestades pareciam atraídas pela água. Levaram os navios também, um por um."
+0431|70|navios
+0431|71|"Alguns sabemos que se perderam no mar... transformados sabe-se lá em quê." ~"Os outros podem ter sido transportados para as montanhas geladas, pelo que sei. Nenhum foi visto novamente."
+0431|72|"Combatemos goblins desde a fundação de Fawn." ~"Expulsamos essas criaturas selvagens desta região quando nos estabelecemos aqui." *"Por causa de sua covardia inata, sempre conseguimos enxotá-los com facilidade. Até que Pomdirgun os reuniu sob sua liderança."
+0431|74|"Pomdirgun é muito mais astuto do que goblins comuns. Ele ataca Fawn sem trégua há quase um ano."
+0431|75|"Seus ataques têm ficado mais ousados ultimamente."
+0431|76|ataques
+0431|77|"Sem Pomdirgun os liderando, os goblins nunca teriam tido coragem de tomar a torre dos lanceiros."
+0431|78|"E ele foi responsável pela morte de Seth, o curandeiro de Fawn."
+0431|79|"Delphynia é tudo que temos agora."
+0431|81|"Delphynia é horticultora." ~"Seu conhecimento de ervas fez dela a única escolha lógica como curandeira quando Seth foi morto."
+0431|82|"Ela parece mais feliz ultimamente, desde que a Senhora permitiu que a escória da Irmandade voltasse à cidade."
+0431|83|"Como ela consegue suportar aquele sujeito Ruggs? Ele é medonho de doer..."
+0431|84|"Delphynia tem sido uma mulher triste desde que Kylista arranjou o exílio dos marinheiros da Irmandade da cidade." ~"Ela não consegue decidir se está contente por Ruggs ter partido, ou não. Pobre mulher."
+0431|86|marujos da Irmandade
+0431|87|"Eles chegaram navegando faz um bom tempo. Nunca tínhamos visto nada parecido com o navio deles antes." ~"Então um deles mostrou-se um líder carismático que falava com eloquência de uma nova crença chamada Irmandade." ~"Isso atraiu muita gente, especialmente as mulheres."
+0431|88|"Kylista ficou furiosa, eu te garanto." ~"Então ela culpou os forasteiros pelas tempestades e mandou bani-los da cidade. Ainda faz todo mundo pagar penitência por suas transgressões contra a Beleza." ~"Ela diz que as tempestades não vão parar até os céus serem aplacados. Não acho que ela saiba quando -- ou se -- vão parar."
+0431|89|"Ruggs é um dos marinheiros da Irmandade." ~"É um bom homem que acha que foi Delphynia quem pôs as estrelas no céu." ~"O único problema é que ele é pavorosamente feio." *"Ruggs seria capaz de azedar o leite com aquela cara! Mas é um homem gentil."
+0431|90|@Foste muito gentil.@
+0431|91|@Foi um prazer.@
+0432|1|@Saudações, bom senhor.@
+0432|2|@Saudações, 
+0432|4|"Boas-vindas a Fawn. Sou o Grande Capitão Joth. Podes me chamar de Joth." *"É sempre um prazer conhecer um lanceiro."
+0432|5|"Não me lembro de te ver por aqui... Sou o Grande Capitão Joth. Podes me chamar de Joth." *"Boas-vindas a Fawn, 
+0432|7|"Bom te ver de novo."
+0432|8|adeus
+0432|9|goblins
+0432|10|tempestades
+0432|11|"Foi uma tempestade que encalhou meu navio e me tirou do mar! Faz sentido que essas tempestades demoníacas sejam o fim de todos nós." *"Levaram todos os meus velhos amigos -- arrancaram uns direto da água ou afogaram outros no fundo. Nunca pensei que viveria pra ver o dia em que a frota de Fawn seria destruída."
+0432|12|frota
+0432|13|amigos
+0432|14|encalhou
+0432|15|"Faz um punhado de anos, e meu corpo lembra como se fosse ontem. Fiquei preso num emaranhado de cabos quando meu navio foi jogado nos baixios."
+0432|16|"Seth, o curandeiro, me remendou direito, mas ali foi o fim dos meus dias no mar."
+0432|17|"Minha vida não foi a mesma desde então. Como sinto falta do mar!"
+0432|18|"Nunca sonhei que um velho lobo do mar como eu acabaria os dias no Conselho dos Grandes Capitães."
+0432|19|Conselho de Capitães
+0432|21|"Seth também se foi. Só que os goblins pegaram ele. Botaram ele nos panelões deles, botaram sim." *"Aonde este mundo vai parar, eu te pergunto? Se não são monstros vis, é a própria Natureza que se voltou contra nós."
+0432|22|própria Natureza
+0432|23|"Dá pra ver que não és marinheiro... A chuva são as lágrimas da Natureza. E o vento, esse é o sopro da Natureza. Sempre que há uma tempestade brava, é a ira da Natureza." *"Aposto que ela anda furiosa pra valer agora."
+0432|24|"Pois é. São os Grandes Capitães que aconselham Lady Yelinda nos assuntos do comércio e da frota. Coisas pelas quais alguns acham que as mulheres não têm interesse." *"Os Grandes Capitães somos eu mesmo, Garth e Voldin."
+0432|27|Lady Yelinda
+0432|28|"Ela é a governante de Fawn. É Lady Yelinda quem recebe e cumprimenta todo mundo que quer comerciar com Fawn. E Lady Yelinda é quem faz os decretos oficiais, as leis e tudo o mais. Depois de se aconselhar conosco, é claro. Ha."
+0432|29|"Garth não passa de um moço verde com paixão pelas damas. Nunca esteve no mar, que eu saiba. Grande Capitão coisa nenhuma." *"Mas a família dele tem dinheiro e bastante tino pro comércio. Dava pra ter alguém pior no conselho, eu acho. Podiam botar o pobre e bêbado do velho Olon no lugar. Ha."
+0432|31|"Olon era um dos melhores pescadores que tínhamos, até o dia em que viu o navio dele afundar." *"Foi durante uma dessas tempestades esquisitas, e Olon tinha perdido a hora de zarpar. Ele ia remar até o navio quando caiu aquele raio maluco. De repente, não era mais navio. Era uma carroça de grãos. Toda a tripulação se afogou, e Olon acha que é um homem amaldiçoado."
+0432|32|"Se me perguntasses, eu diria que estamos todos condenados, então por que não afogar as mágoas no fundo de um copo de cerveja? Mas ninguém perguntou nada pro velho Joth, então sigo cuidando da minha vida."
+0432|33|"Já Voldin foi capitão, sim senhor. E guarda também, ainda por cima. Ele gosta de mandar nas coisas... estar no comando." *"Acho que era natural que acabasse no Conselho. Agora ele tem a Garth e a mim pra intimidar, e Zulith e Kylista às ordens dele."
+0432|36|"Procura um clarão verde-berrante... esse seria Zulith nas vestes vistosas de Chanceler." *"Se estufa todo como se fosse importante, levando recados do palácio pros Grandes Capitães. Mas todo mundo ri bem baixinho por trás das mangas. Zulith é um homenzinho vingativo, e é bom tomares cuidado perto dele."
+0432|37|"Agora estás falando da outra ponta da coleira de Zulith. Kylista é a Sacerdotisa da Beleza, mas -- aqui entre nós -- acho que ela preferiria ser chamada de Lady Kylista, se não te importas." *"Ela faz um belo espetáculo no Oráculo, sem dúvida, invocando aquelas revelações."
+0432|38|"E que bela companhia entre os lençóis ela é! Kylista com certeza conhece os segredos de usar a Beleza pra conseguir o que quer. Se não for diante do Oráculo invocando revelações, é na alcova de um homem."
+0432|39|"Kylista é a Sacerdotisa da Beleza, mas -- aqui entre nós -- acho que ela preferiria ser chamada de Lady Kylista, se não te importas. Ela segura firme a coleira de Zulith, isso é certo."
+0432|40|revelações
+0432|41|Oráculo
+0432|42|"É uma maravilha de se ver, não te enganes. Uma verdadeira coisa mágica. Costumava juntar uma multidão, antes das tempestades ficarem tão ruins." *"Bonito de olhar, com certeza."
+0432|43|"Direto dos céus, a ouvir Kylista falar disso. Nunca achei muita serventia nisso eu mesmo. Um pescador não vê muita beleza lá fora puxando rede o dia inteiro."
+0432|44|"Bons marinheiros, todos eles. Pescadores e capitães igualmente. Essas tempestades malditas tiraram todo homem bom das praias de Fawn e me deixaram sozinho com esses rastejantes de terra firme." *"Dá até vontade num homem de caminhar mar adentro na maré alta..."
+0432|45|"Fawn costumava pescar peixe bastante pra nós e pras outras cidades também. Agora não sobrou nada além de uns barquinhos velhos a remo.
+0432|46|"E não tem ninguém corajoso o bastante nem pra navegar nos barquinhos! Não com essas tempestades..."
+0432|47|"E o pior: Lady Yelinda me diz que eu é que vou ficar encarregado das restaurações!"
+0432|48|restaurações
+0432|49|"Restaurações ela chama! Como se houvesse algo pra restaurar! Mas desenhei os relatórios e os planos, eu fiz. Conforme ordenado."
+0432|50|"Mas me dize, se puderes, como Fawn vai construir navios quando a maioria dos carpinteiros navais se afogou? Ou me dize como vamos arrumar madeira pra construir se essas tempestades nos fazem correr feito coelhos pra toca?"
+0432|51|"E Voldin fica sentado segurando o dinheiro, me dizendo que é arriscado começar a construir. Como se eu tivesse lastro no lugar do cérebro! Mas ele não tem que prestar contas a Lady Yelinda. Eu tenho!"
+0432|52|"Os goblins sempre foram como pulgas infestando este canto da terra. A gente pisava firme neles, e eles rastejavam de volta pra qualquer buraco de onde saíram." *"Mas desde que apareceu esse bruto do Pomdirgun, não tem havido jeito de empurrá-los pra trás."
+0432|54|"Pomdirgun é maior do que a maioria dos goblins. Com certeza mais cruel, senão nunca teria posto todos esses brutos sob o comando dele. Estou quase disposto a acreditar que ele é meio-demônio, como alguns dizem."
+0432|55|demônio
+0432|56|"Há ruínas demoníacas por toda esta terra. Não podes deixar de notá-las -- são todas cobertas de serpentes de aparência maligna." *"Alguns dizem que os demônios ainda estão aqui. Dizem que o homem civilizado os expulsou pro subterrâneo quando nos estabelecemos aqui." ~"Nunca vi nenhum. Nem ia querer ver."
+0432|57|@Adeus!@
+0432|58|@Olho vivo no tempo!@
+0433|1|@Maldita tecelã!@
+0433|2|@Tem paciência.@
+0433|3|@Carcereiro!@
+0433|4|@Preciso de mais comida!@
+0433|5|@Maldição, 
+0433|7|@Garth vai me salvar...@
+0433|8|@Cala-te, Sacerdotisa!@
+0433|9|@Dá-me prazer, Kylista!@
+0433|10|@Nossa hora há de chegar...@
+0433|11|@Salve, criminoso!@
+0433|12|@Tu não!@
+0433|13|@Um momento do teu tempo, senhor.@
+0433|14|@A teu serviço, 
+0433|16|"Então vieste sentir pena de mim, hein, 
+0433|17|? Pois bem, ainda não acabei!"
+0433|18|ainda não acabei
+0433|20|falso Oráculo
+0433|21|"Ousas confrontar-me? Tu, que trouxeste a blasfema até Lady Yelinda!"
+0433|22|@Poupa-me da tua presença!@
+0433|23|"Outra das lanceiras de Monitor, pelo que vejo. Estranho que incentivem mulheres a se desfigurarem." *"Sou o Grande Capitão Voldin."
+0433|24|"Bem-vindo, bom lanceiro. Tua presença nos honra." *"Sou o Grande Capitão Voldin."
+0433|25|"Tua Beleza nos enriquece. Bem-vinda a Fawn, 
+0433|26|." *"Sou o Grande Capitão Voldin."
+0433|27|"É um prazer conhecer-te. Sou o Grande Capitão Voldin." *"Fawn precisa desesperadamente de mais homens para ajudar a manter os goblins afastados."
+0433|28|"Em que posso ser útil desta vez, 
+0433|30|goblins
+0433|31|tempestades
+0433|32|adeus
+0433|33|"O Oráculo sempre foi uma fraude! Não compreendes?"
+0433|34|"Mesmo em nossa antiga terra natal, a Estátua da Beleza era controlada pelos Grandes Capitães. Ela dizia o que mandávamos dizer."
+0433|35|Por quê?
+0433|36|fraude
+0433|37|"Durante séculos, as mulheres da nossa cultura acreditaram ser divinas. Mas os homens governavam em segredo, por meio das revelações emitidas pelo Oráculo."
+0433|38|"Destruíste uma grande tradição, forasteiro! Foi glorioso, enquanto durou..."
+0433|39|"Não compreenderias..."
+0433|40|"Aprende com nossa experiência, 
+0433|41|! As mulheres são facilmente controladas pela vaidade. Dize-lhes que são superiores -- e então manipula-as. Esse é o segredo!"
+0433|42|"As fêmeas da nossa raça são extremamente obstinadas, mas lhes falta bom senso. Sem homens para dominá-las, arruinariam tudo."
+0433|43|"Ela era apenas nosso peão -- uma coisa bonita, esperta de um jeito limitado, mas sempre nossa ferramenta."
+0433|44|"Fecha essa matraca, Voldin, ou te arranco os olhos!"
+0433|45|"Que ameaça esperta, garota! Não percebes que vives ao meu bel-prazer?"
+0433|46|"Não temas -- enquanto as noites continuarem frias, terei serventia para ti..."
+0433|47|"Certamente não pensas que Leon, o Pregador, e Alyssand, a Tecelã, venceram? Não têm força para governar."
+0433|48|"Dá-lhes tempo. Talvez três luas. E então o povo clamará pelos velhos costumes, e se lembrará de Voldin em sua cela de prisão."
+0433|49|"Então governarei como sempre mereci, como Rei de Fawn!"
+0433|50|"As tempestades são uma consequência lamentável de incorrer no desagrado dos céus. Tenho certeza de que nosso castigo terminará logo se seguirmos a verdade da Beleza."
+0433|51|verdade da Beleza
+0433|52|desagrado dos céus
+0433|53|"Por uma bondade mal orientada, permitimos que infiéis entrassem em nossa cidade. Espalharam seu contágio, corrompendo muitos do nosso povo com seus caminhos errados. Isso desagradou aos céus. As tempestades foram claramente enviadas para nos punir."
+0433|54|caminhos errados
+0433|55|infiéis
+0433|56|"Os marinheiros acampados fora da cidade são infiéis. Não seguem o caminho da Beleza." *"Vieram à nossa cidade afirmando ser de Britannia, que -- como qualquer marinheiro sabe -- é pura ficção. A Sacerdotisa fez bem em remover sua desonestidade feia do nosso meio."
+0433|57|Sacerdotisa
+0433|58|"Kylista é a Sacerdotisa da Beleza. Ela recebe a sabedoria do Oráculo e a interpreta para aqueles de nós que não conseguem entender as palavras dos céus." *"Kylista tentou nos dissuadir de permitir a entrada daquele falso profeta na cidade. Agora pagamos por nossa tolice."
+0433|59|Oráculo
+0433|60|"O Oráculo é um instrumento dos céus. Suas palavras são revelações divinas para os que seguem a verdade da Beleza."
+0433|61|revelações
+0433|62|"Ainda não ouviste uma revelação do Oráculo?"
+0433|63|"Então sabes que são palavras destinadas a iluminar e guiar nossas vidas rumo à Beleza."
+0433|64|"Deverias ir ao Templo. A julgar pela hora, haverá outra revelação em breve." *"Tenho certeza de que acharás uma experiência esclarecedora."
+0433|65|"Há um entre eles, Leon, que prega algo que chamam de Irmandade. Embora admita que é um orador poderoso, é claramente um tolo iludido." *"Quem em sã consciência acreditaria que o mundo poderia ser mudado por visões tão simplistas?"
+0433|66|visões simplistas
+0433|67|"Perdoa-me, 
+0433|68|. Não pretendia entrar numa discussão filosófica. Tua Beleza me distraiu, devo confessar."
+0433|69|"Que homem poderia honestamente esperar que o vizinho que cobiça tua terra não fizesse tudo que fosse possível para tomá-la?" *"Confiarias tu, como uma mulher ingênua, que tal vizinho agisse em União contigo, e trabalhasse para se tornar Digno de possuir tua terra?"
+0433|70|"Então estás destinado a uma vida sombria, meu amigo. Pois o mundo é o que fazes dele. Só podes conquistar aquilo que tomares."
+0433|71|"Claro que não! És um homem do mundo. Sabes que só podes conquistar aquilo que tomares."
+0433|72|"Todos são atraídos por aquilo que é belo. Portanto, se nos esforçarmos para honrar e proteger todas as coisas belas, nossas vidas serão plenas." *"Todas as pessoas boas e honestas são Belas."
+0433|73|"Por favor, transmite os agradecimentos de Fawn a teus colegas lanceiros que retomaram a torre de Pomdirgun e dos goblins. Foi um feito dos mais nobres, e Monitor tem a gratidão de Lady Yelinda."
+0433|74|"Tens os agradecimentos de Fawn, nobre lanceiro. Lady Yelinda estava bastante aflita até retomares a torre de Pomdirgun e dos goblins."
+0433|75|"Sem querer diminuir tua destreza, 
+0433|76|, mas deverias permanecer aqui em segurança com Lady Yelinda. Deixa a retomada da torre para teus companheiros homens maiores." *"A batalha provavelmente será mais feroz do que imaginas, com Pomdirgun os instigando."
+0433|77|"Sentir-me-ei mais seguro sabendo que estarás entre os combatentes que buscam recuperar nossa torre. Com Pomdirgun os instigando, a batalha provavelmente será bem feroz." *"Queria que não fosse meu dever proteger Lady Yelinda. Eu me juntaria a ti no combate se pudesse."
+0433|78|"Deverias ter permanecido na segurança da cidade, nobre 
+0433|79|. Os lanceiros foram expulsos da torre por Pomdirgun e suas hordas de goblins." *"Aconselhei Lady Yelinda a ordenar que os portões permaneçam fechados à noite até que a torre seja retomada."
+0433|80|"Chegaste bem a tempo de uma boa luta, valente 
+0433|81|! Pomdirgun e suas hordas de goblins precisam ser expulsos da torre dos lanceiros." *"Lady Yelinda ficará muito grata a todos que se juntarem ao combate."
+0433|83|Lady Yelinda
+0433|84|"Lady Yelinda é a mulher mais bela da cidade. Ela governa Fawn com o auxílio do Chanceler e do Conselho dos Grandes Capitães."
+0433|85|Conselho de Capitães
+0433|86|Chanceler
+0433|87|"O Chanceler é o principal assistente de Lady Yelinda. Ele transmite mensagens do Conselho para Sua Senhoria e faz proclamações públicas dos julgamentos de Lady Yelinda." *"Se quiseres levar um assunto a Sua Senhoria, deves falar primeiro com Zulith. Procura um homenzinho de vestes verde-vivo. Esse será o Chanceler."
+0433|88|"Os Grandes Capitães tiram grande parte do peso dos assuntos mundanos da agenda de Lady Yelinda. Garth, Joth e eu supervisionamos o comércio e a disposição das frotas."
+0433|89|frota
+0433|92|"Garth não passa de um rapaz. Jamais teria conseguido uma vaga no Conselho sem o dinheiro da família." *"Passa os dias correndo atrás de saias. O que até é bom, pois o mantém fora do caminho."
+0433|93|"Joth é um velho capitão de pesca que teve de ser removido à força da frota, receio. Acho que ele ainda não percebeu direito que não está mais no convés de um navio, coitado." *"Pensa que podemos reconstruir a frota com pouco ou nenhum dinheiro. Nós lhe fazemos a vontade como podemos."
+0433|94|"Essas tempestades severas causaram a perda total de todos os nossos navios de pesca. Fawn outrora fornecia peixe para as outras cidades. Mas isso é coisa do passado, receio." *"Mesmo que pudéssemos reconstruir os navios, quase não temos homens válidos para tripulá-los. Isto pode ser o toque de finados de Fawn sem a devida orientação."
+0433|95|"Não sei que mal gerou criatura tão temível. Pomdirgun é facilmente maior do que os outros goblins, e duas vezes mais feroz. Todos os outros goblins o temem." *"Sua primeira investida contra Fawn nos custou nosso curandeiro, Seth. E agora levou os goblins a tomar a torre dos lanceiros. Eu daria muito para ver a cabeça dele numa lança!"
+0433|97|"Seth era um homem teimoso. Mas um bom curandeiro. Recusou levar um contingente de guardas consigo para caçar ervas. Dizia que os guardas só pisoteavam o que ele procurava." *"Infelizmente, tal teimosia lhe custou a vida."
+0433|98|"É melhor deixar os detalhes sem menção. Não é história para uma bela dama." *"O resultado é que Delphynia é tudo que Fawn tem como curandeira."
+0433|99|"Quando os guardas alcançaram as criaturas imundas, tinham devorado tudo menos a cabeça dele!" *"Mas talvez a pior parte da história seja que Fawn ficou apenas com Delphynia como curandeira!"
+0433|101|"Delphynia é uma mulher agradável o bastante. Mas não é curandeira. É horticultora. Nem sequer herbalista. Mas é tudo que temos até que essas tempestades malditas diminuam."
+0433|102|"Temo, contudo, que ela tenha caído sob o feitiço de um daqueles infiéis! Ruggs, acho que é o nome dele."
+0433|104|"Ruggs é tão feio que seus pecados estão escritos claramente para todos verem. Mas Delphynia parece achá-lo cativante. Dizem-me que fala docemente, assim como seu companheiro Leon." *"Mas imagino que todas as coisas más sejam cativantes de algum modo. Senão, como qualquer boa pessoa seria tentada por elas?"
+0433|105|@Adeus.@
+0433|106|@Tu verás!@
+0433|107|@Anda na Beleza.@
+0434|1|manhã
+0434|2|noite
+0434|3|tarde
+0434|4|@Uma boa 
+0434|5|, taverneiro.@
+0434|8|"Eu devia saber que eras encrenca! Fazendo aquelas perguntas todas..."
+0434|9|"Não falarei contigo até que o Oráculo tenha dado seu veredicto!"
+0434|10|@Vai-te!@
+0434|11|"Sou Jendon, 
+0434|12|, dono do Remo Quebrado. Precisas de algo aqui?"
+0434|13|"Em que posso te ajudar nesta 
+0434|15|"Então devias seguir teu caminho. Não é um lugar próprio para uma bela dama como tu."
+0434|16|"O nome é Jendon, 
+0434|17|, dono do Remo Quebrado. O que posso fazer por ti nesta 
+0434|18|dono
+0434|19|"Voltaste tão cedo? Em que posso te ajudar agora?"
+0434|20|deveres
+0434|21|informações
+0434|22|comprar
+0434|23|adeus
+0434|24|"Desejas uma bebida forte, uma refeição quente ou um quarto onde possas descansar?"
+0434|25|nada
+0434|26|quarto
+0434|27|bebida
+0434|28|comida
+0434|29|"Eu costumava servir os marinheiros que passavam os dias bebendo maresia e as noites bebendo cerveja. Não eram gente bonita, mas gastavam o bastante pra manter um teto sobre minha cabeça."
+0434|30|"Mas desde que aquelas tempestades malditas destruíram a frota, tem havido bem pouco movimento."
+0434|31|"Tinha um rapaz que servia as bebidas pra mim. A mãe dele cozinhava e lavava a louça. Mas Danysia adoeceu e morreu -- os curandeiros nada puderam fazer -- e o jovem Rindor foi pro mar... nunca voltou."
+0434|32|tempestades
+0434|33|"Obra do mal, eu te digo! Nós somos gente que vive da fartura do mar. Mas essas tempestades não gostam de nada sobre a água!"
+0434|34|"Todos os barcos de pesca foram destruídos ou transformados em algo que nunca foi feito pra tocar a água. Foi o que aconteceu com Rindor -- o navio dele virou de repente uma carroça de grãos. Carroças não flutuam muito bem..."
+0434|35|"Costumava alugar meus quartos com regularidade pros estranhos que passavam por aqui. Mas tivemos poucos visitantes desde que as tempestades começaram."
+0434|36|"O custo de um quarto é 12 filari por pessoa. Queres um?"
+0434|37|"Aqui está tua chave."
+0434|38|"Teu quarto fica lá em cima."
+0434|39|"Não tens filari suficientes! Se não podes pagar, então não te alugo quarto!"
+0434|40|"Outra hora, então."
+0434|41|"Em que estás interessado?"
+0434|42|nada mais
+0434|43|objetos estranhos
+0434|44|lugares
+0434|45|pessoas
+0434|46|"Volta mais tarde, 
+0434|47|. Esta é uma má hora agora."
+0434|48|"Sobre quem queres saber -- moradores ou forasteiros?"
+0434|49|forasteiros
+0434|50|moradores
+0434|51|"Sobre quem desejas saber?"
+0434|52|líderes da cidade
+0434|53|a Sacerdotisa
+0434|54|os curandeiros
+0434|55|os comerciantes
+0434|56|os marinheiros
+0434|57|"Essas tempestades malditas de feiticeiros destruíram todos os nossos navios. Olon é o único marinheiro vivo na cidade."
+0434|58|"Costumava ser imediato num dos barcos de pesca..."
+0434|59|"...até ele afundar."
+0434|60|"Pode-se dizer que teve sorte... embora ele não ache isso. Passa a maior parte do tempo aqui bebendo... Temo que seja uma alma perdida. Ele até se recusa a ir ao Templo!"
+0434|61|"Fora eu, só há o velho Delin, o Fornecedor, e ele está meio maluco."
+0434|62|"Delin não anda muito bem desde que a esposa morreu, e o Magister veio levar embora seu filho pequeno."
+0434|63|"A filha dele, Alyssand, cuida dele hoje em dia. Ela faz de tudo pra que ele não saia vagando por aí."
+0434|64|Magister
+0434|65|"Não sabes do Magister? O Mago que vem na noite e rouba nossas crianças?"
+0434|66|"Os Magos de Moonshade afirmam que seria perigoso para crianças com dom mágico crescerem sem o devido treinamento."
+0434|67|"Eu não gosto disso, mas não há muito que mortais possam fazer contra uma Cidade dos Magos..."
+0434|68|"O último que tivemos foi morto pelos goblins há poucos meses. A coisa mais próxima que temos agora é a herbalista, Delphynia."
+0434|69|"Uma mulherzinha miúda. Costuma ficar na estufa dela ou no salão dos curandeiros."
+0434|70|"Alguns moradores têm um pouco de receio de ter uma curandeira mulher -- vai contra a tradição, entendes? Mas isso não me incomoda!"
+0434|71|"Mas eu digo que isso não é trabalho pra mulher. Sei que concordarias comigo, camarada."
+0434|72|"Kylista está presa desde o julgamento, 
+0434|73|. Acho que a experiência foi uma bênção pra ela."
+0434|74|"Ela é outra mulher, eu acho. Já foste visitá-la na cela?"
+0434|75|"Kylista é a Sacerdotisa da Beleza. Cabe a ela o dever de manter Fawn no caminho da Beleza nestes dias sombrios."
+0434|76|"E esse é um trabalho grande para ombros tão esguios, não te enganes!"
+0434|77|"Bem, há muitos desses por aqui. Sobre quem queres saber?"
+0434|78|os Grandes Capitães
+0434|79|Comandante Jorvin
+0434|80|Chanceler Zulith
+0434|81|Lady Yelinda
+0434|82|"Lady Yelinda é a governante aqui em Fawn. Ela é o símbolo vivo da Beleza em Fawn."
+0434|83|"Ela é uma dama sábia. Sempre preocupada com o que o povo pensa -- sempre escuta qualquer conselho oferecido."
+0434|84|"Odeio falar mal de alguém, mas para Zulith abrirei uma exceção."
+0434|85|"Chamam-no de Chanceler, mas Zulith não passa de um mensageiro com ego inflado demais. Farias bem em manter distância dele, pois se ofende com coisas mesquinhas."
+0434|86|"Jorvin é o Comandante dos Guardas de Fawn. É um rapaz bom e forte. E acho que ele tem uma queda pela Senhora."
+0434|87|"Pois é! E a Senhora também tem uma queda por ele!"
+0434|88|"Não devias falar assim da Senhora!"
+0434|89|"Ora, caíram em descrédito desde o julgamento. Joth deu para beber, e quanto a Garth -- bem, mulher nenhuma lhe dá atenção!
+0434|90|"Quanto ao velho Voldin, acho que não faz muita falta."
+0434|91|"Voldin trama sem parar na cela dele, mas que proveito pode tirar disso?"
+0434|92|"Para aliviar os fardos que Lady Yelinda deve carregar, os Grandes Capitães a auxiliam a governar a cidade."
+0434|93|"Voldin é o mais velho dos três Grandes Capitães. Dizem que é um homem sábio, mas não gosto muito dele."
+0434|94|"Depois há Joth, um velho homem do mar e bom freguês meu. Mas desde que se feriu nas tempestades, anda meio ríspido."
+0434|95|"Capitão Garth é o mais jovem dos conselheiros de Lady Yelinda. Vive atrás das saias de alguma dama, aquele filhote!"
+0434|96|"Os únicos visitantes que tivemos ultimamente têm ligação com os estranhos viajantes de uma terra distante. Primeiro vieram os marinheiros e estudiosos, e por último, o líder deles."
+0434|97|"Sobre quem gostarias de ouvir?"
+0434|98|líder
+0434|99|estudiosos
+0434|100|marinheiros
+0434|101|"Eram a tripulação daquele navio que navegou do outro lado do mundo -- disseram algo sobre Pilares da Serpente no oceano."
+0434|102|"Brunt, Ruggs, Deadeye, Kalen... Achei-os bem simpáticos. Exceto Kalen... ele adorava discutir com meus fregueses."
+0434|103|"A Senhora os admitiu de volta na cidade, sabes... Ainda não causaram encrenca, mas estou de olho neles."
+0434|104|"Mas quando os marinheiros começaram a espalhar aquela bobagem da Irmandade, Kylista fez certo, mandando o contágio deles pra fora dos muros da cidade."
+0434|105|Irmandade
+0434|106|"Pura tolice. Todo mundo sabe que a Beleza é o que importa."
+0434|107|"Depois de todos estes séculos, não temos intenção de mudar nossas crenças sagradas agora..."
+0434|108|"Ele chegou do jeito mais antinatural! Os marinheiros tinham erguido um grande pilar feito de uma pedra meio negra..."
+0434|109|"Aí na noite -- CABRUM! Relâmpagos, explosões! O pilar se desintegrou. E esse mago estava parado ali."
+0434|110|"Disse que se chamava Batlin. Veio à cidade perguntando sobre os artefatos demoníacos por aqui. Amolando o pobre Delin..."
+0434|111|"Disse a ele pra ir falar com outros da laia dele, e não importunar gente honesta."
+0434|112|artefatos demoníacos
+0434|113|"Eu mesmo fico longe deles. Mas não podes deixar de vê-los..."
+0434|114|"Têm cobras entalhadas por toda parte. Deixados pelos antigos habitantes desta terra. Gente demoníaca horrível."
+0434|115|"Diz a lenda que a Senhora guarda um santuário demoníaco trancado numa sala secreta do palácio dela. Difícil de acreditar, hein?"
+0434|116|"Vieram no navio. Disseram que a Irmandade os enviara aqui para estudar nosso modo de vida -- fazer mapas, coletar histórias e coisas assim."
+0434|117|"Scots é o geógrafo. Passa o tempo todo trabalhando no novo mapa do continente."
+0434|118|"Depois havia a pesquisadora de culturas -- o nome dela era, uh..."
+0434|120|"Perguntando sobre contos populares. Pagou uma ou duas rodadas pros rapazes pra soltar a língua deles. Os favoritos dela eram os contos dos Gwani."
+0434|122|"Nunca os vi. Nunca quis ver."
+0434|123|"Cobertos de pelo, feito bicho. Ouvi dizer que são piores que goblins... comem até os da própria espécie!"
+0434|124|"Olon talvez possa te contar mais."
+0434|125|"Sei pouco sobre as terras selvagens por aqui. Sou homem da cidade, eu mesmo."
+0434|126|"Mas posso te falar das outras cidades, se quiseres."
+0434|127|outras cidades
+0434|128|terras selvagens
+0434|129|"Ah, vaguei um pouco quando rapaz, mas nunca fui longe demais. Nunca quis me perder..."
+0434|130|"Fui a oeste daqui até aquela floresta que os guerreiros de Monitor usam para treinar. Não entrei. Fui parado por alguns daqueles cavaleiros metidos que me mandaram dar meia-volta."
+0434|131|"Ouvi dizer que os bosques estão tomados por goblins, hoje em dia."
+0434|132|"Bom, como eu disse antes, nunca visitei as outras cidades. Mas ouvi falar delas."
+0434|133|Touro Adormecido
+0434|136|"É a cidade dos feiticeiros numa ilha a leste daqui..."
+0434|137|"O que está muito bom no meu modo de pensar. Quem ia querer viver onde não se pode confiar em nada? Grava minhas palavras: não confies em feiticeiro nenhum. Vão te levar pro mau caminho."
+0434|138|"O Touro Adormecido não é bem uma cidade, mas fica na estrada pra Monitor e é onde podes contratar passagem pra Moonshade."
+0434|139|"A estalagem é gerida por um homem chamado Angus e sua esposa, Devra. Gente honesta... embora eu tenha ouvido dizer que a estalagem foi originalmente um forte pirata, há muito tempo."
+0434|140|"Por que me perguntas, 
+0434|141|? É claro que já estiveste lá."
+0434|142|"Fica bem vistoso em ti. Deves ser do tipo aventureiro..."
+0434|143|"Pareces um pouco um pirata ousado com essa marca garbosa."
+0434|144|"Povo arrogante lá embaixo. Sempre querendo te bater. Têm uma grande cidade murada ao sul daqui. Monitor é de onde vêm os lanceiros."
+0434|145|"Um bando ladrão de escória blindada! Vão proteger as estradas pra ti... se lhes deres todo o teu dinheiro!"
+0434|146|"A turma que ficava por aqui não prestava muito. Os goblins mataram eles."
+0434|147|goblins
+0434|148|"Criaturas vis, 
+0434|149|! Roubam nossas crianças se não ficarmos bem atentos. Gostam de carne humana, gostam sim."
+0434|150|"Ficaram mais ousados ultimamente. É por isso que Fawn agora fecha seus portões à noite."
+0434|151|"Sim, temos aqui algo que vai encher tua barriga."
+0434|152|"Se quiseres molhar a garganta, posso te vender uma ótima bebida -- cerveja de Fawn. É um refresco forte, porém..."
+0434|153|pinha
+0434|154|meias de seda lunar
+0434|155|urna
+0434|156|aparato
+0434|157|pedra-pomes
+0434|158|anel perdido
+0434|159|gorro de pele
+0434|160|sapatilhas
+0434|161|peitoral
+0434|162|ovo azul
+0434|163|escova estranha
+0434|164|garrafa de vinho
+0434|165|moedas estranhas
+0434|166|crânio
+0434|167|mão ensanguentada
+0434|168|escudo simples
+0434|169|pedra brilhante
+0434|170|meias arrastão
+0434|171|garrafa marrom
+0434|172|@Mas não temos objetos estranhos para perguntar, 
+0434|173|"Se lembrares de algo, avisa-me!"
+0434|174|"Sobre que tipo de itens estás perguntando?"
+0434|175|"Isso me parece uma pinha!"
+0434|176|"Parece-me uma pinha pela descrição!"
+0434|177|"Vêm de árvores grandes, mas não como as daqui. Poderias perguntar ao Olon sobre isso, ele já viajou bastante."
+0434|178|"Não tens pudor nenhum, 
+0434|179|? Mostrando tuas meias por aí desse jeito..."
+0434|180|@Não são minhas!@
+0434|181|@Não são dela!@
+0434|182|"Oh... São peças finas, não o que acharias entre as mulheres dos pescadores."
+0434|183|"Estas são peças finas, não o que acharias entre as mulheres dos pescadores."
+0434|184|"Talvez Alyssand possa te ajudar. Ela tem boa mão para tecer as meias que se encontram por aqui."
+0434|185|"Não entendo nada de meias femininas, 
+0434|187|"Pois é! Essa é a pura verdade! Mulher nenhuma o quis!"
+0434|188|"Procura Alyssand. Ela faz meias. Talvez possa te ajudar."
+0434|189|"Um par de meias bem elegante, 
+0434|190|! Farás alguma mulher feliz..."
+0434|191|"Não temos nada tão fino aqui -- só as que Alyssand faz."
+0434|192|"Por que carregas um morto contigo? Era algum parente teu?"
+0434|193|@O quê?!@
+0434|194|"Não sabias? Essa urna guarda as cinzas de um dos guerreiros mortos de Monitor."
+0434|195|"Tenho certeza de que agradeceriam pela devolução, 
+0434|197|"Não posso ter certeza sem ver, 
+0434|198|. Mas soa como uma das urnas que guardam as cinzas de um dos guerreiros mortos de Monitor."
+0434|199|"Tenho certeza de que agradeceriam pela devolução..."
+0434|200|"Não se parece com nada que eu já tenha ouvido falar."
+0434|201|"Não soa como nada que eu já tenha ouvido falar."
+0434|202|"Mas talvez Delphynia possa te ajudar. Ela usa todo tipo de equipamento chique para preparar suas ervas de cura e coisas assim."
+0434|203|"Que pedra estranha... Não é daqui. Não serviria muito pra construir nem pra lastro."
+0434|204|"Vai perguntar a Delphynia, porém. Ela junta coisas esquisitas que chama de reagentes. Talvez ela saiba o que é isso."
+0434|205|"Nunca ouvi falar de tal pedra. Quem se importa com pedras?"
+0434|206|"Ora, isso se parece exatamente com o anel de noivado que Keth deu a Alyssand!"
+0434|207|"O que achas, Olon?"
+0434|208|"Sim, tão certo quanto navios navegam. Esse é o anel da Alyssand, com certeza. Keth me mostrou vezes suficientes, eu saberia reconhecer."
+0434|209|"Devias procurar Alyssand e lhe entregar o anel, 
+0434|210|. Ela anda meio maluca desde que o perdeu"
+0434|211|"Não dá pra dizer sem ver, mas pode ser o anel que uma das nossas moças perdeu."
+0434|212|"Traz aqui, e posso te dizer com certeza."
+0434|213|"Belo gorro. Um pouco pequeno, porém. Não é algo que um pescador usaria... Voaria do navio."
+0434|214|"Pergunta a Delin se ele viu um gorro como este. Ele é o fornecedor. Deve saber."
+0434|215|"Não soa como algo que um pescador usaria..."
+0434|216|"Pergunta a Delin se ele ouviu falar de tal gorro. Ele é o fornecedor. Deve saber."
+0434|217|"Não me lembro de ter visto nenhuma das mulheres da cidade com sapatilhas como estas."
+0434|218|"Podes conferir com Delin para ver se ele se lembra de quem comprou isto."
+0434|219|"Não me lembro de nenhuma das mulheres usando sapatilhas como as que descreveste."
+0434|220|"Talvez a sorte de Fawn mude, afinal!"
+0434|221|"Esse é o peitoral cerimonial da Sacerdotisa Kylista!
+0434|222|"Devias deixá-lo no Templo, pois pertence ao Lugar da Beleza."
+0434|223|"Devias levá-lo a ela depressa!"
+0434|224|"Que pena que não o tenhas contigo. Mas essa é a sorte de Fawn hoje em dia!"
+0434|225|"Parece ser o peitoral cerimonial da Sacerdotisa Kylista."
+0434|226|"Se for, então pertence ao Templo. Talvez devesses deixá-lo diante do Oráculo."
+0434|227|"Ao menos devias dizer a ela que o viste -- vai animá-la."
+0434|228|"Um ovo podre! Como fede! Sai daqui com isso!"
+0434|229|@Ufa!@
+0434|230|"Nunca ouvi falar de um ovo azul."
+0434|231|"Pergunta a Delphynia. Ela conhece todo tipo de coisas estranhas."
+0434|232|"Escova de aparência estranha..."
+0434|233|"Pensando bem, parece algo de que Jorvin estava falando, quando nosso curandeiro foi morto. Devias mostrá-la a ele."
+0434|234|"Hum... parece deformada. Ninguém na Cidade da Beleza usaria tal escova."
+0434|235|"Conheço essa garrafa! Isso aí é vinho de Moonshade."
+0434|236|"Não tenho muita procura por ele por aqui, porém. Os marinheiros não gostam muito de uma safra tão fraca -- o povo de Fawn prefere cerveja de Fawn!"
+0434|237|"Não parece cerveja de Fawn... Talvez aquela safra fraca de Moonshade. Não vendo disso aqui -- o povo de Fawn prefere cerveja de Fawn!"
+0434|238|"Ora, esses são Filari! São as moedas de Fawn..."
+0434|239|"Simplesmente apareceram, dizes? Tempestades estranhas, essas. Acho que me lembro de Delin reclamando que tinha perdido umas moedas -- mas pensei que fosse o esquecimento dele!"
+0434|240|"Sem ver as moedas, 
+0434|241|, não posso te dizer quais moedas tinhas."
+0434|242|"Talvez devesses perguntar a Delin. Ele é o Fornecedor aqui na cidade."
+0434|243|"É o crânio de alguma fera, obviamente. Talvez seja um crânio de goblin -- eu ficaria contente com isso."
+0434|244|"Pergunta a Jorvin se é um crânio de goblin. Se for, posso comprá-lo de ti pra pendurar acima da porta!"
+0434|245|"Não sou especialista em ossos de criaturas, 
+0434|246|. Especialmente ossos que não posso ver."
+0434|247|"Que espécie de fera és tu, pra carregar essas coisas contigo?!"
+0434|248|"És tão ruim quanto aqueles feiticeiros horríveis de Moonshade! Nenhum respeito pela vida!"
+0434|249|@Leva isso embora!@
+0434|250|"Parece obra daqueles feiticeiros horríveis de Moonshade! Nenhum respeito pela vida!"
+0434|251|"Tenho cara de guerreiro, 
+0434|252|? O que um pobre taverneiro saberia sobre armas e coisas do tipo?"
+0434|253|"Fala com Jorvin. De todos aqui em Fawn, ele saberia de onde vem tal armadura."
+0434|254|"Não tenho conhecimento de armas, 
+0434|255|. Sou um pobre taverneiro, não um guarda."
+0434|256|"Procura a ajuda de Jorvin. Ele é bem treinado nos instrumentos de batalha. Eu me contento com uma caneca e uma vassoura..."
+0434|257|"Ora, isso é estranho mesmo! Cheira a feitiçaria pura, 
+0434|258|"Agradecerei se tirares isso daqui. Não quero nada com essas coisas malignas... Leva para Delphynia, se precisas desfilar com isso por aí."
+0434|259|"Suponho que Delphynia seria a melhor para responder à tua pergunta. Essa pedra parece mágica -- já que ela lida com reagentes de feitiço, talvez saiba do que se trata."
+0434|260|"Não é próprio, 
+0434|261|, ficar exibindo roupas íntimas por aí desse jeito!"
+0434|262|"Bem... uh... estas são feitas bem aqui, pela jovem Alyssand."
+0434|263|"Estas são meias que verás nossas mulheres de pescadores usando. São feitas bem aqui, pela jovem Alyssand."
+0434|264|"Por quem tu me tomas!"
+0434|265|"Confia em mim, 
+0434|266|, Jendon não sabe nada do belo sexo!"
+0434|267|"Procura outra mulher para te ajudar... Alyssand, talvez. Ela faz meias."
+0434|268|"Se é meias que procuras..."
+0434|269|"Alyssand as tece bem aqui em Fawn."
+0434|270|"Ora, tens melhor gosto do que eu te dava crédito, 
+0434|271|. Não teria te julgado um bebedor de cerveja de Fawn!"
+0434|272|"Ninguém fora da nossa cidade gosta dela de jeito nenhum."
+0434|273|"Falas por engano, amigo. Lembra-te, tens um cliente em Monitor..."
+0434|274|"Pois é. O estalajadeiro de Monitor encomenda cerveja de Fawn de vez em quando, mas não sei para quem."
+0434|275|"Gostarias de mais cerveja de Fawn?"
+0434|276|"Outra hora, então..."
+0434|277|"Quem dera ter podido te ajudar mais..."
+0434|278|"Contente em ser útil para ti, 
+0434|279|. Volta se tiveres mais perguntas."
+0434|280|mudar de assunto
+0434|281|"Ora, nos desviamos completamente do assunto! Do que estávamos falando mesmo...?"
+0434|282|"Entendo -- todo mundo anda curto de moedas hoje em dia..."
+0434|283|@Passa bem!@
+0434|284|@Anda na Beleza!@

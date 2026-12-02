@@ -1,0 +1,505 @@
+02C3|1|@O pergaminho fala...@
+02C3|2|@O pergaminho fala!@
+02C3|3|Da escrivaninha do Grande Hierofante.
+02C3|4|NOTAS DE UM SOLDADO~~
+02C3|5|Essas ovelhas todas marcharam para a morte com sorrisos em seus rostos malditos!~
+02C3|6|Arrancamos suas unhas, queimamos sua carne com brasas ardentes, esfolamos sua pele com facas enferrujadas, arrancamos seus olhos com estacas afiadas, e ainda assim nada disseram!~
+02C3|7|Precisamos ter a resposta. Mas não posso obter a resposta para minha pergunta agora que todos jazem mortos. Haveria alguma verdade na alegação do velho de que "a meditação leva à iluminação?"
+02C3|8|~Qualquer que seja a resposta, não há mais tempo. Precisamos partir. Ordenei a destruição do templo -- não deve restar nenhum vestígio desta estrutura...
+02C3|9|REFLEXÕES, por Issik, o Arquiteto~~
+02C3|10|  A superfície varrida pela neve da Ilha do Sol Nascente é totalmente estéril. Nenhuma vida pode sobreviver por muito tempo na superfície. Foi realmente uma boa medida o Grande Hierofante decretar que era perigoso demais permitir o acesso à superfície.
+02C3|11|VELAS MÁGICAS~~
+02C3|12|  O devoto seguidor do Equilíbrio saberá como formar os blocos de gelo necessários para alcançar o Equilíbrio. Àqueles dentre vós que esqueceram suas lições, prestai atenção: Levai os círios mágicos às Muralhas de Gelo. Lá dentro, usai os círios sobre as muralhas.
+02C3|13|Criar Prisma da Alma~~ Este feitiço encanta um prisma para que possa tornar-se o receptáculo de uma alma. Embora poderoso, este feitiço tem aplicações limitadas. Os reagentes necessários são: cinza sulfúrica, musgo sangrento, alho, raiz de mandrágora, teia de aranha e escamas de serpente. 
+02C3|14|Criar Autômatos~~ Este feitiço na verdade tem o nome errado, pois não cria autômatos, antes, os repara. Se tiveres um autômato danificado, basta lançar este feitiço sobre o corpo e ele será totalmente restaurado. Os reagentes necessários para lançar este feitiço são os seguintes: cinza sulfúrica, raiz de mandrágora, teia de aranha e escamas de serpente. 
+02C3|15|Criar Gelo~~ Este feitiço imobiliza um inimigo escolhido em um bloco de gelo. Após um curto período de tempo, o gelo se estilhaça, e o inimigo é libertado. Apenas dois reagentes são necessários para lançar este feitiço: coração de verme e teia de aranha. 
+02C3|16|Invocar Serpente~~ Este feitiço invoca uma serpente da neve que é "amigável" ao conjurador. Os reagentes necessários para lançar este feitiço são os seguintes: musgo sangrento, alho, coração de verme, teia de aranha e escamas de serpente. 
+02C3|17|Vínculo da Serpente~~ Este poderoso feitiço transforma o conjurador em uma serpente por uma curta duração. Este feitiço é muito útil para obter acesso a lugares normalmente inacessíveis, como uma pequena fresta. ~Os reagentes necessários para lançar este feitiço são os seguintes: musgo sangrento, pérola negra, alho, coração de verme, teia de aranha e escamas de serpente. 
+02C3|18|Desequilíbrio~~ Este poderoso feitiço é muito perigoso. A energia liberada por este feitiço se espalha em um padrão aleatório, geralmente destruindo tudo o que atinge.~ Os reagentes necessários para lançar este feitiço são os seguintes: musgo sangrento, cinza sulfúrica, coração de verme, planta beladona e escamas de serpente. 
+02C3|19|É homem sábio aquele que sabe que o homem contente nunca é pobre, enquanto o homem descontente nunca é rico...
+02C3|20|Quando um homem não encontra paz dentro de si mesmo, é inútil procurá-la em outro lugar...
+02C3|21|Tu nunca podes ensinar nada a uma pessoa. Tu só podes ajudá-la a descobrir a sabedoria por si mesma...
+02C3|22|Coisas desagradáveis podem muitas vezes ser necessárias. Nem todas as Causas são o que parecem. O que parece mau muitas vezes pode ser bom. Nunca descartes.
+02C3|23|O Herói de Outro Mundo deve encontrar novamente o que julgou erradicado. A Causa é boa desta vez.
+02C3|24|~~Aqueles que desejam meditar precisam apenas ajoelhar-se diante da serpente.
+02C3|25|~~ O Homem Ético obtém sua força através da Ética.
+02C3|26|Portanto, ele é mais forte, assim como mais ousado.
+02C3|27|O Homem Ético arriscaria sua vida para salvar a vida de outro homem
+02C3|28|~Sobre o tema da Riqueza e da Ética:
+02C3|29|Para seres verdadeiramente ético, deves rejeitar a Riqueza.
+02C3|30|A Riqueza corrompe a alma. Ela o faz ao atribuir maior valor aos bens e às posses materiais do que à "anima", isto é, à matéria viva ou à matéria espiritual. O parentesco espiritual deveria ser estabelecido o mais cedo possível, em vez dos numerosos esforços hesitantes dos pais e das várias comunidades para estabelecer um parentesco de Riqueza.
+02C3|31|Acreditar que deves obedecer às regras de conduta, aprender bem e ser de boa regra e índole são o que fará de ti um Homem ético. A Riqueza desvia homens demais das regras de conduta.
+02C3|32|Bem depressa, jovens como tu tornam-se perdulários e frequentadores de tavernas, perdendo assim sua posse temporária, a Riqueza, mas acima de tudo perdendo seu mais rico dote, sua única riqueza verdadeira, sua alma. A Ética impedirá que sigas esse caminho. Rejeita a Riqueza, meu caro leitor e mui seguro irmão, e sê verdadeiramente ético.~ Espero ter-te convencido, pois se assim for, eu te salvei.
+02C3|33|Nunca, NUNCA, te rendas aos teus inimigos.
+02C3|34|Luta até a morte, mas não abandones tua Ética.
+02C3|35|~A serpente de ouro pode enviar-te pelo caminho do conhecimento, mas apenas se equilibrada pela sabedoria. Talvez já tenhas sentido a má fortuna trazida pela riqueza sem sabedoria; agora usa tua recém-adquirida sabedoria para equilibrar o poder do ouro.
+02C3|36|Caso o lagarto à espreita se torne incontrolável, usa este martelo, mas fica avisado de que usá-lo tolamente resultará em punição, pois ele não é facilmente substituído.
+02C3|37|~Não te desesperes, general, pois as Flechas da Disciplina
+02C3|38|estão bem escondidas.
+02C3|39|Se tiveres necessidade delas, eu as fornecerei.
+02C3|40|~Provaste, através de tua disciplina, ser digno.
+02C3|41|~Bebe da fonte e sente a Força da Disciplina fluir através de ti.
+02C3|42|~Parabéns a ti, iniciado. Encontraste o símbolo do equilíbrio.
+02C3|43|~É teu dever enfrentar a morte protegendo as mulheres e as crianças. Suas vidas são a nascente de nossa força; extrai coragem do conhecimento de que é teu corpo que se interpõe entre as lâminas vis da Ordem e seus corações.
+02C3|44|~Move uma das pedras de modo que haja duas linhas retas
+02C3|45|de quatro pedras que se cruzem no ponto central de
+02C3|46|cada linha
+02C3|47|~Aqui jaz Ssithnos, vilmente assassinado em seu incansável
+02C3|48|serviço ao equilíbrio.
+02C3|49|~Que isto sirva de aviso final: Aqueles que entrarem nesta sala sem disciplina perderão suas vidas.
+02C3|50|Aqueles que não sabem a senha, Desesperai! O portão de latão barra teu caminho, aspirante a intruso, e apenas aqueles a par da senha secreta sabem quando usar as runas! Rasteja de volta às tuas cidades de loucura estruturada e templos da Ordem, cão! Enquanto jazo aqui, morrendo lentamente de inanição, rio do teu destino, pois embora nossa cidade tenha caído, tolo, tu não usarás meu portão como meio de entrada! Aqui em nossa cidade, teus companheiros cães se regozijam em sua vitória, sem saber que eu os selei lá dentro! Ali, olha! Um general sacode o punho para mim através do portão de latão, selado lá dentro! Não, cães da Ordem, vós não usareis meu portão para enviar vossos matadores de metal contra os meus companheiros! Tereis de usar os portões da serpente para conquistar as terras do sul! Posso morrer em paz, sabendo que, embora meu lar esteja em ruínas e o Caos que é nossa cidade esteja agora sob o controle do inimigo, meu portão permanecerá fechado por toda a eternidade!
+02C3|51|Escrevo isto com grande pressa, pois já posso ouvir as forças da Ordem rompendo as muralhas da fortaleza. Não sei como esta missiva sobreviverá para alcançar as terras exteriores, ou mesmo as gerações futuras. Minha única esperança é que esta obra redigida às pressas ofereça registro de nossa filosofia sagrada. Para que nossa cultura tenha qualquer chance de perdurar pelas eras, alguém, em algum lugar, deve encontrar isto. Por favor, leitor, eu te suplico, espalha a palavra de nossos povos. O Equilíbrio -- A harmonia entre os Princípios da Ordem e do Caos -- é o único axioma puro que temos por verdadeiro. Todos os três Princípios são simbolizados em nossos hieróglifos: A Grande Serpente da Terra, guardiã do Equilíbrio, repousa num plano vertical, ao redor do qual as duas serpentes opostas do Caos e da Ordem se enrolam.
+02C3|52|O Caos e a Ordem abraçam, cada um, três Forças. Essas seis Forças, quando combinadas, formam os três Princípios do Equilíbrio. As Forças do Caos são Tolerância, Entusiasmo e Emoção; as Forças da Ordem são Eticidade, Disciplina e Lógica.
+02C3|53|CAOS -- Tolerância é aquilo que encoraja a aceitação de todas as coisas. Entusiasmo é a energia que permite realizar grandes tarefas. Emoção é a capacidade de perceber os sentimentos que vêm do coração, em oposição aos que vêm da mente.
+02C3|54|ORDEM -- Eticidade é a crença de que há grande valor em obedecer às regras de conduta. Disciplina é o impulso para concluir uma tarefa e evitar as distrações que impediriam sua conclusão. Lógica permite pensamento claro e ponderado, livre de quaisquer vieses instintivos.
+02C3|55|EQUILÍBRIO -- Do casamento entre duas Forças, uma do Caos e outra da Ordem, vêm os Princípios. Tolerância e Eticidade combinam-se para formar a Harmonia, a capacidade de estar em paz consigo mesmo, com o indivíduo e com o mundo. Da união entre Entusiasmo e Disciplina brota a Dedicação, aquilo que permite superar obstáculos e liderar outros. Finalmente, a Emoção temperada pela Lógica resulta na Racionalidade, a capacidade de compreender a vida e entender o mundo ao nosso redor. As Forças do Caos e da Ordem devem sempre permanecer em Equilíbrio, pois o desequilíbrio leva ao desastre. Testemunha o estado devastado pela guerra de nosso mundo hoje! Como certamente podes ver, meu mundo foi despedaçado pelo desrespeito ao Equilíbrio -- nosso axioma mais caro! Se prosperas em um tempo menos violento, não posso fazer mais do que suplicar-te que ajudes a restaurar o Equilíbrio em Serpent Isle! Devo encerrar esta breve explicação aqui, pois já ouço meus atacantes golpeando a porta de carvalho lá embaixo.
+02C3|56|Desejo a ti e ao teu mundo melhor sorte do que a minha. -- Ssithnos, o Grande Hierofante
+02C3|57|~Os vermes do Caos tiraram as próprias vidas
+02C3|58| em vez de nos enfrentar.
+02C3|59| Que apodreçam!
+02C3|60|~   Cetro da Iluminação.
+02C3|61|A verdadeira dedicação coloca a Iluminação acima de tudo.
+02C3|62|~Reverenciai estes restos, pois são as cinzas dos bravos iniciados que sacrificaram seus corpos pela maior vitória da Ordem sobre o Caos. Deles são as mentes que tornam os Senhores da Disciplina mais do que meros autômatos. Seu sacrifício trará a vitória suprema à nossa causa, pois ninguém pode resistir a um autômato com a Vontade e a Disciplina de um iniciado!
+02C3|63|~Relatório sobre a Purificação do Domínio do Demônio~
+02C3|64|~Subcomandante Stherask, lamento informar-te que, de toda a companhia de autômatos de latão, nenhum retornou. Esta missão não só se mostrou custosa em termos dos esforços despendidos por nossos magos para criar esses autômatos, mas também nas vidas de bravos soldados. Dos três humanos que havíamos enviado na missão, a Tenente Alspeth e seus dois sargentos, Shesparios e Iskil, nenhum retornou. Só podemos temer o pior neste caso; a missão falhou. Não fosse a fé inabalável que tenho em ti e em nosso Comandante, eu questionaria o valor de nossa tentativa, visto que o Demônio cessou de intrometer-se nos assuntos da Presa da Serpente. Asseguro-te, Subcomandante, que ninguém te culpa pelas mortes desses três excelentes guerreiros. Todos os que sabem da missão fracassada não têm dúvidas de que esta foi uma causa justa para a perda de vidas.
+02C3|65|~Ritual de Reunificação. ~
+02C3|66|~  Primeiro -- Abre a janela para o Vazio colocando a Serpente de Blackrock em seu devido encaixe.
+02C3|67|~  Segundo -- Cada Flagelo aprisionado deve ser colocado sobre o altar correspondente ao seu Princípio. A Emoção desenfreada leva à Loucura. O Entusiasmo incontido leva à Devassidão. A Tolerância impensada produz Anarquia. A Chama do Caos acolherá cada Flagelo em seu devido lugar.
+02C3|68|~  Terceiro -- Aquilo que unirá os Flagelos deve ser colocado sobre o altar restante.
+02C3|69|~  Se tudo for feito corretamente, o Caos será reunificado.
+02C3|70|~Eticidade. ~
+02C3|71|~ Como seguidor da Ordem, deves sempre conformar-te aos princípios de conduta aceitos por nossa aliança. Sem estes como guias, nós como povo estaríamos perdidos. Não seríamos melhores do que aqueles que são controlados pelo Caos.
+02C3|72|~ Somos muito melhores do que aqueles que permitem que a anarquia controle suas vidas e seus pensamentos. Devemos ser eternamente vigilantes para assegurar que nosso sistema de ética permaneça forte, que não seja corrompido por dentro. Devemos assegurar que permaneçamos puros, pois a corrupção é a força de nosso inimigo, embora venha a ser sua própria ruína se permanecermos alinhados contra ela.
+02C3|73|~ Estudante da Eticidade, presta atenção! Deves ser mais forte do que és para resistir às falsas verdades com que o Caos te tentará. Como o ferro numa forja, serás açoitado pela torrente do Caos e da corrupção até perderes tua fragilidade e endureceres em um núcleo de força. Através da Ética, podes tornar-te livre da anarquia e da dor que jazem no Caos e na ignorância.
+02C3|74|~Biblioteca do Hierofante ~~  A Grande Biblioteca do Hierofante contém toda a história e todo o conhecimento que definem e guiam os seguidores da Ordem. Embora esteja oculta nas entranhas da montanha, um estudante da Ordem pode adentrá-la através do portal no Templo do Hierofante.
+02C3|75|~ Em tempos de desastre e de guerra, a Grande Biblioteca foi selada para impedir que suas valiosas obras fossem destruídas, ou que caíssem nas mãos do Caos. Entrar na Biblioteca significava primeiro abrir a porta do Templo do Hierofante.
+02C3|76|~ Isso só poderia ser alcançado por um estudante colocando os símbolos corretos da Ordem sobre o pedestal diante da porta do templo. Como apenas verdadeiros seguidores da Ordem teriam o entendimento dos símbolos, esse era o primeiro teste para impedir que os do Caos profanassem tanto o Templo quanto a Biblioteca. Apenas aqueles que estudaram os escritores e poetas da Ordem terão a sabedoria e o conhecimento para abrir a porta.
+02C3|77|~ Uma vez que a porta se abre, o estudante necessita do Cetro do Hierofante para obter acesso à Biblioteca. Como o Hierofante o mantém sob sua guarda, somente pedindo sua permissão alguém pode obter acesso. Caso o Cetro seja perdido, ou o Hierofante morto em batalha, a Biblioteca permanecerá fechada para sempre, longe das corrupções do Caos.
+02C3|78|~ Com o Cetro em mãos, o estudante deve postar-se diante do pedestal azul do templo. Ele deve colocar o Cetro no topo do pedestal. O estudante obterá então acesso instantâneo à Biblioteca. Todo o conhecimento da Ordem é guardado ali como um bastião contra a corrupção e o Caos.
+02C3|79|~O que é a Ordem? um poema de Sschittek, o Sábio ~
+02C3|80|~ O que é a Ordem? ~É uma regra? ~É uma lei? ~É um chicote com farpas para controlar os indisciplinados? ~Não é nenhuma dessas coisas, é mais... ~É sabedoria, é conhecimento, ~É senso de dever!~ ~Eticidade é um Pergaminho, ~que fala de princípios, ~de sabedoria e de liberdade ~do medo e do ódio. ~É um vislumbre do amanhecer ~guiando-te rumo à iluminação ~e ao teu verdadeiro destino.~ ~Disciplina é força da mente, ~nascida da força de vontade e do conhecimento, ~purificadora como uma chuva de verão ao meio-dia. ~É uma Adaga da Serpente bem afiada, ~uma lâmina que corta ~o poder vil do Caos e da corrupção.~ ~Lógica é um caminho reto, ~sem obstáculos nem espinhos, ~livre tanto de pedra quanto de dente. ~Lógica é precisa e inflexível, ~contando a verdade da Ordem num ~eterno Ábaco da Verdade.
+02C3|81|~Para comungar com a Serpente é preciso estar de posse dos Brincos da Serpente. Somente através deles pode a Grande Serpente canalizar suas palavras até ti. ~Para estar em unidade com o Equilíbrio é preciso ter as Serpentes de blackrock da Ordem, do Caos e do Equilíbrio. ~Para entrar no Grande Santuário do Equilíbrio é preciso vestir a Armadura da Serpente, portar o grande Cajado da Serpente e usar a Coroa da Serpente sobre a cabeça. ~Somente após obtê-los pode alguém entrar no mais sagrado dos santuários do povo da ordem Ofidiana.
+02C3|82|~Bloqueei a entrada para as Catacumbas sob nosso posto avançado com muralhas de força. Ninguém poderá passar antes que esta chave seja usada. Se tua necessidade for grande, e seguires os passos da Ordem, saberás o que fazer para recuperar a Dádiva de Loriel. ~~Ardiniss
+02C3|83|~NOTAS: ~~Procurei uma passagem para as outras câmaras deste posto avançado amaldiçoado, mas ainda não encontrei nada. Descobri, porém, que o poço na câmara mais ao sul estava vazio. Usando uma corda, desci na escuridão. ~Na última câmara não pude ir mais longe -- uma muralha de algum tipo de força arcana bloqueou meu caminho. Percebi que nenhuma chave comum me concederia passagem. ~Procurarei essa chave.
+02C3|84|     Este não é um pergaminho válido.
+0638|1|DIÁRIO DE BORDO*
+0638|2|Dia 24:   Ainda procurando o tesouro do avarento.
+0638|3|      Vento favorável e bom tempo o dia todo. Os homens estão mais animados do que nunca.
+0638|4|      Saqueamos um navio que passava, nos apropriamos de algum ouro e vinho.
+0638|5|      Perdemos um homem na luta.
+0638|6|Dia 31:   Tempo muito tempestuoso e pior à noite.
+0638|7|      Nenhum encontro.
+0638|8|Dia 32:   Sem incidentes, exceto pelos reparos da tempestade da noite passada.
+0638|9|Dia 40: Este esconderijo não é fácil de encontrar. Os homens estão ficando nervosos.
+0638|10|Dia 41: Gelo preenchendo o horizonte! A temperatura caiu.
+0638|11|    Estamos congelando. Os homens reclamam que nunca viram
+0638|12|    tal clima nesta época do ano.
+0638|13|    Queimando cada vez mais óleo para nos mantermos aquecidos. Nossas provisões estão
+0638|14|    diminuindo rapidamente.
+0638|15|Dia 45:   Estranho como o gelo amplia tudo.
+0638|16|    Céu plúmbeo sobre nós. Pela palavra de um pirata, vamos
+0638|17|    atravessar isto como uma espada atravessa barrigas moles!
+0638|18|    Um dia de calmaria morta.
+0638|19|Dia 54: Fui forçado a enforcar um par de homens que roubaram comida do cozinheiro.
+0638|20|    O clima, combinado com nossa busca decepcionante pela
+0638|21|    base do avarento, criou uma atmosfera insuportável.
+0638|22|    O gelo está nos cercando e parece que estamos aprisionados
+0638|23|    neste lugar.
+0638|24|Dia 55: Tivemos uma tempestade ontem à noite. Dois homens foram encontrados congelados
+0638|25|    no tombadilho. Um homem desaparecido. Provavelmente caiu ao mar devido
+0638|26|    ao nevoeiro denso e úmido, naquela noite fria e negra como tinta.
+0638|27|    Esta caça ao tesouro está nos custando homens demais, e pode
+0638|28|    nos custar ainda mais...
+0638|29|Dia 56: Estamos presos por um bloco de gelo. A comida está acabando.
+0638|30|    Terra congelada ao nosso redor, o navio está encalhado.
+0638|31|    E nós também.
+0638|32|Dia 57  Muita discussão sobre as rações.
+0638|33|    Estamos na nossa última porção. Somos apenas uns poucos sobreviventes,
+0638|34|    embrulhados em nossos trapos. O terror dos mares, HA!
+0638|35|    Não assustaríamos nem um rato hoje em dia.
+0638|36|Dia 58:   Acabar uns com os outros é o que temos feito nas
+0638|37|    últimas vinte e quatro horas. Que desperdício! Restamos apenas
+0638|38|    nós dois agora e uma porção de comida, uma única porção de comida.
+0638|39|    Ainda assim, não me renderei!
+0638|40|DIÁRIO~~*
+0638|41|Dia 17 -- Todos estão radiantes por termos finalmente
+0638|42|    alcançado as marcas do norte, inclusive eu mesmo.
+0638|43|    Mal posso esperar para montar acampamento e encontrar tesouro!*
+0638|44|Dia 22 -- Fomos forçados a matar um par de lobos perto do acampamento.
+0638|45|Dia 28 -- Os homens estão chateados porque nenhum ouro foi encontrado...
+0638|46|    Contudo, continuo confiante em nossa empreitada.*
+0638|47|Dia 40 -- Encontrando mais lobos do que ouro.
+0638|48|Dia 41 -- Ouro. Até que enfim!
+0638|49|Dia 45 -- Mulheres e crianças estão encontrando pepitas de ouro.
+0638|50|    Que empolgante! Isto é fabuloso!
+0638|51|    Finalmente está valendo a pena.*
+0638|52|Dia 69 -- Mais gente foi devorada viva.
+0638|53|    Lobos. Mais lobos.
+0638|54|    Homens agindo como lobos. Piores que lobos.
+0638|55|    Eles estão atrás do nosso ouro.
+0638|56|    Para eles, a vida de repente não vale nada.
+0638|57|    Como podem valorizar uma pepita mais do que seu
+0638|58|    verdadeiro valor?*
+0638|59|Dia 108 -- Não se pode confiar em ninguém.
+0638|60|    Quem será o próximo alvo?
+0638|61|    Com sorte, sobreviverei e meu ouro não será
+0638|62|    roubado.*
+0638|63|Dia 121 -- Algo horrível aconteceu com Hamlin.
+0638|64|    Ele foi encontrado com a garganta cortada e,
+0638|65|    é claro, seu ouro havia sumido.
+0638|66|    Este ouro inútil que ele juntou com tanto
+0638|67|    esforço o matou.
+0638|68|    Então, foi a isto que chegamos...
+0638|69|    Desgraçados sedentos de ouro e sedentos de sangue.*
+0638|70|Dia 127 -- Finalmente encontrei um veio de ouro, de onde
+0638|71|    extraí uma pequena quantidade com
+0638|72|    minha picareta.*
+0638|73|Dia 148-149 -- Fiquei acordado em meu saco de dormir a noite toda
+0638|74|    até o amanhecer, não consigo dormir de jeito nenhum.
+0638|75|    Pensamentos raivosos demais perturbam minha mente.
+0638|76|    Ao romper do dia, levantei-me em estado de exaustão.*
+0638|77|Dia 167 -- Mais homens estão brigando entre si.
+0638|78|    Estou tão cansado.
+0638|79|    Era isto que eu queria?
+0638|80|    O acampamento está dividido em facções.
+0638|81|    Agora, pararei de escrever e descansarei junto ao
+0638|82|       fogo, reunindo forças muito necessárias para
+0638|83|    amanhã.*
+0638|84|Dia 183 -- Draygan nos traiu. Quem diria?
+0638|85|     Penso com amargura em sua traição.
+0638|86|     O navio foi queimado. Estamos condenados.
+0638|87|     Os uivos estão chegando mais perto...
+0638|88|LIVRO-RAZÃO DE HAZARD
+0638|89|~~PELES~Vendas por cliente~Expressas em monetari*
+0638|90|...Verão~~Glendor, 3 peles - 90~~Miri, 1 pele - 50~~Tranch, 6 peles - 180 ~~Falco, 3 peles - 90*Outono~~Cellia de Monitor, 4 peles - 88~~Voldin de Fawn, 2 peles - 90~~ *Início do Inverno~~Tornaldo de Moonshade, 3 peles - 1035~~Yelinda de Fawn, 4 peles - 138~~Jorvin de Fawn, 1 pele - 34 *Geada forte~~Marsten de Monitor, 4 peles - 88~~Brendann de Monitor, 2 peles - 69~~Fedabiblio de Moonshade, 1 pele - 34 *Fim do Inverno~~Cellia de Monitor, 2 peles - 63~~Torrissio de Moonshade, 4 peles - 140*Início da Primavera~~Cellia de Monitor, 1 pele - 35 *Fim da Primavera~~Karl de Monitor, 1 pele - 25~~Garth de Fawn, 2 peles - 79~~Marnok, 1 pele - 35
+0638|91|~~ ~~ ~~O LIVRO DE COISAS ESPANTOSAS DE BRIGGIO
+0638|92|~~Um volume compilado de itens de interesse tanto mágicos quanto mundanos~~por Briggio de Moonshade*
+0638|93|     Neste volume, compilado para fácil consulta, estão algumas das muitas construções fascinantes que encontrei durante minhas pesquisas. Estes itens vão desde usos interessantes para objetos mundanos até desvios fascinantes da magia.*
+0638|94|Varinhas: Um trio de armamento terrível.~
+0638|95|     As três variedades identificadas de varinha mágica parecem ter sido feitas com o propósito expresso de transformar o conjurador fraco em combate num autômato pronto para a batalha. E, para aqueles com a habilidade de impedi-las de perder a potência (não é pouca façanha mágica, nota bem, mas simples para quem é capaz de criar a varinha em primeiro lugar), são talvez as armas mais formidáveis de seu tamanho.~~
+0638|96|Varinha de Fogo: Esta varinha dispara um raio de morte flamejante. Segundo todos os textos conhecidos sobre o assunto, a carnificina foi chamada de "espantosa."~
+0638|97|Varinha de Relâmpago: O efeito de um raio de relâmpago ao irromper da varinha é tão devastador quanto sua contraparte, a varinha de fogo. Contudo, segundo um de seus defensores, "os cadáveres parecem e cheiram muito menos ofensivos."~
+0638|98|Varinha do Mago: Embora apenas ligeiramente mais letal que o arco típico, esta varinha torna-se bastante eficaz devido a dois aspectos interessantes: seu dano é de natureza mui mágica e mais que poderoso contra monstros com predileção por desafiar magos, e ela NUNCA deixa de funcionar. Se estás interessado em poder e duração, esta é a varinha para ti.*
+0638|99|Cajado FireDoom: A própria letalidade.~
+0638|100|Este cajado, que arremessa bolas de fogo explosivas que de fato perseguem um alvo, é talvez a mais letal de todas as armas mágicas criadas na era da cooperação entre humanos e gárgulas. Mas, como ocorre com a maioria das armas mágicas mais poderosas, sua vida limitada significa que pode falhar contigo nos piores momentos.*
+0638|101|Espadas de Vidro: Um legado histórico de morte.~
+0638|102|Estas espadas de uso único quase sempre matam qualquer criatura com um só golpe, mas raramente servem para um segundo oponente.*
+0638|103|Outros Armamentos Mágicos Diversos.~
+0638|104|Como caso geral, qualquer pessoa com um mínimo de talento mágico pode identificar armas, armaduras e outros apetrechos mágicos por seu brilho pulsante. Muitas vezes, porém, a cor indica ainda mais sobre o item do que meramente a existência do encantamento. Por exemplo, um halo verde frequentemente denota uma arma envenenadora.~~
+0638|105|Flechas Explosivas: Uma flecha de miríades de alvos.~
+0638|106|A flecha funciona como uma flecha normal, mas ao impacto explode em mil estilhaços voadores de morte.~~
+0638|107|Adaga Venenosa: A ferramenta do assassino.~
+0638|108|Esta adaga verde cintilante é na verdade o dente encantado de uma serpente marinha venenosa, unido ao cabo de uma adaga normal. Sua lâmina envenenada injeta um veneno lento na vítima, mas quebra-se com frequência. É a arma de assassinato perfeita (ver História de Alagner, Assassinato do Barão Johann IV (página 54)).*
+0638|109|Harpia de Pedra: Besta antinatural.~
+0638|110|A harpia de pedra é criação da mente retorcida do mago. Diz-se que é ativada magicamente pela aproximação de qualquer criatura.
+0638|111|~~ ~~ ~~CANÇÕES DE TAVERNA QUE DUPRE ME ENSINOU~~ ~~Volume Um*
+0638|112|DONZELAS NOS OFÍCIOS
+0638|114|Vinde todos os ofícios e artífices,
+0638|115|e sede sábios os que sois tolos.
+0638|116|Mas lembrai-vos cada dia que vosso ofício decairia
+0638|117|se uma donzela não cuidasse de vossos instrumentos.
+0638|118|O ferreiro, o velho ferreiro enfumaçado,
+0638|119|é conhecido como um bom sujeito animado.
+0638|120|Mas seu ferro queimaria envelhecido,
+0638|121|e seu fogo ficaria esfriado,
+0638|122|Se uma donzela não soprasse o fole erguido.
+0638|123|E há também o fabricante de velas,
+0638|124|ele trabalha o sebo tão ligeiro.
+0638|125|Mas sua arte seria estragada,
+0638|126|e a obra não ficaria endurecida,
+0638|127|Se uma donzela não segurasse o pavio inteiro.
+0638|128|O lavrador, o alegre velho lavrador,
+0638|129|ele segue o arado no lodo.
+0638|130|Mas nenhum torrão seria revirado,
+0638|131|se uma donzela não lhe tivesse ensinado,
+0638|132|A enterrar a lâmina até o cabo todo.
+0638|133|O cervejeiro, o alegre velho cervejeiro,
+0638|134|ele faz uma cerveja muito fina.
+0638|135|Mas sua bebida seria desperdiçada,
+0638|136|se não houvesse uma donzela para provar,
+0638|137|E garantir que não fique aguada.
+0638|138|Então vinde todos os jornaleiros, artesãos,
+0638|139|e todos os aprendizes do ofício.
+0638|140|Pois nunca um parafuso
+0638|141|ou uma porca seria girada,
+0638|142|Se não fosse pela ajuda de uma donzela!
+0638|143|~~ ~~ ~~CANÇÕES DE TAVERNA QUE DUPRE ME ENSINOU~~ ~~Volume Dois*
+0638|144|PASSA A PERNA POR CIMA
+0638|145|Se todas as mocinhas fossem coelhinhas brancas,
+0638|146|Eu seria uma lebre, e lhes ensinaria maus hábitos!
+0638|147|Refrão:
+0638|148|Passa a perna por cima,
+0638|149|passa a perna por cima,
+0638|150|Passa a perna por cima
+0638|151|do homem na lua.
+0638|152|Se todas as mocinhas fossem tijolos numa pilha,
+0638|153|Eu seria pedreiro e as assentaria com estilo!
+0638|154|Se todas as mocinhas fossem galos no feno,
+0638|155|Eu seria uma galinha, e botaria bem cheio.
+0638|156|Se todas as mocinhas fossem morcegos num campanário,
+0638|157|e eu fosse um morcego, haveria mais morcegos que gente.
+0638|158|Se todas as mocinhas fossem sinos numa torre,
+0638|159|e eu fosse um badalo, tocaria a cada hora!
+0638|160|Se todas as mocinhas fossem portas de madeira forte,
+0638|161|e eu fosse uma aldrava, bateria bem forte!
+0638|162|Se todas as mocinhas fossem pedras num moinho,
+0638|163|e eu fosse um pouco de grão entre elas, derramaria...
+0638|164|Se todas as mocinhas fossem cocos doces,
+0638|165|Eu sugaria seus sucos e mastigaria sua polpa.
+0638|166|Se todas as mocinhas fossem pássaros em seus ninhos,
+0638|167|Eu seria um ovo e repousaria sob seus seios.
+0638|168|~~ ~~GUIA DE ARMAS E ARMADURAS DE VETRON~~ ~~Sua eficácia e valor*
+0638|169|Aqui estão listadas, para fácil comparação, várias armas e seus efeitos sobre oponentes. Considera-as avaliadas numa escala de 1 a 100, sendo as armas de valor mais baixo menos eficazes contra teu adversário: ~~Machado de duas mãos: 10~~Zarabatana: 1, faz o inimigo adormecer e ficar envenenado~~ Arco: 8~~Canhão: 90~~Clava 2~~Besta: 10~~Adaga: 1~~Alabarda: 10~~ Martelo: 4~~Martelo de duas mãos: 9~~Faca: 2~~Maça: 5~~Adaga de aparar: 2~~ Maça estrela: 5~~Barril de pólvora: 16~~Funda: 3~~Espada: 6~~Espada de duas mãos: 11~~ Machado de arremesso: 4~~Tocha: 3~~Chicote: 4*
+0638|170|Armaduras e escudos e sua eficácia de proteção são descritos aqui para permitir ao soldado informado a oportunidade de selecionar a armadura mais adequada ao seu estilo de luta:~~Broquel: 1~~ Armadura de cota de malha: 2~~Coifa de malha: 2~~Perneiras de malha: 2~~Elmo com crista: 3~~ Escudo curvo: 3~~Manoplas: 2~~Gorgel: 3~~Grande elmo: 4~~Grevas: 2~~ Cinto renal: 1~~Armadura de couro: 1~~Botas de couro: 1~~Colar de couro: 1~~ Luvas de couro: 1~~Elmo de couro: 1~~Perneiras de couro: 1~~Armadura de placas: 4~~ Perneiras de placas: 3~~Armadura de escamas: 2~~Escudo com espinhos: 2~~Escudo de madeira: 2*
+0638|171|Eis uma lista das armas encantadas mais conhecidas:~~Flecha mágica: 4~~Machado mágico: 8, pode ser arremessado~~ Arco mágico: 12~~Espada mágica: 7, muito precisa~~Espada de vidro: 127, quebra-se*
+0638|172|Armadura encantada:~~Armadura mágica: 5,~~Manoplas mágicas: 3,~~Gorgel mágico: 4,~~Elmo mágico: 5,~~Perneiras mágicas: 4,~~Escudo mágico: 4*
+0638|173|~~ ~~A ARTE DO CURATIVO DE CAMPANHA~~ ~~por Harnna*
+0638|174|     Embora eu pessoalmente defenda o uso de ervas curativas e ambientes de curativo mais limpos, os passos descritos neste tratado bastarão até que cuidados médicos melhores fiquem disponíveis. Segue estes passos com cuidado, e não terás dificuldade em criar uma forma confiável, ainda que não perfeita, de evitar perda grave de sangue. Lembra-te, porém, de que não há cuidado tão bom quanto lençóis limpos, uma cama firme e atenção adequada!~~
+0638|175|     Desde que se tenha tesoura, pano e mente consciente, terás pouco temor de sangrar até a morte nos campos de batalha cobertos de cadáveres. Basta cortar o pano em tiras e ataduras. Colocando rapidamente o centro da atadura sobre o ferimento, enrola a tira em volta e mais em volta da área sangrante. À medida que o pano começa a embeber-se de sangue, ele se combinará com os aspectos naturais de cura do corpo para estancar o fluxo de sangue e acelerar o processo de cicatrização. Em pouco tempo, estarás pronto para viajar novamente (embora eu aconselhe que essa viagem seja até a casa de um curandeiro competente!).
+0638|176|MEU CADERNO DE ANOTAÇÕES~~    Anônimo~~
+0638|177|     As observações aqui contidas baseiam-se em meus experimentos.
+0638|178|Leitor, pelo teu bem e pela tua sede de conhecimento, decidi fornecer-te os seguintes relatos.
+0638|179|Há muito tempo, quando pousei acidentalmente neste mundo, os seres sencientes primitivos que viviam aqui ergueram um templo para mim e minha 'carruagem'. Mas eram enfadonhos e impetuosos!
+0638|180|Logo, os gatos surgiram como um grupo mais simpático do que quaisquer outras criaturas. A partir daí, iniciei alguns experimentos neles. Muito bem-sucedidos, de fato. Meu apreço por esses gatos levou-me a contemplar como ampliar e fortalecer suas inteligências.
+0638|181|Então, pus-me a modificar o Gerador de Energia. Assim começaram os experimentos. O Gerador forneceu aos felinos uma energia vital mais obstinada, mui difícil de suprimir -- os gatos morrem, mas com energia teimosa retornam mais uma vez à vida! O efeito colateral é aquele brilho estranho que os cerca.
+0638|182|Após várias manipulações, obtive êxito em aumentar suas vidas até nove vezes. Assim ninguém seria capaz de derrotá-los verdadeiramente até sua nona vida.
+0638|183|A fonte de toda vida extra reside no Gerador de Energia.
+0638|184|Caro leitor, faze de meus experimentos o que bem entenderes.
+0638|185|~MEUS EXPERIMENTOS~~ por Teldrono*
+0638|186|~Este livro pertence a Teldrono~O Mago*
+0638|187| Para ti, brilhante leitor, estive nas profundezas do coração das trevas
+0638|188|em busca do Caminho. O Caminho para reverter ou mesmo anular os efeitos
+0638|189|do Bloodspawn tem sido minha busca. Stoneheart também está em minha mente, tens
+0638|190|razão, tanta razão... A propósito, caro leitor, se souberes como obter
+0638|191|algum, entra em contato comigo imediatamente. Agradeço-te de antemão por tua gentileza.
+0638|192|Comecemos, pois estou perdendo a noção do que te interessa.
+0638|193|Tu não tens medo de morrer, tens? Pois bem, então prosseguirei
+0638|194|e te direi do que tudo isto realmente trata.
+0638|195|Quanto mais eu experimentava com ele, mais perto chegava do sucesso.
+0638|196|Essa era minha intuição. Bem, devo admitir que não funcionou.
+0638|197|O Bloodspawn certamente terá alguns efeitos colaterais. Ainda não sei quais.*
+0638|198|O cerne da questão, se me permites dizer caro leitor, é que estás
+0638|199|prestes a tomar posse de um segredo. A escuridão pode cair sobre ti no mesmo instante. Recomendo que sejas extremamente cuidadoso, um acidente fatal é facilmente desencadeado ao manipular essas forças.
+0638|200|No coração da montanha, encontrei o mineral vermelho-alaranjado. Coletei amostras e, após muitas transformações, transformei-o no Reagente Proibido. Tens certeza, caríssimo leitor,
+0638|201|de que não temes mais a morte? Quero deixar claro que isto não se parece com nada que já tenhas visto antes... A vida de mais de um mago foi levada.*
+0638|202|  Como o transformei num poderoso reagente mágico, perguntas tu?
+0638|203|Sim, de fato, como? Ah! Lembro-me, precisas apenas triturá-lo num pó fino.
+0638|204|Então, combinas o pó com sangue humano fresco. É exatamente assim!
+0638|205|  Este reagente poderoso, poderoso demais para meus colegas magos que foram tolos o bastante para perder suas vidas, permite-te criar alguns feitiços.
+0638|206|Ele pode tornar possíveis os feitiços para esfolar as mentes dos homens, ou pôr espadas numa dança mortal, ou dizimar cidades inteiras.
+0638|207|Morte em massa. Bem, pensa nisso, podes ser capaz de fazer a matéria se desintegrar, e
+0638|208|até invocar relâmpagos a teu serviço, se bem me lembro de meus experimentos. Estes são os poderes do Bloodspawn.*
+0638|209|  Caro leitor, agora estás pronto para experimentar, ou pronto para perder tua vida.
+0638|210|Lembra-te de quão cuidadoso deves ser ao carregá-lo. Encontrar meios seguros para
+0638|211|evitar os efeitos colaterais do Bloodspawn é de preocupação primordial.
+0638|212|Aqui dentro, dei-te tudo o que jamais precisarás saber.
+0638|213|Talvez queiras preparar-te para acessos de convulsão. Experimentar com Bloodspawn
+0638|214|e Stoneheart desencadeará inúmeros distúrbios. Muitas vezes tentei
+0638|215|retardar o início dos acessos, tudo em vão, ai de mim. O futuro não
+0638|216|parece ser um longo caminho reluzente. Até me pergunto por quanto tempo
+0638|217|permanecerei são. Tu és a razão pela qual escrevi tal livro, caro leitor, ele
+0638|218|é para ti leres e para tomares nosso lugar quando eu tiver partido.
+0638|219|Este conhecimento poderoso, dolorosamente extraído do coração das trevas, deve sobreviver a nós. Tu continuarás!
+063B|1|~OBSERVAÇÕES SOBRE A DOR~~ por Lorde Mago Filbercio*
+063B|2|I. Introdução
+063B|3|~~     Sempre pensamos na "dor" como a reação desagradável do sistema nervoso de um ser a certos estímulos ambientais. Mas através de meus estudos recentes, acredito ter chegado a compreender a dor como um estado de espírito, em vez de uma simples reação física.
+063B|4|     É muito fácil infligir dor física a alguém. Um olhar casual pelo meu laboratório provará isso. Donzelas de ferro, esmagadores de polegares e potros são todos úteis para esse fim, mas o que deve ser feito com a pessoa que pode literalmente aceitar e até ignorar a dor física? Nesse caso, um teste das faculdades mentais será necessário. Pesquisa teu sujeito com cuidado, e descobre o que lhe rasga a alma. Compreende sua psique, e usa o que descobrires para ajudar a aumentar a tortura física.
+063B|5|     Veremos agora alguns exemplos. Supõe que desejas causar dor a um cravista. Esmagadores de polegares são a escolha óbvia, mas por que não acrescentar à experiência dele tocando a alegre melodia "Cantiga Maruja"? Isto deve produzir resultados muito bons. Da mesma forma, se o sujeito for um escritor, amarrá-lo ao "potro" e ler do lúgubre "Guia de Tramas de Sir Trout" o fará se contorcer.
+063B|6|     Ao longo destas páginas, encontrarás maneiras ainda mais insidiosas de produzir dor. Lê-as bem, e nunca te decepcionarás com os resultados.
+063B|7|~POESIA PARA O ALAÚDE ROMÂNTICO~~ por Sir D. Dey*
+063B|8|"Solilóquio"~~~
+063B|9|Dei ao meu amor um frango
+063B|10|   que osso não tinha
+063B|11|Dei ao meu amor uma cereja
+063B|12|   que caroço não tinha
+063B|13|Escrevi ao meu amor uma história
+063B|14|   que fim não tinha...
+063B|15|~~ ~~ NOTAS~~ ~~por Erstam*
+063B|16|Década 1:
+063B|17|Esta é uma nova era para mim. Esta terra recém-descoberta é maravilhosa!
+063B|18|Um grande destino aguarda nosso povo e a ti, Erstam!
+063B|19|Tanto a aprender com esta terra, estou tomado de alegria. Tanto a aprender sobre sua fauna e flora, preciso começar cedo pela manhã.
+063B|20|Esta noite o sono não vem. Preciso sair, explorar e conhecer as criaturas da noite.
+063B|21|2º Ano da Terceira Década:
+063B|22|Ontem à noite decidi explorar as catacumbas da cidade. Saí tão rápido quanto entrei. Isto não é para um homem da minha idade. O lugar estava cheio de criaturas desconhecidas para mim até este ponto. Minha mente não sabe como descrevê-las. A melhor descrição que posso evocar é dizer que eram algum tipo de monstro, meio-homem meio-rato.*
+063B|23|4ª Década, 1º Ano:
+063B|24|Ainda fico assombrado com a variedade e abundância da vida selvagem.
+063B|25|Teu domínio sobre a natureza é sempre frágil no começo, Erstam, lembras-te?
+063B|26|Com frequência, eu esbarrava num monstro ou numa espécie desconhecida.
+063B|27|Lembro-me vividamente, caro leitor, do gato estranho que encontrei
+063B|28|esta noite. Foi sinistro. O gato brilhava como um feitiço. Parti às pressas temendo por minha vida. Tal gato deve ter um efeito estranho sobre nós. Pergunto-me que mente perturbada criou tal perigo.
+063B|29|5ª Década, Terceiro Ano:
+063B|30|Encontrei umas ruínas não muito longe daqui.
+063B|31|Descoberta interessante de uma mandíbula e grandes presas. Uma relíquia de uma cultura antiga?*
+063B|32|7ª Década, 4º Ano:
+063B|33|Hoje, encontrei uma estranha criatura de pelos brancos das terras geladas; parecia ser um cruzamento entre Homem e Besta.
+063B|34|Encontrei a pista de como os Ofidianos passavam de um lugar para outro sem viajar pelo espaço intermediário. A resposta jaz no Vazio!
+063B|35|2º Ano da Oitava Década:
+063B|36|Aquele foi o momento mais assustador até agora. Caríssimo leitor, não acreditarás em mim, mas deixa-me assegurar-te da veracidade deste relato. Eu vagava pela floresta na borda nordeste da cidade, quando ouvi este ruído estentóreo, este rosnado. Fiquei petrificado. Bem diante de mim, um predador aterrorizante, a besta ergueu-se sobre as patas, elevando-se bem acima da minha altura. Suas garras enormes e dentes afiados enviaram um calafrio pela minha pobre espinha velha. Ainda tremo ao pensar nisso quando escrevo estas palavras.
+063B|37|A criatura avançou sobre minha mochila, rasgou-a em pedaços e devorou todos os potes de mel que eu havia guardado para o passeio.*
+063B|38|6º Ano da Oitava Década:
+063B|39|Aqueles magos invejosos roubaram alguns segredos e poderes de mim.
+063B|40|Eles querem os Dentes, tenho certeza disso! Terei de fixar residência em alguma ilha, onde não possam me encontrar...
+063B|41|3º Ano da Nona Década:
+063B|42|Fiquei a noite toda trabalhando em algumas fórmulas.
+063B|43|Já amanhece. Que manhã fria e sombria.
+063B|44|Preciso jogar mais lenha no fogo.
+063B|45|4º Ano da Nona Década:
+063B|46|Hoje, gélidos sopraram os ventos de além das Terras Congeladas.
+063B|47|Se isto durar, terei de fazer mais carne seca.
+063B|48|A comida está escassa. Preciso de mais lenha.
+063B|49|6º Ano da Nona Década:
+063B|50|O dia passou bem depressa, sem incidentes.
+063B|51|8º Ano da Nona Década:
+063B|52|Que belo nascer do sol!
+063B|53|Quase posso sentir o gosto da brisa salgada do mar.
+063B|54|Que revigorante!
+063B|55|~~ ~~UM BREVE TRATADO SOBRE TÁTICAS DE COMBATE & PETRECHOS DE GUERRA*
+063B|56|~Introdução~
+063B|57| ~Confiável e mui amado aventureiro, saúdo-te bem e agradeço-te por leres este breve tratado. Aqui dentro, táticas de combate serão descritas para teu benefício ao partires, caríssimo aventureiro.
+063B|58|Aprenderás como ler um livro e como lutar com inteligência em nossos mundos.
+063B|59| Tua segurança é importante, pois os mundos são vastos o bastante para vagueares livremente. Guerreiro inquieto, sei que muitas vezes cruzaste as terras e muitas vezes os pântanos, então pensa que presa fácil um homem ferido seria para as criaturas que habitam estes reinos.
+063B|60|~ A regra básica de segurança em combate e em territórios desconhecidos é não te julgares todo-poderoso. Podes ser espirituoso e sutil em teu falar, mas deves ser ainda mais alerta e ciente de teu ambiente de combate. Adapta-te ao teu oponente, ao clima e ao terreno.*
+063B|61|  Conhece a ti mesmo, conhece teu oponente. Conhecerás teus limites. Identificarás o mais rápido possível que tipo de criatura enfrentas para que possas usar a estratégia mais apropriada.
+063B|62| Por exemplo, sabe que herbívoros fugirão com bastante frequência.
+063B|63|Por outro lado, criaturas carnívoras atacam o oponente mais fraco.
+063B|64|Algumas criaturas atacarão ao acaso ou em direção ao membro mais fraco do grupo.
+063B|65|Deves esperar que milicianos e guardas usem estratégias taticamente precisas. O membro mais fraco será atacado, flanqueamento será usado, assim como recuos táticos, e assim por diante...*
+063B|66|  Usa sempre a lógica. Criaturas das Terras Geladas serão mais suscetíveis ao fogo, por exemplo, e criaturas do pântano são imunes a veneno.
+063B|67|Ao atacar inimigos, uma boa estratégia está facilmente disponível para ti: sempre podes esconder-te e atirar. Ou podes flanquear e proteger-te muito bem. Ao flanquear, é melhor usar algum tipo de petrecho de longo alcance. Por exemplo, uma besta poderia ser dada a um aliado que esteja flanqueando. Certifica-te de que o aliado que flanqueia não fira nenhum dos outros membros do teu grupo. Cautela é fortemente aconselhada.
+063B|68|  Usa bem teu petrecho de guerra. Um arco sempre requer flechas. Garante que não estejas sem munição ou empunhando uma arma inútil.
+063B|69|  Usa o ambiente para desacelerar teus oponentes. Por exemplo, podes espalhar estrepes no caminho do teu inimigo.
+063B|70|  Acima de tudo, mantém sempre um bom equilíbrio entre petrechos de guerra de longo alcance e de curto alcance dentro do teu grupo de viagem.*
+063B|71|  Ao deixar uma cidade para tuas aventuras nos ermos, não deixes de passar pelas várias lojas para comprar uma mochila e enchê-la com grande variedade de alimentos. Longas viagens sem comida te deixarão fraco e mais suscetível aos ferimentos dos ataques de teus inimigos. Não passarás direto por um salão de treinador. Deves treinar duro para te tornares um guerreiro melhor. Visita treinadores e aprende com eles. Essas horas gastas treinando com mestres podem salvar tua vida.*
+063B|72|  Embora seja necessário usar armadura com sabedoria, recomendo-te comprar armadura o mais rápido possível. Ao fazê-lo, leva em consideração as seguintes qualidades: peso, robustez, proteção.
+063B|73|As armaduras podem ser divididas nos dois tipos abaixo indicados:
+063B|74| - antiga
+063B|75| - mágica
+063B|76|O tipo de armadura mágica é quase duas vezes mais eficaz em proteger-te do que a antiga.
+063B|77|A armadura antiga inclui couro, escamas de metal, cota de malha e placas de metal. Quanto mais resistente o material, maior a proteção.
+063B|78|Armadura, botas, colar, luvas e elmo de couro oferecem a menor proteção. Por outro lado, serão os mais leves.
+063B|79|Armadura de escamas e armadura de malha, coifa de malha e perneiras de malha são um pouco melhores que couro, mas não muito mais.*
+063B|80|Escudos: um broquel ou um escudo de madeira te fornecerá a menor quantidade de proteção nesta categoria. Um escudo de latão ou um escudo curvo te fornecerá a maior proteção. Por proteção, deves entender que teu atacante será desviado de ti.
+063B|81|Entre os elmos, tua escolha é grande e a melhor proteção vem do elmo mágico. O grande elmo é quase tão eficiente, contudo. O elmo com crista e o elmo de caddelita oferecem a mesma quantidade de segurança.
+063B|82|Armadura de malha, coifa de malha e perneiras de malha diminuirão muito pouco o impacto dos golpes inimigos. 
+063B|83|Precisarás de um gorgel e de algumas grevas para aquelas áreas vitais expostas. Um cinto renal pode ser útil mas, devo advertir-te, é de pouca proteção.
+063B|84|Armadura de placas oferece proteção sólida pelo teu dinheiro. Eu recomendaria também um par de perneiras de placas.
+063B|85|A proteção suprema, em matéria de armadura, neste momento, é a seguinte: um elmo mágico, um escudo mágico, um gorgel mágico, um par de perneiras mágicas e algumas manoplas mágicas.*
+063B|86|  Caríssimo combatente, para tua facilidade dividirei as armas em grupos. Assim, num piscar de olhos, poderás lembrar facilmente de sua eficiência. Começarei com as armas menos danosas:
+063B|87| Zarabatanas, bumerangues, adagas, fundas, forcados, picaretas e chicotes têm muito pouco efeito.
+063B|88| Um machado mágico, uma maça, uma maça estrela, um machado de duas mãos, uma lança, uma pá ou uma espada têm efeito limitado sobre teu oponente.
+063B|89| Uma foice, um arco, uma espada de fogo, um mosquete ou um martelo de duas mãos são ligeiramente mais danosos.
+063B|90| Bestas (minha favorita), alabardas, chicotes de relâmpago, arcos mágicos, varinhas de fogo e virotes de fogo são armas muito poderosas.
+063B|91|Encontra a melhor arma e armadura que puderes obter.
+063B|92|Lembra-te de que todas as armas devem ser mantidas prontas para uso imediato.
+063B|93|Mais uma palavra de sabedoria:
+063B|94|Não negligencies teu tempo de sono. Dormir com frequência te dará o descanso de que os combatentes precisam. Um sono de oito horas restaurará toda a força para ti e teus aliados.*
+063B|95| Se tiveres aliados fracos, deves saber que o método mais adequado e produtivo de combate é instruí-los a atacar o inimigo mais fraco ou encorajá-los a fugir. Para proteger um aliado fraco, deves conceder-lhe o halo de proteção. Além disso, podes colocar o membro mais forte do teu grupo encarregado de proteger o mais fraco.
+063B|96| Ao atacar inimigos, uma boa estratégia está facilmente disponível para ti: sempre podes esconder-te e atirar. Ou podes flanquear e proteger-te muito bem. Ao flanquear, é melhor usar petrechos de longo alcance, por exemplo, uma besta. Certifica-te de que o membro do teu grupo que flanqueia não fira nenhum dos teus outros aliados. Cautela é fortemente aconselhada.
+063B|97| Os membros do teu bando armados com armas pesadas devem ser rápidos para atacar o oponente mais forte. Outros membros devem seguir tua orientação e atacar os inimigos mais fracos.
+063B|98|  Ao ler um livro, procura informações úteis e memoriza-as ou anota-as, pois poderás precisar delas mais tarde. Lê depressa, mas lê todas as páginas. Não consigo enfatizar o suficiente a importância de ler todas as páginas de um livro.*
+063B|99|Conclusão
+063B|100|~ Caríssimo aventureiro, suplico-te que consideres minuciosamente as advertências e conselhos supracitados.
+063B|101|A razão pela qual escrevi tal tratado é afiar tuas habilidades de luta, mas podes perceber que isso não é um fim em si mesmo.
+063B|102|Meu objetivo ao usar minha pena é verdadeiramente convencer-te, com todo o meu coração e toda a minha perícia, a regressares para casa em segurança assim que tua missão for concluída e tua sede de aventuras saciada.
+063B|103|~~ ~~O SOLDADO ADORMECIDO~~ ~~Registro*
+063B|104|    ~ ~Gwenno~ ~Alinda de Monitor~ ~Batlin, o Sábio~ ~Draygan~~Peter de Monitor
+063B|105|~~ ~~UM TRATADO SOBRE TORTURA~~por Evad, Servo Real do~~Rei do Dragão Branco*
+063B|106|    Recebi o privilégio de registrar a folia do Rei pela loucura. Como recompensa, serei morto depressa. Sua Majestade começou com um plebeu chamado Patric, esticando-o no potro. Pelas próprias mãos, Sua Majestade transformou o homem num farrapo balbuciante ao longo de doze horas.
+063B|107|   ...Após ferver a carne de uma família de fazendeiros, Sua Majestade sentiu-se inspirado. Ele prendeu um nobre, convidado do grande banquete, sobre a mesa de tortura e aplicou torniquetes a cada um de seus membros. Um a um, os membros tornaram-se fios inúteis de carne morta. Ele demonstrou misericórdia pela vítima matando-a apenas cinco horas depois, abrindo inúmeros pequenos ferimentos em seu corpo e deixando-a sangrar até a morte.*
+063B|108|O Rei do Dragão Branco matou a própria esposa abatendo um touro, abrindo a carcaça e colocando-a, firmemente amarrada, dentro da abertura. Em seguida costurou a abertura de modo que nada além da cabeça dela ficasse para fora.
+063B|109|Ele sentou-se do lado de fora e observou enquanto a carcaça apodrecia ao redor dela e abutres e outras feras necrófagas dilaceravam a carne -- a do touro e a dela...
+063B|110|~~ ~~PRINCÍPIOS DE ECONOMIA~~ ~~Por Hyle*
+063B|111|    Economia é, em termos simples, o estudo de como uma entidade pode alocar da forma mais eficiente os seus recursos limitados. Uso a palavra "Entidade" porque estes princípios, moderadamente ajustados, podem ser aplicados em diferentes níveis.*
+063B|112|    Desde o maior, e consequentemente menos detalhado, nível -- o de um mercado mundial no qual os meandros do comércio e da especialização são mais enfatizados, até a luta de um negócio individual ou, menor ainda, de um indivíduo para obter utilidade máxima dos fundos limitados providos pelo sustento dessa pessoa.*
+063B|113|    Comecemos definindo algumas teorias simples e subjacentes que podem ditar o comportamento de nosso alvo, que, para os propósitos deste livro, se concentrará na economia como um todo. Pretendo publicar mais tarde um documento separado sobre o nível totalmente diferente dos fundamentos econômicos empresariais e/ou individuais.*
+063B|114|    Como ocorre em qualquer ciência, deve-se primeiro fornecer uma base sobre a qual construir o conhecimento; neste caso particular, referir-me-ei à "Torre da Compreensão Econômica."*
+063B|115|    O mercado é a base do meu estudo. Um mercado não é algo tangível -- não como a praça do mercado onde se pode negociar com mercadores por necessidades ou desejos (estas definirei mais adiante no livro), embora uma praça do mercado faça parte do mercado.*
+063B|116|    Antes, o mercado consiste no consumidor (a entidade que adquire o recurso) e no vendedor (a entidade que oferece o recurso para venda ou troca). Por exemplo, na supramencionada praça do mercado, o padeiro, oferecendo um pão, seria o vendedor, e uma entidade interessada em adquirir o pão seria o consumidor.*
+063B|117|    Um mercado existe quando há um recurso a ser trocado. Um recurso, nos termos mais simples, pode ser um bem ou um serviço. Um bem é um item tangível -- exemplos incluem água, diamantes e barbas falsas. Um serviço é algo desempenhado por uma entidade; p.ex. o serviço que um navio cargueiro presta ou até órgãos governamentais como uma guarnição permanente de soldados...
+063B|118|~~ ~~OS HABITANTES DE SERPENT ISLE~~  ~~Por Byman*
+063B|119|    Há um quarto de milênio, o homem-demônio Lord British impôs aos cidadãos de Sosaria suas Oito Virtudes. A maioria dos cidadãos foi iludida a acreditar que o modo de vida dele era justo e reto. Alguns foram fortes o bastante para opor-se ao seu governo e fugiram para iniciar sua própria civilização, livres da autocracia opressora.*
+063B|120|    Esses bravos cidadãos, liderados por um mago cuja bravura hoje infelizmente foi esquecida, lançaram-se ao mar, sem muita noção de seu destino; apenas com a firme crença de que Lord British era um tirano cujo domínio não devia ser tolerado. Erstam os conduziu a uma grande ilha, que foi imediatamente batizada de "Nova Sosaria." O nome da terra foi mudado pouco depois para "Serpent Isle," por causa das estranhas ruínas ali encontradas.*
+063B|121|    Houve três grupos principais que deixaram Sosaria -- os Magos de Moon, o povo cavalheiresco dos Dois Montors, e o povo da cidade portuária de Fawn. Cada qual tinha seus próprios motivos para unir-se à emigração: os magos porque sentiam que certas virtudes de Lord British eram irreais; os fawnenses porque Lord British falhara em reconhecer uma nona virtude -- a Beleza; e o bravo povo de Monitor por sua crença de que a Coragem estava acima de tudo...
+063B|122|~~ ~~FEITOS CORAJOSOS~~ ~~Por Andrew de Monitor*
+063B|123|~~ CAPÍTULO UM~~  ~~A história de Kosric e Pedigar*
+063B|124| Os irmãos Kosric e Pedigar navegaram com a expedição original para Serpent Isle, quando a terra era mais desconhecida e misteriosa do que é hoje. Cada irmão era o Senhor de um dos dois Montors em Sosaria, e, não contentes em aceitar o governo intransigente e equivocado de Lord British, convenceram seu povo a zarpar com os magos de Moon e o povo de Fawn para a nova terra.*
+063B|125| Perdida nos livros de história das outras duas cidades, contudo, está a história do que aconteceu quando os cansados viajantes puseram os pés pela primeira vez nesta nova terra. Ao líder, um mago que atendia pelo nome de Erstam (certamente não poderia ser o mesmo Erstam louco que realiza experimentos intoleráveis hoje), foi dada a honra de pisar primeiro em Serpent Isle. Coube então aos líderes dos grupos individuais decidir quem pisaria em seguida na ilha desconhecida. Kosric e Pedigar reivindicaram o direito, pois seu grupo reunia os melhores guerreiros dentre eles. Os fawnenses reivindicaram-no também, argumentando que sua beleza deveria misturar-se à beleza da nova ilha antes de qualquer outro. Os magos moonshadianos, sendo indignos de confiança, teletransportaram-se para a ilha enquanto os outros dois grupos estavam entretidos na discussão, roubando a honra.*
+063B|126| Perdida a maior honra, os fawnenses e monitorianos desceram juntos a prancha de desembarque. Os moonshadianos dispersaram-se como os quatro ventos antes que pudessem ser repreendidos, e os fawnenses correram para explorar a beleza da ilha. Naquele momento, surgindo das colinas e bosques, trolls começaram um ataque contra o intrépido bando. Não fossem Kosric e Pedigar e seus soldados monitorianos, a expedição teria fracassado ali mesmo, pois os fawnenses e moonshadianos foram pegos desprevenidos. Contudo, os dois lançaram-se contra os inimigos, Kosric empunhando seu martelo, "Trovão," e Pedigar com sua espada grande, e trouxeram a ruína sobre os vis trolls.*
+063B|127| Quando a batalha terminou, uma vintena de corajosos monitorianos jazia morta ao lado dos corpos do dobro desse número de trolls. Que não seja esquecido, bravo monitoriano, que foram teus ancestrais que abriram o caminho para toda a vida civilizada nesta ilha.
+063B|128|~~ ~~LIVRO DE RECEITAS~~ ~~Por Petra*
+063B|129|Jeito da Maçã~ ~ 2 maçãs, descascadas e fatiadas~ 1 xícara de açúcar~ 2 colheres de sopa de amido de milho~ 2 colheres de sopa de manteiga~ 1 colher de chá de canela~ 1 massa dupla de torta*
+063B|130|Coloca as maçãs, o açúcar, o amido de milho e a canela numa tigela grande e mistura-os. Põe a mistura na base da massa de torta com a manteiga. Cobre com a massa superior e faz cortes para o vapor escapar. Assa em forno a 350 graus por cerca de 45 minutos.
+063B|131|Bolinhos Doces~ ~ 3/4 xícara de leite~ 1/2 xícara de açúcar~ 2 colheres de chá de sal~ 1/2 xícara de manteiga~ 1/2 xícara de água morna~ 5 onças de fermento~ 1 ovo~ 4 xícaras de farinha sem peneirar~*
+063B|132|Aquece o leite quase até ferver, mistura o açúcar, o sal e a manteiga. Esfria até ficar morno. Mede a água morna numa tigela grande e aquecida. Adiciona o fermento e mexe até dissolver. Mistura a mistura morna de leite, o ovo e metade da farinha, e bate até ficar homogêneo. Mistura a farinha restante para formar uma massa firme. Cobre a tigela firmemente com papel manteiga. Refrigera a massa por pelo menos duas horas.*
+063B|133|Divide a massa em duas metades e abre cada pedaço num retângulo de 9 por 14 polegadas. Pincela levemente com manteiga derretida.
+063B|134|Recheio:~ Polvilha o retângulo com uma mistura de 3/4 xícara de açúcar, 1 colher de chá de canela e 1/3 xícara de passas e nozes-pecã. Enrola os retângulos de modo que fiquem com 9 polegadas de comprimento (como um rocambole). Certifica-te de que as bordas estejam bem seladas.*
+063B|135|Corta cada rolo em nove pedaços iguais e coloca-os numa assadeira untada (deixa espaço suficiente para os pedaços crescerem). Cobre a assadeira e deixa a massa crescer em local morno até os rolos dobrarem de tamanho. Assa a temperatura moderada (350 graus F) por cerca de 30 minutos.*
+063B|136|Cobertura:~ Cobre com uma mistura de açúcar de confeiteiro (1 1/2 xícara) e 5 colheres de chá de leite.
+063B|137|~~ ~~LUTAR É UMA ARTE~~ ~~Por Johnson*
+063B|138|~  Lição Um: ~   Na luta, nunca deves perder, não importa o que tenhas de fazer. Qualquer um que lute contigo é um inimigo. Um inimigo deve ser destruído. ~ Durante a batalha serás confrontado por teu inimigo. Deves derrotá-lo, ou trarás desgraça sobre ti mesmo, teu clã e teu treinador. ~    Batalhas estão sempre no horizonte. Deves treinar duro, e esforçar-te ao máximo. Deves pensar batalha, comer batalha, dormir batalha se esperas ser vitorioso. Aqueles guerreiros que não acham que podem fazer isso deveriam contemplar outro ramo de trabalho.
+063B|139|~   Conhecer tua arma é o maior valor. Seja espada, maça ou arco, deves treinar com ela até a maestria se quiseres ser um verdadeiro guerreiro. Se não tens o tempo ou a disposição para treinar dessa maneira, então deverias talvez treinar com a pá e o transporte de dejetos animais dos campos em vez disso. É melhor para ti servir a teu clã o melhor que puderes, embora seja um posto menos digno de um cavaleiro, do que fugires em batalha e pores teus camaradas em perigo.
+063B|140|  Qualquer um apanhado fugindo de uma batalha deve ser passado ao fio da espada imediatamente, para que outros não sintam que podem deixar prevalecer seus temores efeminados. O verdadeiro cavaleiro não é aquele que trava batalhas, mas aquele que se deleita no derramamento de sangue. Aquele que fica extasiado com o cheiro de uma entranha rasgada de ponta a ponta, ou com a visão do sangue alheio manchando sua espada e armadura, deve ser louvado acima de todos. É isto que um verdadeiro cavaleiro busca. Ele é um verdadeiro mestre nas artes da luta.
+063B|141|~~ ~~ A Aventura Tirânica de Lord British ~~ ~~por Anôn. *
+063B|142|~Lord British era um monarca altivo e vão ~E mui orgulhoso de seu reinado despótico então. ~Mas presunção desse tipo não é nada decente ~E logo o velho tirano teria queda iminente. ~Certo dia, ao observar seus súditos lá do alto, ~Uma jovem moça vistosa fez seu velho olho dar um salto.*
+063B|143|~Debruçando-se para ver, aquele bode sem decoro ~Deixou escorregar no fosso sua coroa de ouro. ~Com um grito de puro pavor pulou como um bobo, ~correu para sua vala (que fedia a esgoto).*
+063B|144|~Saltou com um tchibum! e afundou como pedra. ~(Todos torciam por um novo herdeiro, sem perda.) ~Mas ai, ele subiu e cambaleou do esgoto imundo, ~suas vestes cheiravam a vísceras, seu hálito a esterco profundo.*
+063B|145|~"Por que fiz isto? O que me possuiu hoje aqui? ~Sou tão louco quanto o velho Iolo, e agora cheiro a Dupre." ~"E se alguém me vê, ó que desgraça sem par, ~É melhor eu ir embora se a face quiser salvar!"
+063B|146|~Mas uma multidão se juntara e olhava pasmada, ~a cena os confundia, o fedor os deixava em debandada. ~Então com um guincho um garoto pôs-se a gargalhar, ~rindo e apontando para o rei a se esbaldar no lugar.*
+063B|147|~Tomado de fúria, o monarca ficou selvagem num triz, ~Parecia querer estrangular o pequeno infeliz! ~Sua mão virou punho, golpeou veloz como um raio, ~mas o velho bobo errou, e estatelou o traseiro no ensaio.
+063B|148|~Sem se conter mais, a multidão logo rugiu, ~O riso foi ensurdecedor. Cresceu até que subiu. ~Mas o rei não achou graça e chamou por seus soldados. ~A chegada da guarda calou os ruídos agitados.*
+063B|149|~"Para todos vós que achastes graça em minha dor e desventura ~Logo achareis o potro! E a dor! E a contorsão dura! ~Então eu gargalharei enquanto cozinhais a ferver, ~num caldeirão cheio de banha e óleo a borbulhar sem arrefecer.*
+063B|150|~E para os que sobreviverem a isto (melhor seria morrer), ~Arrancarei seus olhos e suas cabeças farei pender! ~Por fim, ao vento seus corpos irão balançar, ~Então vós, tolos, lamentareis ter rido deste rei sem par!"*
+063B|151|~Então todos foram levados na ponta da espada, ~Enquanto o velho Lord Brit tomava banho numa enxurrada. ~Depois riu dos gritos que ecoavam pela noite escura, ~Gargalhou da angústia deles, zombou de sua desventura.*
+063B|152|~Em Britannia hoje ninguém conta essa história abertamente, ~para não acabar jogado no cárcere mais sombrio do regente. ~Mas aqui em nossa nova pátria esta canção se pode entoar, ~a história de como British ganhou seu leve cheiro de esterco no ar.
+063B|153|~~ ~~O Alaúde Choroso ~~ ~~Por Gannt*
+063B|154|~O alaúde em minhas mãos enquanto dedilho suavemente, ~chora pois sabe o homem vazio que me tornei ultimamente, ~de minha tragédia, de minha dor, de meu desespero solitário. ~Só meu alaúde escuta, sozinho, só ele se importa no cenário. ~ ~Embora eu seja um cavaleiro, ~e minhas emoções esconda, ~Ainda sinto a escuridão devoradora de almas que ronda. ~Sou um homem de armadura e um homem da espada, ~mas a negrura que sinto não pode ser afastada.*
+063B|155|~Os porcos verdes vieram, ataques silenciosos de covardes, ~com arco e flecha, com espada e machado sem alardes. ~Vieram pelo nosso sangue, por nossa carne para devorar, ~Nós os retalhamos até a morte, nossas lâminas a sua carne esfolar. ~ ~Embora eu a tenha amado, ela ainda assim partiu desta vida, ~sua pele pálida trespassada por uma faca de goblin sangrenta e ferida. ~Mas sou deixado aqui, uma casca vazia de homem sem norte. ~Não consigo falar, a dor é maior do que minha mente suporte. ~ ~Outros bebem até cegar, mas eu não posso tomar parte ~Os outros celebram, mas sorrisos não consigo fingir com arte. ~Sentar-me-ei aqui junto ao fogo e dedilharei suavemente, ~só meu alaúde sabe o homem vazio que me tornei finalmente.
+063B|156|~~ ~~A Casa do Unicórnio ~~ ~~Por Gannt*
+063B|157|~Vem! Entra na rica casa do Unicórnio. ~Abre teus ouvidos e mentes, ~Absorve a magia do belo chifre do corcel! ~Não somos agora, ~nem jamais fomos ~Filhos do Unicórnio. ~Mas se nos entregarmos a nós mesmos, ~e ouvirmos a música dos elfos ~um dia em breve estaremos com o Unicórnio.*
+063B|158|~No dia do teu nascimento ~surgiu um novo raio de sol sobre nossa terra ~Trazendo calor e riquezas verdes ~para afastar a feitiçaria das bruxas. ~E todos tomamos parte nos dons da lua da colheita, ~e nos entregamos ao alaúde e à melodia perfeita ~e bebemos a riqueza do orvalho da manhã cedo ~e saboreamos o prazer guardado pelos poucos escolhidos sem medo.*
+063B|159|~Ó, pertencer aos escolhidos do Unicórnio, ~A riqueza de espírito, nenhum temor do desamparo. ~Podemos dançar nos prados junto às maravilhas sussurrantes, ~e cavalgar sobre o relâmpago e comandar os trovões retumbantes. ~Ó, grande corcel, tu besta mágica, ~em tua honra partimos o pão e fazemos festa. ~Erguemos bem alto nossas taças no último nunca do crepúsculo ~Estamos na Casa do Unicórnio onde habitaremos para sempre.
+063B|160|~~ ~~Fadas Não Existem ~~ ~~Por Gannt*
+063B|161|~Nos anos de infância aprendemos que as fadas brilham, ~e isso é bom como todos sabem. ~Mas bebemos do suco das bagas escuras ~embora saibamos que fadas não existem... ~ ~Choramos, embora raramente deixemos transparecer, ~nossas lágrimas caem como neve derretida da montanha a escorrer. ~Mas ainda assim as fadas flutuam como anéis de fumaça pela noite. ~cegando-nos com sua visão mítica e mágica.*
+063B|162|~E com a fortuna de tomar tesouros sem preço, ~e os subsequentes prazeres moonshadianos ~e conforme ficamos mais velhos, mais ousados e abatidos, ~as fadas nos visitam menos até que, ai, tenham partido. ~ ~Mas para nossa prole as fadas ainda brilharão, ~e isso é bom como toda criança sabe. ~Mas continuamos bebendo do suco das bagas escuras ~pois sabemos que fadas não existem...
+063B|163|~~ ~~RECEITAS DE DEVRA~~ ~~*
+063B|164|Frango com Arroz~ ~ 2 xícaras de arroz~ 1 1/2 xícara de pimentão verde picado grosseiramente~ 3/4 xícara de cebolas fatiadas finamente~ 3 colheres de sopa de óleo para salada~ 1/4 xícara de amido de milho~ 2 xícaras de caldo de galinha~ 3 colheres de sopa de molho de soja~ 2 xícaras de frango cozido desfiado~ 3 tomates maduros, cortados em fatias finas~ ~ Cozinha o pimentão verde e as cebolas no óleo até ficarem macios. Mistura o amido de milho e um pouco de caldo de galinha. Adiciona o caldo restante e o molho de soja. Mistura suavemente o frango e o caldo nos legumes. Cozinha e mexe até o molho ficar claro e engrossar. Adiciona os tomates e cozinha apenas até aquecerem. Serve sobre o arroz. Serve seis.*
+063B|165|Caçarola de Brócolis~ ~ 1/2 tablete de manteiga~ 1 xícara de arroz cozido~ 1 xícara de cebolas picadas~ 1 maço de brócolis picado~ 6 onças de creme de cogumelos~ 4 onças de queijo derretido~ ~ Derrete a manteiga numa frigideira; adiciona a cebola picada e refoga até ficar transparente. Adiciona o brócolis picado. Mistura bem. Adiciona o creme de cogumelos. Mexe e cozinha em fogo brando por alguns minutos. Adiciona 1 xícara de arroz cozido; mexe e cozinha em fogo brando. Se ficar espesso demais, adiciona uma pequena quantidade de água e assa por 25 a 30 minutos a 350 graus.*
+063B|166|Quadradinhos de Maçã e Nozes~ ~ 3 ovos~ 1 3/4 xícara de açúcar~ 1 xícara de óleo de cozinha~ 2 colheres de chá de baunilha~ 2 xícaras de farinha~ 1 colher de chá de sal~ 1 colher de chá de bicarbonato de sódio~ 1 1/2 colher de chá de canela~ 2 xícaras de maçãs descascadas e picadas em cubos~ 1/2 xícara de nozes-pecã picadas~ ~ Aquece o forno a 325 graus. Unta levemente uma assadeira de 9 por 13 polegadas. Numa tigela grande, combina os 8 primeiros ingredientes; bate rapidamente por 3 minutos (cerca de 150 batidas). Mistura as maçãs e as nozes-pecã. Despeja na assadeira preparada. Assa por 50 a 60 minutos até que um palito inserido no centro saia limpo. Serve com chantilly, sorvete ou puro, polvilhado com açúcar de confeiteiro. Serve de 12 a 15.*
+063B|167|Tortinhas da Hora do Chá~ ~ 3 onças de cream cheese~ 1/2 xícara de manteiga~ 1 xícara de farinha peneirada~ 3/4 xícara de açúcar mascavo~ 1 colher de sopa de manteiga macia~ 1 colher de chá de baunilha~ 1 ovo~ pitada de sal~ 2/3 xícara de amêndoas quebradas, ou outras castanhas~ ~ Mistura o cream cheese e a manteiga. Acrescenta a farinha. Gela por 1 hora. Modela em 2 dúzias de bolas de 1". Forra com a massa o fundo e as laterais de forminhas ou formas de bolinho. Bate juntos os ingredientes restantes, exceto as castanhas. Divide metade das castanhas entre as forminhas. Adiciona a mistura de ovo e cobre com as castanhas restantes. Assa a 325 graus por 25 minutos.*
+063B|168|Salsichas ao Molho~ ~ 1 libra de salsichas~ 2 colheres de sopa de manteiga~ 10 3/4 onças de sopa de tomate~ 1/4 xícara de açúcar mascavo~ 1/4 xícara de água~ 3 colheres de sopa de vinagre~ 1 colher de sopa de molho inglês~ 1/2 limão, fatiado finamente~ 1/2 cebola, fatiada finamente~ 1/4 xícara de pimentão verde picado~ ~ ~ Faz cortes em espiral nas salsichas. Numa frigideira, doura levemente as salsichas na manteiga. Adiciona os ingredientes restantes, exceto o pimentão verde. Cozinha tampado em fogo brando por 10 minutos. Adiciona o pimentão verde e cozinha por mais 5 minutos.*
+063B|169|Doce de Manteiga de Amendoim~ ~ 2 xícaras de açúcar~ pitada de sal~ 2/3 xícara de leite~ 1 colher de sopa de xarope claro~ 2 colheres de sopa de manteiga~ 1 xícara de manteiga de amendoim~ 1 colher de chá de baunilha~ ~ ~ Mistura os 4 primeiros ingredientes e cozinha até o ponto de bala mole. Adiciona os ingredientes restantes e mistura bem. Despeja rapidamente numa forma untada e corta em quadrados.*
+063B|170|Talharim~ ~ ~ 1 ovo batido~ 1 colher de chá de manteiga macia~ 1/2 colher de chá de sal~ 2 colheres de sopa de leite~ 1 colher de chá de vinagre de maçã~ 1 xícara de farinha~ ~ ~ Combina ovo, manteiga, sal, leite e vinagre. Adiciona farinha suficiente para formar uma massa firme. Abre bem fino numa superfície enfarinhada. Deixa a massa descansar cerca de 2 horas, até secar. Corta em tiras. Joga o talharim em água salgada ou caldo. Cozinha por 10 minutos. Rende 3 xícaras de talharim cru.
+063B|171|~~ ~~SURPRESA DE TRUTA~~ ~~Por Jendon*
+063B|172|Truta Inteira Frita na Frigideira~ ~ Truta, 2 a 3 libras, limpa~ 2 colheres de chá de sal~ 1/2 colher de chá de pimenta moída~ 1/2 xícara de fubá amarelo~ 1/2 xícara de farinha~ 3 colheres de sopa de manteiga~ 8 colheres de sopa de óleo vegetal~ 1 limão, cortado em gomos~*
+063B|173|Lava a truta em água fria; seca com um pano. Polvilha com sal e pimenta. Mistura o fubá e a farinha. Numa frigideira pesada, derrete a manteiga no óleo em fogo moderado. Quando a espuma começar a baixar, passa a truta na mistura de fubá e farinha, sacode o excesso e coloca na frigideira. Frita por 4-5 minutos de cada lado, até dourar e soltar lascas. Serve com gomos de limão.
+063B|174|~~ ~~GUIA DA CAVALARIA~~ ~~Por Graeme de Monitor~~
+063B|175|A coragem está no teu coração; se teu coração não corre perigo de ser trespassado por uma lâmina, então não podes lutar com coragem.*
+063B|176|Homens corajosos escolhem como armas a espada, o martelo, a maça e o machado. Tem cautela com aqueles que empunham bem essas armas, pois são inimigos ferozes.~
+063B|177|Tem cautela também com aqueles que tecem feitiços, pois não têm coragem, e os covardes tecem teias de engodo, mentiras e trapaças.
+063B|178|A coragem manifesta-se num campo de batalha, e o lado cuja coragem for maior, independentemente dos números, emergirá vitorioso.~
+063B|179|Um homem corajoso sabe que só se pode deixar o campo de batalha de duas maneiras: eliminando todos os inimigos ou na morte.
+063B|180|Um homem cuja vida salvaste, ou que salvou a tua, pode receber tua confiança pelo resto da tua vida.~
+063B|181|Um cavaleiro nunca deve trabalhar por objetivos pessoais em vez dos objetivos de seu Senhor.~
+063B|182|A coragem não é apenas erguer a espada contra o inimigo; é a coragem de admitir e remediar suas próprias falhas, e se acontecer de o cavaleiro estar errado, ele deve ter a coragem de admiti-lo.*
+063B|183|Um cavaleiro deve saber, além das habilidades marciais da arma de sua preferência, a arte da tática, pois pode algum dia acontecer que as vidas de seus companheiros cavaleiros sejam decididas por suas decisões táticas.~
+063B|184|Qualquer cavaleiro que trair outro nunca mais terá permissão de pegar em armas novamente. Um cavaleiro que perpetra tal delito não é cavaleiro; é semelhante aos goblins contra os quais outrora guerreou.~
+063B|185|A coragem é distinta da estupidez; chega um momento de fugir e reagrupar-se em algumas batalhas, mas apenas naquelas que são impossíveis de vencer.~
+063B|186|~~ ~~TRIMESTRAL DOS GUERREIROS DA FORTUNA~~ ~~O Guia do Aventureiro~~ 
+063B|187|~ Para vós, homens que sois firmes de coração e dotados nos caminhos das armas de aço, fortunas mais poderosas do que podeis sonhar jazem em vosso futuro próximo. Tudo o que deveis fazer é ler os segredos guardados nestas páginas e estareis a caminho das riquezas. Adentrai mistérios que desconcertaram homens através das eras, com recompensas maiores que as dos reinos de hoje. Vinde, aventura e ouro estão no vosso horizonte.*
+063B|188|~Esta edição oferece ao aventureiro de coração firme a chance de ser o primeiro a chegar ao tesouro de um avarento! Com mais ouro do que dez navios podem carregar! Continua lendo, e aprende a história e a localização de um dos covis perdidos mais ricos do mundo. Poderias tu ser o primeiro a encontrá-lo? ~ Há muitas centenas de anos havia um avarento chamado Triphako que acumulara uma fortuna imensa logrando os nativos locais e contratando piratas para atacar os navios e cargas de seu concorrente.*
+063B|189|~ Certa noite, após ter um sonho vívido sobre perder sua vasta riqueza, Triphako consultou um grande mago. O sábio advertiu que o avarento estava prestes a perder toda a sua riqueza num futuro próximo e que nada do que fizesse impediria isso. Pensando que poderia evitar a profecia, o avarento levou todo o seu ouro para uma caverna nas regiões geladas do norte para guarda segura. Contratou o mago para criar uma série de túneis no fundo da caverna pelos quais ninguém pudesse encontrar caminho sem um mapa mágico. ~ Quando tudo ficou pronto, o mago conjurou um Dragão de Gelo para guardar a entrada da caverna que levava às riquezas. Na viagem de volta ao palácio, o avarento, temendo que o mago deixasse seu segredo ser conhecido, matou o mago empurrando-o ao mar.
+063B|190|~ Infelizmente para ele, com a morte do mago, o mapa mágico desapareceu numa baforada de fumaça azul. Temendo que a profecia tivesse se cumprido, o avarento retornou à caverna e tentou encontrar a rota para suas riquezas. Fiel à advertência do mago, o avarento nunca alcançou suas riquezas. A maioria diz que ele jaz em algum lugar dentro das cavernas congeladas, pois nunca mais voltou.
+063B|191|~ Até hoje ninguém sobreviveu aos túneis e alcançou o covil do Dragão de Gelo. Alguns tentaram enfrentar os Dragões de Gelo na entrada de sua caverna, mas todos fugiram ou tornaram-se estátuas permanentes no gelo que cerca a entrada da caverna. ~ Se fores bravo, e seguro de tuas habilidades em batalha, poderás encontrar o caminho secreto para o covil de Triphako e suas riquezas incontáveis.
+063B|192|~~ ~~OS RITOS DA CREMAÇÃO~~ ~~por Tolbert~~
+063B|193|~ Que este livro sirva de guia àqueles que me sucederem na honrada profissão de cremador dos melhores guerreiros em todas as terras conhecidas pela humanidade, os excelentes combatentes de Monitor!
+063B|194| A maior parte disto se tornará conhecida durante teu aprendizado, mas estas palavras escritas servirão para reforçar aquilo que teu predecessor te estará ensinando.~
+063B|195| A coisa mais importante que podes aprender de tua profissão é esta: ser cremador não é dever menos honrado ou digno do que empunhar espada e escudo e travar batalha contra goblins, trolls e todos os outros seres vis e incivilizados que povoam nossa terra. Faço a quaisquer céticos esta pergunta: onde estaria um guerreiro se soubesse que, caso morresse valentemente em batalha, seu corpo não seria trazido de volta para receber uma cremação adequada? Que seu corpo, preparado e treinado para a guerra em vida, alimentaria os covardes necrófagos que prefeririam fugir a lutar, ou talvez uma refeição para as esposas daqueles seres vis que o abateram? Ele estaria na retaguarda da força, torcendo para voltar para casa; preocupado mais com sua vida do que em guiar sua lâmina pelos corações de seus inimigos.*
+063B|196| Mostrei-te o valor de tua profissão; agora revelar-te-ei a importância de queimar o corpo de alguém, em oposição à prática primitiva do sepultamento. Sabes desde o dia em que tuas primeiras palavras foram ditas que há poder místico nas cinzas dos mortos. É verdade, e tu sabes disso pelo teu Teste da Cavalaria. As cinzas são a alma de um homem; seu espírito fica aprisionado dentro dos restos de seu corpo sem vida, e queimá-lo liberta o espírito de seu aprisionamento. Se isto não for feito, o espírito enlouquecerá e erguer-se-á como um monstro -- sem vida, mas odioso, vingativo e animado. O espírito fica em tormento. Não é assim que um cavaleiro corajoso deve passar a eternidade. Por tal razão, o cremador é um membro respeitado e honrado de nossa valorosa cidade.~
+063B|197| Surge a questão de, após o corpo ser cremado (o método é descrito em detalhes num capítulo posterior), onde devem ser guardadas as cinzas? A sorte e a sabedoria de nossos antepassados colocaram-nos numa terra em que uma abertura nas grandes montanhas a oeste pode servir de catacumbas; um túmulo para os mortos corajosos. Parece que estas foram outrora terras de demônios, como evidenciado pelas ruínas ao noroeste, mas mais definitivamente pelas catacumbas. Lá dentro, caixões e tapeçarias empoeiradas guardam seus mortos não queimados. Sem dúvida o lugar não passa de ruínas porque os cadáveres enlouquecidos ergueram-se e descarregaram sua vingança sobre os tolos...
+063B|198|~~TEMPLOS DO CAOS~ Traduzido por Miggim*
+063B|199|~As profecias de Xenka mencionam os antigos templos Ofidianos do Caos como sendo de algum modo importantes para o Herói de Outro Mundo. Embora eu não tenha sido capaz de decifrar o verdadeiro sentido das visões de Xenka acerca desses templos, sinto que o Herói de Outro Mundo certamente precisará de alguma informação sobre sua localização. Traduzi uma breve descrição dos templos do Caos da escrita Ofidiana para o Rúnico.*
+063B|200|O Templo da Emoção foi esculpido na rocha viva de Esmaga-Crânios. Para encontrar o Templo da Emoção deves procurar um pequeno lago. A entrada do templo fica a uma pequena distância ao sul desse lago. O Templo do Entusiasmo fica ao longo da costa, ao norte das grandes montanhas Quebra-Espinha. O Templo da Tolerância foi construído perto da costa na extremidade norte do vale nevado entre as montanhas Quebra-Espinha e Esmaga-Crânios.
+063B|201|~~ ~~Grandes Pegadinhas~~  ~~*
+063B|202|Capítulo Um: Livros Explosivos *
+063B|203|Heh, heh, heh.

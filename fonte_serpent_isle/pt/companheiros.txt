@@ -1,0 +1,242 @@
+0400|1|@Que sonhos!@
+0400|2|"Estás quase morto, Avatar!"
+0400|3|"Rende-te a mim, e talvez eu poupe tua vida! Tu te rendes?"
+0400|4|"Eu sempre soube que eras um covarde!"
+0400|5|@Morre, tolo!@
+0400|6|@Maldito sejas!@
+0400|7|@Acorda!@
+0400|8|@Ai, minha cabeça...@
+0401|2|@Sim,
+0401|4|@Traz-me uma mulher!@
+0401|5|@Matarei todos vós!@
+0401|6|@Satisfaz teus desejos!@
+0401|7|@Preciso de cerveja!@
+0401|8|sair do grupo
+0401|9|entrar no grupo
+0401|10|"Que bom te ver de novo,
+0401|11|! Sabendo que logo voltarias, esperei por ti neste estabelecimento."
+0401|12|@E ele acumulou uma bela conta no bar!@
+0401|13|"Que eu pagarei, não te preocupes!"
+0401|14|"E tenho boas notícias para ti,
+0401|16|boas notícias
+0401|18|! Pensei que nunca te encontraria!"
+0401|19|"Quando aquela estranha tempestade caiu, houve um clarão, e então me vi num lugar ermo."
+0401|20|"Com medo de ser morto pelos goblins que patrulham os bosques, refugiei-me nesta cidade murada. Mas estes lanceiros insistem em me escoltar até o líder deles!"
+0401|21|"Tudo bem. Se estás com meu amigo aqui, não precisas falar comigo."
+0401|22|"Não é hora de conversa fiada. Estamos numa missão!"
+0401|23|"Isto pode esperar. Não há tempo a perder!"
+0401|24|"Precisamos seguir em frente, Avatar!"
+0401|25|"As Areias do Tempo estão se esgotando! Precisamos nos apressar!"
+0401|26|onde está Shamino
+0401|27|onde está Iolo
+0401|28|onde está Boydon
+0401|29|pertences
+0401|30|adeus
+0401|31|"Mas é melhor deixar o Iolo te contar..."
+0401|32|"O mago Gustacio concordou em nos ajudar, se o auxiliarmos em seus experimentos."
+0401|33|"Ele apostou comigo que não sobreviverias à Liberdade, mas eu disse que eras feito de material mais duro que qualquer masmorra!"
+0401|34|"Acho que tua sobrevivência vai impressioná-lo..."
+0401|35|"Mas Sir Shmed disse que o Teste é para uma pessoa só,
+0401|36|! Não posso ir contigo."
+0401|37|@Deves entrar sozinho, forasteiro.@
+0401|38|@Sozinho!@
+0401|39|@Sê corajoso!@
+0401|40|"Com muito orgulho!"
+0401|41|"Mas tens tantos companheiros,
+0401|42|! Eu só iria atrapalhar."
+0401|43|"Seria melhor eu ficar onde estou,
+0401|44|"Deixar-te num momento como este? Certamente estás brincando. Avante!"
+0401|45|"Hesito em te deixar. Mas se insistes..."
+0401|46|"Tenho notícias empolgantes: os monges nos devolveram o Shamino, são e inteiro! Ele pode te explicar."
+0401|47|"Não sendo tão paciente quanto eu,
+0401|48|, nosso bom amigo Shamino foi para os bosques caçar."
+0401|49|"Ele foi daqui para o oeste, em direção ao bosque mágico."
+0401|50|"O bom bardo ficou muito abalado com tua partida repentina, e vive interrogando os Magos sobre o teu destino."
+0401|51|"Ele ganhou a amizade do feiticeiro Gustacio, e passou a ajudar aquele senhor em seus estudos. Podemos encontrá-lo lá."
+0401|52|"Não vais acreditar! Boydon ficou muito amigo da jovem Bucia, do Cantão, e passa muito tempo com ela."
+0401|53|"Se a encontrarmos, o encontraremos!"
+0401|54|"Antes de irmos mais longe, Avatar, acho que devemos fazer um inventário dos nossos suprimentos."
+0401|55|"Aquela maldita tempestade trocou todo o meu equipamento por tralha inútil! Até meu escudo encantado!"
+0401|56|"Não podemos sobreviver muito tempo sem o equipamento certo. Talvez, se descobrirmos de onde veio esta tralha, encontremos nosso bom equipamento."
+0401|57|"Vou preparar uma lista."
+0401|58|@Eu já comecei uma.@
+0401|59|"Então vou acrescentar a ela."
+0401|60|@Por enquanto é só.@
+0401|62|"Criaturas profanas! Precisamos destruir estes esqueletos imundos, Avatar!"
+0401|63|@Odeio esqueletos!@
+0402|1|"Não morras, meu doce rei..."
+0402|2|"Beatrix, és tu?"
+0402|3|"Eu te perdoo por nos abandonar, rei Shamino. Para provar que meu amor por ti é mais forte que a eternidade, curarei tuas feridas."
+0402|4|"Guarda este livro como lembrança de nós. Agora preciso ir para o Vazio, mas lembra-te sempre de mim..."
+0402|6|@Sim,
+0402|8|@Para trás, não para a frente!@
+0402|9|@Libertai-vos!@
+0402|10|@O Caos reina!@
+0402|11|@Tirar dos ricos!@
+0402|12|sair do grupo
+0402|13|entrar no grupo
+0402|14|"Avatar! Estás bem? Ouvi o que pareciam explosões de um vulcão... e olha todo este fogo aqui..."
+0402|15|"Procurei-te por toda parte! Aquela tempestade me deixou bem desnorteado. Não encontro nem o Iolo nem o Dupre."
+0402|16|"E, para piorar, não sobrou nada do equipamento que Lord British nos deu! Foi tudo trocado por objetos estranhos que não reconheço."
+0402|17|"Talvez devas examinar teu equipamento também! Vou fazer uma lista do que temos."
+0402|18|@Que coisa estranha!@
+0402|19|"Escapaste mesmo depressa da prisão daqueles magos imundos. Maravilhoso!"
+0402|20|"É claro que nunca duvidei que voltarias..."
+0402|21|"Também tenho notícias,
+0402|22|. Trago uma mensagem e também dois presentes."
+0402|23|presentes
+0402|24|mensagem
+0402|25|notícias
+0402|26|Como chegaste?
+0402|27|morte
+0402|28|@Bem-vindo de volta!@
+0402|29|"Estou pronto para dar toda a ajuda que puder,
+0402|31|onde está Dupre
+0402|32|onde está Iolo
+0402|33|onde está Boydon
+0402|34|pertences
+0402|35|adeus
+0402|36|"Os monges vieram e me trouxeram para cá, dizendo que era de vital importância eu estar aqui."
+0402|37|"Aquele chamado Karnax disse que preciso cumprir meu propósito, ou o próprio mundo correrá perigo..."
+0402|38|"Isso mesmo, eu estava morto da última vez que nos vimos. Mas os bons monges encontraram meu corpo e me devolveram a vida."
+0402|39|"Para ser sincero, a notícia não é minha: é do nosso bom amigo, o bardo. Deves perguntar ao Iolo."
+0402|40|"Depressa, vamos encontrar o Iolo. Ele pode te contar tudo sobre a descoberta!"
+0402|41|"Os Magos daqui não gostam de forasteiros, mas tua sobrevivência certamente vai impressioná-los."
+0402|42|"Em especial, tenho certeza de que aquele chamado Gustacio estará disposto a nos ajudar agora. Vamos procurá-lo."
+0402|43|"Tive a oportunidade de passar algumas horas na companhia da maga Frigidazzi, por cuja causa foste preso."
+0402|44|"Ela me pediu que te transmitisse suas desculpas e te entregasse três presentes."
+0402|45|"A feiticeira Frigidazzi se encontrou comigo em segredo e expressou sua tristeza pelo que te fizeram."
+0402|46|"Acho que ela gosta de ti,
+0402|47|. Mas com aquele Lorde Mago por perto, ela não ousa te ver de novo!"
+0402|48|"Como sinal de arrependimento pelo que aconteceu, prisão e tudo, ela te mandou três presentes."
+0402|49|"Estes brincos são de feitura antiga, e me disseram que te cairiam muito bem."
+0402|50|"Repara que eles têm runas serpentinas gravadas, milady."
+0402|51|"Há também um pergaminho mágico, com um feitiço de proteção contra o calor. Vamos precisar dele antes de nos aventurarmos pelas passagens subterrâneas."
+0402|52|"Trago três presentes da tua admiradora: um pergaminho mágico, um brinco e um bilhete."
+0402|53|"O pergaminho tem um feitiço de proteção contra o calor, e deve ser muito útil."
+0402|54|"Quanto ao brinco, tem runas serpentinas de desenho antigo."
+0402|55|"Por fim, há um bilhete, mas não sei o que diz."
+0402|56|"Aqui estão..."
+0402|57|"E desrespeitar as regras do Teste da Cavalaria?
+0402|58|, estou chocado."
+0402|59|@Deves ir sozinho.@
+0402|60|@Sozinho!@
+0402|61|@Chocado!@
+0402|62|"Com muita gratidão!"
+0402|63|"Eu me juntaria a ti, velho amigo, mas vejo que já tens um grupo grande."
+0402|64|"Um homem da floresta como eu ficaria pouco à vontade viajando com um grupo tão grande. Vou ficar aqui."
+0402|65|"Mas mal começamos, Avatar! Como posso ficar parado aqui enquanto a aventura nos espera?"
+0402|66|"Se é o que desejas..."
+0402|67|"Conheces nosso bom amigo! Ele se instalou na Estalagem do Javali Azul, e anda provando as bebidas da região!"
+0402|68|"Iolo fez amizade com o mago Gustacio, com quem está aprendendo muito sobre as tempestades que assolam esta terra."
+0402|69|"Imagino que o encontraremos na mansão de Gustacio."
+0402|70|"Ora, aquela criação mágica está vivendo um romance com a balconista do Cantão!"
+0402|71|"Se a loja estiver aberta quando chegarmos, é quase certo que o Boydon estará lá."
+0402|72|@Obrigado!@
+0402|73|@Quando quiseres.@
+0402|74|"Estamos cercados por dragões, Avatar! Precisamos matá-los depressa!"
+0402|75|@Odeio dragões!@
+0402|76|"Faz tanto tempo que mal reconheço este lugar; parece saído de um sonho. Lembro que há uma porta ilusória a oeste dos portões do castelo, perto de uma árvore grande."
+0402|77|@Fica por aqui, em algum lugar...@
+0403|1|@Querido amigo...@
+0403|2|@Estou livre!@
+0403|3|@Ajuda-me, Avatar!@
+0403|4|@Sim?@
+0403|5|@O errado é o certo!@
+0403|6|@A vida é uma farsa!@
+0403|7|@Cantai o lamento do amor...@
+0403|8|@A futilidade é a resposta!@
+0403|9|"Foi uma travessia assustadora,
+0403|10|. Depois que passamos entre os Pilares da Serpente, eu juraria que estávamos voando..."
+0403|11|"E aqui estamos, no navio. Será que perdi alguma coisa..."
+0403|12|"Podemos estar no navio, mas o navio está em terra firme! Acho que tens razão, Iolo. Nós voamos mesmo!"
+0403|13|"Brrr. Notas o frio no ar? Aqui é muito mais frio que em casa."
+0403|14|"Espero que Gwenno tenha trazido roupa quente suficiente..."
+0403|15|"Não te preocupes tanto, velho amigo. Logo encontraremos tua esposa."
+0403|16|"E aquele canalha, o Batlin, assim espero!"
+0403|17|"Olha,
+0403|18|! Uma tempestade estranha está quase em cima de nós. Isto certamente não é Britannia!"
+0403|19|@Onde estamos?@
+0403|20|@Vamos encontrar o Batlin!@
+0403|21|@Não esqueças da Gwenno...@
+0403|22|"Obrigado por me tirar deste buraco infernal! Os nativos daqui são uns broncos ignorantes. Imagina, acharem que sou um feiticeiro!"
+0403|23|"Olhaste tuas bolsas desde a tempestade,
+0403|24|? Nada na minha mochila está como quando Lord British nos deu a lista, Avatar!"
+0403|25|"Estou fazendo uma lista dos objetos estranhos que a tempestade nos deu."
+0403|26|"Então vou acrescentar a ela."
+0403|27|"Tenho uma lista dos objetos estranhos que a tempestade nos deu."
+0403|28|"Vou acrescentar a ela."
+0403|29|"Vou fazer uma lista das coisas estranhas que achei nas minhas bolsas. Talvez sejam pistas de para onde foram nossos pertences de verdade."
+0403|30|sair do grupo
+0403|31|entrar no grupo
+0403|32|"Graças às Virtudes! Estás são e salvo,
+0403|34|"Temi ter perdido tanto a ti quanto minha amada esposa, mas sobreviveste às profundezas, como o Dupre me garantiu..."
+0403|35|"Dizem que só um mago excelente consegue sair vivo das Montanhas da Liberdade."
+0403|36|"O feiticeiro Gustacio tem me ensinado um pouco da magia desta terra,
+0403|37|. Acho que ele tem informações que vão te interessar."
+0403|38|"Queres um pouco de conversa,
+0403|39|, ou devo pegar meu alaúde e oferecer um interlúdio musical?"
+0403|40|uma canção
+0403|41|onde está Shamino
+0403|42|onde está Dupre
+0403|43|onde está Boydon
+0403|44|pertences
+0403|45|adeus
+0403|46|Gwenno
+0403|47|"Estou carregando muitos objetos, alguns dos quais podem te ser úteis. Queres ficar com eles?"
+0403|48|"Aqui estão."
+0403|49|"Teus amigos vão ter que ajudar a carregar estas coisas."
+0403|50|"Como não consegues carregar estes
+0403|51| objetos restantes, vou deixá-los aos teus pés."
+0403|52|"Como não tens espaço para este último objeto, vou deixá-lo aos teus pés."
+0403|53|"Se mudares de ideia, basta voltar e pedir de novo."
+0403|54|"Mas
+0403|55|, o Guardião do Teste está bem aqui. Se queres trapacear, pelo menos faz isso escondido..."
+0403|56|"Nada de trapaça, forasteiro!"
+0403|57|@Nada de trapaça!@
+0403|58|"Não posso me juntar a ti, amigo. Mesmo que trapaceasses no Teste, eu não poderia te ajudar nisso. Sou teu amigo de verdade."
+0403|59|@Desculpa...@
+0403|60|"Viajar contigo é sempre uma aventura,
+0403|61|! Terei orgulho de te acompanhar."
+0403|62|"Eu teria prazer em te acompanhar,
+0403|63|. Mas sou um velho, e vejo que tens muitos companheiros ao teu lado."
+0403|64|"Acho que talvez eu deva ficar onde estou..."
+0403|65|"Agradeço tua preocupação com um velho, meu velho amigo. Mas mal começamos esta aventura, e ainda tenho fôlego para te acompanhar!"
+0403|66|"Como quiseres, Avatar."
+0403|67|"Estou carregando muitos objetos, alguns dos quais podem te ser úteis. Queres ficar com eles antes que eu parta?"
+0403|68|"Nunca tive amigo mais verdadeiro em toda a minha vida do que tu,
+0403|69|. Com minha amada Gwenno de volta ao meu lado, onde é o lugar dela, minha vida está completa de novo."
+0403|70|"Sinto tanta falta da Gwenno, Avatar. Espero que não demore até a encontrarmos e eu possa tê-la de novo em meus braços."
+0403|71|"Meu coração está partido! Minha vida não tem sentido sem minha amada! Ó,
+0403|72|, como nossa boa e nobre missão pôde acabar em tal tragédia!"
+0403|73|"Agora que conseguimos libertar o corpo da Gwenno, talvez os Monges da Ilha dos Monges, os autoproclamados mestres da vida e da morte, possam ajudá-la."
+0403|74|"Precisamos achar um jeito de restaurar a mente da Gwenno! Senão, o espírito precioso dela estará perdido para mim."
+0403|75|"Minha alma está em paz. Alegria é conhecer a Gwenno e tê-la de novo em plena saúde."
+0403|76|"Queres que eu repita uma canção que já ouviste? Ou queres ouvir uma canção nova?"
+0403|77|canção nova
+0403|78|canção antiga
+0403|79|"Sinto muito... Já ouviste todas as minhas canções."
+0403|80|"Não consigo pensar em nada para cantar no momento,
+0403|81|. Talvez, se me pedires mais tarde..."
+0403|82|"Sem dúvida já soubeste da notícia? Que o Shamino vive de novo! Os monges o trouxeram até nós."
+0403|83|"Acho que ele ficou mais abalado com tua partida do que quis mostrar. Ou então lhe contaram alguma coisa..."
+0403|84|"Acho que ele ficou mais abalado com tua partida repentina do que quis mostrar."
+0403|85|"Ele foi para o oeste, nos bosques, para ficar sozinho."
+0403|86|"Na taverna mais próxima, é claro!"
+0403|87|"Hum... bem, não tenho certeza. Talvez o Dupre ou o Shamino saibam."
+0403|88|@Obrigado!@
+0403|89|@Foi um prazer!@
+0403|90|"Avatar! Por que estás no meu sonho? Eu estava procurando a Gwenno..."
+0403|91|"Ah. Talvez eu tenha me intrometido no teu sonho."
+0403|92|"Perdoa-me. Vou procurar minha esposa e te deixar com teu sonho."
+0403|93|@Bons sonhos!@
+0403|94|"Mais cobras! Destrói essas criaturas vis, Avatar!"
+0403|95|@Odeio cobras!@
+0403|96|"Ó, minha pobre Gwenno!" *"Agora ela está fria de verdade."
+0403|97|@Meu amor partiu!@
+0403|98|@Tende pena de um velho...@
+0403|99|@Sou inocente!@
+0403|100|@Soltai-me!@
+0403|101|@Estou com fome.@
+0403|102|@Estou com frio.@
+0403|103|@Pobre de mim!@

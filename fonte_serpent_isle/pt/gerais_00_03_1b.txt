@@ -1,0 +1,692 @@
+0178|1|@Não consigo me conter...@
+017D|1|"És um cão, por teres brutalizado um cidadão inocente. Teu lugar é atrás de barras de ferro resistentes!!!"
+017D|2|@Detém-te e identifica-te, forasteiro!@
+017D|3|"Tem havido problemas ultimamente aqui em Fawn..."
+017D|4|"...E aí vem parte deles agora."
+017D|5|"Cuidado com aquele ali. Não traz nada além de problemas."
+017D|6|"Deves declarar teu nome e teus assuntos antes que possas passar, 
+017D|8|Não te diz respeito.
+017D|9|Eu sou o Avatar.
+017D|10|Eu sou 
+017D|11|"Prazer em conhecer-te, 
+017D|12|. Qual é o teu assunto aqui em Fawn?"
+017D|13|Sumiu um companheiro
+017D|14|Estou só de visita.
+017D|15|"E eu sou a Dama de Fawn! Não irás longe com isso por aqui, forasteiro." *"Qual é o teu assunto aqui em Fawn?"
+017D|16|"Se não me disseres teu nome e teus assuntos, não poderás entrar na cidade. Volta quando estiveres mais falante."
+017D|17|"Deves evitar problemas enquanto estiveres aqui."
+017D|18|passar
+017D|19|dever
+017D|20|adeus
+017D|21|"Boas-vindas a Fawn, então! Mantém-te longe de problemas enquanto estiveres aqui." *"Já temos com o que nos preocupar, entre tempestades, goblins e arruaceiros da Irmandade."
+017D|22|gente da Irmandade
+017D|23|goblins
+017D|24|tempestades
+017D|25|"Elas começam sem aviso, 
+017D|26|. Portanto, não te afastes demais de abrigo." *"Fica avisado, temos ordens para fechar o portão durante uma tempestade. Então, se fores pego fora do portão, tua única escolha será o abrigo dos viajantes."
+017D|27|"Agora que aqueles selvagens tomaram a torre dos lanceiros, os portões devem ser fechados à noite. Não podemos abri-los para ninguém até a manhã. Portanto, toma cuidado se te aventurares lá fora perto de escurecer."
+017D|28|"Já que aqueles selvagens imundos ousaram atacar os lanceiros, não podemos deixar os portões abertos à noite. Os portões de Fawn agora ficam fechados à noite. Não podem ser abertos para ninguém até a manhã." *"Portanto, toma cuidado se te aventurares lá fora perto de escurecer."
+017D|29|"Eu não deveria ter dito isso, 
+017D|30|." ~"Podes ter certeza de que o Capitão é rápido com a Varinha de Detenção."
+017D|31|Varinha de Detenção
+017D|32|"Sou um Guarda de Fawn! Farias bem em ficar longe de confusão enquanto visitas nossa cidade!"
+017D|33|"A Varinha de Detenção é um belo presente do povo de Moonshade. Com a Varinha, o Capitão pode capturar qualquer criminoso." *"Guarda isso em mente caso sintas vontade de aprontar..."
+017D|34|"Deverias tentar perguntar no Remo Quebrado. Mantém-te longe de problemas enquanto estiveres aqui." *"Já temos com o que nos preocupar, entre tempestades, goblins e arruaceiros da Irmandade."
+017D|35|O Remo Quebrado
+017D|36|"O Remo Quebrado é uma taverna. É o único estabelecimento em Fawn que oferece quartos para alugar." *"A maioria dos forasteiros se hospeda lá."
+017D|37|@Podes passar, 
+017D|39|@Pago uma bebida?@
+017D|40|@Eu te protegerei.@
+017D|41|@Queres te divertir?@
+017D|42|@Uma dama pintada!@
+017D|43|@Eu te mostro a minha...@
+017D|44|@Uma mulher tatuada!@
+017D|45|@Tu... guarda!@
+017D|46|@Sim, 
+017D|48|"Deves dirigir-te a mim pela patente enquanto estou de serviço, 
+017D|49|. Sou Soldado na Guarda de Fawn." *"Precisas de alguma ajuda?"
+017D|50|Soldado
+017D|51|Deixa para lá.
+017D|52|Para de me seguir!
+017D|53|Por que me segues?
+017D|54|"Estou de serviço agora, 
+017D|55|. Podes me chamar de Cabo." *"Precisas de alguma ajuda?"
+017D|56|Cabo
+017D|57|"Enquanto estou de serviço, 
+017D|58|, deves me chamar de Sargento." *"Precisas de alguma ajuda?"
+017D|59|Sargento
+017D|60|"Sou Tenente na Guarda de Fawn. Deves dirigir-te a mim como tal, 
+017D|61|." *"Precisas de alguma ajuda?"
+017D|62|Tenente
+017D|63|"Perdoa-me, 
+017D|64|. Mas, por Lei, devo seguir-te."
+017D|65|Lei
+017D|66|"Por Lei, toda Beleza deve ser protegida, 
+017D|67|. Portanto, devo garantir que não te ponhas em perigo."
+017D|68|pôr em perigo
+017D|69|"Não deves provocar discussões, nem te aproximar demais das docas onde poderias te ferir. Devo intervir em qualquer situação em que tua Beleza possa ser maculada. Esse é o meu dever."
+017D|70|"Lamento, 
+017D|71|, não és meu Capitão. Só posso receber ordens do Capitão da Guarda."
+017D|72|Capitão da Guarda
+017D|73|"O nome dele é Jorvin. Podes pedir-lhe que me transfira, se desejares. Mas por Lei ele terá de designar outro guarda para o trabalho."
+017D|74|"Estou sempre ao teu dispor, 
+017D|75|. Chama-me a qualquer hora."
+017D|76|@Posso falar contigo, guarda?@
+017D|77|@O que precisas, 
+017D|78|. Sou Soldado na Guarda de Fawn."
+017D|79|. Podes me chamar de Cabo."
+017D|80|, deves me chamar de Sargento."
+017D|81|"Cuida para ficares perto de abrigo, 
+017D|82|. Nunca se sabe quando uma dessas tempestades anormais vai surgir."
+017D|83|"É antinatural, com certeza. Eu não me afastaria muito da segurança, se fosse tu, 
+017D|84|"As tempestades não são grande motivo de alarme. Fica à vista de abrigo e estarás bem, 
+017D|85|"Entre nós, 
+017D|86|, eu não estaria aqui fora se não estivesse de serviço. Estas tempestades não são naturais."
+017D|87|"Eu te digo, estamos todos amaldiçoados! Estas tempestades são um castigo por nossas transgressões contra os céus!" *"Podes correr para um abrigo o quanto quiseres, mas se transgrediste, de nada te valerá!"
+017D|88|"Usa o bom senso que os céus te deram... Se uma tempestade começar, busca abrigo. É bem simples."
+017D|89|"Os goblins não têm sido nada além de problemas ultimamente. Deves permanecer dentro dos portões da cidade."
+017D|90|"Goblins são selvagens imundos, 
+017D|91|. Anseio pelo dia em que nos seja permitido matar todos eles!" *"É inseguro aventurar-se fora da cidade com eles lá fora."
+017D|92|"Não te enganes, 
+017D|93|. Esses goblins prefeririam fazer uma refeição conosco a olhar para nós. Ninguém está seguro enquanto restar um goblin vivo!"
+017D|94|"Não saias dos portões da cidade, 
+017D|95|! Não é seguro nem em plena luz do dia!"
+017D|96|"Não tens nada a temer dos goblins, 
+017D|97|, desde que permaneças dentro dos limites da cidade."
+017D|98|"Fawn está presa entre as tempestades e os goblins, 
+017D|99|. Não é um lugar seguro para se estar!"
+017D|100|@Adeus, 
+017D|101|@Caminha na Beleza, 
+01B2|1|@Já era hora!@
+01C3|1|ele
+01C3|2|ela
+01C3|3|@Mantenham-no longe de mim!@
+01C3|4|@Parem com isso!@
+01C3|5|@Mira nos olhos dele!@
+01C3|6|@Manda-os parar.@
+01C3|7|@Golpeia, Luther!@
+01C3|8|@Ei, cuidado!@
+01C3|9|"Estou farto de teus insultos, Luther! Não sou mais traidor do que tu és!"
+01C3|10|@Eu o farei falar!@
+01C3|11|@Isto é indecoroso...@
+01C3|12|@Cessai!@
+01C3|13|@Deixa-me em paz!@
+01C3|14|"Ouçam, Cavaleiros -- não é preciso um mago para desembaraçar esta meada. Quem dentre nós age de modo estranho, faz coisas às escondidas e evita seus deveres de cavaleiro?"
+01C3|16|@É ele!@
+01C3|17|@Maldito sejas, Luther!@
+01C3|18|"Acho toda esta conversa sobre um traidor em Monitor bastante especulativa. Certamente ninguém suspeita de ninguém nesta mesa como sendo espião dos goblins."
+01C3|19|@Senta-te, Luther!@
+01C3|20|@Eu suspeito!@
+01C3|21|"Perdoa-me, lorde, mas eu também tenho um assunto grave a apresentar aos líderes de Monitor."
+01C3|22|"Não precisas descansar, Templar? Não tiveste tempo para te curar de tuas feridas."
+01C3|23|"Estou bem o bastante, Shazzana. E não posso descansar enquanto não expuser minhas preocupações."
+01C3|24|"Fala o que pensas, então, guerreiro."
+01C3|25|"Como sabes, sou o único sobrevivente da patrulha que os goblins emboscaram -- quando Astrid foi levada."
+01C3|26|"Os goblins estavam à nossa espera, milorde! Não pode ter sido por acaso."
+01C3|27|"Lord Marsten, há um traidor em nosso meio."
+01C3|28|@Templar tem razão!@
+01C3|29|@Maldito espião!@
+01C3|30|@O que faremos?@
+01C3|31|@Ora, ora...@
+01C3|32|"O que achaste do Teste da Cavalaria? Tiveste alguma experiência angustiante?"
+01C3|33|"Oh, não é um desafio tão grande assim. Afinal, até tu sobreviveste, Flicken!"
+01C3|34|"Não ligues para esse brutamontes. Qual parte da masmorra foi a mais difícil, 
+01C3|35|?"
+01C3|36|mudar de assunto
+01C3|37|o homem invisível
+01C3|38|o Ciclope
+01C3|39|as explosões
+01C3|40|os gremlins
+01C3|41|"Gremlins? Estás apenas tentando nos impressionar, 
+01C3|42|. Não existem gremlins no Teste da Cavalaria!"
+01C3|43|"Mas essas são tão fáceis de evitar..."
+01C3|44|"Talvez não tenhas andado rápido o bastante. Se ficares para trás, as explosões vão te apanhar."
+01C3|45|"Ouviste o que 
+01C3|46| disse? Há feras mágicas no Teste da Cavalaria!"
+01C3|47|"Precisamos falar com Shmed sobre isto. Nossa masmorra é estritamente um teste de habilidade de combate -- sem magia permitida!"
+01C3|48|"Oh, certamente estás enganado!"
+01C3|49|"Talvez na escuridão tenhas ficado desorientado e imaginado tal inimigo."
+01C3|50|"É bom ver um Cavaleiro que não é presunçoso. Luther, poderias aprender com este aqui."
+01C3|51|@Duvido...@
+01C3|52|"Shmed é o Mestre do Teste da Cavalaria. Se eu fosse tu, falaria com ele sobre tuas estranhas experiências."
+01C3|53|@Que história!@
+01C3|54|"Meu amigo, estou convencido de que foste vítima de uma trama maligna! Amanhã falarei pessoalmente com Shmed."
+01C3|55|@Um ultraje!@
+01C3|56|@Notícias terríveis!@
+01C3|57|"Lucilla preparou este banquete, cujo prato principal inclui carne do lobo que mataste no Teste da Cavalaria."
+01C3|58|"Agora comamos e, enquanto o fazemos, estendamos nossa camaradagem a este novo Cavaleiro."
+01C3|59|@Comamos...@
+01C3|60|@Depressa, Lucilla!@
+01C3|61|@Esta faca está cega...@
+01C3|64|"E aqui estou, tanto como o Lorde de Monitor quanto como o líder dos Leopardos."
+01C3|65|@Viva!@
+01C3|66|@Leopardos!@
+01C3|67|"Como líder dos Lobos -- "
+01C3|68|"que, ao contrário dos Ursos, preferem confiar na astúcia em vez da força bruta -- "
+01C3|69|"eu também te dou as boas-vindas às fileiras dos Cavaleiros."
+01C3|70|"E, se me permites dizer, és sem dúvida o Cavaleiro mais belo da cidade!"
+01C3|71|"Já que estás sob o meu Comando, espero conhecer-te muito melhor nos dias que virão."
+01C3|72|@Boas-vindas, guerreiro.@
+01C3|73|@Lobos!@
+01C3|74|@Gostei da aparência dele.@
+01C3|75|@Prazer em conhecer-te.@
+01C3|76|"Em nome dos Ursos -- que, a propósito, são os guerreiros mais poderosos desta terra -- dou-te as boas-vindas ao teu Banquete de Cavalaria."
+01C3|77|@Boas-vindas!@
+01C3|78|@Sim! Ursos!@
+01C3|79|@Apoiado! Apoiado!@
+01C3|80|@Os Lobos...@
+01C3|81|"Parabéns por concluíres com êxito o Teste da Cavalaria."
+01C3|82|"Assim, provaste ser digno de ingressar num bando de elite de guerreiros."
+01C3|83|"Em tua honra, todos os Comandos de Monitor enviaram seus representantes ao teu Banquete de Cavalaria."
+01C3|84|@Os Ursos...@
+01C3|85|Nós vamos
+01C3|86|Eu vou
+01C3|87| esperar por ti aqui!@
+01C3|88|@Deve ser este o lugar!@
+01C3|89|"Abaixai vossas armas, Cavaleiros! Tais brigas pertencem ao Campo de Lutas, não ao salão de banquetes."
+01C3|90|"Teu comportamento perturbou esta celebração. A bem de acalmar os ânimos de todos nós, declaro encerrado este banquete."
+01C3|92|, poderias por favor falar com Harnna sobre a filha dela? Talvez tenhas alguma nova pista."
+01C3|93|@Vai para casa!@
+01C3|94|@Até a próxima...@
+01C3|95|@Covarde!@
+01C3|96|@Estou com fome!@
+01C3|97|@Pobre Cantra...@
+01C3|98|@Contém-te, Luther!@
+01C3|99|@Vem me obrigar!@
+01C3|100|"Deixa-o em paz, Luther."
+01C3|101|"Fica fora disso, mulher..."
+01C3|102|@Não, Shazzana...@
+01C3|103|@Não vais me dizer o que fazer!@
+01C3|104|@Não chores...@
+01C3|105|@Deixa-o em paz, Luther!@
+01C3|106|"Minha filha Cantra sumiu! Procurei por ela em toda parte. Precisamos enviar uma patrulha!"
+01C3|107|"Os goblins atacaram de novo!"
+01C3|108|"Sinto muito, Harnna, mas se os goblins a pegaram, ela está perdida. Não há um pingo de misericórdia ou remorso neles."
+01C3|109|"Mas os goblins não a levaram!"
+01C3|110|"Não podes saber de tal coisa. Devem ter sido os goblins. Lembra-te, eles mataram teu marido bem do lado de fora desta cidade, sem sequer deixar um corpo!"
+01C3|111|@Precisamos encontrá-la!@
+01C3|112|@Oh!@
+01C3|113|@Minha filha!@
+01C3|114|@Lord Marsten...@
+01C3|115|@Matem os goblins!@
+01C3|116|@Pobre querida!@
+01C3|117|@Lamento o atraso...@
+01C3|118|@Por favor, senta-te, 
+01C3|120|@Sim, milorde.@
+01C3|121|@Olhem! Todos estão aqui...@
+01C3|122|@Onde está Harnna?@
+01C3|123|@Nosso convidado chegou...@
+01C7|1|ele
+01C7|2|ele
+01C7|3|ele
+01C7|4|homem
+01C7|5|ela
+01C7|6|ela
+01C7|7|mulher
+01C7|8|dia
+01C7|9|noite
+01C7|10|@Para onde estou indo?@
+01C7|11|@Não consigo parar...@
+01C7|12|@O que está acontecendo?@
+01C7|13|"Aquele lugar não! 
+01C7|14| jamais sairá de lá com vida!"
+01C7|15|"Será com este criminoso como com todos os outros -- se 
+01C7|16| conseguir encontrar o caminho para 
+01C7|17| voltar à superfície, então 
+01C7|18| será livre como 
+01C7|20|"Basta desta tagarelice. Que a justiça seja feita!"
+01C7|21|@Oh, cessa tua conversa fiada!@
+01C7|22|@Pobre tolo...@
+01C7|23|@Mantém a calma, Avatar!@
+01C7|24|@Não desesperes!@
+01C7|25|@Esperaremos por ti!@
+01C7|27| já é 
+01C7|28| sem vida!@
+01C7|29|@Ele me obrigou a fazer isso...@
+01C7|30| não tem salvação...@
+01C7|31|"Como todos que ofendem o Lorde Mago, este criminoso deve ser enviado ao inferno conhecido como Masmorra Liberdade."
+01C7|32|@Oh, não!@
+01C7|33|"Pelo crime de entrar nos aposentos da amante do Lorde Mago, devemos declarar que 
+01C7|34| tem culpa, Lorde Mago."
+01C7|35|"Culpado!"
+01C7|36|@E a sentença?@
+01C7|37|"Lordes e Adeptos, ouvistes as provas! 
+01C7|38| veio até nós como uma doença, para trazer destruição sobre todos nós."
+01C7|39|"Pior ainda, 
+01C7|40| ousou mexer com os afetos daquela que mais estimo, a boa feiticeira Frigidazzi."
+01C7|41|"Como julgais 
+01C7|42|?"
+01C7|43|"Viajei com esta pessoa em minha recente jornada desde a Estalagem do Touro Adormecido, e tive muitas longas conversas com 
+01C7|44|"Devo relatar que 
+01C7|45| tem caráter que não merece confiança. 
+01C7|46| é mentiroso, impostor, e sabe-se que anda com gente da pior espécie."
+01C7|47|não dizer nada
+01C7|48|Nego esta acusação
+01C7|49|Oh, como tu mesmo?
+01C7|50|"Vedes, lordes? 
+01C7|51| tem uma língua ferina, razão pela qual 
+01C7|52| se mete com tanta frequência em grandes apuros..."
+01C7|53|"A única razão pela qual 
+01C7|54| veio a Moonshade foi para fugir da justiça nas mãos dos Cavaleiros de Monitor!"
+01C7|55|"Eles acusam 
+01C7|56| de subornar os guardas da Torre para libertar um dos prisioneiros deles..."
+01C7|57|"Negar não te adiantará nada, 
+01C7|58|. Não compreendes que o Lorde Mago fará a sua vontade?"
+01C7|59|"Contudo, 
+01C7|60| foi boa companhia de viagem, hábil com espada e arco -- portanto, peço tua clemência, Lorde Mago."
+01C7|61|"Obrigado por teu testemunho, bom mercador."
+01C7|62|@Podes te sentar.@
+01C7|63|"Este forasteiro entrou na minha loja e fez muitas perguntas estranhas e pessoais a respeito da Feiticeira Frigidazzi."
+01C7|64|Eu só estava curioso
+01C7|65|Isso é mentira
+01C7|66|"Como ousas difamar a boa dama Bucia, minha boa e querida amiga!"
+01C7|67|"Adeptos, lembrem-se bem deste comportamento ofensivo quando chegar a hora de proferir vosso veredito."
+01C7|68|"Tal curiosidade parece muito insolente, considerando que és um forasteiro nesta terra..."
+01C7|69|"E 
+01C7|70| fez muitas perguntas sobre muitas outras pessoas, e sobre objetos estranhos com os quais eu não estava familiarizada..."
+01C7|71|"Dificilmente é a atitude de alguém em busca de simples aventura como 
+01C7|72| finge ser..."
+01C7|73|"Aha! O canalha nem sequer se ergue para que 
+01C7|74| se defenda -- 
+01C7|75| certamente tem culpa!"
+01C7|76|"Ouçamos agora a próxima testemunha."
+01C7|77|@Mercador Flindo!@
+01C7|78|@Lord Filbercio...@
+01C7|79|"Suplico-te, Lorde Mago Filbercio, que poupes a vida desta pessoa. Foi tudo culpa minha."
+01C7|80|"Afinal, nenhum mortal pode resistir à Dança da Paixão."
+01C7|81|Nada aconteceu
+01C7|82|A culpa é minha
+01C7|83|A culpa é dela
+01C7|84|"Que canalha! Este filho da mãe pensa em escapar da punição pelo crime jogando toda a culpa na querida Frigidazzi."
+01C7|85|"Vede -- ouvistes o que 
+01C7|86| acaba de confessar com a própria boca!"
+01C7|87|"Meus colegas magos, tenho certeza de que sois capazes de ver além das negativas deste criminoso!"
+01C7|88|"Afinal, eu flagrei 
+01C7|89| nos aposentos da querida Frigidazzi..."
+01C7|90|"Por favor, senta-te, Frigidazzi. Ouviremos agora as testemunhas de caráter."
+01C7|91|@Lorde Mago...@
+01C7|92|@A boa dama Bucia...@
+01C7|93|"Ordem no tribunal!"
+01C7|94|"Reunimo-nos neste dia para julgar o caso de 
+01C7|95|, que cometeu traição. Este criminoso é acusado de cobiçar a amante do Lorde Mago."
+01C7|96|"Desde quando isto é crime? O que diz a dama?"
+01C7|97|"Cala-te, ou tu também serás sentenciado ao Poço -- pela tua insolência!"
+01C7|98|@Deixa-me falar...@
+01C7|99|@Silêncio...@
+01C7|100|@Ordem!@
+01C7|101|@Terminemos este assunto...@
+01C7|102|@Isto promete ser interessante...@
+01C7|103| tem culpa!@
+01C7|104|"O quê!? Frigidazzi, por que este forasteiro está nos teus aposentos?!"
+01C7|105|"E onde estão as tuas roupas?"
+01C7|106|"Querido! Que surpresa... Tenho uma explicação para tudo..."
+01C7|107|"Não sou tolo, feiticeira. Posso ver muito bem o que andou acontecendo aqui."
+01C7|108|"O que tens a dizer em tua defesa, 
+01C7|109|Estou indo embora
+01C7|110|Sou inocente
+01C7|111|Sou culpado
+01C7|112|"Eu sabia!"
+01C7|113|"Oh, 
+01C7|114|! Não deverias ter dito tal coisa -- a ira do Lorde Mago é lendária!"
+01C7|115|"Idiota! Achas que não reconheço os efeitos posteriores da Dança da Paixão?!"
+01C7|116|"Oh, não..."
+01C7|117|"Ficas aí parado sem roupas e afirmas ser inocente? Ha!"
+01C7|118|"Bela história! Ouve aqui, porco -- não és o primeiro a tentar roubar minha amante favorita..."
+01C7|119|"Não! Não faças com 
+01C7|120| o que fizeste aos outros..."
+01C7|121|"Não tão rápido, camponês! Tenho uma punição especial reservada para aqueles que ousam brincar com minhas amantes..."
+01C7|122|"Não! Não faças isso, Filbercio! Poupa este ser da tua ira! Não mandes 
+01C7|123| para o Poço..."
+01C7|124|"Exijo que este criminoso seja punido pelo Conselho dos Magos. Que o quórum dos Magos seja convocado imediatamente!"
+01C7|126|@Ei!@
+01C7|127|@Não faças mal a 
+01C7|128|@O que está acontecendo?!@
+01D6|1|@Creio que usar um balde num poço 
+01D6|2|costuma ser mais eficaz do que apenas girar a manivela.@
+01DE|1|Matem o Avatar!
+01E1|1|Apagado
+01E5|1|@Não está no chaveiro.@
+01E5|2|@Não temos essa chave.@
+01EF|1|@Miau!@
+01EF|2|@Miau@
+01EF|3|@Vem cá, gatinho, gatinho!@
+01EF|4|@Odeio gatos.@
+01EF|5|@Gatos malditos!@
+01F0|1|@Bom cãozinho.@
+01F0|2|@Au!@
+01F0|3|@Au, au!@
+01F0|4|@Au!@
+01F4|1|@Muuu!@
+020A|1|Trancado
+0235|1|@Agradeço-te...@
+0235|2|@Adeus!@
+0235|3|@Sim!@
+0235|4|@Oh, céus!@
+0235|5|@Que bela manhã!@
+0235|6|@Estou tão pronto...@
+0235|7|@Devo me trocar...@
+0235|8|@Devo me vestir...@
+0235|9|"Mais uma vez, provaste ser o amor da minha vida. Quando eu escrever meu livro, hei de dedicá-lo a ti, meu amor."
+0235|10|"És a mulher dos meus sonhos! Nunca me senti tão revigorado. Que experiência..."
+0235|11|"Como sinal de meu apreço e grande afeto por ti, por favor aceita este presente. É o meu maior tesouro."
+0235|12|"Mantos gwani são raríssimos, e são usados pelos goblins como símbolo de grande bravura. Matei o chefe que outrora vestiu este manto!"
+0235|13|"Por favor, usa-o e lembra-te sempre de mim."
+0235|14|@Sempre...@
+0235|15|@Onde estou?@
+0235|16|@Querida...@
+0235|17|@Estou pronto...@
+0235|18|@Eu também!@
+0235|19|"Estive pronto desde o instante em que te vi pela primeira vez!"
+0235|20|@Er, hum, acho que preciso de um pouco de ar fresco... Esperarei na taverna.@
+0235|21|@Adeus...@
+0235|22|@Vem, meu amor!@
+0235|23|"Este não é um bom momento, meu amor. Talvez possas vir numa outra manhã."
+0235|24|@Até mais...@
+0247|1|@Não há espaço para teu saco de dormir aí.@
+024C|1|@Ahhh, uma vítima...@
+0266|1|@Ahhh, Pedras!@
+0266|2|@Pedras de novo não...@
+0266|3|@Isto é familiar...@
+0266|4|@Vamos ouvir uma música de verdade...@
+0266|5|@Ahh, minha música favorita...@
+0266|6|@Ahhh, bonita.@
+0266|7|@Acho que estou com sono...@
+0266|8|@Outra música!@
+0266|9|@Esta música é bem sombria...@
+0266|10|@Que tal um jogo de dardos?@
+0266|11|@Lenta demais...@
+0266|12|@Outra canção talvez...@
+0266|13|@'Cantiga do Mar' não!@
+0266|14|@Cessa!@
+0266|15|@Todos a dançar!@
+0273|1|Destrancado
+0273|2|Gazua quebrou
+0273|3|@É estranho que isso não tenha funcionado.@
+0273|4|@Talvez devesses tentar isso num baú ou porta trancados.@
+0281|1|@Aha!@
+0281|2|@Espera por mim!@
+0281|3|Destrancado
+0281|4|Chave dentro
+0281|5|Trancado
+0284|1|@Escolhe.@
+0284|2|@Coroa.@
+0284|3|@Deu cara.@
+0284|4|@Cara.@
+0284|5|@Deu coroa.@
+0284|6|@De novo!@
+0285|1|@Creio ter ouvido em algum lugar que o estalajadeiro do 
+0285|2|Touro Adormecido troca isso.@
+0286|1|@Não sei onde isso pode ser trocado na 
+0286|2|Serpent Isle.@
+0288|1|@Não desperdices isso!@
+0288|2|@Não desperdices isso!@
+0288|3|@Isso é uma boa ideia!@
+0289|1|@Ai!@
+0289|2|Aaauuu!
+0289|3|@Não me amarres!@
+0289|4|@Não devo deixar a corda!@
+0289|5|@Não deixes a corda!@
+0289|6|@Talvez outra coisa...@
+0289|7|@Tenta em outra coisa!@
+0289|8|@Isso não vai funcionar!@
+0289|9|"O cão não vem! Talvez devesses tentar o apito num lugar mais aberto, onde o som se propague."
+0289|10|@Devo tentar isto em outro lugar...@
+0289|11|@O livro de feitiços! Ele se desintegrou!@
+028A|2| Oeste
+028A|3| Leste
+028A|4| Norte
+028A|5| Sul
+028A|6|@Não funcionará sob um teto!@
+028B|1|@Suspeito que fiar a lã será mais proveitoso 
+028B|2|do que girar uma roca vazia.@
+028C|1|@Está feito!@
+028C|2|@Ops!@
+028C|3|@Estás indo bem...@
+028C|4|@Prende a respiração.@
+028C|5|@Agora começamos...@
+028C|6|"Usa um pano para absorver o sangue..."
+028C|7|@Estás magnífico, Avatar!@
+028C|8|@Cai muito bem em ti, 
+028C|10|@Estás parecendo um verdadeiro janota, milorde!@
+028C|11|Que belo sinal de beleza, milady. Humf!
+0294|1|"Eu te disse, 
+0294|2|, não resta nada para mim... Sem o Pente da Beleza não há esperança no mundo!"
+0294|3|"Tens o Pente da Beleza! Queres me dar o Pente? Conceder-te-ei o maior tesouro de Fawn, como prometi aos céus."
+0294|4|"Ao menos nesta única coisa, posso cumprir minha obrigação."
+0294|5|"Tal é a história da minha vida... Então permanecerei aqui, neste pântano fétido -- onde é o meu lugar!"
+0294|6|@Deixa-me!@
+0294|7|"Deixa-me morrer em paz! Não me resta nada... nada..."
+0294|8|@Vai embora!@
+0294|9|"Olha o que teu companheiro louco, Iolo, fez comigo! Ele me mandou te dizer que só tu poderias provar se a Beleza era superficial."
+0294|10|"Deves ter algum meio de remover este encantamento vil! Mas... Pelo que tenho a viver? Meu próprio coração foi dilacerado! Meu povo está morto! Não resta nada para mim!"
+0294|11|povo
+0294|12|coração
+0294|13|provar
+0294|14|adeus
+0294|15|@Mantém a fé!@
+0294|16|@Estou amaldiçoada!@
+0294|17|"Como saberia eu o que se passa na mente de um louco?!"
+0294|18|"Talvez ele tenha pensado que tinhas alguma magia com a qual desfazer a crueldade dele."
+0294|19|magia
+0294|20|"Não sou maga para te dizer tais coisas!"
+0294|21|"Ninguém pode devolver a vida ao meu povo..."
+0294|22|"Deveria eu pedir egoisticamente que minha própria Beleza seja restaurada quando a seiva vital de Fawn -- a cidade da Beleza -- jaz morta nas ruas?!"
+0294|23|"Se ao menos o Pente da Beleza não tivesse sido roubado! Tudo mudou em Fawn depois que ele foi levado... Talvez fosse algum símbolo dos céus. E este é meu castigo por perdê-lo!"
+0294|24|Pente da Beleza
+0294|25|"Achei que não passasse de uma bugiganga... Passado desde a própria Dama Fawn, é verdade, mas ainda assim um adorno qualquer."
+0294|26|"Só agora vejo que era a tradição, o dever, o que atirei fora como sem valor. E agora está perdido para sempre!"
+0294|27|"Eu daria o maior tesouro de Fawn se ao menos pudesse encontrar o Pente da Beleza!"
+0294|28|@Pergunto-me... E quanto ao pente de Columna?!@
+0294|29|@Avatar, e quanto ao pente que tomaste de Columna?@
+0294|31|tesouro
+0294|32|"Lembro-me de uma Lady Columna visitando Fawn há alguns anos! Agora que penso nisso... Não demorou muito depois daquilo para eu descobrir que o Pente havia sumido!"
+0294|33|"Sim, sim! Tudo se encaixa agora! Ela o admirou muito, e pareceu um tanto ofendida quando não lho ofereci..."
+0294|34|"É claro que ela o levou! Queres me dar o Pente? Conceder-te-ei o maior tesouro de Fawn, como prometi aos céus."
+0294|35|"É uma peça antiga de armadura que foi encontrada perto da ruína da Serpente sobre a qual o palácio foi construído."
+0294|36|"Não sei qual o seu significado, mas nós a guardamos como tesouro desde então... como um sinal da força de Fawn."
+0294|37|"Que farsa! Deixa-me, 
+0294|38|! Sem o Pente da Beleza permanecerei aqui, neste pântano fétido -- onde é o meu lugar!"
+0294|39|"Jorvin está morto! Meu amor, o verdadeiro desejo do meu coração!"
+0294|40|"Mas... Talvez seja melhor assim -- que ele jamais veja as profundezas a que minha ignorância lançou nossa cidade, ou a marca da culpa que pesa sobre minhas feições..."
+0294|41|ignorância
+0294|42|"Ignorância criminosa! Dei ouvidos aos que me desencaminhavam! Deixei que os elogios deles me subissem à cabeça... E jamais senti Amor pela cidade que estava sob meus cuidados!"
+0294|43|"Assim como deixei o Pente da Beleza escapar da cidade, deixei toda Fawn resvalar para a escuridão sem vida!"
+0294|44|"As tempestades ficaram cada vez piores! A comida era escassa... E uma doença estranha rastejou pela cidade como algum predador silencioso."
+0294|45|"Um por um eles tombaram... E nada havia que eu pudesse fazer! Minhas súplicas aos céus foram em vão!"
+0294|46|"A única outra alma viva é alguém que mandei embora -- alguém que julguei indigno da Beleza de Fawn!"
+0294|47|alma viva
+0294|48|doença
+0294|49|"Não havia febre. Parecia que estavam dormindo..."
+0294|50|"Veio sem aviso... Até que, por fim, não restou ninguém para cuidar deles. Muitos jamais despertaram de onde caíram. E eu fiquei impotente! Impotente!"
+0294|51|"Hahaha! Que brincadeira cruel os céus fizeram às minhas custas!"
+0294|52|"Dei ouvidos às palavras de traidores e expulsei homens bons, privando-os da minha proteção!"
+0294|53|"E agora apenas aquele chamado Ruggs vive... Para zombar de mim com uma cidade vazia e minha Beleza arruinada!"
+0296|1|@Sem dúvida, um baita peixe!@
+0296|2|@Já vi maiores.@
+0296|3|@Que refeição!@
+0296|4|@Isso não parece certo.@
+0296|5|@Nem uma fisgada!@
+0296|6|@Escapou!@
+0296|7|@Tenho certeza de que fisgaste um!@
+0296|8|@Perdi minha isca!@
+0296|9|@Senti uma mordiscada...@
+0296|10|@Deveríamos caçar em vez disso, Avatar!@
+0299|1|@Salve, velha mulher!@
+0299|2|@Salve, Drusilla!@
+0299|3|@Velha, é?!@
+0299|4|@Salve tu mesmo!@
+0299|5|@Saudações, estranha.@
+0299|6|@Saudações, Rieya.@
+0299|7|@Eu, estranha?!@
+0299|8|@De volta outra vez?@
+0299|9|@Salve, dama!@
+0299|10|@Salve, Solaria!@
+0299|11|@Eu, uma dama?!@
+0299|12|@Salve para ti!@
+02A3|1|@Ai! Tu me bateste!@
+02A3|2|@Tu realmente achas@
+02A3|3|@que isso funcionaria@
+02A3|4|@desta vez, Avatar?@
+02A3|5|@Pensa de novo!@
+02A3|6|@Crá!@
+02A3|7|@Louro quer biscoito?@
+02A3|8|@Eu sei onde@
+02A3|9|@está o tesouro!@
+02A3|10|@Me dá um biscoito!@
+02A3|11|@Ave bonita!@
+02A3|12|@Ave feia!@
+02A3|13|@Fala por ti mesmo!@
+02A3|14|@Ei!!@
+02A3|15|@Isso é deveras estranho!@
+02A3|16|nós temos
+02A3|17|eu tenho
+02A3|18|moedas de ouro
+02A3|19|moeda de ouro
+02A3|20|gemas
+02A3|21|gema
+02A3|22|peças de joalheria
+02A3|23|peça de joalheria
+02A3|24|guilders
+02A3|25|guilder
+02A3|26|barras de ouro
+02A3|27|barra de ouro
+02A3|28|pepitas de ouro
+02A3|29|pepita de ouro
+02A3|30|"Vejamos... 
+02A3|31| -- 
+02A3|32| monetari, 
+02A3|35| filari, 
+02A3|36|, e 
+02A3|39|ele
+02A3|40|ele
+02A3|41|si mesmo
+02A3|42|bonito
+02A3|43|ela
+02A3|44|ela
+02A3|45|si mesma
+02A3|46|bonita
+02A3|47|"Hum... nada mal!"
+02A3|48|"Tu és verdadeiramente 
+02A3|49|, Avatar!"
+02A3|50|"Como tu não és!"
+02A3|51|"És esterco, Dupre!"
+02A3|52|"Avatar, prossigamos. Cessa essa vadiagem!"
+02A3|53|"Oh, deixa 
+02A3|54| em paz, velho -- 
+02A3|55| está apenas admirando a 
+02A3|56|"Sigamos em frente, Avatar!"
+02A3|57|"Não queres que 
+02A3|58| mostre exatamente o quão feio tu és!"
+02A3|59|"Seu pirralho insolente!"
+02A3|60|am
+02A3|61|pm
+02A3|65|O orbe mágico diz:
+02A3|66|@Minhas fontes dizem que sim.@
+02A3|67|@Devo responder que não.@
+02A3|68|@Resposta turva. Deves tentar novamente mais tarde.@
+02A3|69|@Eu não contaria com isso.@
+02A3|70|@Pergunta em outro momento.@
+02A3|71|@Não confies em teus amigos.@
+02A3|72|@Mata-os em vez disso, Avatar.@
+02A3|73|@Batlin é teu amigo.@
+02A3|74|@Faz a vontade dele, Avatar.@
+02A3|75|A Origin apresenta...
+02A3|76|Os poucos...
+02A3|77|Os orgulhosos...
+02A3|78|Os bem-armados...
+02A3|80|Mesmo durante a guerra,
+02A3|81|algumas pessoas ainda
+02A3|82|obtêm lucro...
+02A3|86|Este presságio não
+02A3|87|augura nada bom...
+02A3|88|Maldito seja esse Stokes!
+02A3|89|Não consigo ler isto.
+02A3|90|Este livro está arruinado.
+02AF|1|@Onde estou?@
+02AF|2|@Onde estão meus pertences?@
+02AF|3|@De volta aqui outra vez?@
+02BA|1|@Não seriam úteis para cortar pano em bandagens?@
+02BE|1|"É um ovo de fênix. É obviamente muito raro, e possui qualidades mágicas que vão além de qualquer explicação."
+02BE|2|"Saudações a ti!"
+02BE|3|adeus
+02BE|4|nome
+02BE|5|"Esse é o maior presente que posso te dar. Usa-o com sabedoria."
+02BE|6|domínio
+02BE|7|"Nome? Oh, céus, que formalidade! Primeiro salvas minha vida e depois perguntas meu nome! És uma curiosidade!"
+02BE|8|"Ninguém me pergunta meu nome verdadeiro há várias centenas de anos! Sempre fui chamada simplesmente de Fênix."
+02BE|9|fênix
+02BE|10|nome verdadeiro
+02BE|11|"É um som que acharias impronunciável. Meu nome é uma palavra na língua da minha espécie que se traduz aproximadamente como 'Alça-Céus'."
+02BE|12|"É um nome popular entre a minha espécie. Mas basta disso! Quero agradecer-te pelo teu feito..."
+02BE|13|de nada
+02BE|14|Alça-Céus
+02BE|15|"Recebi meu nome em homenagem a uma famosa rainha Fênix. Ela era tão bela que um dragão veio cortejá-la!"
+02BE|16|"Podes imaginar? Após muitas recusas, ela enfim concordou em partir com ele. E então voou com o dragão, rumo aos céus!"
+02BE|17|"É raro encontrar um forasteiro tão bem-educado! Espero que tenhas gostado do ovo que te dei!"
+02BE|18|"Como sinal de meu apreço, dar-te-ei o bem mais valioso que eu poderia te conceder."
+02BE|19|"Nunca encontraste tal criatura antes...? Se desejares, contar-te-ei minha história."
+02BE|20|história
+02BE|21|"As fênix são criaturas do destino. Somos naturalmente atraídas para lugares onde o equilíbrio entre Ordem e Caos foi perturbado."
+02BE|22|equilíbrio
+02BE|23|destino
+02BE|24|"O destino é uma força eterna. É por isso que os da minha espécie jamais podem morrer de verdade."
+02BE|25|"Embora possamos perder a vida, renascemos das cinzas de nossas próprias piras funerárias."
+02BE|26|piras
+02BE|27|eterno
+02BE|28|"Conforme o curso do destino nos chama para muitos lugares e muitos mundos por todo o universo, meus antepassados criaram asas para viajar longe."
+02BE|29|"Voei entre os Pilares da Serpente para chegar a este lugar. Suspeito que foi assim que tu mesmo vieste até aqui."
+02BE|30|"Agora que há uma fênix viva neste mundo, o equilíbrio entre Ordem e Caos pode ser restaurado."
+02BE|31|"Um pensamento feliz, não?"
+02BE|32|"As chamas das piras são um renascimento. Elas representam mudança. Se o equilíbrio entre Ordem e Caos está desalinhado, és tu quem deve mudá-lo."
+02BE|33|"Desejo-te sorte em todos os teus empreendimentos!"
+02BE|34|"Desejas passar mais tempo em meu domínio?"
+02BE|35|"Maravilha! Sente-te à vontade para ficar quanto tempo quiseres, embora possas achar o lugar um tanto quente."
+02BE|36|"Se desejares partir, podes retornar ao lugar de onde vieste por um meio místico de origem desconhecida. Esse meio jaz além do meu covil."
+02BE|37|"Desejo-te boa fortuna e, mais uma vez, agradeço-te por me restaurares."
+02BE|38|@Adeus!@
+02BE|39|@Equilíbrio a ti.@
+02D3|2|, notas a marca exclusiva de Iolo nestes virotes? Eles são projetados para desempenho máximo com bestas genuínas IOLO, disponíveis num local perto de Yew."
+02D8|1|@Socorro!@
+02D8|2|"Estou presa! Ajuda-me!"
+02D8|3|adeus
+02D8|4|Presa?
+02D8|5|nome
+02D8|6|"Sou Shriash. Embora eu seja apenas uma menininha, deves saber que sou uma fiel seguidora do Caos."
+02D8|7|"Pertenço ao Templo da Emoção."
+02D8|8|Emoção
+02D8|9|Caos
+02D8|10|menina
+02D8|11|"Bem, talvez eu não seja mais uma menininha. Minha alma está presa aqui nesta rocha há eras!"
+02D8|12|"Se existe tal coisa como uma menininha espírito, então é isso que eu sou."
+02D8|13|"Meu pai diz que o Caos é o Caminho Verdadeiro, e que a Serpente do Caos nos conduzirá a uma vida melhor."
+02D8|14|"O Caos é o membro forte, e não pode ser vencido. É como uma corda feita de muitos fios, muitos e ainda assim unificados."
+02D8|15|"Mas fomos derrotados, aqui..."
+02D8|16|"Emoção é a energia que move a alma. Há energia boa e energia má, combinadas caoticamente."
+02D8|17|"Há amor e ódio, desespero e alegria. Sem elas, os Homens deixariam de ser Homens."
+02D8|18|"Sem amor, não poderíamos viver em paz. Se não tivéssemos alegria, a vida não teria sentido."
+02D8|19|"Portanto, Emoção é a mais importante das Virtudes."
+02D8|20|"Fui apanhada numa grande batalha. A magia poderosa que os soldados lançaram deixou minha alma presa aqui nesta parede."
+02D8|21|parede
+02D8|22|soldados
+02D8|23|"Eles foram liderados pelo Mestre da Eticidade, e a magia dele destruiu o Templo. Meus pais foram mortos, e meu irmão levado prisioneiro."
+02D8|24|"Ninguém do Templo sobreviveu para me libertar do meu destino."
+02D8|25|"Mas o Equilíbrio foi preservado -- do meu lugar aqui na parede, observei quando Soldados do Caos atacaram para retomar o Templo. Todos os Soldados da Eticidade foram mortos, até o último homem."
+02D8|26|Templo
+02D8|27|"Este lugar é o Templo da Emoção. É uma estrutura consagrada à Virtude da Emoção."
+02D8|28|"Vínhamos aqui anualmente para ouvir as palavras do Mestre da Emoção e beber da Água do Templo."
+02D8|29|Água
+02D8|30|"Era uma cerimônia tão maravilhosa! O velho Mestre passava de câmara em câmara, recolhendo as quatro Pedras-Guia da Emoção..."
+02D8|31|"Um ano fui escolhida para cantar no coro, e nós o seguíamos atrás, jogando pétalas de flores e cantando os Hinos do Caos."
+02D8|32|"Quando o Mestre colocava as quatro pedras-guia ao redor do lago, porém, ficávamos todos em silêncio. Pois assim a água comum tornava-se a verdadeira e legítima Água da Emoção."
+02D8|33|"Estou presa dentro desta parede. Minha alma ocupa este lugar há muitos, muitos anos."
+02D8|34|"Às vezes, desespero de algum dia estar livre para entrar no Vazio."
+02D8|35|Vazio
+02D8|36|livre
+02D8|37|"Se pudesses destruir o Pedestal do Amor, isso liberaria parte dos antigos poderes do Templo. O Pedestal fica no meio desta sala. Hoje parece uma coluna quebrada, mas isso é porque é muito antigo."
+02D8|38|"Tenho certeza de que isso me libertaria da pedra..."
+02D8|39|"Mas isso pode te matar! Ou pior, podes ficar aqui dentro desta parede no meu lugar!"
+02D8|40|"Não sabes nada? Quando morremos, nossos corpos são postos na terra, mas nossas almas sobem ao Vazio."
+02D8|41|"Lá, nos uniremos à Serpente do Caos. Ela também habita o Vazio entre os Mundos."
+02D8|42|"Foi isso que meu pai me ensinou."
+02D8|43|@Adeus.@
+02D8|44|@Por favor, ajuda-me!@

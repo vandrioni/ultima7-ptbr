@@ -1,0 +1,1112 @@
+0506|1|"Avatar, da próxima vez que nos encontrarmos, usarei teus olhos como brincos!"
+0507|1|"Avatar, quando nossos caminhos se cruzarem de novo, vou picar-te em pedacinhos e jogá-los aos cães!"
+0510|1|@Para te servir!@
+0510|2|"Finalmente encontro o falso herói! Para servir a meu mestre e vingar a morte de muitos dos meus que mataste nos tempos antigos." *"Para ver teus ossos com a pele queimada do teu corpo! Para sentir o cheiro da tua carne sendo devorada pelo fogo e pelas chamas!" *"Para vingar e servir a meu mestre! Rumo à tua morte, falso herói!"
+0510|3|@Para te matar!@
+0510|4|@Para!@
+0526|1|"Por que perturbaste meu sono?"
+0526|2|"Para trás, criatura morta-viva! Tu és uma coisa maligna!"
+0526|3|"E tu és o gado do qual me alimento!" *"Quem te enviou para destruir Vasculio? Foram aqueles vermes podres de Moonshade?" *"Eu sei que foram! Em breve terei minha vingança pelo que me fizeram!" *"Quem te enviou? Filbercio?! Mortegro?! Gustacio?! Torrissio?!"
+0526|4|vingança
+0526|9|adeus
+0526|10|"Mortal tolo! Chegou a hora de aliviar-te do fardo da tua vida, pois também é minha hora de me alimentar!"
+0526|11|@Aproveita tua morte!@
+0526|12|"Não menciones o nome miserável de Filbercio na minha presença! Foi ele quem me sentenciou à morte!" *"Se aquele porco algum dia chegar perto de mim, garanto-te que pagará, e pagará caro."
+0526|13|"Aquele intruso desprezível do Mortegro interferiu nos meus experimentos e me traiu perante o Conselho dos Magos!"
+0526|14|"Sempre odiei aquele insuportável do Gustacio! Sempre ostentando sua influência, disposto a trair qualquer ideal para preservar seu falso senso de dignidade!"
+0526|15|"Ha! Ele é o mais desprezível de todos! Rompeu nossa aliança e me traiu perante o Conselho dos Magos!"
+0526|16|"Bah! Eles não me dizem respeito!"
+0526|17|"Ah! Mas tu tens a Magebane! Então farei um acordo contigo, Avatar. Em troca da tua espada azul, ensinarei-te meu maior feitiço, um que pode despachar qualquer inimigo. Concordas?"
+0526|18|"Avatar, não confies nele!"
+0526|19|"Não negocies com este demônio, Avatar!"
+0526|20|"Avatar, deves recusar!"
+0526|21|"Avatar, ignora os gemidos dos teus companheiros! Trocarei tua espada por um pergaminho que te permite abater homens instantaneamente! O que dizes do acordo?"
+0526|22|"Eu sabia que não resistirias à chance de obter tal poder!" *"Toma este pergaminho. Ele vencerá qualquer inimigo que te ameace."
+0526|23|"Tolo! Agora tenho a arma com a qual poderias ter-me matado! Selaste teu destino, pois nenhum mero mortal pode me derrotar! Prepara-te para morrer, mortal tolo!"
+0526|24|"Então não me deixas escolha!"
+0526|25|"Selaste teu destino, pois nenhum mero mortal pode me derrotar! Prepara-te para tua morte!"
+0526|26|"Mas posso ser misericordioso. Vou poupar-te, Avatar, se me deres um dos teus companheiros. Tenho fome de sangue fresco. Aceitas minha oferta?"
+0526|27|"O Avatar não aceitará tua oferta, demônio imundo!"
+0526|28|"Estás desperdiçando teu hálito fétido fazendo tal oferta ao Avatar!"
+0526|29|"Tu não vais aceitar a oferta desse carniçal, vais, Avatar?"
+0526|30|"Então, Avatar, vais dar ouvidos aos gemidos dos teus companheiros, ou trocarás a vida deles pela tua?"
+0526|31|"É verdade que eles não se comparam a ti, mas não sou muito exigente nos meus gostos. Uma carne é tão boa quanto outra quando se tem fome."
+0526|32|"Bem, eu certamente não pretendo concordar com isto de jeito nenhum!"
+0526|33|"Avatar, como pudeste?! Podes esquecer completamente essa ideia!"
+0526|34|"Isto não tem a menor graça, Avatar."
+0526|35|"Uma pena! Então o que não recebo de bom grado, terei de tomar à força!"
+0526|36|@De volta ao fosso!@
+0526|37|@Lugar assustador.@
+0614|1|"Depressa! O Desequilíbrio fica mais forte..."
+0614|2|"Sua missão aqui terminou. Ele já pode partir para o Vazio."
+0614|3|"Olha para o Olho das Luas."
+0614|4|"Tu te esqueceste de algo."
+0614|5|"Coloca o Cajado, a Armadura e a Coroa sobre o Altar."
+0614|6|"Retorna quando tiveres os Três Artefatos do Grande Hierofante: Cajado, Armadura e Coroa."
+0614|7|"As Serpentes de Blackrock... precisas ter as três Serpentes de Blackrock."
+0614|8|"Estás em Equilíbrio, tendo dominado tanto o Caos quanto a Ordem. Declaro-te digno de portar os emblemas do Grande Hierofante do Equilíbrio."
+0614|9|"Agora coloca os Olhos da Serpente diante da minha estátua."
+0614|10|"Mata-me! Mata-me com a Espada da Serpente, e envia minha alma de volta ao Vazio!"
+0614|11|"Procura o Templo, e dentro dele, o Olho da Lua."
+0614|12|"Liberta Gwenno... liberta-a do gelo!"
+0614|13|"O tempo é curto. Segue em frente."
+0614|14|"O mago... a chave é o mago morto... precisas vencê-lo."
+0614|15|"As cinzas... coloca as Cinzas sobre o altar."
+0614|16|"Flagelo do Caos... Flagelo do Caos... distorceu a alma dela..."
+0614|17|"Um novo Herói entrou neste mundo... estou sonhando, ou ele é real?"
+0614|18|"Quem és tu, forasteiro? Por que não consigo te ver? Maldito seja este Desequilíbrio que véla minha mente..."
+0614|19|"Eu sei que já nos encontramos antes, Forasteiro. Não te recordas?"
+0614|20|"Herói de Outro Mundo! Sabe que sou eu, a Grande Serpente da Terra, a quem libertaste do cativeiro nos dias de Exodus, o Destruidor. Quem dera pudesses ajudar-me agora, Avatar."
+0614|21|"Procura a Trompa... a Trompa dos Gwani... procura-a nas profundezas sob as Montanhas Esmaga-Crânios."
+0614|22|"Bons sonhos, Avatar..."
+0614|23|"Ha ha hah hah!"
+0614|24|"Vê como recompenso aqueles que me falham!"
+0614|25|"Hah hah hah hah!"
+0614|26|"Paguei minha dívida contigo, e nosso acordo está concluído. Não te ajudarei novamente. Cuidado com os Flagelos do Caos, Avatar!"
+0614|27|"Avatar! Sou eu, Dupre! Minha alma foi fundida com a Serpente do Caos. Estou impedindo-a de te atacar, mas não sei por quanto tempo mais aguentarei! Depressa! Precisas ir para a Ilha do Nascer do Sol!"
+0614|28|"Pensas que podes acorrentar a Serpente da Ordem dentro de uma prisão de Equilíbrio? Nunca! Servos da Ordem, atacai!"
+0615|1|@Não, obrigado.@
+0615|2|@Estou bem satisfeito.@
+0615|3|@Não tenho fome.@
+0615|4|@Nada mais de comida.@
+0615|5|@Exceto um pouco de alho.@
+0618|1|@Pelas Barbas de Lord British!@
+0618|2|"Olha como cresceu rápido! Parece que está aqui há décadas!"
+0619|1|"Ora, ora, meu docinho. Já era hora de apareceres. Eu já estava ficando cansada de esperar. Meu nome é Drusilla.
+0619|2|"Não és o que eu esperava. Mas quem sou eu para saber qual é a aparência de um peão da profecia?"
+0619|3|"Ei, olá! É bom ver-te outra vez! Achaste a saída daquele labirinto, hein? Meio traiçoeiro, não era?"
+0619|4|"E ainda conseguiste esse elmo chique! Bom para ti!
+0619|5|"Eu mesma nunca vi serventia para ele. Consigo fazer minha própria luz... sem bagunçar meu cabelo! Ha!"
+0619|6|"Não que eu queira que penses que sou uma velha intrometida, ou algo assim... Mas acho que devias voltar e vasculhar aquele labirinto, querido.
+0619|7|"Acho que deixaste passar algo que podes achar bem útil."
+0619|8|algo útil
+0619|9|"Parece que falaste com aquele sujeito felino também. Ele não quis falar comigo, humph!
+0619|10|"Nunca me dei muito bem com gatos..."
+0619|11|"Ah, querido, odeio parecer intrometida... Mas deixaste algo muito importante lá atrás naquele labirinto.
+0619|12|"Acho que devias falar com aquele bicho felino. Ele precisa de um amigo, se não me falha o palpite."
+0619|13|bicho felino
+0619|14|algo importante
+0619|15|adeus
+0619|16|peão da profecia
+0619|17|esperando
+0619|18|"Por que mais eu estaria parada aqui, querido? Este lugar não é exatamente o centro da animação, se é que me entendes.
+0619|19|"Podes dizer que sou parte da tua profecia... Uma espécie de guia tua."
+0619|20|guias
+0619|21|"Pois bem, querido, pareces precisar de ajuda, se não te importas que eu diga. Pareces um pouco perdido, se queres saber.
+0619|22|"Então aqui estou eu! Posso dar-te três dicas para te ajudar no caminho. Portanto, ouve bem."
+0619|23|dicas
+0619|24|"Consegui tua atenção agora, não foi? Ha! Bem que pensei...
+0619|25|"O que há além deste portão é um tipo de labirinto mágico, meu docinho. Agora ouve bem a velha Drusilla, pois só uma pessoa pode entrar neste labirinto por vez, senão todos ficam confusos e morrem!
+0619|26|"Digo-te logo que seria mais fácil se desses meia-volta e retornasses àquela fortaleza agora mesmo. Então, queres tuas dicas ou não?"
+0619|27|"Sujeito teimoso, não és? Muito bem, presta-me atenção então...
+0619|28|"Se te vires preso, não te desesperes para que a loucura não te domine. Sabe que a morte é o único jeito de qualquer um de nós se livrar deste mundo.
+0619|29|"Presta muita atenção às tuas curvas, pois podes passar por uma sala mais de uma vez. E às vezes terás de dar meia-volta antes de encontrar o caminho.
+0619|30|"Tua terceira, e última, dica é que, uma vez que achares teu caminho, aquela seção do labirinto permanecerá livre para ti para sempre. Não te distraigas do teu caminho.
+0619|31|"E agora, antes que eu te deixe ir, querido, aviso-te de novo... Não leves ninguém para dentro daquele labirinto contigo. Ninguém vê este lugar da mesma forma."
+0619|32|"Pois bem, talvez sejas mais sábio do que a velha Drusilla imaginou. Volta para a fortaleza. Este não é lugar para ti."
+0619|33|"Por que essa cara de surpresa, meu docinho? Não podes me dizer que é a primeira vez que alguém te diz que tens uma marca...
+0619|34|"Ora, até aqueles idiotas ignorantes, os Ofidianos, sabiam te esperar. Portanto, não deve ser um choque tão grande para ti."
+0619|35|tolos ignorantes
+0619|36|"Pois bem, talvez eu não devesse ter sido tão dura, não na tua frente.
+0619|37|"Basta dizer que nem todo mundo neste mundo é tão pirado a ponto de acreditar que a sabedoria se encontra no silvo de serpentes... ainda mais serpentes que ninguém consegue ver.
+0619|38|"Eu mesma sigo o Guia, e já basta estar aqui para te encontrar e contar à velha Drusilla quem tem juízo e quem não tem."
+0619|39|Guia
+0619|40|"Cheio de perguntas, não és? Pois bem, querido, a velha Drusilla tem mais o que fazer do que ficar parada conversando sobre filosofia contigo. E tu também devias cuidar dos teus assuntos.
+0619|41|"Aqueles que seguem o Guia não buscam convertidos. Já temos o que fazer. Se terminares tuas tarefas e ainda quiseres conversar, bem, talvez haja tempo para isso depois."
+0619|42|"Pois bem, querido, se eu te contasse o que era, só estragaria tua diversão. Então volta lá e dá uma olhada por ti mesmo."
+0619|43|"Não posso sair por aí te contando tudo, querido. Se hás de ser esse tal peão da profecia, vais ter de descobrir sozinho."
+0619|44|"Não entendo como pudeste deixá-lo passar. O coitado está morrendo de medo... e com fome também, aposto. Podes te dar ao luxo de ser gentil com uma criaturinha tão digna de pena."
+0619|45|"Céus! Isto levou muito mais tempo do que eu pensava! Já devias estar a caminho agora..."
+0619|46|@Adeus!@
+0619|47|@Vai-te embora!@
+061A|1|"Tua mãe nunca te disse para não falares com mulheres estranhas? Humph!
+061A|2|"Bela figura fazes tu, desperdiçando o tempo de Rieya. Deves tomar cuidado, meu belo peão da profecia, para que eu não esqueça a ajuda que deveria te dar."
+061A|3|"Não me digas que voltaste a Rieya procurando mais ajuda! Já te ajudei tudo o que podia, peão da profecia. Precisas procurar em outro lugar..."
+061A|4|adeus
+061A|5|ajuda
+061A|6|peão da profecia
+061A|8|"Rieya é meu nome... E agradeço se não ficares com esse sorrisinho! Teu nome é igualmente estranho para mim, garanto-te!
+061A|9|"Deves cuidar dos teus modos, senão -- com Guia ou sem Guia -- não te ajudarei!"
+061A|10|Guia
+061A|11|"Não me admira que nunca tenhas ouvido falar do Guia antes. Mal serves para ser o peão da profecia. Por que encher tua mente com outras opções...
+061A|12|Ah, deixa para lá! Tu não entenderias!"
+061A|13|outras opções
+061A|14|pouco apto
+061A|15|"Olha só para ti! Não tens ideia do que está acontecendo! Estás tão disposto a ouvir a mim quanto àqueles tolos na fortaleza!
+061A|16|"Como podes ser tão ingênuo? Como sobreviveste por tanto tempo?"
+061A|17|tolos da fortaleza
+061A|18|O que está havendo?
+061A|19|"O que está acontecendo?! Escuta só o que dizes! Cabeça-oca, há uma guerra acontecendo!
+061A|20|"As pessoas estão se matando por causa de uma diferença de filosofias! E tu estás desfilando por aí como se ninguém fosse te fazer de alvo!"
+061A|21|"Sim, são tolos. Eles seguem a @sabedoria@ de seres que nunca viram, e acreditam que o extermínio de todas as filosofias opostas restaurará o Equilíbrio!
+061A|22|"Eu te digo que são tolos! Tolos! Este mundo está condenado. Eles deviam deixá-lo morrer e seguir em frente...
+061A|23|"Ah, bem, não posso esperar que entendas. Deixa para lá."
+061A|24|"Nem todos seguem os Ensinamentos das Serpentes, amigo. Alguns acreditam que é inútil esperar pelo Equilíbrio neste mundo imperfeito.
+061A|25|"Mas os da fortaleza se recusam a reconhecer que há outros que seguem outros caminhos. Tolos!"
+061A|26|"O peão da profecia és tu, cabeça de alfinete! Tu usas o Amuleto do Equilíbrio, o que -- segundo aqueles tolos na fortaleza -- faz de ti o Campeão do Equilíbrio."
+061A|27|Campeão do Equilíbrio
+061A|28|Amuleto do Equilíbrio
+061A|29|"Ainda não sabes o que é essa bugiganga? Todos aqueles Ofidianos estão dormindo?! Como podem não te ter contado?
+061A|30|"Vou te dizer, isto é serviço muito além do meu dever! Ah, bem, terei de fazer o trabalho deles por eles.
+061A|31|"O Amuleto do Equilíbrio outrora pertenceu ao Grande Hierofante, que o usava para impor o Equilíbrio aos Ofidianos. É um pingente mágico que ninguém além do Campeão do Equilíbrio pode usar, ou assim se diz."
+061A|32|Grande Hierofante
+061A|33|Ofidianos
+061A|34|"Oooh, tua taça está um pouco longe de cheia, não é?
+061A|35|"Ofidianos são aqueles que seguem os Ensinamentos das Serpentes."
+061A|36|Ensinos das Serpentes
+061A|37|"Não acredito que estou te contando isto! Eu devia te mandar de volta à fortaleza, isso sim!
+061A|38|"Os Ofidianos adoram a Grande Serpente da Terra, e as serpentes da Ordem e do Caos, que supostamente habitam no Vazio.
+061A|39|"E antes que perguntes, não posso te explicar o Vazio. Deves perguntar àqueles idiotas da fortaleza.
+061A|40|"Os valores dos Ofidianos chamam-se Ensinamentos. Entendido?"
+061A|41|"Quem diria que um peão da profecia pudesse ser tão estúpido?!
+061A|42|"Os Ofidianos consideravam o Grande Hierofante a Voz da Grande Serpente da Terra. Fosse ele o que fosse, impedia que se matassem uns aos outros...
+061A|43|"Até que o assassinaram, isto é. AÍ então começaram a se matar. Tem que fazer direito, eu acho..."
+061A|44|assassinado
+061A|45|"O Caos disse que a Ordem era responsável. A Ordem disse que o Caos o fizera.
+061A|46|"Quem sabe? Quem se importa? Eles tentam destruir uns aos outros desde então."
+061A|47|"O Campeão do Equilíbrio era o músculo por trás do Grande Hierofante. Acho que o Grande Hierofante não podia sujar as mãos... Quem sabe?
+061A|48|"Era tarefa do Campeão esmagar quaisquer dissidentes dos Ensinamentos até se submeterem. A força bruta sempre resolve. Acho que isso explica a falta de cérebro..."
+061A|49|"Nunca disse que precisas gostar de mim. Disse que eu tinha de te ajudar. Desejas ouvir ou não?"
+061A|50|"Aceitas toda a ajuda que puderes conseguir, certo? Humph!
+061A|51|"Além deste portão há uma sala que bloqueará teu avanço e tentará te matar. Nesta sala encontrarás três botões.
+061A|52|"Aperta primeiro o botão do meio, e depois o botão de cima. Aperta o botão do sul por último e estarás livre."
+061A|53|"Então por que desperdiças meu tempo?! Volta para aqueles Ofidianos tolos, onde é o teu lugar!"
+061A|54|@Já vai tarde!@
+061A|55|@Cabeça de ervilha!@
+061B|1|belo
+061B|2|bela
+061B|3|"Ora, olá, 
+061B|4|. Fico feliz por não ter desistido de ti. Certamente vales a espera."
+061B|5|"É bom te ver novamente, 
+061B|7|adeus
+061B|8|espera
+061B|9|Desistir de mim?
+061B|10|"Bem, eu não teria feito isso, na verdade. Afinal, não é sempre que uma moça tem a chance de participar de uma profecia.
+061B|11|"Se eu tivesse desistido, como teria podido te ajudar?"
+061B|12|ajuda
+061B|13|profecia
+061B|14|"Tua vinda foi predita há muito tempo, 
+061B|15|... embora te esperássemos muito antes. Temo que a tarefa diante de ti seja muito mais difícil agora."
+061B|16|tarefa
+061B|17|predita
+061B|18|"Suponho que os Ofidianos souberam disso por meio de seus Hierofantes. Nós fomos informados pelo nosso Guia...
+061B|19|"Disseram-me para aguardar por ti aqui. E assim esperei... Tu te atrasaste bastante, sabes, 
+061B|20|Guia
+061B|21|Hierofantes
+061B|22|Ofidianos
+061B|23|"Não sabes quem são os Ofidianos? Que estranho.
+061B|24|"São as pessoas que mantêm a fortaleza. Bastante belicosos, na verdade. Não tenho muito contato com eles..."
+061B|25|"Ao menos acho que é assim que são chamados.
+061B|26|"Os Hierofantes são os homens -- e mulheres -- santos dos Ofidianos. Pelo que entendi, também são os líderes políticos...
+061B|27|"Pessoalmente, acho que qualquer pessoa possuir tanto poder é uma má ideia."
+061B|28|"O Guia é quem eu sigo, 
+061B|29|. Eu adoraria ficar e te contar tudo a respeito, mas deves mesmo seguir teu caminho... Estás com grande atraso, sabes."
+061B|30|atrasado
+061B|31|"A guerra dos Ofidianos já dura muitos anos, 
+061B|32|. Não creio que o Caos consiga conter a Ordem por muito mais tempo.
+061B|33|"Se vais restaurar o Equilíbrio, terás de agir depressa."
+061B|34|"A tarefa do peão da profecia -- ou, como os Ofidianos te chamam, o Campeão do Equilíbrio -- é restaurar o Equilíbrio ao mundo.
+061B|35|"Temo que a maré da batalha tenha virado tanto que nem mesmo tu possas detê-la. Se a Ordem destruir o Caos, não restará nada a equilibrar, 
+061B|36|destruir o Caos
+061B|37|"Os Ofidianos que seguem a Ordem acreditam que os que seguem o Caos são responsáveis pelo assassinato de um de seus homens santos. Eles juraram livrar o mundo do Caos...
+061B|38|"E agora que criaram os autômatos, talvez consigam."
+061B|39|autômatos
+061B|40|"Não podes deixar de vê-los perto da fortaleza, 
+061B|41|. São os homens de metal que engrossam as fileiras da Ordem.
+061B|42|"Com a força adicional dos autômatos, a Ordem logo superará o Caos... Teu tempo para cumprir tua tarefa está se esgotando, 
+061B|43|"Fui incumbida da tarefa de te ajudar, 
+061B|44|. Além deste portão há uma ameaça para ti. Cabe a mim dar-te a chave para escapar de sua armadilha."
+061B|45|chave
+061B|46|"Não uma chave física, 
+061B|47|, mas uma pista... se assim desejares.
+061B|48|"Chegarás a uma sala na qual tua passagem estará bloqueada. Para conquistar tua liberdade, terás de saber quais das muitas alavancas devem ser movidas.
+061B|49|"Puxa uma alavanca sim, outra não para baixo, para te libertares da armadilha."
+061B|50|"Já faz bastante tempo... Mas não importa, agora que estás aqui, 
+061B|52|"Talvez, depois de cumprires tua tarefa, eu possa pensar num jeito de me compensares."
+061B|53|compensar-te
+061B|54|pensar num jeito
+061B|55|"Digamos apenas que tu me inspiras... Posso te prometer que serei... criativa."
+061B|56|"Oh, não me tentes, 
+061B|57|! Ainda temos deveres a cumprir, tu e eu. Talvez encontremos tempo mais tarde, num lugar mais... romântico, digamos assim?"
+061B|58|@Adeus!@
+061B|59|@Cuida-te!@
+061D|1|"Depressa! Cercai Batlin!"
+061D|2|@Fica longe!@
+061D|3|@O que há de errado?@
+061D|4|@Não consigo me mexer!@
+061D|5|@Estou congelado!@
+061E|1|@Malditos botões!@
+061E|2|@Não nos forces!@
+061E|3|@Sê gentil...@
+061E|4|@Liberta-nos com o botão certo!@
+061E|5|@Aperta o botão certo!@
+061E|6|@Ajuda-nos!@
+0622|1|vamos
+0622|2|vou
+0622|3|"Em quantas horas 
+0622|4| te acordar, 
+0622|5|?"
+0622|6|"Para de gracejos, Avatar! Temos trabalho sério a fazer!!"
+0622|7|"Bons sonhos."
+0623|1|Levanta-te, 
+0623|2|. É hora de continuar a missão.
+0625|1|dela
+0625|2|ela
+0625|3|dele
+0625|4|ele
+0625|5|"Por favor, eu te imploro que pares com isto, senão irás enfurecer meu mestre...."
+0625|6|"Cessa e desiste imediatamente!"~~"Desejas evitar os dissabores de um longo julgamento?"
+0625|7|"Quanto vale a tua liberdade?"
+0625|8|O guarda não parece impressionado com tua oferta mesquinha. "Nossa prisão é povoada por alguns patifes sórdidos. Tua liberdade deveria valer mais do que isso..."
+0625|9|mulher
+0625|10|homem
+0625|11|"Fico satisfeito em ver que tens juízo, 
+0625|12|. Eu cuidarei desta perturbação."
+0625|13|"Cessa e desiste imediatamente, arruaceiro!"
+0625|14|"Virás sem resistência?"
+0625|15|Não
+0625|16|Sim
+0625|17|certificado
+0625|18|"Muito bem. Permanecerás na prisão até que achemos por bem te libertar."
+0625|19|"Uma decisão infeliz, meu amigo."
+0625|20|"Ah, entendo. Continua, continua."
+0626|1|@Aaaai!@
+0626|2|@Aaargh!@
+0628|1|@Desliga isto!@
+0628|2|@Estás desperdiçando!@
+0628|3|@Isto é cerveja perfeitamente boa!@
+0629|1|@Desliga isto!@
+0629|2|@Estás desperdiçando!@
+062A|1|~~ ~~MINHA VIDA E MINHAS CRENÇAS~~ ~~por Svenjaja~~
+062A|2|Não me resta muito tempo. Espero que seja tempo suficiente para escrever tudo, antes que ELES venham me levar. E ELES virão...~
+062A|3|Vim para este Templo cheio de amor e inspiração. Tudo o que eu queria era ler os escritos da verdade artística. Os sábios falavam comigo e eu queria ouvi-los. Mas então aconteceu...~
+062A|4|Fiz tudo certo, segui as regras, mas ainda assim fiquei confuso. Depois de jejuar por dois dias na sala de meditação e fitar o chão vermelho e preto, eu ainda esperava um sinal. Um sinal que me mostraria o caminho certo a seguir.~
+062A|5|E finalmente, pude me regozijar. Encontrei minha vocação e fui levado à Fonte da Dedicação. Mas então os soldados vieram e destruíram tudo. Mataram o Grande Hierofante do Caos no jardim. De alguma forma, o povo conseguiu salvar o Cetro da Iluminação. Conseguiram escondê-lo sob o púlpito...~
+062A|6|Espero pela segurança de meu irmão Sethys, pois ele tem a chave do Altar da Tolerância. O Grande Hierofante lhe confiara a chave, instantes antes de os soldados chegarem...
+062A|7|Não posso ter esperança pela minha própria segurança, pois estou aqui sentado agora, aguardando minha morte. Os fanáticos da Ordem virão em breve, e com eles chega a minha morte...
+062A|8|~Verdadeiro seguidor da Ordem, não desesperes! O Hierofante nos conduziu a um novo mundo passando pela Muralha de Luzes! Embora não estivesses aqui para fazer a travessia, não temas. Algum dia tu também te juntarás a nós. *Se desejas entrar no Templo do Hierofante, deves apenas colocar os símbolos da Ordem sobre o pedestal indicado pela placa. ~Uma vez que os três artefatos tenham sido colocados um por vez, a porta se abrirá de par em par. *Se fores um verdadeiro discípulo, terás lido os pergaminhos que contêm as palavras de sabedoria de que precisas para decifrar o significado da placa. A sagrada Biblioteca do Hierofante permanecerá segura daqueles que não são da Ordem. Pois se não fores verdadeiro, jamais entrarás no templo do Hierofante.
+062A|9|Eis! És digno de atravessar para o Templo do Equilíbrio!
+062A|10|Em minhas páginas jazem as pontes para os grandes abismos. Quando alcançares os grandes pilares, coloca-te entre eles e lê minhas palavras mais uma vez.
+062B|1|@É difícil de conseguir! Talvez eu deva guardá-lo.@
+062B|2|@É difícil de conseguir! Devias guardá-lo.@
+062D|1|@Por que não fias essa lã em linha?@
+062E|1|@Por que não teces pano com essa linha no tear?@
+0632|1|ele
+0632|2|ele
+0632|3|dele
+0632|4|ela
+0632|5|ela
+0632|6|"Maldição! O Amuleto parece estar protegendo 
+0632|7|! Isto não será tão fácil quanto nos fizeram crer!"
+0632|8|"Então teremos de trabalhar juntos..."
+0632|9|"O Guia tornará nossa mira certeira! O Guia abrirá o caminho para o nosso mundo verdadeiramente perfeito!"
+0632|10|"Vamos acabar logo com isto! Assim que este peão patético estiver morto, poderemos cruzar para o novo mundo e deixar esta casca decadente morrer como deveria!"
+0632|11|@Ha ha ha ha!@
+0632|12|@Morre, Cão da Profecia!@
+0632|13|@Atacai!@
+0633|1|@Estou indo embora!@
+0635|1|@Não o queimes!@
+0635|2|@Creio que o pão está pronto.@
+0635|3|@Mmm... Que aroma maravilhoso.@
+063A|1|@Tens certeza dos teus atos, Avatar?@
+063A|2|@Precisamos fazer isto?@
+063A|3|@Isso é virtuoso?@
+063D|2|@Oinc@
+0646|2|Devemos estar perdidos.
+0646|3|o Ermo
+0646|4|Moonshade
+0646|5|Castelo do Dragão Branco
+0646|6|Garra
+0646|7|Ilha dos Monges
+0646|8|Fawn
+0646|9|Fornalha
+0646|10|Montanhas Glaciais
+0646|11|Grande Santuário
+0646|12|Grande Floresta do Norte
+0646|13|Planícies de Gelo
+0646|14|Estalagem do Touro Adormecido
+0646|15|Ilha das Criptas
+0646|16|Ilhas do Mago Louco
+0646|17|Teste da Cavalaria
+0646|18|Monitor
+0646|19|Montanhas da Liberdade
+0646|20|Castelo de Shamino
+0646|21|Templo da Disciplina
+0646|22|Templo da Emoção
+0646|23|Templo do Entusiasmo
+0646|24|Templo da Ética
+0646|25|Templo da Lógica
+0646|26|Templo da Tolerância
+0646|27|Montanhas Esmaga-Crânios
+0646|28|Montanhas Quebra-Espinha
+0646|29|Ilha do Nascer do Sol
+0646|30|Pântano de Gorlab
+0646|31|Floresta Ocidental
+0646|32|Aldeia dos Gwani
+0646|33|Ilha dos Programadores
+068B|1|"Fascinante. Esta chave recusa-se a ser adicionada ao molho de chaves."
+06A6|1|@Ajuda-me!@
+06A6|2|@O botão! Aperta o botão!@
+06A6|3|@As chamas -- estão me queimando!@
+06A6|4|@Por favor!@
+06AD|1|@Uma pista...@
+06AD|2|"Avatar! Esta garrafa é idêntica àquela da qual bebeste na estalagem em Monitor!"
+06AD|3|"É uma garrafa de cerveja de Fawn."
+06AD|4|"Não consigo deixar de pensar que esta garrafa estranha deve ser uma pista sobre a identidade do traidor de Monitor."
+06AD|5|"Talvez, se descobrirmos a quem pertence esta garrafa, encontraremos nosso traidor!"
+06AE|1|@Cobras!@
+06AE|2|@Hmmm...@
+06AE|3|@Ossos malditos!@
+06AE|4|"Oh, não ligues."
+06AE|5|@Estou tão confuso...@
+06AE|6|"Cobras! Por que tinham de ser cobras? Por que Lord British não pôde ter-te enviado a um lugar como a 'Ilha das Margaridas' em vez disto?"
+06AE|7|@Por que eu?@
+06AE|8|@Oh, desiste...@
+06AE|9|"Esqueletos! Coisas imundas! Ao menos não estão andando por aí e aterrorizando os vivos! Que os mortos descansem e não incomodem nós que continuamos vivos..."
+06AE|10|"Talvez tenhas falado cedo demais, meu amigo..."
+06AE|11|"Um salão de gárgulas adormecidos..."
+06AE|12|"Faz lembrar os problemas que estão ocorrendo em Britannia neste exato instante!"
+06AE|13|@Os emps...@
+06AE|14|"Um salão de Demônios adormecidos..."
+06AE|15|@Vamos embora...@
+06AF|1|@Maldito calor!@
+06AF|2|@Uugghh. Estou com calor.@
+06AF|3|@Britannia por um leque!@
+06AF|4|@Por Deus, está quente.@
+06AF|5|@Pensa em coisas frias.@
+06AF|6|@Estou assando!@
+06AF|7|@Possuis algum feitiço de frio, Avatar?@
+06AF|8|@Calor escaldante...@
+06AF|9|@Alguém tem gelo?@
+06AF|10|@Estou ensopado.@
+06AF|11|@Parece um banho de vapor.@
+06AF|12|@Ai!@
+06AF|13|@Está quente!@
+06B3|1|@Estou com sono@
+06B3|2|@Não aguento mais seguir...@
+06B3|3|@Meus olhos estão fechando...@
+06B3|4|"Preciso ficar acordado..."
+06B3|5|"Precisamos ficar acordados..."
+06B6|1|@Socorro!@
+06B6|2|@Cuidado!@
+06B6|3|@Opa...@
+06B6|4|@Magia!@
+06B6|5|@O que aconteceu?@
+06B6|6|@Hã?@
+06B6|7|@Uau!@
+06BC|1|@Parece que vem tempestade...@
+06BC|2|@Correi!@
+06BC|3|@É uma tempestade mágica!@
+06BC|4|@Socorro!@
+06BC|5|@Essa quase me acertou!@
+06BC|6|@Uau!@
+06BC|7|@Queria estar em casa!@
+06BC|8|@Olha, Avatar!@
+06BC|9|@Um alaúde!@
+06BC|10|@A tempestade acabou!@
+06BC|11|@Tudo está seguro agora!@
+06BC|12|@Louvada seja a Beleza!@
+06C0|1|@Volta sempre@
+06C0|2|@Vai em Unidade!@
+06C0|3|@Muito edificante...@
+06C0|4|@A Irmandade é o caminho...@
+06C0|5|@Bom sermão, Leon...@
+06C0|6|@Suas palavras são verdade!@
+06C4|1|"Somos atacados de novo! Agora que temos o ouro, acho que é hora de eu usar meu Anel de Teleporte para escapar."
+06C4|2|"Eu te vejo na estalagem!"
+06C4|3|@Oh, céus!@
+06CE|1|@Uh-oh...@
+06CE|2|@Pelas Virtudes!@
+06CF|1|@Ajuda-me...@
+06CF|2|"Oh, a dor... O fim está próximo..."
+06CF|3|O que houve?
+06CF|4|Quem és tu?
+06CF|5|"Meu nome é Fitch. Eu e meus companheiros éramos caçadores de peles para Hazard."
+06CF|6|"Há vários dias, estávamos acampados numa caverna próxima quando fomos atacados por uma terrível feiticeira."
+06CF|7|Maligna ela era, matando homens antes que soubéssemos o que caía sobre nós. Nós a matamos, embora ela tenha levado muitos homens consigo mesmo ao cair. Só eu sobrevivi, embora tema que não por muito tempo."
+06CF|8|Fica tranquilo.
+06CF|9|"Fico feliz que me tenhas encontrado. Eu odiaria ter morrido aqui fora sozinho..."
+06CF|10|@A dor!@
+06D1|1|@Herói...@
+06D7|1|@Lugar incomum...@
+06D7|2|@Vamos sair daqui.@
+06D9|1|"Aaargh! Não consigo acompanhar teu passo! Meu peito parece que vai explodir!"
+06D9|2|@Meu coração!!!@
+06D9|3|@Avatar!@
+06D9|4|@Morre, Avatar!@
+06D9|5|@Nada pode me deter agora!@
+06D9|6|@O universo é meu!@
+06DA|1|@Um Pirata de Software!@
+06DA|2|@Matai-o depressa!@
+06DA|3|@Formatai o disco rígido dele!@
+06DA|4|@Morre, ladrão de programas!@
+06DA|5|@Olhai os ossos!@
+06DA|6|@Onde estamos?@
+06DA|7|@Estamos perdidos, Avatar.@
+06DA|8|@Não gosto deste lugar...@
+06DA|9|Batlin deve estar abrindo a Muralha de Luzes!
+06DA|10|Depressa! Batlin deve estar abrindo a Muralha de Luzes!
+06DB|1|@Tenho um mau pressentimento...@
+06DB|2|Pelas Virtudes!
+06DB|3|Tenho um mau pressentimento...
+06DC|1|@A placa!@
+06DC|2|@Ela mudou!@
+06DC|3|@A placa mudou!@
+06DC|4|@A porta se abriu!@
+06DC|5|@Pelas Virtudes!@
+06DC|6|@Isso não fez nada...@
+06DC|7|@Não era isto...@
+06DC|8|@Item errado...@
+06DC|9|@Talvez outra coisa?@
+06E0|1|@Ah, és tu...@
+06E0|2|"Kylista, as alavancas foram ajustadas, e o destino do traidor está selado..."
+06E0|3|"Espera, tu não és Kylista!"
+06E0|4|"Então, descobriste nosso pequeno plano, não foi?"
+06E0|5|"Tenho certeza de que tiveste ajuda de teus companheiros para chegar até aqui, moça."
+06E0|6|@Morre, megera!@
+06E0|7|"Já devias ter entendido -- uma mulher não pode ficar no comando de uma cidade! Elas não têm cérebro para tais assuntos!"
+06E0|8|"Mas sem dúvida foste seduzido pelas artimanhas de uma mulher... Alyssand deu seus favores de bom grado, ou te forçou a negociar por eles?"
+06E0|9|@Ha ha ha!@
+06E0|10|"É claro que jamais posso permitir que saias desta câmara com vida..."
+06E1|1|"Traidor! Assassino imundo! Mataste minha Beatrix, mentiroso sem fé!"
+06E1|2|"Verás o poder do Rei do Dragão Branco!"
+06E1|3|"Eu sou o Rei do Dragão Branco!"
+06E1|4|"Eu te protegerei... Vou levar-te além de todas as preocupações mortais -- para o meu reino de morte!"
+06E3|1|@O quê...?@
+06E3|2|@NÃO!@
+06E3|3|"Vem ver o show de horrores, Avatar!"
+06E4|1|"Queres tentar girar um pouco..."* "...e morrer, Avatar?"
+06E5|1|"Queres cantar uma ópera, Avatar?"
+06E6|1|Gostas de ler, Avatar? Tenho alguns títulos quentes e novos para ti.
+06E6|2|Entra e relaxa, Avatar.
+06E6|3|Vem conhecer as doces damas, Avatar.
+06E6|4|Podes vigiar as crianças para mim, Avatar?
+06E6|5|Vem dançar uma giga com estes bons rapazes, Avatar.
+06E6|6|um petisco noturno
+06E6|7|o desjejum
+06E6|8|o almoço
+06E6|9|o jantar
+06E6|10|Chegaste bem a tempo para 
+06E6|11|, Avatar.
+06E6|12|Entra, entra, Avatar. Cozinhei algo especial para ti.
+06E6|13|Então, encontraste minha sala de jogos...
+06E6|14|Estás quase lá, Avatar.
+06E7|1|"Bem-vindo à minha galeria de tiro particular, Avatar."
+06EA|1|"Eu já quase me cansava de esperar por ti, Avatar. Que grande herói tu és... demoraste bastante."
+06EB|1|"Apressa-te, Avatar, estou esperando por ti..."
+06EC|1|"Não estás aqui para dormir, Avatar."
+06ED|1|Eles sabem que estamos aqui.@
+06ED|2|@Um sino de alarme!
+06F4|1|@Esta garrafa pode ser uma pista...@
+06F4|2|@Espera! Uma garrafa!@
+06F5|1|@Avatar!@
+06F7|1|@Conheço este lugar!@
+06F7|2|"Nunca pensei que veria isto novamente!"
+06F7|3|"Avatar, este castelo que vês diante de ti foi outrora meu lar. Este foi outrora meu reino -- E outrora, há tanto tempo que só meu coração se lembra, dentro destas muralhas habitava a mais bela dama que já viveu... Oh, minha pobre Beatrix! Deixada sozinha há tanto tempo..."
+06F7|4|"Mas tal remorso de nada nos serve agora... Ela já virou pó há muito, temo, e nosso perigo agora é real. Se desejares, posso desenhar-te um mapa de meu lar, como eu o conhecia."
+06F7|5|"Não sei que mudanças foram feitas depois que parti, Avatar. Mas talvez isto ajude."
+06F7|6|"Tanto faz... Não sei que mudanças foram feitas depois que parti. Provavelmente não ajudaria."
+06F7|7|"Parece-me lembrar que havia uma entrada secreta a oeste..."
+06F7|8|"Mas isso foi há muito tempo. Duvido que as duas grandes árvores perto da entrada ilusória na montanha ainda estejam lá. A entrada secreta seria muito difícil de achar se seus marcos tiverem sumido."
+06F7|9|"É uma pena que tanta coisa tenha mudado sem que eu estivesse aqui..."
+06FA|1|@Os portões estão fechando!@
+06FA|2|@Olha -- os portões!@
+06FB|1|@É o Avatar!@
+06FB|2|@Vou roubar isto!@
+06FB|3|@Estou entediado.@
+06FC|1|"Então, finalmente pensaste em voltar, Rei? É tarde demais! Todos estão mortos, os goblins conquistaram tudo..."
+06FC|2|@Tarde demais!@
+06FC|3|"Aqui é onde meu corpo jazia, até os goblins saquearem a tumba..."
+06FC|4|"Morri de coração partido, esperando teu retorno..."
+06FC|5|@Traidor!@
+06FC|6|"Pensar que um dia te amei! Escrevi-te bilhetes de amor, cartas de confiança -- mas não te lembraste mais de mim quando Lord British te convocou em seu auxílio!"
+06FC|7|@Maldito British!@
+06FC|8|"Bem-vindo ao Castelo do Rei Shamino, o Traidor! Deixa-me saudar-te..."
+06FC|9|@Morre, Rei!@
+06FF|1|@Uh oh...@
+06FF|2|@Algo está vindo!@
+06FF|3|@Ouço alguma coisa...@
+06FF|4|@O que foi isso?@
+06FF|5|@Oh, não!@
+06FF|6|@Escutai!@
+0700|1|@Quem se aproxima?!@
+0702|1|@Aha!@
+0702|2|@Diz-me!@
+0702|3|@Trazei tenazes!@
+0702|4|@Conta-me o segredo!@
+0702|5|@Trazei o prisioneiro!@
+0702|6|@Fazei-o sangrar.@
+0702|7|@Torturai-o...@
+0702|8|@Ou morre!@
+0702|9|@Sim, Rotoluncia!@
+0702|10|@Fala sobre os Demônios!@
+0702|11|@Deixai-me fazer!@
+0702|12|@Estou com sede...@
+0702|13|@Então matai-o!@
+0709|1|"Eu sou Xenka. Deves levar esta Espada da Serpente e ir para a Ilha do Nascer do Sol."
+070B|1|Que bom sair de lá!
+070B|2|Ainda não se fez prisão que possa me segurar!
+0710|1|@Ácido!@
+0718|1|"Estou arruinado -- estou fora do Templo, e agora os anos pesam sobre mim..."
+0718|2|"Toma a Pedra do Caos do meu corpo morto... ela será o símbolo de que precisas para invocar a sombra..."
+0718|3|"O corpo jaz no jardim do Templo do Entusiasmo, a nordeste, junto ao Portão da Serpente..."
+0718|4|"Agora entro no Vazio!"
+0718|5|@Algo nas cinzas?@
+0718|6|@O peso dos anos!@
+0719|2|Ceifeiros aos montes!
+0719|3|Mãe da Invenção!
+0719|4|Rezai pelas virtudes! É o Guardião!
+0719|5|Dragões!
+0719|6|Matai os lobos!
+0719|7|Deus do céu! É o Hook...
+0719|8|Arrgh, cobras!
+0719|9|Goblins!!!
+071D|1|@Isto deve resolver.@
+071F|1|"Parece que não consigo encaixar a serpente na fenda. Talvez eu deva subir um nível..."
+071F|2|@Ahhhh!@
+071F|3|@Isso estava errado...@
+0720|1|@Aiaiai!@
+0720|2|@Isso estava errado...@
+0720|3|@Isso resolveu!@
+0721|1|@Isso resolveu!@
+0723|1|@Está funcionando...@
+0723|2|@Isso não fez nada!@
+0726|1|@Para onde foste?@
+072B|1|@Esqueci o olho!@
+072B|2|@O Olho da Ordem!@
+0738|1|@Que lugar estranho...@
+0739|1|@Eu consigo fazer isto...@
+0739|2|@Mudei de ideia...@
+0739|3|@Ao teste!@
+0739|4|@heh, heh...@
+0739|5|@Tenho um mau pressentimento...@
+073A|1|@Isto deve deter-te!@
+073B|1|@Preciso me apressar!@
+073B|2|@Precisamos nos apressar!@
+073B|3|@Espera, Avatar!@
+073B|4|@Alto, Avatar!@
+073B|5|@Para, Avatar!@
+073B|6|@Batlin!@
+073B|7|"Tolo! Chegaste tarde demais. Agora entrarei na Muralha de Luzes e me tornarei imortal!"
+073B|8|"Então retornarei para destruir tua alma mortal!"
+073B|10|"Espera... Não! A muralha não está se abrindo para mim! Isto não pode ser!"
+073B|11|"Não... Os flagelos, eles... Oh, o que foi que eu fiz!"
+073B|12|"Fui enganado! Avatar! Eu te suplico! Ajuda-me antes..."
+073B|13|"Eu sou a Anarquia! Hahaha!"
+073B|14|"O mundo tremerá diante de mim! O errado se tornará certo! E o certo se perderá! Nada escapará ao meu toque!"
+073B|15|"Hahaha! Eu sou o Flagelo da Devassidão!"
+073B|16|"Por onde quer que eu passe, as pessoas farreiam e saciarão seus desejos selvagens! Vou impelir-te a alimentar tuas fomes mais sombrias!"
+073B|17|"Eu -- hahaha! -- sou o Flagelo da Insanidade! Hahaha!"
+073B|18|"Todos os que caírem sob minha sombra terão a razão nublada e o juízo perturbado! Seu maior amor residirá no lixo que antes detestavam! Hahaha!"
+0742|2|@Sente esse ar puro!@
+0759|1|@Correi!@
+0759|2|@Socorro!@
+0759|3|@É a tempestade!@
+0759|4|@Ele está morto?@
+0759|5|@O que aconteceu?@
+0759|6|@Ele se foi!@
+0759|7|@Ai!@
+0759|8|@O que houve?@
+0759|9|@Onde estão meus amigos!@
+0759|10|@Iolo?@
+0759|11|@Shamino???@
+0759|12|@Dupre?!@
+075A|1|@Tu chegaste!@
+075A|2|@Quem disse isso?@
+075A|3|"Este anel de fogo evitará que sejas destruído durante esta batalha, Herói. Nenhum de nós quer teu mal, mas erros podem ocorrer no calor do combate. Permanece dentro do anel!"
+075D|1|@Por favor...@
+075D|2|@Falarias comigo?@
+075D|3|@Tu, para!@
+0766|1|@Sê corajoso, Avatar!@
+0766|2|@Ficarei aqui, Avatar.@
+0766|3|@Boa sorte, Avatar!@
+0766|4|@Deves continuar sozinho, Avatar.@
+0766|5|@Esperarei aqui...@
+0766|6|@Não vou entrar aí!@
+0768|1|ele
+0768|2|dele
+0768|3|dele
+0768|4|ela
+0768|5|dela
+0768|6|"Não tão depressa, docinho! Não pensas que podes simplesmente sair dançando daqui com aquela sementinha tão fácil assim, pensas?"
+0768|7|"E quem vai me deter, bruxa? Tu?"
+0768|8|"Bruxa, agora?! Bem, veremos quanto a isso, docinho!"
+0768|9|"Não sei quanto a ti, Drusilla, mas acho que esse patife daria um ótimo castiçal. O que achas?"
+0768|10|"Com uma inteligência tão brilhante, acho que combinaria perfeitamente!"
+0768|11|"Inteligência brilhante?! Eu diria meia-inteligência, tentando manter vivo este mundo imperfeito!
+0768|12|"Seria de se pensar que um peão da profecia seria... não sei, mais inteligente!"
+0768|13|"Oh, não fales tão mal 
+0768|14|! Não é culpa 
+0768|15| que 
+0768|16| não tenha a sabedoria do Guardião ao lado 
+0768|17|...
+0768|18|"Além disso, acho que 
+0768|19| é um encanto..."
+0768|20|"Hsssst! Solaria! Não devias falar do Guia para estranhos! Agora selaste o destino 
+0768|21|! Nunca aprenderás a pensar além da tua cama?!"
+0768|22|@Toma isso!@
+0768|23|@Tolo!@
+0768|24|@Oh, céus...@
+076B|1|@Avatar...@
+077E|1|Funcionou!
+077E|2|Incrível!
+077E|3|Eu vivo!
+0780|1|@Pelas Virtudes!@
+0795|1|@Argh!@
+0795|2|@Bleh!@
+0795|3|@Eeehhh!@
+0795|4|@Ohh!@
+0798|1|Aaahhh!
+07AB|1|@Agora é o Tempo das Visões!@
+07AC|1|@Arre!@
+07AC|2|@Olha!@
+07AC|3|@Essa foi por pouco!@
+07AC|4|@Correi!@
+07AC|5|@Tempestade de teleporte!@
+07AC|6|@Uau!@
+07AE|3|@Vê!@
+07AE|4|@Se me permites...@
+07AE|5|@Perdoa-me...@
+07AE|6|@Avatar...@
+07AE|7|"Nós passamos por uma parede ilusória para entrar. Haveria outra levando deste lugar para algum outro canto?"
+07AE|8|"Nós passamos por uma parede ilusória para entrar naquela caverna. Haveria outra levando mais fundo para dentro da montanha?"
+07AE|10|"Foste sábio em pegar esse saco de dormir. Agora podemos dormir bem em qualquer lugar."
+07AE|11|"Um saco de dormir! Com isto, dormirás bem em qualquer lugar."
+07AE|12|"Aposto que aquele baú está trancado. Devias tentar tuas gazuas nele."
+07AE|13|"Gazuas funcionam em portas trancadas também. É claro que só as usamos por motivos virtuosos -- o Avatar não é nenhum ladrão comum!"
+07AE|14|"Aposto que aquele baú está trancado. Se tivéssemos gazuas, porém, poderíamos abri-lo!"
+07AE|15|"Elas funcionam em portas trancadas também. É claro que só as usamos por motivos virtuosos -- o Avatar não é nenhum ladrão comum!"
+07AE|16|"Belo dia estamos tendo, não é."
+07AE|17|"Vejo um pergaminho. Talvez contenha pistas sobre este lugar, ou conselhos para nossas futuras aventuras."
+07AE|18|"Foste sábio em apanhar aquele pergaminho, Avatar. Ele provavelmente contém pistas que nos serão úteis mais tarde."
+07AE|19|"Foste sábio em pegar aquela tocha! Precisamos de todas as que conseguirmos encontrar, pois não queimam por muito tempo."
+07AE|20|"Sem dúvida estaremos em muitas masmorras estranhas antes que nossa aventura acabe..."
+07AE|21|"Vamos pegar aquela tocha! Precisamos de todas as que conseguirmos encontrar, pois não queimam por muito tempo."
+07AE|22|"Isso parece igual ao arco que perdi para a tempestade mágica!"
+07AE|23|"E estamos carregando um crânio de animal, trazido pela tempestade estranha -- deve ter trocado de lugar com meu arco!"
+07AE|25|, é uma pista! Se descobrirmos de onde vieram os outros objetos estranhos, encontraremos nossos pertences perdidos!"
+07AE|26|"Olha o tamanho daquele esqueleto! Talvez esse crânio que tens combine com estes ossos."
+07B3|1|@Eu deveria me sentar.@
+07B3|2|@Deveríamos achar um assento.@
+07D3|1|@Oh...@
+07D3|2|@AAAAHHHH!!!!!@
+07D3|3|@NÃÃÃÃOOO!!!!!@
+07D5|1|@Pelo trono de Lord British...@
+07D5|2|@...onde estou?@
+07D5|3|@...onde estamos?@
+07D5|4|"Esta é a arquitetura que tenho visto por toda Serpent Isle, mas onde estão os sinais de destruição? Isto não são ruínas, é tudo novo!"
+07D5|5|"Avatar! Esta é a arquitetura que vimos por toda Serpent Isle, mas onde estão os sinais de destruição? Isto não são ruínas, é tudo novo!"
+07D9|1|@Aaahhh!@
+07DC|1|@Quase na hora do julgamento...@
+07DC|2|@Não esqueças o julgamento!@
+07E1|1|@zzzzzz....@
+07E1|2|@Eu obedeço, Mestre!@
+07E1|3|@Aguenta firme, Mestre!@
+07E1|4|Filho da puta!
+07E1|5|Eu vou matar-te!
+07E1|6|Morre, Draygan!
+07E2|2|@Eu consegui!@
+07E2|3|@Tu sobreviveste?@
+07E2|4|@Aceita tua morte, Avatar!@
+07E4|1|"Rizai as velas e segurai firme! Há uma daquelas malditas tempestades vindo direito para nós! Que os céus nos ajudem!"
+07E5|1|@Uau!@
+07E5|2|@Ai!@
+07E5|3|@Uhuu!@
+07E5|4|@Oh!@
+07E6|2|moça
+07E6|3|rapaz
+07E6|4|"Aqui estás, 
+07E6|5|..." ~"Nunca pensei que conseguiríamos, mas Moonshade fica logo ali adiante."
+07E6|6|"Nem sequer tentarei deixar o Arabella em condições de navegar enquanto estas malditas tempestades não acabarem!"
+07E6|7|"Se precisares do Capitão Hawk, estarei no fundo de uma caneca na Estalagem do Javali Azul."
+07E6|8|@Nunca mais!@
+07EC|1|@Maldito sejas!@
+07EC|2|@Oh...@
+07EC|3|"Não sou derrotado tão facilmente, amigo monge..."
+07EC|6|@Toma isso!@
+07EC|7|@Ah!@
+07ED|1|"Herói, ouve-me antes que as chamas me consumam! Cuidado com teus amigos -- eles só te trarão destruição!"
+07ED|2|@Bruxa vil!@
+07ED|3|@Tu pagarás!@
+07ED|4|@Aaahhh!@
+07EE|1|@Adeus...@
+07EE|2|@Herói...@
+07EE|3|"Karnax foi derrotado, por ora... Estou fraco, e preciso partir..."
+07EE|4|"Lembra-te de procurar os Três Companheiros -- eles devem estar ao teu lado!"
+07EE|5|"Os escritos de Xenka falam dos Três que viajarão contigo. Sem eles, não podes ter sucesso."
+07EE|6|"Precisas encontrá-los, Herói! E então nunca os deixes sair do teu lado..."
+07EE|7|"E fica atento ao Anel, ao Colar e ao Brinco -- pois por meio deles, o Poder te guiará."
+07EE|8|"Também precisas buscar três artefatos -- um Anel, um Colar e um Brinco."
+07EE|9|"Através destes itens antigos, um Poder se comunicará contigo. Mais do que isto, não sei."
+07EE|10|"Procura tua espada negra com o demônio aprisionado que trouxeste contigo da outra terra. Precisas dela para completar tua missão."
+07EE|11|@O Avatar!@
+07EF|1|@Oh, não!@
+07EF|2|@Arggh!@
+07F0|1|@Oh...@
+07F0|2|@Minha cabeça dói!@
+07F0|3|@Onde estou?@
+07F1|1|@O relâmpago era azul. Azul?@
+07F1|2|@Relâmpago azul? Gustacio não disse nada sobre relâmpago azul!@
+07F2|1|@O relâmpago era vermelho.@
+07F2|2|@O relâmpago era vermelho!@
+07F2|3|@Para onde foi?@
+07F2|4|@Destruiu aquele objeto!@
+07F2|5|@Esse passou perto demais!@
+07F2|6|"Eu vi! Era um raio vermelho de energia!"
+07F2|7|@Relâmpago vermelho!@
+07F3|1|@Relâmpago amarelo!@
+07F3|2|@Aquele raio era amarelo!@
+07F3|3|@De onde veio aquilo?@
+07F3|4|@Algo novo apareceu!@
+07F3|5|@Não é seguro aqui!@
+07F3|6|"Alguém viu aquela cor? Para ser sincero, não vi. O clarão quase me cegou!"
+07F4|1|@Aquele era verde.@
+07F4|2|@Era verde!@
+07F4|3|@Olha! Uma metamorfose!@
+07F4|4|@O objeto foi transformado em outra coisa!@
+07F4|5|@Levou um item, mas deixou outro!@
+07F4|6|"Que cor estranha -- um raio esverdeado, eu diria."
+07F4|7|@Relâmpago verde!@
+07F6|1|@Avatar! Avatar!@
+07F6|2|@Avatar, tu retornaste!@
+07F6|3|@Estás pronto, Avatar?@
+07F8|1|@Trazei o réu.@
+07F8|2|@Devo voltar mais tarde...@
+07F8|3|@Vamos voltar mais tarde...@
+07F8|4|@Ainda não é hora...@
+07F8|5|@Viemos cedo demais...@
+07F8|6|@O julgamento aguarda nossa presença.@
+07F8|7|@O julgamento aguarda!@
+07F8|8|@É o forasteiro...@
+07F8|9|@Agora o julgamento começa!@
+07F8|10|@Silêncio!@
+07F8|11|@Que a justiça seja rápida!@
+07F9|1|@Avançai sobre eles, homens!@
+07F9|2|@Boa sorte!@
+07F9|3|@Lá vais tu!@
+07F9|4|@Reza por misericórdia!@
+07FA|1|"Que música agradável! É estranhamente calmante... Eu poderia ficar aqui por horas ouvindo..."
+07FA|2|"Certamente não faria mal nos demorarmos um pouco..."
+07FA|3|"Vinho! Louvadas sejam as Virtudes! Bem que eu aceitaria um gole agora..."
+07FA|4|"Vem, brindemos à nossa amizade e esperemos por um fim rápido para esta jornada!"
+07FA|5|"Olha! Uma gema maravilhosa! Isto compraria facilmente provisões suficientes para toda a missão!"
+07FA|6|"Ou pensa que belo presente isto seria para Lord British! Ele ficaria impressionado, com certeza."
+07FA|7|"Faz muito tempo que não vejo comida tão farta! O aroma é maravilhoso!"
+07FA|8|"Seria uma pena deixar tudo isto ir para o desperdício..."
+07FA|9|"Talvez algo mais precise ser feito."
+07FB|1|"Alyssand, fomos informados de que foste vista com frequência na companhia do traidor acusado. Que coisas ele te perguntou?"
+07FB|2|"Lembro que falamos sobre as estranhas tempestades, e outras coisas do gênero..."
+07FB|3|"Estás escondendo alguma coisa..."
+07FB|4|"Alyssand, cuidado! O Oráculo é o instrumento da Verdade divina, e não será escarnecido!"
+07FB|5|"O que os forasteiros te pediram, Alyssand? Havia um item específico..."
+07FB|6|"Bem, sim... meu anel de noivado, que estava perdido..."
+07FB|7|"Na verdade, o traidor estava com tua joia desaparecida! Então a Besta ensinou-o a roubar... usando poderes Demoníacos, suspeito..."
+07FB|8|"Não tenho mais perguntas. Agradeço-te."
+07FB|9|@Não distorças minhas palavras...@
+07FB|10|"Bom dia, Delin... Ah, o Oráculo fica para o outro lado."
+07FB|11|"O quê... Oh! Perdoai-me, meus senhores e senhoras."
+07FB|12|"Dize-me, Delin, já encontraste o acusado alguma vez?"
+07FB|13|"Bom dia, uh... Voldin. Encontrei quem?"
+07FB|14|"O homem de pé naquela tribuna, bem na tua frente. Já o encontraste alguma vez?"
+07FB|15|"Rapaz bonito... Não me lembro dele. Achas que seria um pretendente digno para minha Alyssand?"
+07FB|16|"Uh... Não creio que sim, Delin."
+07FB|17|"Dispenso mais perguntas! Agradeço-te, Delin. Podes ir."
+07FB|18|"E agora eu gostaria de chamar..."
+07FB|19|"Delin, vai para teu assento, por favor."
+07FB|20|"Sim, claro... Capitão."
+07FB|21|@O que está acontecendo?@
+07FB|22|"Visto que o peso das provas parece esmagador, talvez devêssemos poupar o réu de mais constrangimento."
+07FB|23|"Se a Senhora o desejar, abster-me-ei de convocar mais testemunhos. O traidor certamente será condenado com base nos fatos já apresentados."
+07FB|24|"Avatar, o que recomendas?"
+07FB|25|sem mais testemunhas
+07FB|26|continuar o testemunho
+07FB|27|"Eu gostaria de ouvir todo o peso do testemunho contra mim, Senhora Yelinda."
+07FB|28|"Muito bem. Podes prosseguir, Capitão Voldin."
+07FB|29|"Creio que nenhum propósito seria servido continuando esta farsa, Senhora Yelinda."
+07FB|30|"Não zombes do Oráculo, forasteiro."
+07FB|31|"Capitão Voldin, encerremos esta sessão do julgamento."
+07FB|32|"Delphynia, o acusado se encontrou contigo?"
+07FB|33|"Sim, Capitão. Ele veio com seu cúmplice, que procurava uma certa folha mágica..."
+07FB|34|"Aha! E o que concluíste disso?"
+07FB|35|"A folha é conhecida por neutralizar certos venenos e maldições, meu senhor. Portanto, devo concluir que o réu sofre de algum tipo de enfermidade."
+07FB|36|"Talvez por sua associação com a Besta! Que sinistro..."
+07FB|37|"Não tenho mais perguntas. Muito obrigado por teu serviço, Delphynia. Retorna ao teu assento, se desejares."
+07FB|38|"Lembras-te de já teres encontrado 
+07FB|39| antes?"
+07FB|40|"Sim, de fato. Ele entrou no Remo Quebrado -- a maioria das pessoas entra, sabes. Fez-me um grande número de perguntas."
+07FB|41|"Sobre os assuntos de sempre -- o clima, a ameaça dos goblins, e assim por diante?"
+07FB|42|"De modo algum, Capitão! Ele tinha tantas perguntas."
+07FB|43|"Ele perguntou-me sobre objetos estranhos, dos quais eu nunca tinha ouvido falar. Não eram itens normais, senhor!"
+07FB|44|"Ele perguntou-me sobre os selvagens sanguinários que vivem no extremo norte -- tinha um interesse macabro pela história, devo acrescentar."
+07FB|45|"
+07FB|46| tinha uma curiosidade enorme pelas ruínas antigas desta terra! Eu não sabia lhe dizer o bastante. Ele ficou bem zangado comigo..."
+07FB|47|"As ruínas deixadas pelos Demônios que outrora habitaram esta terra?"
+07FB|48|"Sim, capitão. As Ruínas da Serpente."
+07FB|49|"E assim podemos ver claramente que o acusado tem um senso de curiosidade dos mais pervertidos. Talvez uma fraqueza adquirida ao se associar com a Besta!"
+07FB|50|"Podes ir, Jendon..."
+07FB|51|"Como posso ajudar-te, Grande Capitão?"
+07FB|52|"Não te deterei do teu dever por muito tempo, comandante."
+07FB|53|"Tu encontraste 
+07FB|54| e 
+07FB|55| antes de prenderes o acusado, não foi?"
+07FB|56|"Eu os vi, Capitão, mesmo que não tenham me visto. É meu ofício observar forasteiros."
+07FB|57|"O traidor era um homem muito curioso, e frequentemente entrava em edifícios onde não devia. Abriu muitas gavetas e barris sem permissão."
+07FB|58|"Como caracterizarias tal comportamento?"
+07FB|59|"Peculiar, senhor. Quase como se o homem estivesse procurando alguma coisa."
+07FB|60|"Segundo a lenda, houve homens que venderam suas almas à Besta British. Tais homens então vasculham o mundo, esperando reencontrar seus espíritos perdidos."
+07FB|61|"Sem mais perguntas..."
+07FB|62|@Dá-me arrepios...@
+07FB|63|@Que horror!@
+07FB|64|"Perdoa minha presunção, Kylista. Como Sacerdotisa da Beleza, teus poderes são absolutos dentro deste Templo."
+07FB|65|"Contudo, teu conhecimento certo a respeito deste traidor é vital para que o Oráculo ouça um relato completo."
+07FB|66|"Compreendo. Deixa-me declarar que conheci 
+07FB|67|, assim como 
+07FB|68|, seu companheiro. Achei espantosa a falta de compreensão deles sobre a Beleza!"
+07FB|69|"Então eles não pareciam ter uma verdadeira apreciação pela Beleza?"
+07FB|70|@A beleza está nos olhos de quem vê...@
+07FB|71|"A beleza está nos olhos de quem vê..."
+07FB|72|@Silêncio!@
+07FB|73|"Silêncio no Templo! Não falarás a menos que sejas interrogado."
+07FB|74|"Perdoa a interrupção, Capitão Voldin."
+07FB|75|"Não é necessário perdão. Agradeço-te por cumprires teu dever."
+07FB|76|"E agora, Sacerdotisa, por favor continua teu testemunho."
+07FB|77|"Como Sacerdotisa da Beleza, devo alertar a todos vós que permaneçais cautelosos com estes forasteiros! Eles pregam doutrinas que negam a primazia da Beleza. A Irmandade é uma filosofia insidiosa que ameaça minar nossa sociedade comum."
+07FB|78|"Creio que a Irmandade seja uma invenção da Besta British, pela qual ele pretende nos destruir!"
+07FB|79|"Tua vigilância será nossa salvação, Sacerdotisa. Muito obrigado por atenderes à minha convocação incomum."
+07FB|80|"Sabes que tua presença aqui é apenas para testemunhar. Serás devolvido ao teu acampamento imediatamente após responderes às nossas perguntas."
+07FB|81|"Não tenho desejo algum de causar desunião em tua cidade, Capitão. Apenas gostaria que passasses a confiar em mim."
+07FB|82|"Limita-te apenas às minhas perguntas, por favor."
+07FB|83|"Que contato 
+07FB|84| teve contigo?"
+07FB|85|"Ele veio ao acampamento da Irmandade. Conversamos em particular."
+07FB|86|"E sem dúvida vós dois comparastes notas a respeito da blasfêmia da Irmandade. De fato, não é o traidor secretamente um comparsa teu?"
+07FB|87|"Nego a acusação de blasfêmia. A Irmandade não é uma doutrina maligna, mas sim um sistema de crenças que traz iluminação àqueles que obedecem..."
+07FB|88|"Basta! Deixa nossa bela cidade agora."
+07FB|89|@Exilai o blasfemo!@
+07FB|90|@Apedrejai-o!@
+07FB|91|@Cuidado com Leon!@
+07FB|92|@Que vergonha para nós...@
+07FB|93|@Eu te perdoo...@
+07FB|94|@Que grosseria!@
+07FB|95|@Volta aqui!@
+07FB|96|@Deixai-o ir...@
+07FB|97|"Não alimentes esperança de permanecer mais tempo do que o necessário para falares diante do Oráculo."
+07FB|98|"Tenho esperança por apenas uma coisa, Capitão. E ela habita bem fundo em meu coração, como Delphynia sabe..."
+07FB|99|"Não divagues! Agora, fui informado de que foste visto falando com o traidor acusado..."
+07FB|100|"Sim, Capitão. Pedi-lhe um favor, para entregar um documento para mim."
+07FB|101|"Sem dúvida um documento contendo instruções de Leon para seu aliado secreto, 
+07FB|102|! Sem mais perguntas..."
+07FB|103|"Não! Era uma carta para minha amada Delphynia..."
+07FB|104|"Retorna ao teu acampamento."
+07FB|105|@Eu te amo, Delphynia!@
+07FB|106|@Não posso...@
+07FB|107|@Ruggs, cala-te!@
+07FB|108|"És um seguidor desta Irmandade, Scots?"
+07FB|109|"Sou geógrafo, senhor. E marinheiro. Embora tenha sido trazido para cá pela Irmandade para estudar esta terra, não pratico suas crenças."
+07FB|110|"Contudo, não vejo nada de errado com a Irmandade. Na verdade, parece que Leon fala mais a verdade do que tua própria Sacerdotisa."
+07FB|111|"Heresia! Deixa este Templo e nunca mais retornes à nossa bela cidade, sob pena de morte!"
+07FB|112|"E Lord British não é nenhum Demônio! Ele é um bom homem, e muitas vezes me encarregou de criar novos mapas para ele..."
+07FB|113|"Jorvin, se esse homem disser mais uma palavra, fulmina-o com tua varinha!"
+07FB|114|@A varinha não!@
+07FB|115|@Jorvin...@
+07FB|116|@Droga, errei...@
+07FB|117|"Não esperava ser chamado para testemunhar, Capitão Voldin. Afinal, sirvo à Senhora Yelinda. Muito do que sei é confidencial."
+07FB|118|"Todavia, o rumo deste julgamento pode afetar a segurança do estado, chanceler. Este homem é acusado de ajudar um Demônio a derrubar nossa cidade!"
+07FB|119|"Devo submeter-me à Senhora..."
+07FB|120|"Não vejo por que não poderias falar livremente, Zulith."
+07FB|121|"Já sei! Se estiveres prestes a revelar algum segredo importante, darei sinal batendo palmas com força. Então deverás calar-te."
+07FB|122|"Muito bem, Senhora Yelinda."
+07FB|123|"Que fique sabido, portanto, que passei boa parte do meu tempo recente seguindo 
+07FB|124| e seus companheiros pela cidade."
+07FB|125|"E o que descobriste?"
+07FB|126|"Nada -- 
+07FB|127| foi esperto demais para mim, e me avistou antes que eu pudesse descobrir muita coisa. Contudo, eu o vi conversando com a filha de Delin, e ela é uma conhecida simpatizante da Irmandade!"
+07FB|128|"Modera tuas palavras, Zulith! Senão terás de acertar contas comigo. Posso ser velho, mas sou brabo..."
+07FB|129|"Não tive intenção de desrespeitar. Apenas todos sabem que a Irmandade é uma heresia Demoníaca, e que Alyssand ficou apaixonada por Leon, o Pregador."
+07FB|130|"E assim a Besta British, que é a força por trás da heresia da Irmandade, usa Alyssand para se comunicar com agentes como 
+07FB|131|! Sem mais perguntas."
+07FB|132|@Retira o que disseste!@
+07FB|133|@Demônios? Bah!@
+07FB|134|@Alyssand?@
+07FB|135|@Eu nunca soube...@
+07FB|136|"Voldin, estás te excedendo demais!"
+07FB|137|"Por favor, tem paciência comigo, Zulith. Isto é para o bem de Fawn."
+07FB|138|"Muito bem, mas não há razão para a Senhora subir à tribuna. Ela pode falar de onde está."
+07FB|139|@Minha senhora, falai se quiserdes.@
+07FB|140|@Eu falarei.@
+07FB|141|"Sois muito graciosa, Senhora. Serei breve..."
+07FB|142|"Para o benefício do Oráculo, poderíeis relatar a cena em que 
+07FB|143| invocou o nome do Demônio British?"
+07FB|144|"Parece-me recordar que tínhamos uma conversa civilizada. E então, sem aviso prévio, 
+07FB|145| subitamente prorrompeu numa praga vil e blasfema!"
+07FB|146|"Lembrais-vos das palavras exatas dele?"
+07FB|147|"Para ser sincera, a discussão foi tão desagradável que logo a tirei da minha mente."
+07FB|148|"Creio que ele disse -- Malditos sejais todos vós, e a Besta British beberá vosso sangue..."
+07FB|149|"Agradeço-vos pelo vosso tempo, Senhora Yelinda. Falastes com justiça, como sempre."
+07FB|150|@Eu não disse isso!
+07FC|1|"Estou preparado para tuas perguntas, 
+07FC|2|. Sobre o que desejas me interrogar?"
+07FC|3|"O que tens a ver comigo? Eu nem sequer pus os olhos em 
+07FC|4| até este julgamento."
+07FC|5|sem perguntas
+07FC|6|Demonismo
+07FC|7|índole do acusado
+07FC|8|sem mais perguntas
+07FC|9|"Para ser sincero, ele não me pareceu um homem honesto. Nunca gostei muito de bardos. Uns patifes, cada um deles!"
+07FC|10|"Bem, devo dizer que o acho simpático. Ele cumpre seu dever sem tagarelar o tempo todo."
+07FC|11|"Difícil acreditar que um homem bom como Dupre estivesse mancomunado com o Demônio British..."
+07FC|12|"Difícil dizer. Ele não fala muito, e sempre parece estar com pressa..."
+07FC|13|"Não saberia dizer mais do que isso. Apenas um velhaco comum."
+07FC|14|"Estás maluco? Eu disse que nunca encontrei o homem. Não posso formar opinião."
+07FC|15|"Escuta aqui, 
+07FC|16|. Sou um capitão, não um teólogo. Acho difícil acreditar em algo que não posso tocar nem cheirar."
+07FC|17|"Todavia, todas as nossas lendas falam desta Besta British e de seus crimes contra nossos ancestrais."
+07FC|18|"Suponho que não sei no que acreditar -- perdoa-me, Kylista..."
+07FC|19|"Perdoa-me. Não tenho perguntas para ti."
+07FC|20|@Perda de tempo...@
+07FC|21|@Sem mais perguntas...@
+07FC|22|"Interroga-me! Estou pronto. Sobre que assunto desejas informações?"
+07FC|23|"Eu o encontrei cara a cara, e acho 
+07FC|24| o homem mais carrancudo e desrespeitoso que já vi."
+07FC|25|"Ele ofende com cada sopro que sai daquela cara feia!"
+07FC|26|"Capitão, estás confundido. Quem está em julgamento é 
+07FC|27|, não 
+07FC|28|."
+07FC|29|"Ora, tens razão, marinheiro. Ainda assim, mantenho meu testemunho juramentado!"
+07FC|30|"Posso estar bêbado, mas não sou estúpido..."
+07FC|31|"Para que ninguém fique confuso, deixai-me declarar inequivocamente que Demônios existem. O mal é real!"
+07FC|32|"Os contos de nossos antepassados -- sobre o Rei Demônio chamado British, e as terras que ele roubou em nome da Virtude -- são literalmente verdadeiros."
+07FC|33|"Por fim, tenho fé absoluta na Sacerdotisa da Beleza... onde quer que esteja. Ela é bela demais para estar errada!"
+07FC|34|@Maldito traidor...@
+07FC|35|"Por que me trouxeste diante do Oráculo, Avatar? Faze-me tuas perguntas."
+07FC|36|objetos estranhos
+07FC|37|ruínas antigas
+07FC|38|selvagens
+07FC|40|"Foi o que disse em meu testemunho -- 
+07FC|41| trouxe-me itens estranhos e pediu-me para identificá-los."
+07FC|42|@Mas tu és um estalajadeiro! Certamente muitas pessoas te trazem mistérios...@
+07FC|43|"Talvez, forasteiro. Mas nada nem metade tão estranho..."
+07FC|44|"
+07FC|45| de fato me perguntou sobre as ruínas antigas. Muito suspeito."
+07FC|46|@Certamente outros perguntam dessas mesmas coisas?@
+07FC|47|"De fato, o sábio Batlin também estava curioso sobre as ruínas."
+07FC|48|"Vê como as provas o condenam! Eu te digo, este 
+07FC|49| trabalha para Batlin, e ambos são ferramentas da Besta British!"
+07FC|50|"Nós falamos dos bárbaros do norte, 
+07FC|51| e eu. Ele pareceu saborear as partes mais macabras da história."
+07FC|52|"Ah, mas tu contas essa história a todo mundo, Jendon. Não podes condenar um homem por ouvir tuas histórias..."
+07FC|53|"Sim, conheci a estudiosa quando esteve aqui. Uma bela dama, de bom temperamento."
+07FC|54|"Acho difícil acreditar que Iolo seja culpado de Demonismo, sendo casado com uma dama tão maravilhosa."
+07FC|55|"Mas não vejo nenhuma ligação entre aquela boa dama e este julgamento."
+07FC|56|"Um príncipe de homem! Ora, quando ele começa a cantar, mal consigo manter as multidões fora da minha estalagem!"
+07FC|57|"Um homem assim dificilmente parece servo de Demônios, estalajadeiro."
+07FC|58|"Pois é. Mas, por outro lado, não afirma a lenda que Demônios têm línguas de prata? Este Iolo certamente tem charme..."
+07FC|59|"Não posso dizer que gosto muito dele, 
+07FC|60|. Ele não bebe muito, nem parece apreciar os entretenimentos da estalagem."
+07FC|61|"Shamino não tem as paixões de um homem normal, Jendon?"
+07FC|62|"Talvez. Ou pode ser apenas impelido por sua causa. Shamino é sério demais."
+07FC|63|"Ele aguenta beber mais do que qualquer homem nesta cidade, e acho que derrotaria na luta quase todos, exceto Jorvin!"
+07FC|64|"Devo admitir, Dupre é um homem simpático. Difícil acreditar que seja instrumento da Besta British."
+07FC|65|"Não tendo conhecido o homem, tenho pouco a dizer sobre ele. Ele precisa fazer a barba."
+07FC|66|"Se acredito em Demonismo? É claro. Minha mãe me contava as lendas quando eu era apenas criança."
+07FC|67|"E mesmo se não acreditasse -- ora, sou um estalajadeiro, 
+07FC|68|. Pelo bem do meu negócio, amigo, não ouso discordar da Sacerdotisa da Beleza."
+07FC|69|@Que tipo estranho de pessoa...@
+07FC|70|"Salve a Beleza, e a onipotência do Oráculo!"
+07FC|71|"Responderei às tuas perguntas com verdade, Avatar. Do que posso falar-te?"
+07FC|72|Folhas de Varo
+07FC|73|"Eu forneci Folhas de Varo para 
+07FC|74|, como testemunhei antes. E tais folhas são usadas para tratar venenos e maldições."
+07FC|75|"Não foi 
+07FC|76| quem foi amaldiçoado, Delphynia. Fui eu, envenenado por uma mulher traiçoeira na cidade de Monitor."
+07FC|77|"Minhas desculpas, 
+07FC|78|. Eu não sabia..."
+07FC|79|"Como sabemos que isso é verdade? Digo que ele mente!"
+07FC|80|"Ele pareceu-me um homem gentil, de temperamento afável. Bom com crianças. Não é do tipo que se associa a Demônios."
+07FC|81|"Ele tem olhos honestos. É um homem difícil de se gostar, mas não creio que seja má pessoa."
+07FC|82|"Este homem bebe demais, e sua saúde certamente sofrerá por isso algum dia! Também é um pouco fanfarrão, e se acha um conquistador --"
+07FC|83|"Ele tentou roubar um beijo meu!"
+07FC|84|"Dupre tem o coração maligno. Não me surpreenderia se estivesse a serviço de Demônios."
+07FC|85|"Eu acredito em Demônios. Há muito mal neste mundo, e não creio que o causemos por nós mesmos."
+07FC|86|"Nossos ancestrais venceram British fugindo para esta terra. É tão incrível que o Demônio queira vingança?"
+07FC|87|"Devíamos ter muito medo, todos nós..."
+07FC|88|@Deixa para lá...@
+07FC|89|"Oh... Não estou acostumado a ficar em público assim... multidões me deixam nervoso..."
+07FC|90|"Que seja rápido. Faze tuas perguntas."
+07FC|91|anel de noivado
+07FC|92|"Foi o que Alyssand disse em seu testemunho -- que teu amigo lhe devolveu o anel de noivado."
+07FC|93|"Muito gentil da parte dele, digo eu. Parece ser um bom rapaz. Será que precisa de uma esposa?"
+07FC|94|"Eu já tenho esposa, obrigado!"
+07FC|95|"Receio que tua filha não seja animada o bastante para mim, meu velho."
+07FC|96|"Esta não é hora para conversa fiada, bom homem. Minha vida está em jogo!"
+07FC|97|"Sei que a Sacerdotisa teme que o anel tenha sido roubado por meios mágicos. Mas e as tempestades! Elas roubam coisas todo dia. Não poderia uma tempestade ter levado o anel da minha filha?"
+07FC|98|"Ele parece velho demais para minha filha, agora que o vejo claramente."
+07FC|99|"Quando um homem envelhece, começa a perder o juízo. Não ia querer minha Alyssand tendo de lidar com alguém assim..."
+07FC|100|"Ele nunca sorri, não? Tem a cara de um condenado, é o que digo."
+07FC|101|"Ele parece um ótimo rapaz, parece sim."
+07FC|102|! Passa na loja depois, e eu te apresento à minha filha!"
+07FC|103|"Muito assustador. Não gosto muito de Demônios."
+07FC|104|@Nem eu de ti...@
+07FC|105|"Salve Senhora Yelinda, Salve o Oráculo, salve... salve todo mundo!"
+07FC|106|"Receio que ele tenha estado bebendo..."
+07FC|107|"Eu bebo pra esquecer minha dor, estalajadeiro. Vai em frente, Avatar. Faze tuas perguntas."
+07FC|108|bebedeira
+07FC|109|"Parece que ele entornou goles demais da garrafa, se é que me entendes."
+07FC|110|"Que sujeito azedo! Nem quis dividir um copo de cerveja comigo..."
+07FC|111|"Adoro aquele homem! Dupre, canta aquela canção de bebedeira que me ensinaste, aquela sobre todas as moças jovens?"
+07FC|112|"Não acho que isso seria aconselhável."
+07FC|113|"Estou com meu alaúde comigo..."
+07FC|114|"Se todas as moças fossem tijolos numa pilha,"
+07FC|115|"Eu seria pedreiro e as assentaria em fila!"
+07FC|116|"Rola a perna por cima, rola a perna por cima..."
+07FC|117|"Céus, homem! Ao alcance dos ouvidos da Senhora Yelinda? Não tens decência!"
+07FC|118|@Deixa-me em paz...@
+07FC|119|"Não creio que tenha encontrado o homem antes."
+07FC|120|"Eu costumava acreditar nessas coisas. Mas que Beleza há no mundo para um marinheiro que não pode navegar?"
+07FC|121|"Se o Oráculo é tão poderoso, por que não nos salvou das tempestades? Por que deixou tantos bons homens morrerem?"
+07FC|122|"Blasfêmia vil! Segura tua língua, patife, ou enfrenta a ira do Oráculo."
+07FC|123|"Posso ser um bêbado, mas sou um bêbado honesto. Não seguirei nenhum hipócrita até um túmulo aquático."
+07FC|124|@É tudo o que tenho a dizer...@
+07FC|125|"Por que bebo tanto? Essa é uma pergunta bem pessoal..."
+07FC|126|"Sou um marinheiro encalhado na praia, companheiro. Não há destino pior. Com meus próprios olhos, vi nossa frota reduzida a destroços pelas tempestades. Vi marinheiros morrerem!"
+07FC|127|"Por que um homem que enganou a morte não beberia, Avatar? Talvez eu devesse ter morrido com meus irmãos..."
+07FC|128|@Bêbado...@
+07FC|129|"Responderei às tuas perguntas, 
+07FC|130|, pelo bem do Oráculo. Mas não testes minha paciência."
+07FC|131|palavras de Dupre
+07FC|132|"Não me lembro de cada palavra dita na minha presença, 
+07FC|133|"Estas foram minhas palavras exatas, Senhora -- Salve Lord British e a glória que é Britannia!"
+07FC|134|"Que a Beleza nos livre! Proferiste a blasfêmia novamente!"
+07FC|135|@Não suporto isto!@
+07FC|136|"Ele parece ser um homem instável. Sociável num momento, e transtornado no seguinte!"
+07FC|137|"Ele me assusta. Olhai dentro daqueles olhos frios e duros! Não são os olhos de um assassino?"
+07FC|138|"Este é um homem selvagem, cheio de paixões e desejos! Sinto os olhos dele em mim agora..."
+07FC|139|"Não há dúvida de que o Demônio British existe. Vi os registros deixados por gerações anteriores."
+07FC|140|"A Besta conquistou toda Sosaria, e forçou os fawnenses a fugirem para o mar. Que cruel!"
+07FC|141|"Sempre odiei a Besta, e sempre odiarei!"
+07FC|142|@Quanta insolência!@
+07FC|143|@Que vergonha!@
+07FC|144|"Faze tuas perguntas, Avatar. Contudo, reservarei o direito ao silêncio. Afinal, sou o guardião dos assuntos confidenciais da Senhora Yelinda."
+07FC|145|me seguindo
+07FC|146|"Como declarei na sessão anterior deste processo, 
+07FC|147| foi esperto demais para mim. Contudo, eu o vi conversando com a filha de Delin, e ela é uma conhecida simpatizante da Irmandade!"
+07FC|148|"Não tenho de responder a essa pergunta. Isto é assunto de segurança do estado."
+07FC|149|aceitar
+07FC|150|protestar
+07FC|151|"Não tenho de responder às tuas perguntas, traidor!"
+07FC|152|"O Oráculo deve ouvir todos os fatos, se há de decidir com justiça. Chanceler, dou minha permissão para que fales de teus segredos."
+07FC|153|"Pergunta-me outra coisa..."
+07FC|154|"Eu segui 
+07FC|155| por esta cidade, até que ele me avistou. Sem dúvida o impedi de cometer um grande mal!"
+07FC|156|"Mas não o viste de fato praticar nenhum ato vil?"
+07FC|157|"Ele contatou Alyssand, madame! Vi-os conversando juntos e lançando muitos olhares furtivos na minha direção."
+07FC|158|"Minha filha não está em julgamento aqui, chanceler..."
+07FC|159|"Bem... suponho que não..."
+07FC|160|"Não é óbvio? O bardo é um homem leviano, desrespeitoso para com a devida autoridade! Iolo não é um homem em quem confiar."
+07FC|161|"Ele possui o silêncio sombrio do carrasco profissional. Shamino nunca ri. Acho-o inquietante..."
+07FC|162|"Ora, o homem é um bêbado conhecido, e companheiro de ladrões e degoladores. Olhai com quem ele se associa!"
+07FC|163|"Não sentis o calafrio súbito neste Templo, à simples menção da Besta British?"
+07FC|164|"Eu vos digo, o Demônio existe, e seus planos para destruir Fawn só podem ser evitados pela justiça do Oráculo!"
+07FC|165|@Idiota...@
+07FF|14|"Muito bem, teu tempo acabou!"
+07FF|15|"Hummm.... Não consigo encontrar minhas chaves. Podes voltar mais tarde."

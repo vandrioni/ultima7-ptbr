@@ -1,0 +1,222 @@
+# Placas e lapides do Serpent Isle: funcao|posicao no codigo|linhas separadas por " / "
+# Cada placa precisa manter o numero de linhas do original. Sem acentos: as fontes nao tem.
+# Ficam como no original: os numeros soltos (1 a 7) e as letras I S C G B O W de 02C5.
+017B|38|DENUNCIA / ESTA / PLACA
+017B|58|casa / das / mercadorias
+017B|72|padaria
+017B|8c|joalheiro
+017B|a9|feira dos / lavradores
+017B|c3|boticario
+017B|e0|casa da / moeda|real
+017B|100|csil / a / curandeira
+017B|11a|provisoes
+017B|13a|para / touro / adormecido
+017B|154|vai|por|aqui
+017B|16b|NAO VAS POR AQUI
+017B|182|NAO USES A PORTA DE MADEIRA
+017B|199|NAO USES A PORTA COM JANELA
+017B|1b0|USA A PORTA DE ACO
+017B|1c7|NAO USES A PORTA VERDE
+017B|1de|SO UMA DESTAS PLACAS E VERDADE
+017B|1f5|AO MENOS DUAS SAO FALSAS
+017B|212|rua do / portao|oeste
+017B|22f|rua do / portao|norte
+017B|24c|estrada dos / lanceiros
+017B|269|estrada / kosric
+017B|286|rua / pedigar
+017B|2a3|rua / roland
+017B|2c0|estrada da / prefeitura
+017B|2dd|rua / melina
+017B|2fa|rua do / lobo
+017B|317|rua do / leopardo
+017B|334|rua do / urso
+017B|351|rua do / cais
+017B|36e|rua do / banquete
+017B|38b|estrada dos / guerreiros
+017B|3a5|coveiro
+017B|3bf|prisao
+017B|3d9|arsenal
+017B|3f3|ferreiro
+017B|410|centro de / recreacao
+017B|430|salao / do / conhecimento
+017B|450|ola / bem-vindo / avatar
+017B|46a|para fawn
+017B|487|caminho / do|paladino
+017B|4a4|passeio / da|viuva
+017B|4c1|corredor / de|harold
+017B|4db|via|do|tolo
+017B|4f8|estrada / whitsaber
+017B|512|orla
+017B|52f|avenida / do|calice
+017B|54c|duas / enseadas
+017B|56c|estrada / da|muralha / oeste
+017B|58c|estrada / da|muralha / leste
+017B|5ac|estrada / da|muralha / norte
+017B|5cc|estrada / da|muralha / sul
+017B|5e9|via / dos|herois
+017B|606|guilda / dos|artistas
+017B|626|o|catre / e|o / banco
+017B|649|a / biblioteca / das / cicatrizes
+017B|666|roupas / de|carlyn
+017B|689|entre|estas / paredes / jaz|o|mestre / richard
+017B|6a3|ao|castelo
+017B|6c3|travessa / lord / british
+017B|6dd|rua|nobre
+017B|6fa|teste da / cavalaria
+017B|717|catedral / do|pantano
+017B|734|nao / entres
+017B|754|fabrica / de|polvora / explosiva
+017B|774|faz / uma / fila
+017B|797|entrega / ouro / por / comida
+017B|7ba|troca / ouro / por / pocoes
+017B|7dd|troca / ouro / por / mantimentos
+017B|7fd|cuidado / com|a / cabeca
+017B|81d|fugir / e / impossivel
+017B|83a|volta / ja
+017B|857|caminho / errado
+017B|874|morte / certa
+017B|894|bem-vindo / a / hamlinberg
+017B|8b1|pousada / de|hazard
+017B|8d1|deixa os / animais / la|embaixo
+017B|8f4|joga / sangue / e|restos / la|fora
+017B|917|cuidado / com|as / criaturas / aquaticas
+017B|937|tu / estas / perdido
+017B|95a||wadley| / sua|alma / mais|funda / que|seu|corpo
+017B|97d|aqui|jaz / jenna / alma / gemea
+017B|99a|sem / saida
+017B|9ba|para / skara / brae
+017B|9dd|O / TRONO / DO / GUARDIAO
+017B|9fd|britain / ao / norte
+017B|a1a|puxa a / alavanca
+017B|a3a|voltas / e / voltas
+017B|a57|saida / por|aqui
+017B|a77|mantem / as|portas / abertas
+017B|a94|torre / de|selwyn
+02C5|24|PROIBIDO / AFIXAR PLACAS / PENA DE MORTE
+02C5|3a|ESCOLHE
+02C5|59|O SABIO SABE / QUE O SANGUE / VALE MAIS / QUE A RIQUEZA
+02C5|78|LARGAR / A COBICA / TRAZ / LIBERDADE
+02C5|94|DEPOSITA TUAS / OFERENDAS / NO ALTAR
+02C5|b0|PAZ AOS QUE / SEGUEM O CAMINHO / DA SERPENTE
+02C5|cc|LUGAR / DE / MEDITACAO
+02C5|e8|PARA SEGUIR / EM / EQUILIBRIO
+02C5|104|PRIMEIRO / PARA O / VAZIO
+02C5|11d|FICA / AQUI
+02C5|139|EQUILIBRIO / E / SABEDORIA
+02C5|155|CORACAO / DA / SERPENTE
+02C5|171|MENTE / CORPO / AMBIENTE
+02C5|18d|DISCIPLINA / DA / MENTE
+02C5|1a9|DISCIPLINA / DO / CORPO
+02C5|1c5|DISCIPLINA / DO / AMBIENTE
+02C5|1de|ENTRADA / PROIBIDA
+02C5|1f4|ENTUSIASMO
+02C5|20a|EMOCAO
+02C5|220|TOLERANCIA
+02C5|2d3|CAMARA MENTAL / DE TRANSFERENCIA
+02C5|2e9|O GRANDE TEMPLO
+02C5|302|PONDERA A / ETICA
+02C5|31b|MEDITA SOBRE / A LOGICA
+02C5|334|EXAMINA / A DISCIPLINA
+02C5|350|EXAMINA / REFLETE / MEDITA
+02C5|36c|TEMPLO / DO / HIEROFANTE
+02C5|388|CRIPTA / DOS / MORTOS
+02C5|39e|DEPOSITO
+02C5|3bd|GRANDE / SANTUARIO / DA / ORDEM
+02C5|3d3|EMOCAO
+02C5|3e9|DISCIPLINA
+02C5|3ff|ETICA
+02C5|415|LOGICA
+02C5|42b|TOLERANCIA
+02C5|441|ENTUSIASMO
+02C5|457|SUSTICALIDADE
+02C5|473|SIMBOLO / DO / CAOS
+02C5|48f|SIMBOLO / DA / ORDEM
+02C5|4ab|CAMARA / DO / EQUILIBRIO
+02C5|4ca|COLOCA AQUI / OS CUBOS / DO CAOS / E DA ORDEM
+02C5|4e9|SINAL DA ORDEM / QUE FALA / DE PRINCIPIOS / E SABEDORIA
+02C5|508|SINAL DA ORDEM / PELA FORCA / DA MENTE / E DA VONTADE
+02C5|524|SINAL DA ORDEM / RUMO RETO / A VERDADE
+02C5|540|SE CONSEGUES / LER ISTO / ESTAS MORTO
+02C5|55c|DESLIGA O / HACKMOVER / TRAPACEIRO
+02C5|578|OS SONHOS / DE TEUS / INIMIGOS
+02C5|594|SABE: O FOGO / EQUILIBRA / O GELO
+02C5|5b0|SABE: O GELO / EQUILIBRA / O FOGO
+02C5|5cc|O CETRO / PODE LEVAR-TE / A BIBLIOTECA
+02C5|5e5|TRAPACEIRO / NAO VENCE
+02C5|5fe|CETRO DA / ILUMINACAO
+02C5|617|VASO / OFIDIANO
+02C5|633|VIBORA / DE VIDRO / DE SESSENRA
+02C5|652|CRANIO / DE CRISTAL / DOS / MISTICOS
+02C5|66e|MARTELO / DA / DEDICACAO
+02C5|687|RETRATO DE / SSHEELISA
+02C5|6a3|SACRIFICIO / POR / FULMINACAO
+02C5|6b2|ISTO E UM ERRO / INFORMA ESTE LOCAL
+0334|19c|nao|afixar / placas|aqui / pena|de|morte
+0334|1b2|escolhe
+0334|1f1|sala / de|vestir
+0334|20a|sala / dos|vinhos
+0334|2ba|Ergue duas
+0334|2d0|3 baixadas dao 8
+0334|369|4 baixadas
+0334|37f|As pontas sao pares
+0334|395|3 apos 4
+0334|2ec|o / javali / azul
+0334|305|museu / real
+0334|321|o / salao / de|musica
+0334|33a|salao / municipal
+0334|353|casa da / moeda|real
+0334|3ae|NAO / ENTRES
+0334|3d0|em / amorosa / memoria / da / mamae
+0334|3ec|CUIDADO / COM O / DRAGAO
+0334|40e|com / todo / amor / para / marney
+0334|430||j|r|r|t| / um|grande / homem / um|grande / escritor
+0334|44f|cuidado! / espiritos / rondam / aqui!
+0334|468|salao / municipal
+0334|481|loja de / provisoes
+0334|497|arquivos
+0334|4b3|tambor / de|guerra / goblin
+0334|4cc|artefatos / goblins
+0334|4eb|beatrix / do / coracao / partido
+0334|507|sarah / lamina|veloz / coracao|forte
+0334|526|groat / o|mais / veloz / cavaleiro
+0334|542|edmund / arqueiro / sem|igual
+0334|55b|reynald / valente|e|glorioso
+0334|57a|pedigar / forca / e / valor
+0334|599|elena / digna / da / imortalidade
+0334|5b5|caladin / cavaleiro|de / lingua|de|ouro
+0334|5d1|terrence / o / puro
+0334|5f0|randall / intrepido / e / bravo
+0334|60f|samuel / jamais / foste / igualado
+0334|62e|kosric / raios / vindos / do|alto
+0334|64a|bryan / sua|pericia / nao|tinha|fim
+0334|669|goff / fama / e / honra
+0334|68e|melina / mestra / na / arte / da / guerra
+0334|6b3|roland / redimiu / a / honra / de|nossa / terra
+0334|6cc|peles|finas / de|cellia
+0334|6e5|campo / de|justas
+0334|6fe|tatuagens / de|lydia
+0334|714|crematorio
+0334|72a|arsenal
+0334|740|banquetes
+0334|756|cadeia
+0334|76c|treinamento
+0334|785|sala de / suprimentos
+0334|7a1|escreve / teu|nome / no|registro
+0334|7bd|entra|por / tua|conta / e|risco
+0334|7d9|aviso / fera|perigosa / aqui|dentro
+0334|7f5|alimenta / a|fera / todo|dia
+0334|814|escolhe / um / ou / morre
+0334|830|detentos / devem / trabalhar
+0334|84f|ajoelha / diante / do / mestre
+0334|86e|nao / perturbes / os / criadores
+0334|88a|toca|o / sino|para / atendimento
+0334|8b1|alcanca|o / sino|para / a|liberdade
+0334|8d8|entra / na / chama
+0334|8ff|cooperacao / garante / liberdade
+0334|93c|quarto 1
+0334|952|quarto 2
+0334|968|quarto 3
+0334|97e|quarto 4
+0334|994|quarto 5
+0334|9aa|quarto 6
+0334|9c0|quarto 7

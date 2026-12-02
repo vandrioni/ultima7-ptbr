@@ -1,0 +1,574 @@
+047D|1|"Tu tens o cetro. Meu trabalho está completo. Devo descansar. Esperei por ti por tanto tempo..."*
+047D|2|@Espera aí, Autômato!@
+047D|3|@Eu gostaria de falar contigo...@
+047D|4|"Hierofante! Tu retornaste!"
+047D|5|"Mas tu não és o Hierofante. Perdão, minha energia está baixa."
+047D|6|"Estive esperando desde que todos os cidadãos desta cidade partiram pela Muralha de Luzes para seu novo mundo. Desde então, tenho cuidado atentamente dos teus pertences..." *"Perdão. Quero dizer, dos pertences do Hierofante." *"Antes de guiar o povo pela Muralha de Luzes, ele me deu um item de extrema importância, o Cetro da Serpente."* "Venho guardando-o há séculos."
+047D|7|@Esta máquina te confundiu com o Hierofante, Avatar.@
+047D|8|@Pelas Virtudes, ela pensou que eu era esse tal Hierofante.@
+047D|9|"Perdão, mas acabei de ouvir que és o Hierofante? É verdade que és o Hierofante da Ordem?"
+047D|10|"Até que enfim retornaste! Eu o mantive seguro por todos os séculos desde a última vez que estiveste aqui!"
+047D|11|"Hierofante, aqui está teu Cetro da Serpente!"
+047D|12|"É bom que eu tenha cumprido com êxito minhas instruções." *"Agora, devo descansar..."
+047D|13|"Erro! Esperei séculos pelo Hierofante e quase entreguei o Cetro da Serpente a um completo estranho!"* "Erro! Quase deixar a chave da Grande Biblioteca cair em mãos erradas! Eu deveria mandar examinar meus mecanismos..."* "Vai-te! Tu és um perigo para a segurança da Grande Biblioteca." *"Agora, o que era mesmo que o Hierofante queria...?"
+047F|1|@Mestre!@
+047F|2|"Avatar! Aquele demônio do Batlin destruirá todos nós se não for detido!"* "Será a nossa destruição! Ele está tentando abrir aquela maldita Muralha de Luzes!"* "Depressa, segue-me! Vou te levar direto até ele."
+047F|3|@Segue-me!@
+047F|4|@Espera!@
+0480|1|@Arrr, Mestre!@
+0480|2|"Chegou a hora de sentires o meu aço!"* "Enfrenta-me, Avatar, se tiveres coragem!"* "Vou te picar como isca e dar de comer aos peixinhos se tentares cruzar minha espada!"
+0480|3|@Ha, ha, ha!@
+0480|4|@Alto!@
+0481|1|@Salve, servo de metal!@
+0481|2|@Alto, forasteiro!@
+0481|3|"Sou o guardião da cidade da Ordem. Desejas entrar na grande cidade de Spinebreaker?"
+0481|4|"Não posso permitir tua entrada até que me digas a senha. Podes me dizer qual é a senha?"
+0481|5|"Mas Avatar, certamente não sabes a senha! Como podes enganar esta coisa infernal?"
+0481|6|"Estou aguardando para receber a senha."
+0481|7|tentar adivinhar
+0481|8|não sei a senha
+0481|9|"Então não podes entrar na cidade subterrânea."
+0481|10|"Então não deves ficar rondando este lugar. Pela autoridade daqueles que outrora viveram e governaram aqui, ordeno que deixes este lugar imediatamente."
+0481|11|"Então não podes entrar na cidade subterrânea. Pela autoridade daqueles que outrora viveram e governaram aqui, ordeno que deixes este lugar imediatamente!"
+0481|12|Sem fazer ideia de qual é realmente a senha, tu dás um palpite no escuro, dizendo algo que soa como uma senha adequada.
+0481|13|"Esta não é a senha correta! Estás proibido de entrar!"
+0481|14|"Não deves ficar rondando por aqui. Deves deixar este lugar imediatamente."
+0481|15|"Suponho que isso tenha sido um palpite! Ha! Eu sabia que não conhecias a senha correta! Sugiro que paremos de tentar adivinhar a senha e encontremos uma maneira melhor de entrar neste lugar. Ficar apenas tentando adivinhar pode levar uma eternidade!"
+048F|1|@Saudações@
+048F|2|@Sabíamos que tu virias.@
+048F|3|"Nos encontramos de novo."
+048F|4|"Tu és Avatar!"
+048F|5|adeus
+048F|6|nome
+048F|7|tenho o sangue
+048F|8|"Depressa! Leva sangue de Dragão de Gelo para Yenani! Não há tempo a perder!"
+048F|9|"Eu sou Baiyanda, companheira de Mwaerno e curandeira do povo Gwani."
+048F|10|curandeira
+048F|11|Mwaerno
+048F|12|"Ele grande caçador. Mwaerno e Baiyanda foram unidos por Yenani muitos anos atrás."
+048F|13|Yenani
+048F|14|caçador
+048F|15|"Myauri é Mestre Caçador dos Gwani. Ele sabe onde fica caça e como achar. Mas Mwaerno é melhor em pegar caça. Tenho muito orgulho dele."
+048F|16|"Ela é nossa chefe. Povo Gwani sempre liderado por mulheres. Yenani boa amiga de Gwenno."
+048F|17|Gwenno
+048F|18|"Gwenno morta. Ela boa mulher. Muito generosa. Ela uma vez deu balde de presente para Baiyanda. Baiyanda pôs corpo no sagrado Templo da Morte Gwani."
+048F|19|onde fica o templo?
+048F|20|"Baiyanda feliz que Gwenno viva de novo!"
+048F|21|"Não é coisa para tu saberes. Gwenno deve descansar agora, alma dela descansar. Deixa ela. Sei que dói, mas tu deves fazer isso. Mesmo que tu achasses ela, não poderias desselar corpo sem chifre sagrado dos Gwani. Há muito tempo ele foi levado por demônio que rouba nossos mortos de nós."
+048F|22|"Eu trato todas feridas e doenças do povo Gwani. Baiyanda não usa jeitos de curandeiros humanos. Gwani vivem simples em equilíbrio com natureza, não forçam natureza. Curandeiros Gwani aprendem segredos de ervas e animais. Se tu precisares de curandeira, eu vou te ajudar."
+048F|23|ervas e animais
+048F|24|preciso de cura
+048F|25|"Fica tranquilo. Eu vou te ajudar."
+048F|26|"Quem tu queres curar?"
+048F|27|ninguém
+048F|28|"Talvez tu voltes depois."
+048F|29|"Tudo bem, 
+048F|30| curado agora!"
+048F|31|"Tu não estás ferido!"
+048F|32|"
+048F|33| não está ferido! Tu fazes truque?"
+048F|34|"Tu envenenado feio! Eu conserto."
+048F|35| envenenado feio! Eu conserto."
+048F|36|"Bom! Veneno sumiu agora."
+048F|37|"Magia corrompe equilíbrio da natureza. Curandeiros Gwani aprendem coisas como preparar peixe seco e usar sangue de Dragão de Gelo."
+048F|38|sangue de dragão
+048F|39|peixe seco
+048F|40|equilíbrio natural
+048F|41|"Para Gwani, melhor jeito de viver -- único jeito -- viver em harmonia com natureza. E por isso não fazemos nada que force natureza."
+048F|42|"Peixe seco é comida muito boa. Ele te protege da fome por mais tempo que outra comida."
+048F|43|"Tu gostarias de um pouco?"
+048F|44|"Aqui, toma um pouco. É bom."
+048F|45|"Que pena. Tu devias experimentar um pouco."
+048F|46|"Coisas especiais no sangue de Dragão de Gelo que podem curar quase qualquer doença."
+048F|47|"Mas Dragões de Gelo são criaturas muito raras. Gwani honram toda vida -- tentamos de tudo antes de caçá-los."
+048F|48|"Um vivia ao norte de nossa aldeia. Nós expulsamos outro para leste muitos anos atrás."
+048F|49|"Sangue de Dragão de Gelo talvez seja única coisa poderosa bastante para curar Neyobi. Mas é tão raro que é muito difícil de achar. Cinco de nossos caçadores estão procurando por ele."
+048F|50|"Gwenno disse que tu ajudas pessoas em necessidade. Tu deves achar sangue de Dragão de Gelo para Neyobi! É a última esperança!"
+048F|51|"Aqui, pega um balde meu. Se tu achares e matares Dragão de Gelo, por favor traz balde de sangue. Leva para Yenani, ela sabe o que fazer com ele."
+048F|52|"Boa sorte. Vida de Neyobi depende disso."
+048F|53|"Dá a Yenani o balde de sangue de Dragão de Gelo. Ela sabe o que fazer com ele."
+048F|54|"Sangue de Dragão de Gelo salvou vida de Neyobi. Muitíssimo obrigada, Avatar."
+048F|55|Neyobi
+048F|56|dragão do leste
+048F|57|dragão do norte
+048F|58|"Eu não sei exatamente onde. Não ouvimos nada por muitos anos."
+048F|59|"Anos atrás, Gwani atacados por dragão. Myauri e Mwaerno guiaram caçadores para lutar contra ele. Gwani expulsaram ele para leste além das montanhas. É dragão muito velho e ainda sem par. Muito raro."
+048F|60|"Neyobi doente de doença estranha. Baiyanda nunca viu antes. Nada que Baiyanda tentou ajudou ela. Sangue de Dragão de Gelo única coisa que podia salvá-la."
+048F|61|"Nenhuma magia no mundo inteiro teria salvado vida de Neyobi. Mas quando jeito Gwani de curar com equilíbrio da natureza foi feito, ela melhorou."
+048F|62|@Eu te agradeço.@
+048F|63|@Muito bom.@
+0490|1|@Saudações!@
+0490|2|@Aruk nok! Raag!@
+0490|3|"Botoka na guta!" *Esta criatura olha para ti com olhos tão cheios de ódio que chega a doer olhar para eles.
+0490|4|"Umgabar fotuba na Gwani!" *Este olha para ti com olhos frios e ferozes.
+0490|5|@Eles sentem o cheiro das peles de Gwani!@
+0490|6|@Avatar, eles sentem o cheiro das peles de Gwani!@
+0490|7|"É muito bom encontrar de novo."
+0490|8|"Tu... aquele... que Gwenno falou." ~Podes perceber que a criatura obviamente tem grande dificuldade com a tua língua.
+0490|9|adeus
+0490|10|Gwani
+0490|11|nome
+0490|12|"Bwundai meu nome é."
+0490|13|"Nossa aldeia perto. Mas, tu buscas Gwenno..." ~Ele faz uma pausa pensativa antes de falar contigo de novo. ~"Templo da Morte Gwani na ilha ao norte. A oeste das cavernas de dragão de Gelo."
+0490|14|@Adeus, pequenino.@
+0490|15|@A -- deus@
+0491|1|@Saudações!@
+0491|2|@Gruk! Barama tu!@
+0491|3|"Rrrow! Meteka Gwani adu laseka!" Esta criatura olha para ti com olhos furiosos.
+0491|4|"Soko terama dok!" Este te lança um olhar hostil e cospe.
+0491|5|"Avatar, são as peles! Eles conseguem sentir que carregamos peles de Gwani conosco! Sugiro que as joguemos fora!"
+0491|6|"Avatar, são as peles! Eles conseguem sentir que carregamos peles de Gwani conosco! Sugiro que as joguemos fora!"
+0491|7|@Eu tenho peles de Gwani!@
+0491|8|"Tu pareces Avatar," diz a criatura Gwani com fala entrecortada.
+0491|9|adeus
+0491|10|Gwani
+0491|11|nome
+0491|12|"Mwaerno. Significa 'nuvens de chuva'."
+0491|13|"Nossa aldeia perto. Fala com Yenani."
+0491|14|@Adeus!@
+0491|15|@Atala dak!@
+0492|1|@Salve, ancião Gwani!@
+0492|2|@Tu estás aqui.@
+0492|3|"É aquele anunciado por Gwenno!"
+0492|4|adeus
+0492|5|Gwenno
+0492|6|nome
+0492|7|obrigado
+0492|8|fomos atacados!
+0492|9|"Eu Myauri, mestre de caça. Minha companheira Yenani chefe de nosso povo. Sou pai de Neyobi e Kapyundi."
+0492|10|Kapyundi
+0492|11|Neyobi
+0492|12|Yenani
+0492|13|Myauri
+0492|14|"É nome Gwani antigo e orgulhoso. Significa 'Nevasca' em nossa língua."
+0492|15|"Ela companheira de Myauri por toda vida. Ela não só líder do povo Gwani, mas guardiã de histórias e história de nosso povo."
+0492|16|"Neyobi minha única filha. Ela muito doente. Doença estranha botou ela para dormir. Agora ela não acorda. Se ela não curada logo, doença do sono mata ela."
+0492|17|cura
+0492|18|quando aconteceu?
+0492|19|doença estranha
+0492|20|"Doença de Neyobi sumiu! Avatar curou Neyobi. Myauri nunca vai esquecer grande feito que Avatar fez por Myauri. Grande feito pelo povo Gwani!"
+0492|21|"Nem mesmo nossa curandeira Baiyanda sabe o que é doença, de onde veio, como se cura. Preocupo que passe para resto do povo Gwani. Talvez nada a fazer. Talvez Gwani morram."
+0492|22|Gwani morrerem
+0492|23|nada a fazer
+0492|24|"Não faz muito tempo que Neyobi estava bem. Então uma manhã ela não acordou. Isso é tudo que sei."
+0492|25|"Fala com Yenani ou Baiyanda. Elas sabem o que fazer."
+0492|26|"O Armadilheiro matou ele. Ele era grande caçador. Lutou bravamente pela vida e pelo povo dele. Meu coração arde com perda dele, mas ele vive para sempre em minha memória."
+0492|27|"Ele meu filho, caçador forte e valente. Um dia ele toma meu lugar como Mestre de Caça do povo Gwani. Mesmo agora ele procura cura para doença de Neyobi."
+0492|28|"Nem todas coisas no mundo têm respostas. Gwani tentaram viver em equilíbrio com mundo, não nos impor sobre natureza. Talvez nosso tempo acabou."
+0492|29|"Talvez chegou hora de encarar morte de nosso povo. Tudo no universo equilibrado a menos que homem ou Gwani intervenha. Nosso povo viu grandes lutas, grandes desafios. Dragões ferozes, goblins, humanos caçando. Sobrevivemos a todas essas coisas. Ainda parte do grande equilíbrio das coisas. Talvez não devamos sobreviver a isto. Quando Gwani não mais parte do equilíbrio do universo, hora de deixarmos mundo. Assim é o jeito das coisas."
+0492|30|"Gwenno grande amiga do nosso povo. É graças a ela que muitos de nosso povo falam tua língua. Ela até contou tudo sobre ti para nós. Disse que tu virias. Morte dela é tragédia."
+0492|31|corpo de Gwenno?
+0492|32|como Gwenno morreu?
+0492|33|"Todo povo Gwani muito feliz de saber que Gwenno viva de novo!"
+0492|34|"Gwenno morta pelos homens do Armadilheiro."
+0492|35|o Armadilheiro
+0492|36|"Corpo de Gwenno agora no Templo da Morte Gwani. É lugar sagrado para nós, onde espíritos dos mortos descansam em paz. Só líderes da tribo, Yenani e Baiyanda vão lá. Mas companheiro de Baiyanda, Bwundai, talvez saiba onde fica."
+0492|37|"Eu te agradeço por matar O Armadilheiro. Talvez agora vivamos em paz!"
+0492|38|"O Armadilheiro é humano astuto que nos caça quase até extinção. Ele nos caça por nossas peles. Ele mora em algum lugar ao norte. Não sabemos onde."
+0492|39|"Terrível ameaça ao povo Gwani acabou graças a ti! Somos gratos!"
+0492|40|"O Armadilheiro atacou! Todos Gwani mortos menos Yenani, Neyobi e eu."
+0492|41|@Adeus!@
+0492|42|@Vai em paz, meu amigo.@
+0493|1|@Acorda, pequenina!@
+0493|2|@Pobre pequenina! Ela está muito doente.@
+0493|3|@Ela não consegue acordar, Avatar. Está muito doente.@
+0493|4|@Bom dia, pequenina!@
+0493|5|@Hi hi hi hi!@
+0493|6|"Tu és Avatar! Tu legal!"
+0493|7|adeus
+0493|8|o que fazes?
+0493|9|nome
+0493|10|"Mãe disse que tu achaste remédio que me melhorou. Obrigada a ti! Meu nome Neyobi! Tu sabes o que significa?"
+0493|11|"Então tu muito esperto!"
+0493|12|"Significa 'gotinhas de orvalho' e também significa meu nome. Neyobi! Eu!"
+0493|13|"Mais cedo hoje eu brinco! Gosto de olhar nuvens! Outro dia vi uma que parecia pinguim! Mais tarde, mãe e Baiyanda dão lições."
+0493|14|lições
+0493|15|Baiyanda
+0493|16|mãe
+0493|17|"Yenani, bobinho! Ela chefe da nossa tribo. Ela me diz que um dia, quando eu crescer, é isso que vou ser."
+0493|18|"Eu não vejo ela faz muito tempo! Sinto muita falta dela."
+0493|19|"Ela curandeira, e pessoa mais inteligente do mundo inteiro!"
+0493|20|"Mãe me conta histórias dos velhos tempos. Ela também me ensina língua dos Homens. Ela diz Gwani muito bons em aprender línguas. Especialmente os jovens."
+0493|21|"Baiyanda me ensina sobre plantas e coisas."
+0493|22|@Diverte-te, pequenina.@
+0493|23|@Tchau!@
+0494|1|@Saudações, Gwani.@
+0494|2|@Olá, Avatar!@
+0494|3|adeus
+0494|4|nome
+0494|5|tenho o sangue
+0494|6|"És tu de novo!"
+0494|7|"Tu deves ser aquele de quem Gwenno falou!"
+0494|8|Gwenno
+0494|9|segredo valioso
+0494|10|os outros Gwani?
+0494|11|eis o amuleto
+0494|12|"Muito obrigada por devolver isto, Avatar."
+0494|13|"Aqui está algo para recompensar boa ação."
+0494|14|"Eu sou Yenani, companheira de Myauri, mãe de Neyobi e Kapyundi, líder do povo Gwani e contadora da história Gwani."
+0494|15|história
+0494|16|Kapyundi
+0494|17|Neyobi
+0494|18|Myauri
+0494|19|"Muitos anos atrás os Gwani governavam estas terras geladas com o Grande Chifre dos Gwani. Era uma poderosa ferramenta de equilíbrio que podia fazer o gelo dançar. Mas perdemos o Grande Chifre dos Gwani quando ele nos foi roubado por um estranho que veio na noite. Ele levou o Chifre para o lugar que os homens chamam de Skullcrusher. Desde então descobrimos que nós Gwani não precisamos dele para viver em equilíbrio com o universo. Que fique com quem tiver a boa sorte de encontrá-lo."
+0494|20|"Há muito os Gwani são guiados por minha sabedoria e pelas habilidades de caça de meu companheiro Myauri. Juntos somos o coração e a alma do povo Gwani."
+0494|21|"Ele é caçador orgulhoso e habilidoso."
+0494|22|"Minha filha tem febre forte. Ela está morrendo e só tu podes salvá-la!"
+0494|23|salvar Neyobi
+0494|24|"Eu te agradeço por trazeres a única coisa que podia salvar minha filha."
+0494|25|"Para te recompensar, eu te darei um segredo valioso."
+0494|26|"Lembra-te de que o povo Gwani está em dívida contigo. Talvez possamos te recompensar um dia."
+0494|27|"Fala com Baiyanda, curandeira de nosso povo. Ela saberá o que fazer."
+0494|28|"Por tua ajuda ao meu povo, apresento-te este presente de conhecimento. Eis o segredo para viajar pelas Montanhas de Skullcrusher -- Quando chegares a este lugar, lembra-te da frase: @Isal Sal Cra Gaas Iskar.@ Skullcrusher fica ao sul de nossa aldeia. Nas montanhas vai para oeste e segue contornando tudo. Há lá uma caverna como qualquer outra. Mas dentro há cinco pilares e cinco pedras rúnicas de serpente, e um homem de metal guarda este lugar."
+0494|29|"Eu te darei o segredo para atravessar as montanhas de Skullcrusher, que é o que se deve fazer para alcançar as terras mais ao norte."
+0494|30|"Gwenno foi boa amiga para nós. Passou semanas me ensinando língua humana. Com o tempo fui ensinando os outros aos poucos. Por muitos dias lamentamos morte da boa mulher Gwenno. Ela foi horrivelmente morta por homens daquele que chamamos de O Armadilheiro. Ela falava de ti com frequência."
+0494|31|falou de mim?
+0494|32|"Nós dos Gwani muito felizes em saber da ressurreição de Gwenno."
+0494|33|"Ela falou de alguém chamado Avatar. Disse que alguém chamado Avatar viria e a devolveria ao seu companheiro. Também disse que Avatar salvaria os Gwani da extinção."
+0494|34|Gwani
+0494|35|"Somos um povo pacífico e escolhemos viver separados das raças de goblins e da humanidade."
+0494|36|humanidade
+0494|37|goblins
+0494|38|"Goblins nos caçam sem piedade. Ódio por nós quase maior que ódio por humanos."
+0494|39|"Humanos também nos caçam, embora menos deles que goblins. Ainda assim, um humano nos ameaça e é a maior ameaça isolada à nossa raça. Este é o homem que conhecemos apenas como o Armadilheiro."
+0494|40|o Armadilheiro
+0494|41|"Tu trouxeste sangue de Dragão de Gelo! Eu preciso ter!"
+0494|42|"Filha pode ser salva! Eu te agradeço."
+0494|43|"Agora, como prometi, eu te recompenso com um segredo valioso."
+0494|44|"Tu deves me dar o sangue de um dragão de gelo para eu salvar minha filha."
+0494|45|"Ele é humano chamado Hazard. Ele mora numa caverna ao norte nas Planícies de Gelo. Temo que não pare de nos caçar até nos levar à extinção."
+0494|46|"Fomos atacados pelo Armadilheiro! Toda nossa tribo morta, exceto Myauri, Neyobi e eu mesma. Quero te dar dente mágico de serpente, mas está no amuleto de Baiyanda. Amuleto está agora com o Armadilheiro. Tu encontras o covil dele ao norte, numa caverna ao longo das montanhas."
+0494|47|@Fica em segurança, meu amigo.@
+0494|48|@E tu também.@
+0498|1|@Saudações, amigo!@
+0498|2|@Eu te conheço...@
+0498|3|@Não me machuques!@
+0498|4|"Devemos nos apressar para o Portão da Serpente!"
+0498|5|sair do grupo
+0498|6|"Estás atrasado! Estive esperando por ti há muito tempo..."
+0498|7|muito tempo
+0498|8|esperando
+0498|9|"Retornaste! Que torturas engendraste para mim, cão da Ordem?"
+0498|10|"Eu sabia que virias atrás de mim, cão da Ordem! Podes tirar minha vida, mas a chave sumiu! Sumiu!" *"Sethys não falhará com o Hierofante do Caos!"
+0498|11|Hierofante do Caos
+0498|12|chave
+0498|13|cão da Ordem
+0498|14|adeus
+0498|15|"Não te satisfazes em vencer a guerra! Não, precisas massacrar todos os que ousaram acreditar em algo diferente do que prezas!" *"Belos guerreiros que matam inválidos e crianças!"
+0498|16|inválidos e crianças
+0498|17|vencer a guerra
+0498|18|"Tua espécie destruiu o Equilíbrio... Todo poder agora repousa com os vilões da Ordem!"
+0498|19|"Os Templos foram profanados, e os altares foram derrubados..."
+0498|20|"Vê como a usarás... Para matar um homem desarmado!"
+0498|21|profanados
+0498|22|destruído Equilíbrio
+0498|23|"Não negues, demônio! Sei como tua mente funciona. Mesmo agora, cobiças derrubar o altar deste templo."
+0498|24|"Mas não te direi onde ele fica! Não te ajudarei a deter as águas gloriosas que dele fluem, nem te ajudarei a colocar os recipientes sagrados sobre ele..."
+0498|25|"Tenho certeza de que foi tua matilha de chacais que matou o Grande Hierofante! Sem a orientação de Ssithnos, estamos perdidos... Até tu, cão!"
+0498|26|"Eu estava no Templo do Entusiasmo quando tuas forças marcharam sobre ele! Vi as crianças caírem sob as lâminas dos teus soldados!" *"E agora que estás aqui -- onde todos são desajustados e inválidos... Tenho certeza de que nos matarás com igual indiferença!"
+0498|27|"Sabes da chave? O Hierofante do Caos te enviou!" *"Ai de mim, falhei no meu dever... A chave que eu devia guardar e esconder sumiu!"
+0498|28|sumiu
+0498|29|esconder e guardar
+0498|30|"Nosso Mestre me deu a chave quando os soldados da Ordem chegaram. Ele me ordenou que guardasse a chave com minha vida e a escondesse de suas garras imundas." *"Não vi nosso Mestre desde então... E até agora escapei da escória da Ordem."
+0498|31|"Agora minha alma nunca entrará no Vazio! Há muito tempo, ou assim me parece, um rato feroz veio e rangeu seus longos dentes para mim." *"Deixei cair a chave ao tentar afugentar a fera. O rato, vendo um tesouro brilhante, pegou a chave e fugiu!"
+0498|32|fugiu
+0498|33|Vazio
+0498|34|"É o objetivo dos devotos viver vidas puras, para que possamos ascender ao Vazio e nos fundir com o Grande Uno."
+0498|35|"Mas estou condenado, pois a chave está perdida!"
+0498|36|"Por aquele pequeno túnel na parede..." *"Tentei alargar o buraco para poder recuperar a chave... Mas não tenho nada tão forte e afiado quanto os dentes de um rato." *"Ó, estou perdido!"
+0498|37|@Perdido!@
+0498|38|"O Hierofante do Caos me encarregou de uma tarefa importante... Quem jamais pensaria que eu seria considerado digno?"
+0498|39|tarefa
+0498|40|digno
+0498|41|"Devo confessar que, em minha humildade, nunca me ocorreu que o Hierofante sequer soubesse meu nome!"
+0498|42|"E então, na hora da necessidade, ele me escolheu! Tamanha honra!"
+0498|43|"Não te direi... Enfim, eu, Sethys, tenho algo importante, algo de valor." *"Tenho um segredo!"
+0498|44|não me importo
+0498|45|conta-me
+0498|46|"Um segredo! Um segredo! Tenho um segredo! E não vou contar!"
+0498|47|"Ah, mas posso ver que desejas meu conhecimento oculto. Não te servirá de nada! Guardarei meu segredo."
+0498|48|"Como podes ter esquecido? É hora de levarmos a chave ao Mestre."
+0498|49|"Infelizmente, perdi a chave, então terei de implorar perdão..."
+0498|50|Mestre
+0498|51|"Ora, estive neste lugar por... séculos, ao que parece. A aura deste lugar deve ter me preservado para cumprir meu dever."
+0498|52|"Só eu sei onde repousa nosso Mestre, caro amigo, pois sou o único sobrevivente daquela batalha horrível. Eu poderia te mostrar o lugar, mas reluto em deixar o Templo... Estive aqui por tanto tempo."
+0498|53|deixa para lá
+0498|54|mostra-me
+0498|55|"Estou tão aliviado! Há tanto a ser feito aqui."
+0498|56|"Ó, mas não posso te deixar agora! Prometi mostrar-te o lugar de descanso do Hierofante, e não te decepcionarei."
+0498|57|"Eu deveria permanecer aqui. Este lugar precisa ser limpo antes que o Mestre da Tolerância retorne... Olha o que aqueles monstros imundos da Ordem fizeram com nosso lar!"
+0498|58|"Mas eu gostaria de devolver a chave ao Hierofante do Caos. Talvez não faça mal ir ao Templo do Entusiasmo, brevemente."
+0498|59|"Muito bem! Juntar-me-ei a ti."
+0498|60|@Avante!@
+0498|61|"Ah, mas tens tantos companheiros! Certamente eu seria apenas um estorvo para ti..."
+0498|62|@Eu te agradeço!@
+0498|63|@Apressa-te!@
+0498|64|@Adeus, ancião!@
+0498|65|@Vai no Caos!@
+0499|1|@Salve, caçador Gwani!@
+0499|2|@Noo Koomba!@
+0499|3|"Saudações de novo."
+0499|4|"Cuidado com garras de Dragão de Gelo!"
+0499|5|adeus
+0499|6|Dragão de Gelo
+0499|7|nome
+0499|8|"Ainda sou Gilwoyai."
+0499|9|"Sou Gilwoyai, significa @Do Vento@."
+0499|10|"Tentamos matar Dragão de Gelo, para trazer sangue dele e curar Neyobi. Falhamos. Ele acertou com garras, eu bati na parede da caverna. Preciso de Baiyanda para curar."
+0499|11|caverna
+0499|12|garras
+0499|13|"Fera cruel! Este Dragão de Gelo é mãe protegendo filhotes."
+0499|14|"Para achar covil do Dragão de Gelo anda para norte. Pega jangada de gelo para cruzar canal. Cuidado com abertura da frente!"
+0499|15|@Vai para casa agora!@
+0499|16|@Mata o Dragão de Gelo!@
+049A|1|@Salve, Gwani!@
+049A|2|@Noocha Ta, Avatar!@
+049A|3|"Saudações, grande caçador."
+049A|4|"Nossa caçada ruim."
+049A|5|adeus
+049A|6|caçada
+049A|7|nome
+049A|8|"Eu Kapyundi, significa @pequena geleira@. Eu filho de Yenani e Myauri."
+049A|9|"Tentamos matar Dragão de Gelo, usar sangue para salvar Neyobi. Mas covil de Dragão de Gelo é morte certa."
+049A|10|morte certa
+049A|11|covil do dragão
+049A|12|"Entrada da frente tem perigo demais! Deve haver outra entrada!"
+049A|13|"Três de nós morreram no covil do Dragão de Gelo. Nós dois feridos. Devemos voltar à aldeia com vergonha."
+049A|14|três morreram
+049A|15|"Lutamos junto a três caçadores Gwani que morreram no covil do Dragão de Gelo. Dragão comeu eles. Agora nunca podemos levar corpos deles ao templo da morte Gwani."
+049A|16|templo da morte
+049A|17|"Eu não sei onde fica templo. Lugar da morte Gwani fica a oeste do covil do Dragão de Gelo. Templo está lá em algum lugar."
+049A|18|@Viagem segura para ti.@
+049A|19|@Boa sorte.@
+049B|1|@Olá.@
+049B|2|@Falando comigo?@
+049B|3|"Meu nome é Beryl. Preciso de tua ajuda, mas não posso falar agora..."
+049B|4|"O que estás dizendo a esse estranho, Beryl?"
+049B|5|"Encontro-te como antes. Agora, vai..."
+049B|6|@Nada, Draygan...@
+049B|7|"Nada, Lorde Draygan."
+049B|8|@Nada.@
+049B|9|"Estou contente agora, 
+049B|10|. Há tanta paz na minha vida, agora que Morghrim cuida de mim."
+049B|11|@Boa sorte!@
+049B|12|"Estou tão feliz que o tirano morreu! Graças a ti, 
+049B|13|."
+049B|14|"Não temas por mim -- sei cuidar de mim mesma, agora que Draygan não pode usar seus segredos mágicos para me controlar."
+049B|15|"Podes vir ficar comigo, mulher, até estares pronta para voltar aos teus. Meu acampamento é limpo, e os animais da floresta apreciam tua companhia."
+049B|16|"Aceitarei tua gentil oferta, Mestre da Floresta."
+049B|17|@Fica comigo.@
+049B|18|@Ficarei.@
+049B|19|"Irei até o Mestre da Floresta e pedirei um lugar ao seu lado. Ele é velho e precisa de ajuda de vez em quando."
+049B|20|"Obrigada, Avatar, por tua ajuda. Tu me devolveste a vida."
+049B|21|@Não temas por mim!@
+049B|22|@Vida longa e próspera!@
+049B|23|"Por que esperas? Usa a flecha! Usa-a para abater o tirano Draygan!"
+049B|24|"Então encontraremos o segredo do poder dele, e ele não me impedirá de obter minha liberdade."
+049B|25|@Usa a flecha!@
+049B|26|"Diz-me -- preparaste a flecha? Para derrotar o tirano Draygan?"
+049B|27|"Então usa-a! Usa-a para entorpecer o tirano Draygan!"
+049B|28|"Então encontraremos o segredo do poder dele e o impediremos de deter minha fuga."
+049B|29|"Não me dês falsas esperanças, estranho! Não vejo flecha alguma..."
+049B|30|@Traz a flecha...@
+049B|31|"Deves tratar uma flecha com os sucos da planta Salvador do Rei."
+049B|32|@Prepara a flecha!@
+049B|33|"Diz-me -- obtiveste a planta de que te falei? O Salvador do Rei?"
+049B|34|"Muito bem. Agora, deves tratar uma flecha com os sucos da planta Salvador do Rei. Escondi algumas flechas nos meus aposentos. Se precisares de uma, pega lá."
+049B|35|"E encantaste a flecha? Então usa-a -- usa-a para entorpecer o tirano Draygan!"
+049B|36|"Então encontraremos o segredo do poder dele e o impediremos de deter minha fuga!"
+049B|37|"Não me dês falsas esperanças, estranho! Não vejo nenhum Salvador do Rei."
+049B|38|"Temo Draygan mais a cada dia..."
+049B|39|Salvador do Rei
+049B|40|Draygan
+049B|41|medo
+049B|42|"Então me desespero! Pois sem esta erva, Draygan não pode ser detido. Estou com tanto medo..."
+049B|43|"Meu nome é Beryl. Estou tão feliz que me encontraste em particular. Não podemos falar por muito tempo, para que Draygan ou seus lacaios não nos encontrem."
+049B|44|"Vivo com medo de Draygan e do seu terrível poder."
+049B|45|adeus
+049B|46|"Dos quarenta colonos que vieram para este lugar liderados por Draygan, apenas três de nós sobrevivem! E os outros dois trabalham para ele!"
+049B|47|"Draygan queimou o navio e deixou os outros para morrer! Sei que ele também teve papel na morte do meu marido."
+049B|48|mudar de assunto
+049B|49|marido morto
+049B|50|navio queimado
+049B|51|outros dois
+049B|52|"Cuidado com eles! Eles seguem as ordens de Draygan sem questionar! Até matariam a uma palavra dele!"
+049B|53|"Um dos colonos, Falcon, queria deixar o assentamento. Muitos outros escolheram ir também. Não acreditei quando Draygan permitiu que o grupo de Falcon partisse tão facilmente."
+049B|54|"Descobri o porquê. Draygan mandou queimar o navio, deixando todos serem devorados pelos lobos!"
+049B|55|lobos
+049B|56|assentamento
+049B|57|"Meu marido, Carvell, morreu quando Draygan levou um grupo de homens em busca de ouro. Apenas Draygan retornou."
+049B|58|"Ele contou uma história de que foram atacados pelos lobos, mas mentiu. Só descobri a verdade há pouco tempo, quando Draygan, bêbado, se gabou de ter matado Carvell e os outros. Foi então que fugi."
+049B|59|fugiste
+049B|60|"Sim, eu não podia ficar aqui com o homem que assassinou meu marido! Fui fundo para a floresta... mas os lacaios de Draygan me encontraram e me trouxeram de volta."
+049B|61|"Agora eles me vigiam de perto -- mas não de perto o bastante!"
+049B|62|"Há um ano, um grupo de nós partiu de navio e veio para as Terras do Norte. Estávamos em busca do ouro e das joias preciosas que dizem encher esta terra. Nosso acampamento original ficava ao sul, mas não tivemos sorte lá e seguimos até este lugar. Uma vez aqui, Draygan tomou o controle! Tivemos de fazer suas vontades ou sofrer as consequências."
+049B|63|consequências
+049B|64|"Houve espancamentos e outras coisas... Prefiro não falar sobre isso."
+049B|65|"Certamente já os ouviste! A cada uivo podes ouvir como têm fome da nossa carne!"
+049B|66|"Temi que ninguém pudesse me salvar de Draygan, pois ele é invencível!"
+049B|67|invencível
+049B|68|salvar
+049B|69|"E sobre o que falaremos?"
+049B|70|"Mas isso foi antes de tu vires aqui! Tu deves me salvar desse demônio do Draygan!"
+049B|71|"Ele não pode ser ferido por lâmina ou faca, nem por qualquer magia que eu tenha visto. Seja o que for que ele e sua expedição encontraram, deu-lhe um poder inimaginável."
+049B|72|não pode ser ferido
+049B|73|"Venho pensando nisso há algum tempo. Talvez Draygan possa ser derrotado por algo que não lhe cause dano de fato. Poderias tratar uma flecha com a planta chamada Salvador do Rei!"
+049B|74|flecha
+049B|75|"Uma flecha assim tratada colocaria qualquer um atingido por ela num sono profundo. Não vês? A flecha não o feriria, mas permitiria que o remédio de ervas fizesse efeito!"
+049B|76|"Isso nos daria a chance de encontrar e roubar a fonte do poder de Draygan. A menos que façamos isso, estou condenada a ser escrava dele."
+049B|77|"Segundo a lenda, a planta é encontrada na parte mais profunda e perigosa da floresta."
+049B|78|"Apenas um homem pode te ajudar. O Mestre da Floresta poderia te guiar até o Salvador do Rei -- mas tem cuidado com ele! Ele possui poderes estranhos."
+049B|79|poderes estranhos
+049B|80|Mestre da Floresta
+049B|81|"Seu nome é Morghrim. Seu rosto é horrivelmente marcado por cicatrizes, mas não o temo do jeito que temo Draygan."
+049B|82|"Morghrim é um homem estranho, estrangeiro de algum modo que não sei explicar. Mas ele é o único que me tratou com bondade desde que Carvell foi assassinado. Fiquei com ele por um curto período depois que fugi."
+049B|83|"A morada dele fica bem a sudoeste daqui, num bosque de árvores folha-de-prata. Talvez ele se digne a te ajudar."
+049B|84|"Não sei dizer quais eram, pois ele tinha cuidado para nunca me deixar ver tal demonstração. Mas sentirás o poder dele se o encontrares. Tem cuidado para não irritá-lo."
+049B|85|@Vai agora. Cuida-te.@
+049B|86|@Não te esqueças de mim!@
+049C|1|@Olá.@
+049C|2|@Falando comigo?@
+049C|3|@Eu sou o Mestre aqui.@
+049C|4|@Ignora os outros.@
+049C|5|@Eu sou o destino.@
+049C|6|@Não roubes...@
+049C|7|@Segue teu caminho!@
+049C|8|@Deixa-nos!@
+049C|9|"Não creio que tenhamos nos conhecido. Meu nome é Draygan. Sou senhor de toda a terra que avisto."
+049C|10|"No momento, trabalho arduamente para cumprir meu destino designado. Conversar contigo não passa de uma distração inútil para alcançar esse fim."
+049C|11|"Encontramo-nos de novo, pelo que vejo."
+049C|12|"E continuas sem serventia alguma para o meu destino. Não tenho tempo para tagarelar contigo, forasteiro. Fica longe deste acampamento e dos meus seguidores. Como senhor deste lugar, assim ordeno."
+049C|13|destino
+049C|14|senhor
+049C|15|adeus
+049C|16|mudar de assunto
+049C|17|"Mas logo ouviríamos a melhor parte..."
+049C|18|"Nasci filho de um miserável. Meu pai era um mendigo imundo que vivia na poeira da estrada. Eu odiava isso tanto quanto o odiava. Mas havia uma coisa que ele sempre me dizia. Dizia que um dia eu seria um homem rico e poderoso. Acredito que este seja o meu destino. Quando ainda era rapaz, roubei sua bolsa de moedas quase vazia e busquei minha fortuna."
+049C|19|"Não conquistei senão metade do meu legado... embora eu já tenha o poder!"
+049C|20|poder
+049C|21|fortuna
+049C|22|"Foi há um ano que liderei meu bando de homens até este ponto. Todos tínhamos ouvido as histórias sobre o ouro e as joias fabulosas que podiam ser encontrados aqui. Viemos de navio -- o Dama Esmeralda. Como planejávamos nos estabelecer aqui, todos trouxeram suas esposas e filhos. Durante meses sofremos com a má sorte. Então um dos mineiros fez uma descoberta importante. Isso foi antes de eu partir na expedição de caça -- mas, ah, estou me adiantando. Faz tempo demais que não tenho um rosto novo com quem conversar. Maldita distração!"
+049C|23|expedição de caça
+049C|24|descoberta
+049C|25|sofreram
+049C|26|"Por três meses labutamos perto do local do nosso desembarque original. Mas nada encontramos. Isso desanimou tanto os homens que quase desistiram. Por fim, mudamos o acampamento e viemos para cá."
+049C|27|"Um dos homens, um sujeito chamado Hamlin, descobriu uma pepita de ouro do tamanho do meu polegar. Não foi longe da nossa localização atual. Que sua alma descanse."
+049C|28|"Pouco depois da primeira descoberta significativa, planejáramos um grande banquete como celebração. Liderei um grupo de caçadores floresta adentro para caçar. Fomos atacados por uma alcateia feroz de lobos. Apenas eu sobrevivi para voltar ao acampamento. Foi então que descobri meu poder. Mas a expedição fracassada foi um mau presságio. Logo meus homens se dividiram e nosso grupo caiu em rebelião."
+049C|29|rebelião
+049C|30|dividido
+049C|31|"Um homem chamado Falcon declarou-se líder de um grupo de dissidentes composto por quase metade do nosso efetivo."
+049C|32|"Era um homem de caráter extremamente fraco. Sugeriu que voltássemos para casa sem um tostão, sem uma única peça de tesouro! Tudo porque algumas das mulheres e crianças passaram dificuldades na selva."
+049C|33|"Bem, tudo isso é passado, e não há nada que se possa fazer pelos mortos. E nós temos o tesouro..."
+049C|34|"Simples desobediência, na verdade. Ah, sim, e alguém cortou a garganta de Hamlin e roubou seu ouro. Não sei quem fez isso."
+049C|35|"Depois disso, a maioria dos homens escolheu partir. Então o que eu haveria de fazer? Dei-lhes sua parte justa do ouro que havíamos encontrado e mandei-os de volta ao navio com minhas bênçãos."
+049C|36|"Eram liderados pelo fraco, Falcon. Depois que partiram, nunca mais os vi. Ah, enfim..."
+049C|37|"Não preciso te entediar com os detalhes de como tomei conhecimento deste poder. Basta dizer que não posso morrer."
+049C|38|"Farias bem em considerar isso um aviso. Não penses em roubar meu ouro, pois és tu quem perderá a vida. Não posso morrer porque estou destinado a me tornar rico."
+049C|39|"Hurd e Ivor trabalham nas minas noite e dia. Beryl cozinha e limpa. São bons trabalhadores. Eles me farão rico."
+049C|40|aviso?
+049C|41|"Se algum dia entrarmos em conflito pelo ouro que sei existir em algum lugar desta terra, eu te matarei sem um pingo de remorso."
+049C|42|"Sou o Mestre da Grande Floresta do Norte, e ninguém pode contestar isso."
+049C|43|"E se algum dia falares com um aleijado desfigurado chamado Morghrim --"
+049C|44|"e eu desaconselharia isso --"
+049C|45|"não dês atenção ao que ele possa dizer. Morghrim é um homem mau e depravado. Deves evitá-lo como a peste."
+049C|46|"Este é o único conselho amigável que te darei."
+049C|47|@Interessante....@
+049C|48|@Não voltes!@
+049D|1|@Com licença...@
+049D|2|@Vai embora!@
+049D|3|@Deixa-o em paz!@
+049D|4|@Não sou espião...@
+049E|1|@Saudações!@
+049E|2|@Não podemos falar...@
+049E|3|@Vai embora!@
+049E|4|@Não sou ladrão!@
+049F|1|O poder de Draygan foi quebrado!
+049F|2|@Saudações, ancião...@
+049F|3|@Quem me chama de velho?@
+049F|4|Mestre
+049F|5|"Deves devolver-me o Coração de Elerion! Preciso dele para restaurar o equilíbrio à floresta e suas criaturas."
+049F|6|entregar o Orbe
+049F|7|"Preciso ter o Coração de Elerion. Draygan estava com ele, mas pertence a mim. Se puderes encontrá-lo, eu te recompensarei."
+049F|8|recompensa
+049F|9|"Sou Morghrim, Mestre destas florestas."
+049F|10|"Aí estás tu! Eu sabia que estavas aqui por perto!"
+049F|11|Salvador do Rei
+049F|12|"Agradeço-te por tudo o que fizeste. A floresta e seus animais estão livres do mal que Draygan lhes havia incutido."
+049F|13|"Fica aqui o tempo que desejares, amigo."
+049F|14|Cão de Doskar
+049F|15|adeus
+049F|16|mudar de assunto
+049F|17|"De que queres que eu fale, forasteiro?"
+049F|18|"Agradeço-te por tua boa ação! Em troca te darei o apito para invocar o Cão de Doskar."
+049F|19|"Ele tenderá a se afastar de ti quando não lhe deres algo para rastrear. Se algum dia precisares dele, tudo o que deves fazer é soprar o apito mágico."
+049F|20|"Dá-me o Orbe, e terás uma recompensa deveras peculiar -- o Apito de Doskar."
+049F|21|"Usa-o e invocarás um dos grandes cães sobrenaturais do meu mundo. Um cão desses pode rastrear qualquer coisa, a qualquer distância."
+049F|22|"Procuras a planta que chamam de Salvador do Rei? É uma planta verde com folhagem espinhosa e minúsculas flores amarelas."
+049F|23|"Encontrarás o Salvador do Rei crescendo perto de cogumelos, ao longo da costa oeste desta terra, além da cordilheira."
+049F|24|"Não vou perguntar para que a queres. Não é da minha conta."
+049F|25|"Isso mesmo! Sou o Mestre da Floresta! Amigo de Windrunner! Antigo protetor de Elerion, e agora refugiado de Pagan! É claro que isso nada significará para um forasteiro como tu. Sabes que posso falar com animais e árvores? Não sorrias com desdém, patife!"
+049F|26|falar com animais
+049F|27|Elerion
+049F|28|Pagan
+049F|29|Windrunner
+049F|30|"Ele é um grande lobo cinzento, e meu amigo de longa data. Também é um refugiado, como eu. Passamos por muitas aventuras juntos."
+049F|31|"Ah, Pagan! Um mundo maravilhoso, muito melhor que este lugar miserável. Ao menos era, antes de ser destruído pelo Maligno e seus seguidores."
+049F|32|seguidores
+049F|33|o Maligno
+049F|34|"Ele é o Destruidor de Mundos, aquele que se autodenomina o Guardião. Ah, mas por que falo disso contigo? O que saberias tu dele? Bah!"
+049F|35|"Os seguidores do Maligno eram legião, e declararam guerra a todos os que não se prostravam em tributo ao seu mestre. Orgulho-me de me contar entre os inimigos do Maligno e orgulho-me de ter merecido sua ira. Mas seus seguidores, em sua covardia, atearam fogo à minha floresta. Até a Grande Árvore da Vida, Elerion, queimou. Usando todos os meus poderes consegui obter a Semente Prateada de dentro de Elerion, mas no esforço as chamas me tiraram a visão. A agonia era insuportável e eu certamente teria morrido ali, em minha floresta morta, em meu mundo morto, não fosse meu único e verdadeiro amigo, Windrunner. Ele me salvou, para que um dia eu pudesse me tornar o protetor de uma nova floresta. Mas estou cego desde aquele dia."
+049F|36|nova floresta
+049F|37|te salvou
+049F|38|"Graças aos esforços dele, escapamos, e usei o último resquício da minha magia para fugir. Vimo-nos aqui -- na Serpent Isle."
+049F|39|"Seria este lugar. Tenho sido o guardião das árvores destas terras há vários séculos. Parece que o tempo não passa na mesma velocidade aqui como no meu mundo. Mas entristece-me dizer que meus poderes não são mais o que foram um dia. Agora esta floresta, este mundo inteiro, está morrendo -- assim como morreu o meu antigo mundo. Mas este mundo não morrerá com um grito, mas com um gemido. Não despedaçado por algum demônio terrível, mas caindo suavemente no sono da morte à medida que grandes forças cósmicas saem de alinhamento."
+049F|40|"Elerion era a magnífica árvore da vida no mundo de Pagan! Como poderias não saber de tal coisa! Erguia-se como símbolo de paz e resistência por mais de um milênio, com seus ramos estendidos pelo céu. Fui o último de uma longa linhagem de nobres e devotados protetores de Elerion. Ela era a portadora da Semente Prateada e o alvo principal do Maligno e de seus seguidores."
+049F|41|alvo principal
+049F|42|Semente Prateada
+049F|43|"
+049F|44|, o destino me impôs um fardo tremendo! A Semente Prateada foi rachada na destruição e na discórdia, e seus poderes mágicos escoaram dela. A tarefa de plantar a Semente Prateada era minha, caso eu sobrevivesse ao fim cataclísmico que esta terra enfrenta. Agora falhei nesse dever também. Humf! Se ao menos as histórias fossem verdadeiras!"
+049F|45|rachada
+049F|46|histórias
+049F|47|"Um dia, no futuro muito distante, se este mundo de algum modo conseguir sobreviver a seus inúmeros cataclismos, chegará a hora de eu plantar a Semente Prateada. Só eu saberei quando e só eu saberei o que fazer. Humf! Não falarei mais disso! Não me perguntes sobre isso de novo!"
+049F|48|"Parecia ser o modo deste Guardião tentar destruir toda a bondade e a vida no mundo. Cuspo nele! Ora, se esse Maligno estivesse aqui agora, eu lhe arrancaria a cabeça e daria o resto dele de comer ao Windrunner! É isso que eu faria!"
+049F|49|"É muito mais interessante falar com um animal ou uma árvore do que falar contigo, posso te assegurar disso! Conversa muito melhor! Ora, é por meio desse talento que consigo falar com o Cão de Doskar, por exemplo."
+049F|50|"Infelizmente, estou tendo um problema com a maioria dos meus outros poderes mágicos."
+049F|51|poderes mágicos
+049F|52|"As histórias que aquele Cão sabe contar! Posso conversar com o Cão de Doskar por horas! É uma grande fera mística capaz de rastrear qualquer tipo de criatura. Pode rastrear entre mundos e vive perambulando, no rastro de alguma coisa incomum."
+049F|53|rastrear
+049F|54|"Antes que o Cão de Doskar possa rastrear, deves mostrar-lhe um objeto pertencente à pessoa que desejas procurar."
+049F|55|"Não qualquer objeto velho -- precisa ser algo que reflita a alma da pessoa perdida! Algo pessoal, algo do coração."
+049F|56|"Então o Cão pode te guiar até a região geral onde o ser procurado habita. Nada pode deter a fera."
+049F|57|"Confesso que não me sinto à vontade com os modos como a magia é praticada neste mundo, conforme prescrito pelos feiticeiros de Moonshade. Suponho que simplesmente não esteja acostumado a isso. Este mundo é assolado por tamanho caos e desequilíbrio. Há muito tempo, fiquei tão frustrado por não compreender como funcionava que coloquei todo o meu poder em um Orbe vivo -- o Coração de Elerion."
+049F|58|Coração de Elerion
+049F|59|caos e desequilíbrio
+049F|60|"Por exemplo, estas tempestades bizarras! Certamente estás familiarizado com elas! Não tínhamos nada assim em Pagan! Isso interferiu completamente no uso dos meus poderes!"
+049F|61|"Com o Orbe sou um só com os animais e plantas da floresta, e sou seu Mestre, servo e protetor devotado. O Orbe está espiritualmente conectado a mim."
+049F|62|conectado
+049F|63|"Mas ele foi roubado!"
+049F|64|roubado
+049F|65|"Meus pensamentos, emoções, percepções -- minha alma -- tudo está ligado ao Orbe. O Coração de Elerion é como o meu próprio coração batendo no peito."
+049F|66|"Tendo perdido o Orbe, sou como um morto-vivo ambulante. Não posso curar a terra! Não consigo sequer invocar o Cão de Doskar para uma conversa decente!"
+049F|67|"Por meio dele tenho o poder de curar a terra quando algum mal a atinge, e posso invocar o Cão de Doskar."
+049F|68|invocar o Cão
+049F|69|curar a terra
+049F|70|"E a terra precisa desesperadamente disso. Tu viajaste por esta floresta. As árvores são altas, mas secas e quebradiças. Logo estarão sem vida e despidas. Os lobos desta floresta já estão ficando bem agressivos, como certamente notaste. Tudo é o resultado perverso de forças fora de equilíbrio."
+049F|71|"Desde que perdi o contato com o Orbe, estou tão enfraquecido que não consegui produzir um chamado que o Cão seja capaz de ouvir -- mesmo com aquelas orelhas longas e caídas daquele vira-lata miserável! Bah! Precisavas do cão por algum motivo?"
+049F|72|"Não posso te ajudar até que meu Orbe, o Coração de Elerion, seja devolvido..."
+049F|73|"Então por que estamos falando do Cão de Doskar?! Bah! Já ouvi conversas mais coerentes de árvores!"
+049F|74|@Bah!@
+049F|75|"Mas eu já te dei o apito para invocar o Cão! Espero que não o tenhas perdido, pois se perdeste o apito, não posso te ajudar."
+049F|76|"Draygan, o líder de um acampamento mineiro que fica em outra parte da floresta, veio perambulando por aqui com alguns de seus amigos um dia. Eles alcançaram meu Santuário enquanto eu estava fora e roubaram meu Orbe! Eu estava com as mãos cheias com outro problema na ocasião, então mandei Windrunner e seus companheiros atrás deles. Os lobos mataram todos eles, salvo o próprio Draygan. Mas ele ameaçou destruir o Orbe se eu não o deixasse ir. Desde então, ele me escapou."
+049F|77|Draygan
+049F|78|acampamento mineiro
+049F|79|outro problema
+049F|80|"Esse seria Hazard, o Armadilheiro. Talvez tenhas ouvido falar dele. Disseram-me que é homem de certo renome em certos círculos. Ele e eu já nos enfrentamos antes. Não guardo rancor contra quem caça em minha floresta por alimento, nem contra quem ganha a vida como caçador. Mas este Hazard faz jus ao nome que tem. Sem respeito nem amor por nada além da matança. Caça e mata sem cessar, com métodos sangrentos e dolorosos. Nada da graça do predador -- como os lobos. Não suporto um homem como ele!"
+049F|81|"Um grupo de mineiros tomados pelo delírio da febre do ouro vendeu tudo o que possuía e veio para cá há algum tempo. Não encontraram nada e foram levados à beira da inanição. A maioria dos mineiros tentou partir, mas foi devorada pelos lobos. Foram expulsos pelas exigências de trabalho constante de Draygan. Uma tragédia terrível."
+049F|82|"Fui até os Monges de Xenka pedir ajuda na minha busca para restaurar a semente. Eles não puderam curá-la, mas me falaram de uma passagem num livro decrépito. Foi escrita por um escriba do povo há muito morto que outrora habitou esta ilha, e sugeria que eles também possuíam uma Semente Prateada! Infelizmente, o escriba não fez menção ao seu paradeiro, então bem pode ser um mito!"
+049F|83|"Por mais mágica que seja, não passa de uma semente, suscetível aos rigores do mundo ao seu redor. Não sei quando, mas a casca fina da semente se partiu. O conteúdo, onde habitava a magia da semente, foi esmagado e batido sem que eu percebesse pelo meu próprio corpo enquanto eu tentava escapar. A magia lá dentro morreu."
+049F|84|"Agora que Draygan possui o Orbe, ele é quase tão poderoso quanto eu. Contudo, já não sou tão poderoso quanto fui um dia. Com o tempo meus poderes diminuíram ainda mais e já não sou capaz de desafiá-lo pela posse do Orbe. Ele é praticamente imune a todas as formas de dano. Duvido que te saias melhor do que eu contra ele, e os conflitos quase me mataram! Se eu fosse tu, tentaria dialogar com Draygan. Ele não me ouvirá, pois somos inimigos. Mas tu talvez tenhas uma chance."
+049F|85|"Tentarias recuperar meu Orbe?"
+049F|86|"És um verdadeiro amigo, ainda que estranho. Por isso te darei uma palavra de aviso. Os lobos, ursos e javalis desta floresta estão muito famintos. Houve um tempo não muito distante em que eu poderia garantir que nenhum mal te aconteceria, não só enquanto estivesses em minha floresta, mas por todo este mundo. Mas não só a minha magia se foi, como, tenho certeza de que sabes, este mundo está fora dos eixos. Nada mais é certo. Boa sorte para ti."
+049F|87|"Então não tenho mais nada a te dizer!"
+049F|88|@Estou sozinho...@
+049F|89|@Adeus.@
+049F|90|@Cuida-te!@

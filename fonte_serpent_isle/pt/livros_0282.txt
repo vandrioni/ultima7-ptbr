@@ -1,0 +1,301 @@
+0282|1|~~ ~~GUIA DO PHIL PARA USECODE INACABADO~~  ~~por Phil*
+0282|2|~~     Um discurso esclarecedor sobre o enigma do usecode.
+0282|3|~Começando pelos mistérios até aqui insolúveis das variáveis globais...*Página 2*Página 3*Página 4*Página 5*Página 6*Página 7
+0282|4|~~ ~~O LIVRO DA IRMANDADE~~ ~~por Batlin de Britain.*
+0282|5|     Bom dia a ti, gentil amigo e viajante! Não importa a hora do dia em que estiveres lendo isto -- não importa a hora do relógio -- digo-te bom dia porque este exato momento te traz a chegada da alvorada. A alvorada, como todos sabem, é o momento em que vem a iluminação. A alvorada marca o fim da longa noite escura. É o momento que marca um novo começo. É minha humilde esperança que estas palavras possam ser para ti um alvorecer, ou ao menos uma espécie de despertar...
+0282|6|~~ ~~LORD BRITISH~~A biografia do antigo governante de Britannia~~ ~~ por K.Bennos*
+0282|7|     ...Embora muitos se lembrem de que Lord British foi outrora apenas um de oito monarcas (quando as terras eram conhecidas como Sosaria), poucos sabem que ele nem sequer é nativo de nossa própria e bela Britannia. Sua origem é de outro mundo, do qual entrou no nosso através de um portal lunar vermelho. (Na verdade, é por este mesmo tipo de portal que o Avatar da lenda supostamente entra em Britannia.) Como governante de um dos oito reinos, ele foi fundamental na escolha de um campeão para enfrentar Mondain, Minax e Exodus.~
+0282|8|     Quando a terrível máquina, Exodus, foi derrotada, foi por trás de Lord British que todo o povo de Sosaria se reuniu. A terra unificada passou a ser conhecida como Britannia, tendo Lord British como único monarca. Jamais se diga, porém, que ele governa com mão tirânica. Seu reinado sempre foi de Verdade, Amor e Coragem, sustentado por sua mais firme crença nas oito virtudes.~
+0282|9|     Foi Lord British quem teve a visão de convocar uma busca pelo Avatar (que também veio a ser o campeão dos tempos de Sosaria), e quem trouxe prosperidade e felicidade ao povo.~
+0282|10|     Então veio seu misterioso desaparecimento, quando o Estrangeiro que se tornou o Avatar foi chamado por seus companheiros para ajudar na busca pelo monarca perdido. Nota como Lord Blackthorn, afetado pelos Senhores das Sombras, rapidamente transformou as belas terras de Britannia num lugar de terror. Mas o Avatar encontrou nosso nobre Lorde, e Britannia foi restaurada ao seu antigo estado de paz.~
+0282|11|     Então vieram os gárgulas, e nosso honrado soberano solicitou sabiamente o retorno do Avatar...
+0282|12|~~ ~~MANUAL DE CONSULTA DO BOTICÁRIO~~ ~~por Fetoau*
+0282|13|     É expectativa do autor que estejas lendo isto para te familiarizares com os efeitos de várias poções com base em sua cor. A primeira parte desta obra tratará desses aspectos, enquanto as páginas restantes cobrirão os materiais e passos necessários para fazer tais criações alquímicas.*
+0282|14|     Definições:~~Poção negra: Beber isto deixará o indivíduo invisível por vários minutos.~Poção azul: Esta mistura fará quem a beber cair em sono profundo.~Poção laranja: Esta poção despertará um indivíduo que foi posto para dormir magicamente.~Poção roxa: Esta beberagem fornecerá proteção mágica por vários minutos de combate árduo.~Poção branca: Esta poção fornecerá um pouco de iluminação, muito como uma vela, por alguns minutos.~ Poção amarela: Esta mistura poderosa dará auxílio curativo aos ferimentos de quem a beber.~~AVISO: Poção verde: Esta poção é uma toxina perigosa e envenenará quem a beber, possivelmente matando o indivíduo.~ Poção vermelha: Esta bebida fabulosa curará a maioria dos venenos, incluindo os adquiridos das lesmas dos pântanos e aquele obtido ao beber uma poção VERDE.
+0282|15|~Poção preto-azulada: Para tuas aventuras nas Terras Geladas, essa renomada beberagem é crucial em tal clima. É para tu usares em abundância, pois evitará que morras congelado.~Poção laranja cintilante: Projetada especificamente para o mago atarefado cujo estilo de vida exige que ele ou ela lance muitos feitiços. Uma vez absorvida esta deliciosa poção, ela te permitirá lançar muitos feitiços a mais.*
+0282|16|     Esta próxima seção detalha como melhor recriar essas beberagens extraordinárias...
+0282|17|~~ ~~O GUIA DO PROVEDOR PARA EQUIPAMENTOS ÚTEIS~~ ~~por Dell*
+0282|18|     Embora a maioria dos fornecedores faça grandes elogios à eficácia de uma boa espada ou de uma armadura especialmente ajustada, sinto pessoalmente que equipamento adequado de exploração é muito mais necessário.~
+0282|19|     Considera isto, caro leitor. Embora possas vir a encontrar um urso selvagem em tuas viagens, ou, menos provável ainda, um troll, sem dúvida precisarás de equipamentos muito mais corriqueiros.~
+0282|20|     Estarás possivelmente fora das muralhas da cidade quando cair a escuridão? Então compra uma tocha. E como carregarás tuas provisões? Uma mochila se mostrará necessária. E quanto a um recipiente para teu refresco? Adquire uma jarra ou um balde. Quanto a...
+0282|21|~~ ~~DE QUE COR É TUA LÂMINA? ~~ ~~por Menion*
+0282|22|O primeiro passo para forjar uma espada com eficácia é encher um cadinho com metal. Depois, com o fole, o fogo deve ficar extremamente quente. Quando a chama não crescer mais em seu brilho, põe o cadinho sobre o fogo para derreter o metal.~
+0282|23|     Em seguida, despeja o metal derretido no molde da lâmina e deixa esfriar. Cuidado! O cadinho está a uma temperatura altíssima. Retira a lâmina fria do molde. Aquece novamente o fogo e coloca a lâmina dentro. Tem cuidado para não deixar que perca a forma. Deixa-a ali apenas o tempo suficiente para que a lâmina se torne maleável.~
+0282|24|     Quando estiver pronta, termina de moldá-la na bigorna com o martelo. Quando tiveres formado uma lâmina com o formato desejado, usa o barril de têmpera para resfriar o metal. Ele endurecerá depressa, portanto certifica-te de que a lâmina esteja tão afiada quanto desejas.~
+0282|25|     Tudo o que te resta fazer agora é encaixar o pomo sobre a espiga. Vai exigir trabalho duro fazer uma espada bela e resistente, mas a arma pronta vale muito a pena!
+0282|26|~~ ~~DIÁRIO DO REI~~ ~~DO DRAGÃO BRANCO*
+0282|27|  No Décimo Segundo Dia antes do Festival do Solstício:
+0282|28|~  Shamino, traidor, eu te destruirei como destruíste minha amada filha, Beatrix. Shamino, maldito seja teu nome, fiz-me teu amigo e tu me traíste. Pedi ao meu povo que te ajudasse a erguer teu castelo e traição é tua única resposta a eles. Traidor!*
+0282|29|  No Décimo Primeiro Dia antes do Festival do Solstício:
+0282|30|~  O desespero tem sido o fado diário de minha pobre Beatrix. Agora, eu mesmo tenho minha cota de preocupações. Estou cercado de traidores e goblins estão se aproximando do castelo. Shamino, condenado seja teu nome, eu, Rei do Dragão Branco, quero enforcar-te, arrastar-te e esquartejar-te.
+0282|31|Minha pobre Beatrix ficou tão alegre quando pediste a mão dela a mim. Concordei feliz com tal união. Minha amada filha me deixou para viver em teu novo castelo. Naquela altura já havias sido tocado pela obsessão de impedir Mondain de conquistar o mundo. Partiste em tua jornada para buscar o conselho de Lord British, de onde nunca mais retornaste. O tão aguardado casamento jamais aconteceria. Minha linda criança, minha Beatrix, permaneceu solteira esperando o retorno de seu amor. Ela te amava e tinha fé em ti, Shamino, maldita seja tua descendência.*
+0282|32|  No Décimo Dia antes do Festival do Solstício:
+0282|33|~  Aqueles goblins, vejo aqueles goblins disformes vindo atrás de nós. Eles estão destruindo nossas riquezas e nossas vidas como Shamino, maldito seja seu nome e sua linhagem, destruiu a saúde e a vida de minha Beatrix.
+0282|34|Ela morreu desamparada.
+0282|35|Teu coração traiçoeiro levou Beatrix a uma sepultura solitária.*
+0282|36|No Nono Dia antes do Festival do Solstício:
+0282|37|~  O Reino é assolado por hordas de goblins que ficam mais ferozes e ousadas a cada estação que passa. Estou cercado de traidores e não devo confiar em ninguém. O que fazer? Beatrix, tua luz adorável não brilha mais sobre mim. Quão solitária deves estar em teu leito frio. Este ano realizarei o maior Festival do Solstício de todos os tempos. Tu o amarás. É especialmente dedicado a ti, minha mui bem-amada.*
+0282|38|  No Oitavo Dia antes do Festival do Solstício:
+0282|39|~ Aqueles goblins deformados pela magia estão por toda parte e são persistentes.
+0282|40|Eles devem ser liderados por aquele vilão do Shamino.
+0282|41|Um homem que não cumpre sua palavra é menos que um homem. Como pudeste confiar nele, Beatrix.*
+0282|42|  No Sétimo Dia antes do Festival do Solstício:
+0282|43|~ Shamino, o enganador, e seus aliados estão esperando nas passagens escuras deste castelo para me emboscar. Eu sei. Eu os vi em meu sonho na noite passada.
+0282|44|Eles não terão êxito. Não podem ter êxito, pois tenho um plano para salvar meu povo dos traidores e dos goblins devastadores. Beatrix, eu te contarei sobre esta minha ideia, ficarás encantada...*
+0282|45|  No Sexto Dia antes do Festival do Solstício:
+0282|46|~ Minha queridíssima amada, quanto deves ansiar por companhia em tua desdita.
+0282|47|Esta bacanal te trará todos os teus amigos e nosso povo. Aquele vilão do Shamino terá o destino que merece.*
+0282|48|  No Terceiro Dia antes do Festival do Solstício:
+0282|49|~ Estou ansioso para ver teu Festival do Solstício; sim, esta estação é o teu Festival. Planejei-o para ti. E, de fato, para todos nós.
+0282|50|  Traidores e enganadores igualmente terão uma surpresa. Todos os meus súditos e eu -- não deixaremos nada para os goblins tomarem.
+0282|51|  Dois dias depois....*
+0282|52|  Na Véspera do Festival do Solstício:
+0282|53|Tudo está preparado para minha maior bacanal de todos os tempos.
+0282|54|  Na manhã do Festival do Solstício:
+0282|55|~ Beatrix, em breve estaremos reunidos e jamais nos separaremos novamente.
+0282|56|Este Festival do Solstício será registrado nos anais do Reino do Dragão Branco. Há de ser o maior banquete de todos os tempos!
+0282|57|Regozijemo-nos todos em uma noite de folia! Após as festividades da meia-noite e antes do fim da noite, uma nova alvorada nascerá...
+0282|58|~~ ~~ DIÁRIO~~ ~~Anônimo*
+0282|59|  Fui contratado por Batlin na primeira vez que nos encontramos, em Fawn. Pirata recém-naufragado, eu havia escapado das Tempestades e também da prisão. Desde então tenho estado a seu serviço sem interrupção nem motivo de queixa.
+0282|60|~Semana 1:
+0282|61|Nosso primeiro encontro foi estranho. Lembro-me de olhar ao redor desde as praias da baía, subindo ao topo de uma colina e não vendo sinais de vida. Nenhum sinal de vida por milhas e milhas ao redor, exceto num ponto no meio da baía onde avistei uma cidade reluzente: Fawn. Descendo a colina, esbarrei num grupo de homens entre os quais reconheci um velho amigo pirata meu, Pilot. Eles procuravam mão de obra e eu estava disponível. Pilot me apresentou a Batlin e eu entrei. Marchamos para Fawn, onde Batlin tinha alguns negócios a tratar.*
+0282|62|~Semanas depois:
+0282|63|  Como chegamos a este lugar, não tenho certeza, pois fui vendado enquanto fazíamos a travessia. Tudo o que posso dizer é que meu mestre conhece magias poderosas, que nos permitem contornar as barreiras deste mundo físico. Assim, encontro-me no norte gélido, no santuário abandonado de um povo morto há muito tempo. Aqui, matamos uma Fera de Gelo e capturamos a Alma de um Demônio.
+0282|64|Logo após o Demônio ser aprisionado, contemplei com olhos ansiosos um vórtice pavoroso. Acredita em mim, já vi muitas tempestades em vários mares e continentes, mas jamais tamanha fúria. É como se a própria Natureza estivesse em contorção.
+0282|65|~~No terceiro dia da semana seguinte:
+0282|66|Ao primeiro alvorecer, viajamos por terra através das vastidões nevadas até as grandes montanhas que meu mestre chama de Picos Esmaga-Crânios.
+0282|67|Nas profundezas sob as montanhas, buscamos outro desses Demônios. Isto se mostrou uma tarefa difícil. Tivemos de manter vigilância estrita para descobri-lo em seu esconderijo. Por fim, prendemos o segundo prisioneiro, cujo nome é Anarquia.
+0282|68|Vasculhamos todas as montanhas Esmaga-Crânios em busca deste flagelo.
+0282|69|~No último dia da semana:
+0282|70|Então, viajamos por meios mágicos até nos encontrarmos na floresta emaranhada das terras do norte. O último Demônio havia nos escapado nas Planícies de Gelo, mas em sua nova forma não era tão ágil. Agora seu rastro nos conduziu a este castelo em ruínas.
+0282|71|Terminarei esta anotação mais tarde esta noite.
+0282|72|SONETOS DE AMOR~~ por Beatrix~~
+0282|73|Ao único inspirador destes
+0282|74|    sonetos
+0282|75|Ao bem-intencionado aventureiro
+0282|76|   ao partir em jornada...*
+0282|77|    I~
+0282|78|Shamino, valente aventureiro,
+0282|79|Homem malicioso
+0282|80|Adorado desde minha primeira hora,
+0282|81|Magnanimamente, tua presença
+0282|82|     sobre todos faz chover
+0282|83|Infinito amor! Pela vida tu
+0282|84|     devoras,
+0282|85|Nunca fenecendo, delicioso,
+0282|86|O nosso belo amor, o mais doce
+0282|87|     poder.*
+0282|88|    II~
+0282|89|Meu coração é um baú
+0282|90|De amargura
+0282|91|Desde que estamos separados
+0282|92|Uma armadura de lágrimas
+0282|93|Temo que
+0282|94|Eu venha a cair de alguma altura
+0282|95|Sobre meu ombro
+0282|96|O peso
+0282|97|Em meu coração
+0282|98|A dor
+0282|99|Por que esperar?
+0282|100|Por que explicar?
+0282|102|Tu não
+0282|103|Sabes
+0282|104|Como te importar?*
+0282|105|    III~
+0282|106|Desde a Guerra de Mondain
+0282|107|Uma lembrança eu guardo
+0282|108|Quando além destes Reinos
+0282|109|Pensando em nós eu choro
+0282|110|Há mais uma
+0282|111|Chance de nos encontrarmos sob
+0282|112|              os ulmeiros?*
+0282|113|     IV~
+0282|114|Nunca o destino deste guerreiro
+0282|115|     permitiu
+0282|116|Que ele conquistasse seu amor
+0282|117|Embora inquieto, vagando em
+0282|118|     orgulhosa aventura
+0282|119|Ele atravessou amiúde a terra
+0282|120|E amiúde o mar
+0282|121|Mas o amor é como o grão
+0282|122|Precisa de uma mão terna
+0282|123|Para crescer, florescer e amadurecer
+0282|124|A Ira de Mondain
+0282|125|Destruiu nosso laço
+0282|126|Teu passado cultivarás
+0282|127|Para um futuro maior
+0282|128|Nos mundos além*
+0282|129|     V~
+0282|130|Pôr do sol
+0282|131|Sobre o Portão Principal`
+0282|132|Indo em tua direção
+0282|133|Eu te contemplo
+0282|134|Aspirando teu perfume
+0282|135|Inicio a subida
+0282|136|Às pressas
+0282|137|Atingindo-te com um feitiço
+0282|138|     espectral
+0282|139|Eu cintilo
+0282|140|Para longe.*
+0282|141|     VI~
+0282|142|Sob o teixo
+0282|143|Pensamentos sobre ti
+0282|144|Mantêm-me aquecida e alegre
+0282|145|Gotas de chuva como orvalho
+0282|146|Na pétala de um lírio
+0282|147|Roçando suavemente minha pele
+0282|148|Purificando a alma
+0282|149|Que deleite
+0282|150|Nunca cedo demais
+0282|151|Observando meu reflexo
+0282|152|     no rio
+0282|153|Como faz a Lua da Colheita
+0282|154|Noite após noite
+0282|155|Nesta estação.*
+0282|156|     VII~
+0282|157|Shamino, sombras de ti
+0282|158|     aparecem
+0282|159|Diante de meus olhos o ano inteiro
+0282|160|Vejo claramente a estrada principal
+0282|161|Serpenteando até teu Castelo
+0282|162|Onde os ventos assobiam
+0282|163|Ali, à noite, me deleito
+0282|164|Com a visão mágica
+0282|165|De feitiços espectrais como trovão
+0282|166|Em teu pescoço, guerreiro
+0282|167|Tu não me
+0282|168|Abandonarás.
+0282|169|~~ ~~ Minha vida~~ ~~por Yakka*
+0282|170|Cresci numa pequena aldeia na costa sul. A vida tem sido boa até aqui e sei que será mais longa que este livro.
+0282|171|MEUS REGISTROS~~ por Vasculio~~
+0282|172|- Um medalhão roubado de Frigidazzi, que se recusou a aceitar a paixão que eu teria dedicado a ela.
+0282|173|- O Couro Cabeludo Vivo roubado de Filbercio, que me sentenciou à morte.
+0282|174|- O Orbe Espectral roubado de Mortegro. Eu o odeio, pois ele descobriu minha pesquisa perigosa e me denunciou ao Conselho dos Magos.*
+0282|175|- O Analisador de Fluxo roubado de Gustacio. Gustacio, o influente, Gustacio, o digno, Gustacio, o magistral, eu te desprezo! Desprezo-te porque representas tudo o que eu jamais poderia ser.
+0282|176|- A Varinha de Pedra, tomada de Torrissio. Lanço meu ódio por Torrissio aos sete ventos, pois ele foi meu parceiro em burlar as regras dos Magos, mas me abandonou à justiça deles.
+0282|177|MEU DIÁRIO por ~~Maleccio
+0282|178|  Nasci e cresci na cidade de Moonshade, inimigo de Vasculio. Depois fui trazido para este lugar, onde sou prisioneiro Daquele Que Esteve Morto -- Vasculio.
+0282|179|Vasculio sobrevive além da morte! Ele bebe o sangue dos vivos para se manter vivo. Daí sua grande sede por sangue fresco. Seu cadáver é animado por meio de feitiços e do Reagente Proibido. Sou seu prisioneiro, acorrentado pior que uma fera selvagem; algemado pelas mãos e pelos pés de dia e de noite. Meu sangue é tão vital para ele que teme que eu possa fugir. Como eu poderia nesta jaula. Às vezes, sinto que sobrevivência é uma palavra sem sentido. Estou exausto. Ele tem me acordado a todas as horas da noite já curta demais, roubando-me assim meu sono noturno já breve demais.*
+0282|180|  Esta semana consegui escrever mais. Sinto-me melhor que no mês passado, mas ainda fraco.
+0282|181|Durante todas estas semanas intermináveis nesta jaula, tenho sofrido de cansaço crônico.
+0282|182|Não acredito que a fuga seja possível. Vi a Morte face a face e ela me viu. Estou mais determinado do que nunca a continuar lutando pela sobrevivência, pois este é o instinto primário do animal.*
+0282|183|Na semana seguinte: Estou perdendo a noção do tempo. Consigo acompanhar períodos de sete dias, mas não pareço recordar qualquer outra informação relevante; estações e dias não fazem parte do meu domínio. Como a vida, eles me escapam. Sou menos que um animal? Este mago transtornado, buscando freneticamente os segredos perdidos da magia Ofidiana, certamente me trata como tal. Na verdade, não sinto mais nada. Posso viver como um animal, mas em minha mente sou um homem. Ainda penso e escrevo, logo existo. Se este diário me sobreviver e tu o estiveres lendo, não importa o tempo decorrido, então estou vivo. Estou vivo porque meus pensamentos estão vivos.*
+0282|184|Hoje, quinto dia desta presente semana, vou contar-te mais sobre o perverso Vasculio.  Ele se gaba de que seus poderes mágicos são grandes demais para serem derrotados por meros mortais. Tenho de te dizer que ele foi executado em Moonshade por praticar feitiços diabólicos demais para o Homem. Sua poderosa magia permitiu que continuasse vivendo como um lich.*
+0282|185|Além disso, compartilharei isto contigo, para que faças bom uso: Lembra-te de que nenhuma informação tem valor até que a testes.*
+0282|186|Minhas palavras, aqui registradas, guiarão tua compreensão. Vasculio vinha fazendo experimentos com teorias da vida eterna. Certa vez, deparou-se com uma fórmula mágica que, quando usada com o sangue de um inocente, permitia que um corpo morto vivesse por mais tempo. Momentos antes de sua execução, ele entoou o feitiço para manter seu corpo vivo. Mais tarde escapou de seu caixão e viajou para Esmaga-Crânios.*
+0282|187|Por que Esmaga-Crânios, perguntas tu? A resposta é simples: porque ele sabia que havia uma segunda fonte de Coração-de-Pedra. Coração-de-Pedra é o ingrediente principal da Prole de Sangue, aqui nestas cavernas.
+0282|188|Há também outro motivo importante. Vasculio sabia que seus inimigos, os Magos de Moonshade, jamais o seguiriam até aqui.*
+0282|189|Sétimo dia da presente semana:
+0282|190|Este feiticeiro imortal passa seu tempo pesquisando novos feitiços. Ele está convencido de que grandes segredos mágicos jazem além das entradas seladas. Ele detecta grande poder e magia nessas áreas. Vasculio não conseguiu localizar o Grande Santuário dentro do grande labirinto sob os Picos Esmaga-Crânios. Posso dizer-te que ele armazena provisões para sustentar seus aliados, os Gwani canibais. Mas isto não é por caridade para com eles, pois ele também se alimenta do sangue deles. Neste ponto devo parar de escrever, pois ouço Vasculio uivando nos túneis. Isto é sinal de que ele vem atrás de mim mais uma vez...
+0282|191|~~ ~~CURRÍCULO~~ ~~por Vasculio*
+0282|192|Enquanto me descem a este
+0282|193|     buraco no chão
+0282|194|Grito por socorro, mas eles
+0282|195|     não ouvem um som.
+0282|196|Arranho esta tampa.
+0282|197|Meus dedos sangram.
+0282|198|Eles me plantam fundo como
+0282|199|     uma semente má.
+0282|200|Agora meus ossos se decompõem.
+0282|201|Minha carne apodrece.
+0282|202|Mas logo me erguerei e
+0282|203|     torturarei todos eles
+0282|204|~~MEUS EXPERIMENTOS~~ ~~por Vasculio*
+0282|205|Dia 1:  Este é o alvorecer de uma nova era para mim. Venho fazendo experimentos com a vida eterna há tanto tempo. Enfim, estou vendo alguns resultados.~
+0282|206|Dia 2:  Enfeiticei mais Gwani para aumentar o número de meus servos
+0282|207|Dia 3:  Forcei os Gwani a me darem o segredo de entrar em certas passagens. Experimentos ainda em andamento. Meio litro ou um litro deve me manter vivo, dependendo da frequência da transfusão.*
+0282|208|Dia 8:         O segredo perdido dos Ofidianos está ao meu alcance, posso senti-lo. A magia Ofidiana me dará poder absoluto.~
+0282|209|Dia 12:        Na semana passada deparei-me com esta fórmula mágica que prolonga ainda mais a duração de um corpo morto. Que descoberta! Preciso usar a mistura em proporção adequada com o sangue de um inocente.*
+0282|210|Dia 17:        As cavernas ao redor de Esmaga-Crânios estão cheias de Coração-de-Pedra. Mais do que eu jamais soube! Preciso de tanto Coração-de-Pedra quanto puder encontrar, pois este é o ingrediente principal da Prole de Sangue. O Coração-de-Pedra possui o brilho vermelho-alaranjado das estalagmites. Uma vez pulverizado e misturado com sangue humano fresco, transforma-se num poderoso reagente mágico. Embora eu tenha testado feitiços extremamente poderosos, a Prole de Sangue é fácil e segura de transportar. Os magos que dizem o contrário são tolos.*
+0282|211|Dia 21:        Este dia passei pesquisando muitos feitiços novos. Exaustivo. Os prisioneiros na jaula talvez não vivam o bastante para cumprir meus planos. Parecem estar fracos.~
+0282|212|Dia 28:        Estou convencido de que grandes segredos mágicos jazem além das entradas seladas, pois sinto grande poder e magia nas proximidades.*
+0282|213|Dia 34:        Hoje é um dia triste. Meus servos falharam comigo! Enquanto transportavam Prole de Sangue, sofreram convulsões simultâneas e despencaram num abismo -- a Prole de Sangue foi perdida!*
+0282|214|Isto está colocando meu cronograma em risco. Preciso de mais trabalhadores. Eles devem trabalhar mais horas. A labuta é uma necessidade; o sono, um vício do qual precisam ser desmamados.
+0282|215|~~ ~~ Além Das Entradas Seladas~~ ~~por Vasculio*
+0282|216|Depois de todos estes anos, encontrei duas entradas seladas nas profundezas. Acredito que há muito a ser descoberto além dessas entradas, pois devem ter sido seladas por um motivo que vai além de minha compreensão neste momento. Detectei grande poder e magia nessas áreas. Presumo que segredos mágicos superiores jazam além das entradas seladas.
+0282|217|MEU DIÁRIO por Dolfo~~
+0282|218| O Portal Mágico não tem sido fácil de usar. Tivemos de buscar a resposta e foi somente após muita tentativa e erro que conseguimos determinar que a chave é uma sequência de cinco cores.~
+0282|219|Vermelho precede diretamente Branco: Azul segue Amarelo: Amarelo segue diretamente Vermelho: Amarelo e Branco não se seguem imediatamente.*
+0282|220| Como até aqui, o acesso às portas do Templo está bloqueado por uma fechadura. A combinação desta fechadura causou muita comoção.
+0282|221| Aqui minha experiência é revelada a ti conforme se desenrolou. Guarda minhas palavras, pois elas te pouparão muito tempo.
+0282|222|Escrevo as letras em nosso alfabeto, mas substituo as letras Rúnicas da Serpente para tornar clara tua compreensão. Não consigo desenhar aquelas malditas formas de cobra.*
+0282|223|As runas devem ser colocadas da esquerda para a direita no chão diante das portas de latão; qualquer outra disposição resultará em frustração sem fim.
+0282|224|Tentei W.O.B. e C., nenhuma das runas estava na posição certa.
+0282|225|Então tentei C.B.W. e O.-- novamente, nenhuma das runas estava na posição correta.
+0282|226|Então tentei a runa O na primeira posição, que não era onde pertencia, e soube que conseguiria decifrar o enigma...
+0282|227|Memórias~~ por Irmão Markus*
+0282|228|  No meio de uma noite tempestuosa, um rugido ensurdecedor de trovão rasgou os céus e nos acordou. Seguiu-se de cinco batidas rápidas e retumbantes na porta principal. Levantei-me da cama, calcei minhas sandálias e caminhei até as portas duplas. Uma mão desesperada batia na moldura de madeira. Provavelmente algum viajante retardatário havia sido apanhado pela tempestade, pensei. Ao entreabrir a porta, um súbito relâmpago cortou dramaticamente as nuvens, iluminando a escuridão. Através da chuva cortante surgiu a figura de um homem ensopado e sujo, ensopado mas com a marca certa de nobreza na fronte. Contudo, não o reconheci.
+0282|229|Ele entrou apressado, procurando a lareira. Vários de meus irmãos o ajudaram com roupas secas e uma bebida quente. Disse que seu nome era Blackthorn e que viera de muito longe em busca de refúgio em nosso mosteiro. Agradeceu-nos sinceramente e então pediu hospitalidade, a qual lhe concedemos.
+0282|230|Disse que era um exilado de uma terra chamada Britannia e que, desde sua partida, vinha vagando pelos mares em busca de um porto seguro. Ficou conosco, no Mosteiro, por algum tempo. Ensinamos-lhe dos escritos de Xenka, dos quais aprendeu que nascimento, postos, títulos, poder e ouro nada significam, pois este mundo não passa de uma passagem. Todos somos trazidos a este mundo iguais em direitos e dele partimos levando conosco nada além de nossos atos, bons e maus.
+0282|231|MEU DIÁRIO~~ por Pendar*
+0282|232|Dia 1: Alea jacta est! Partida para a fortaleza dos demônios, com toda a nossa digna companhia. Enfim, estamos prontos para prosseguir com esta campanha. Vamos apagar estes demônios da face da terra. Masmorra Fornalha, tua hora chegou, tu arderás! Nossas tropas estão marchando para dentro das cavernas. Estou mais tranquilo após todos aqueles dias recrutando homens.*
+0282|233|Este é um exército forte, vasto como a alvorada, pelo qual observarás o valor oculto em nossos nobres corações. Cavaleiros de Monitor jamais temeram nada nem ninguém, certamente não demônios! Estou confiante numa rápida vitória para o nosso lado.*
+0282|234|Dia 4: Faz calor, com um fedor de enxofre no ar. A névoa tem um odor doentio, e nossa provisão limitada de comida nos deixou cautelosos. Enrolado em meu saco de dormir junto ao fogo, dormi profundamente. Assim como a maioria dos nossos homens. A batalha vem cobrando seu preço de todos nós. Pela manhã, levantei-me ao som dos tambores de guerra ecoando à distância. Eles continuavam vindo. Em resumo, por um meio ou por outro, nossa companhia foi reduzida.*
+0282|235|Dia 7:   O passo seguinte era atacar antes que os demônios pudessem formar uma defesa sólida novamente. Perdi dois dos meus melhores e mais fiéis veteranos de maneira horrível. Caminharam perto demais do poço e foram levados por aquele horror no poço. Cavaleiro, compadece-te de teus companheiros, pois partiram para as profundezas abissais do desconhecido.*
+0282|236|Dia 11:   Tempos tensos e ansiosos caíram sobre ti, Pendar. Escaldante como estava o dia, fui tomado por um calafrio ao testemunhar a companhia sendo dizimada. Que carnificina! A escuridão se fechou sobre nós. Nos últimos dias não dormi, embora esteja exausto e atormentado. Confesso mal ter fechado os olhos em qualquer noite desta última semana. As noites são insones e os dias parecem ser noites sem fim.*
+0282|237|Semana 5: Vi uma estrela nas cavernas, grande e brilhante. Era certamente um presságio. Levantei-me e caminhei sem rumo; logo uma sensação de paz tomou conta de mim. Naquele momento, minha autoconfiança estava mais alta que o sol no céu. O chamado do combate percorreu novamente minhas veias, meu coração batia forte, eu estava pronto para ir a uma batalha decisiva.
+0282|238|~~ ~~O TOURO ADORMECIDO
+0282|239|~~ ~~Registro*
+0282|240|~ ~Rodolfo de Moonshade~~Nakholy de Fawn~~Ensorcio de Moonshade~~Rishar de Monitor~~Batlin de Fawn~~Palos, criado de Batlin*
+0282|241|~ ~Rodolfo de Moonshade~~Rishar de Monitor~~
+0282|242|ele
+0282|243|ele
+0282|244|ele
+0282|245|Ele
+0282|246|Dele
+0282|247|ela
+0282|248|ela
+0282|249|Ela
+0282|250|Dela
+0282|251|O LIVRO DAS PROFECIAS~~ por Xenka*
+0282|252|  Quando um forasteiro habitar contigo em tua terra, não lhe farás mal algum. O forasteiro que habitar contigo será para ti como o natural entre vós. E o amarás como a ti mesmo; pois vejo o advento de um Herói de Outro Mundo que há de unir as Serpentes e salvar o mundo.*
+0282|253|Vejo as rochas em movimento, e árvores se abrindo -- vejo tesouros que jaziam ocultos por séculos vindo à luz. Ali vejo um que é de três. É negro. É mágico.
+0282|254|  Claramente vejo um Herói de Outro Mundo, mas que seja dito que 
+0282|255| não está só. 
+0282|256| não deve avançar sem companhia! Rogo-te acima de tudo que guardes isto na lembrança. 
+0282|257| deverá ter a companhia dos Três.*
+0282|258|  O Herói de Outro Mundo vencerá pelo uso de magia poderosa, pelo auxílio de espectros e pelos três instrumentos do Hierofante.*
+0282|259|  Minhas palavras lançam luz sobre as trevas. Acompanha o desenrolar de minhas palavras e verás que os amigos do Herói serão inimigos para 
+0282|260|. As visões darão a 
+0282|261| mais sabedoria do que aos que são hostis a 
+0282|262|, pois assim sempre é com 
+0282|264|O Herói de Outro Mundo deverá triunfar até mesmo nos Sonhos 
+0282|265|.*
+0282|266|Os mortos darão auxílio a 
+0282|267|, mas os inimigos entre os vivos hão de abundar.
+0282|268|Uma escolha cuidadosa de aliados é necessária para garantir o êxito. O Herói de Outro Mundo precisará até de um ladrão e de um fanfarrão lutando por 
+0282|269| como aliado.
+0282|270|Vejo o futuro como através de um véu -- 
+0282|271| se aliará àqueles que outrora foram hostis a 
+0282|272|, e encontrará homens bons em má companhia. Vejo a cor vermelha, e uma mulher está envolvida.
+0282|273|Dia 8 -- Este lugar podre não é pra mim. Parece que não dá pra fazer farra por aqui.
+0282|274|Dia 9 -- Fiz um serviço pro Batlin. Ele se acha demais. Queria que ele caísse dum penhasco.
+0282|275|Dia 12 -- Por que fui sair de Britannia?
+0282|276|Dia 20 -- É bom o Batlin me pagar em ouro, senão vou dar uma
+0282|277|lição nele.
+0282|278|Ouro é o único jeito de eu sair deste chiqueiro imundo e me divertir em Britannia. Já sei bem o que vou comprar! Buccaneer's Den é que é lugar bom de se estar!
+0282|279|~~ ~~ MEU DIÁRIO ~~ ~~por Silverpate*
+0282|280|Dia 3 da Semana 9:~~Hoje, tive outra discussão com Erstam, aquele velho mago maluco de gênio ruim! Nunca pude suportá-lo, nunca vou poder. Quem ele pensa que é? Erstam e eu somos tão diferentes que simplesmente não conseguimos trabalhar juntos.*
+0282|281|Dia 4 da Semana 9:~~Minha preciosa Mandíbula, estou tão contente por seres minha, uso-te muitas e muitas vezes e ainda não tenho motivos de queixa. O que faria sem ti, diz-me? Erstam, não és o único capaz de viajar através do Vazio!*
+0282|282|Dia 7 da Semana 9:~~Teu telescópio mágico é meramente outro truque que concebeste quando temeste meus poderes. Peça de equipamento inútil para um velho mago maluco. Estou farto de ti. Entendo por que Drogeni nunca voltou...~
+0282|283|Estás buscando a imortalidade e acabarás sozinho, Erstam!~
+0282|284|Eu, Silverpate, provarei que estás errado. Descobrirei a solução pertinente às nossas questões.
+0282|285|~~ ~TECELAGEM~~ ~~por Carlyn*
+0282|286|     Este é um livro completo de referência para uma variedade de padrões. Estão incluídos padrões para vestimentas, cobertores, colchas e lençóis. A introdução inclui até uma seção sobre como tecer o próprio tecido.~
+0282|287|     ...pega o fardo de lã e fia-o na roca para fazer o fio. Feito isso, urde o fio através do tear e começa a tecer. Em pouco tempo terás um belo pedaço de pano do qual poderás fazer uma variedade de coisas úteis. Para variar, usa fios de cores diferentes no tear para criar padrões empolgantes.
+0282|288|~~ ~~O COMPÊNDIO NEGRO ~~ ~~Escrito por Mondain, com anotações pela encantadora Minax e fórmulas mágicas pela cria infernal Exodus.*
+0282|289|     Estender a própria vida é um procedimento complicado, que leva anos para ser concluído. Contudo, há um efeito colateral adicional: invulnerabilidade. Dividi esta obra em capítulos com base em cada ritual individual. É muito importante que estes passos sejam executados na ordem apresentada.*
+0282|290|     Primeiro, deves obter cinco pedras de pó de rubis esmagados. Isto deve ser misturado completamente com o limo de uma lesma gelatinosa, o bastante para transformar os rubis numa pasta espessa. Depois de criares a pasta, coloca-a num jarro de marfim e põe o recipiente inteiro num balde de azeite de oliva por três anos.*
+0282|291|     O passo seguinte é obter 10 bebês recém-nascidos, nenhum com mais de seis dias de vida. Com uma faca talhada do osso de uma harpia, deves retirar o sangue de cada recém-nascido. Para ser mantido fresco, o sangue deve ser armazenado num frasco de ônix, embora misturar o sangue de cada bebê seja bastante aceitável.*
+0282|292|     Agora buscarás...
+0282|293|~~ ~~A FLORA DE BROMMER~~ ~~por Brommer*
+0282|294|     Este grande tomo descreve a maioria das plantas comuns nativas de Britannia.~~
+0282|295|  ...A planta Greer é especialmente fascinante, pois passa a maior parte da vida encolhida com suas folhas enroladas numa bola apertada. Contudo, de tempos em tempos, as folhas se desenrolam, irradiando a partir do caule...*
+0282|296|  ...O Ceifador é único por ser ao mesmo tempo planta e animal. Assemelhando-se a uma grande árvore, o Ceifador é capaz de autoanimação bem como de autolocomoção. Sabe-se que Ceifadores atacam aqueles que causam dano ao seu lar (isto é, as florestas), mas raramente se revelam fora disso...
+0282|297|~~ ~~A FAUNA DE BROMMER~~ ~~por Brommer*
+0282|298|     Entre as capas deste livro podem ser encontrados detalhes sobre os animais mais predominantes que habitam as terras de Britannia.~~
+0282|299|  ...Cervos são bastante comuns nas áreas florestais de Britannia. São criaturas tímidas, geralmente evitando a presença do homem, que sabem caçá-los. No topo de suas cabeças assenta-se um par de galhadas...*
+0282|300|  ...A raposa é um animal pequeno, aparentado ao cão ou ao lobo. É onívora, e mais que disposta a se contentar com a galinha de um fazendeiro quando se cansa de outros alimentos...
+0282|301|~~ ~~AVES DE BRITANNIA~~ ~~por Irmão Wayne*
+0282|302|     Encadernado aqui está o guia abrangente das espécies aviárias, bela e coloridamente ilustrado por muitos artistas diferentes.
+0282|303|     ...Surpreendentemente para muitos, o Pharcelot de Asas Prateadas não é a ave mais comum em Britannia, embora seja possivelmente a mais visível. Muito mais popular é a Graúna de Pontas Negras, mas sua predileção por áreas escuras e frescas a torna consideravelmente menos visível.

@@ -1,0 +1,1444 @@
+041B|1|@Podemos conversar?@
+041B|2|@Belos ratos.@
+041B|3|@Vinde à mamãe!@
+041B|4|@Queijo!@
+041B|5|@Aqui, ratos!@
+041B|6|@Agora, não me mordais!@
+041B|7|@Petra é uma cozinheira maravilhosa...@
+041B|8|@Estou sentindo cheiro de peixe assado?@
+041B|9|@Hum...@
+041B|10|@Estou com muita fome...@
+041B|11|@Onde eles estão?@
+041B|12|@Perdi meus ratos.@
+041B|13|@Não me incomodes.@
+041B|14|@Fica longe!@
+041B|15|@Morte aos gatos!@
+041B|16|@Onde estou?@
+041B|17|"Então, para o que estás olhando, hein?"
+041B|18|"Sinto cheiro de algo... tens peixe! Trouxeste para mim! Ó, como eu adoro um bom peixe."
+041B|19|dar peixe
+041B|20|"Ó, é meu amigo! Trouxeste algo para mim? Não, suponho que não..."
+041B|21|"Por que não me deixas em paz?"
+041B|22|nome
+041B|24|chinelos
+041B|25|sequestro
+041B|26|adeus
+041B|27|"Ora, não me olhes desse jeito. Sou inocente. Nunca me condenaram por nenhum crime..."
+041B|28|@Deixa-me em paz!@
+041B|29|"O que tens com isso? Alguns me chamam de Mulher-Rato, mas fica sabendo que meu verdadeiro nome é Mosh."
+041B|31|Mulher-Rato
+041B|32|"Sim, Mosh..."
+041B|33|"..e estou ligada pelo destino a Columna, a Encantadora Verde! Ela é minha própria irmã."
+041B|34|irmã
+041B|35|"Se ao menos acreditasses em mim, eu te contaria uma história! Já passou... mas não foi esquecida. Não falarei disso agora."
+041B|36|"Digo-te que tenho uma gêmea. Ela é Columna! Contudo, se nos visses juntas, qualquer semelhança teria desaparecido."
+041B|37|"É ela quem possui a juventude e a beleza que eu prezava não faz muito tempo. Mas pergunta se existe amor entre nós, e eu te direi que não."
+041B|38|"Não rias às ocultas de mim! Tenho companhia de sobra -- mais hóspedes em minha casa do que poderias ter na tua."
+041B|39|"Fui uma poderosa encantadora, no meu auge. Antes que me roubassem os poderes por trapaça."
+041B|40|enganada
+041B|41|magia
+041B|42|encantadora
+041B|43|casa
+041B|44|companhia
+041B|45|"Não é um mau lugar para se viver."
+041B|46|@Os esgotos não são maus? Estás louca?@
+041B|47|"Não franzas o cenho para Mosh. Não sabes nada do que dizes. Cada um de nós faz da vida o que pode, seja pelo destino ou pela traição alheia. Por acaso me vês julgando a ti?"
+041B|48|"Cada um de nós faz da vida o que pode, seja pelo destino ou pela traição alheia. Por acaso me vês julgando a ti?"
+041B|49|"Os ratos são meus amigos. Não gostas dos meus companheiros?"
+041B|50|"Bom! Então com o tempo, talvez, possamos aprender a gostar de ti."
+041B|51|"Então não gosto de ti!"
+041B|52|@Afasta-te de mim!@
+041B|53|"Já fui uma jovem bela, e não há tantos anos quanto possas acreditar! Havia um jovem mago que queria minha mão -- "
+041B|54|"Trulacci, cujo filho desventurado agora definha nas profundezas das Montanhas da Liberdade."
+041B|55|"Foi Columna quem o roubou do meu amor, usando suas magias nele. Contudo ela nunca o amou... ele era apenas um brinquedo para ela."
+041B|56|"Mas outra roubou de mim o coração de Trulacci, e nunca a perdoarei por isso!"
+041B|57|outra
+041B|59|"Para onde ele foi? Bah, não sei. Nem, aliás, me importo!"
+041B|60|@Ah, mas vejo que ainda te importas, senhora.@
+041B|61|"Bobagem! Isso já foi há muito tempo, e agora sou uma mulher velha."
+041B|62|"Serei honesta contigo. Meus poderes minguaram até o nada. Não posso te ensinar nenhum feitiço que valha a pena conhecer!"
+041B|63|"Meus feitiços não estão à venda, não para gente da tua laia. Mas não presumas que todos os meus poderes me deixaram, pois alguns ainda restam."
+041B|64|"Não preciso dos outros, quando posso criar meus próprios amigos."
+041B|65|@Vê por ti mesmo!@
+041B|66|@Ai!@
+041B|67|"Enganada, e pela minha própria irmã, acreditarias nisso!"
+041B|68|"Ainda assim não é nada comparado às fraudes maiores que ela pratica. Ela conspira contra a própria Natureza, sabias?"
+041B|69|"Ela possui um Pente Mágico, roubado da Cidade da Beleza. É um objeto encantado que ela usou para parecer jovem e bela."
+041B|70|"Sem ele, ela seria exatamente igual a mim! Não sei onde ela o guarda. Mas tenho certeza de que está num lugar bem escondido."
+041B|71|"Não falarei disso agora, mas basta dizer que aquela que no fundo se parece comigo tomou de mim tudo o que deveria ser meu!"
+041B|72|"Deverias falar com aquela que me fez mal: a Feiticeira Columna, a quem às vezes chamam de Feiticeira Verde."
+041B|73|"Ouve o que ela diz!"
+041B|74|a Feiticeira Verde
+041B|75|"Os rumores dizem que seu nome vem de suas vestes, mas eu sei a verdade. É a própria inveja que ela sente de mim que gerou seu título."
+041B|76|"Então falaste com aquela megera! Dize-me agora -- acreditas em mim, ou nela?"
+041B|77|crer em Mosh
+041B|78|crer em Columna
+041B|79|"Tu não vales nada."
+041B|80|@Vinde, ratos!@
+041B|81|"Agora realmente acreditas em mim... ah, vejo que sim. És verdadeiramente alguém que posso chamar de amigo."
+041B|82|"Sinto cheiro de algo... tens peixe! Ó, como eu adoro um bom peixe."
+041B|83|"Se um dia precisares, vem até mim. Eu te darei tudo o que possuo. Como vês, tenho bom coração."
+041B|84|"E se algum dia tiveres algo que eu possa usar, por favor traze-o. Nada grande. Talvez um pedaço de comida."
+041B|85|"Agradeço-te pelo peixe, pois eu o adoro!"
+041B|86|"Agradeço-te, 
+041B|87|. És deveras gentil. No instante em que te vi, soube que poderia te chamar de amigo."
+041B|88|"E sabe que meus pequeninos também te chamam de amigo, assim como seus primos maiores."
+041B|89|primos maiores
+041B|90|"Sim, meu amigo. Sob o próprio chão que pisas estendem-se muitos túneis sinuosos. São conhecidos como as catacumbas, e as belezas que os chamam de lar são os homens-rato."
+041B|91|"Mas como te reconhecerão como meu amigo? Já sei! Dar-te-ei minha harpa. Se algum dia te encontrares no complexo abaixo, toca-a para eles."
+041B|92|"As doces melodias do meu instrumento os acalmarão, pois em dias mais jovens eu tocava para eles quando se deitavam para dormir. Toma, por favor aceita isto por tua bondade."
+041B|93|@Obrigado por tua ajuda.@
+041B|94|@Passa bem, 
+041C|1|dia
+041C|2|noite
+041C|3|@Olá.@
+041C|4|@Saudações, 
+041C|6|@Estás com sede?@
+041C|7|@Cerveja! Vinho!@
+041C|8|@Bem-vindo!@
+041C|9|@Queres um quarto?@
+041C|11|@Num instante...@
+041C|12|@Trabalho, trabalho, trabalho...@
+041C|13|@Peixe assado!@
+041C|14|@Estou pronta.@
+041C|15|sair do grupo
+041C|16|pertences
+041C|17|"Esta é a Estalagem do Javali Azul, e eu sou a garçonete. Meu nome é Petra."
+041C|18|garçonete
+041C|19|Est. do Javali Azul
+041C|20|"Minha existência não tem mais sentido, 
+041C|21|. Rocco -- meu amor -- está morto, e o Javali Azul destruído."
+041C|22|"Sou apenas um autômato, sem esperança de que qualquer alma que eu possa ter se junte a Rocco no mundo além deste. Não me resta nada."
+041C|23|"Alegro-me em falar contigo de novo, 
+041C|24|. Só queria poder te ajudar mais. Sou meramente um autômato..."
+041C|25|"Ajudar-te é meu único consolo. Como posso servir, 
+041C|27|"Posso te trazer alguma coisa, 
+041C|28|"Não está um belo dia?"
+041C|29|ácido
+041C|30|trocar de corpo
+041C|31|sequestro
+041C|32|quarto
+041C|33|bebida
+041C|34|comida
+041C|35|adeus
+041C|36|"Temos uma ótima seleção de refeições disponíveis para escolheres. Estás com fome, 
+041C|37|"Chama-me se mudares de ideia, 
+041C|39|"Acho que vais gostar da nossa seleção de bebidas, 
+041C|40|. Desejas uma bebida?"
+041C|41|"Talvez mais tarde, então, 
+041C|42|"Ó, isto é horrível! Embora eu seja apenas uma mulher de metal, tenho um coração que sente dor por ti."
+041C|43|"Deverias ir depressa até a Julia -- os Patrulheiros conseguem resolver crimes como este!"
+041C|44|"Farei isso depressa. Tenho deveres a cumprir."
+041C|45|"Como quiseres, 
+041C|46|... Se precisares de mim outra vez, basta pedir."
+041C|47|"Desejas que teus pertences sejam devolvidos a ti?"
+041C|48|"Aqui estão."
+041C|49|"Teus companheiros carregam parte do teu inventário."
+041C|50|"Também tive de deixar 
+041C|51| dos teus itens no chão."
+041C|52|"Tive de deixar 
+041C|53| dos teus itens no chão."
+041C|54|"Então guardarei teu inventário para ti. Procura-me se mudares de ideia."
+041C|55|"Voltaste para buscar teus pertences. Queres eles agora?"
+041C|56|"Então continuarei guardando teu inventário para ti. Procura-me se realmente quiseres que sejam devolvidos."
+041C|57|"O melhor estabelecimento de comida e bebida de toda Moonshade! Dirigido pelo melhor homem de toda Moonshade..."
+041C|58|"Que loucura estás dizendo, Petra?"
+041C|59|"Não é loucura, Rocco. Tenho orgulho de ti..."
+041C|60|"Rocco, o estalajadeiro. Homem melhor não encontrarás."
+041C|62|"Podes achar o Rocco um pouco ríspido, mas ele tem bom coração. Afinal, só ele se interpôs entre Torrissio e mim... Com grande perigo para si mesmo, devo acrescentar."
+041C|63|mudar de assunto
+041C|64|perigo
+041C|66|"Ó, claro! Não quis te entediar..."
+041C|67|"Não podes ter deixado de notar que sou um autômato. Torrissio é meu criador... Maldito seja seu coração negro!"
+041C|68|"Torrissio é um homem que se alimenta da miséria alheia. Ele me criou com o único intuito de ter uma cativa para atormentar pelo resto da vida."
+041C|69|"Mas eu fugi e Rocco me acolheu."
+041C|70|autômato
+041C|71|"Sou um construto mágico. Um corpo animado de metal."
+041C|72|"Contudo posso pensar. Posso raciocinar. E acredito que posso me importar com os outros."
+041C|73|"Se isso significa que tenho uma alma trancada nos confins do meu corpo oco, não sei. Tudo o que sei é que sou muito mais complexa do que os autômatos que Torrissio normalmente faz para os outros Magos."
+041C|74|outros Magos
+041C|75|alma
+041C|76|"Se amas, se tens compaixão pelos outros, se sentes a injustiça do mundo, não se diz que possuis uma alma?"
+041C|77|"Se tenho todas essas coisas, não posso dizer que eu também tenho uma alma?"
+041C|78|"Nisto sou única, pois nenhum dos outros autômatos afirma sentir emoções como eu sinto. Mas não sei por que eu seria diferente."
+041C|79|"A maioria dos Magos não deseja ser perturbada pela presença de outros seres vivos. Por isso procuram Torrissio para que lhes forneça servos e guardas de metal pouco exigentes."
+041C|80|"Contudo, a magia não se originou com Torrissio --"
+041C|81|ele é meramente o mais recente mestre dos feitiços antigos que encontrou em certas ruínas soterradas. Diz-se que autômatos serviam aqueles que habitavam esta terra antigamente."
+041C|82|"Mesmo com toda a sua magia, Torrissio não consegue construir novos autômatos --"
+041C|83|ele pode apenas reanimar os autômatos quebrados que são descobertos nas ruínas."
+041C|84|"Que servos melhores se poderia ter? Autômatos podem existir por séculos sem nenhuma manutenção."
+041C|85|"Nada pedem. Nada esperam. Cumprem a tarefa que lhes foi designada até que sua magia enfim falhe, e então simplesmente param."
+041C|86|"Ó, 
+041C|87|! Não podes imaginar o perigo que há em contrariar a vontade de um Mago!"
+041C|88|"Rocco poderia ser morto facilmente, e feitiços não deixam rastros. Ou poderia ser levado para uma tortura hedionda. Ninguém ficaria sabendo."
+041C|89|"Por isso cuido dele o melhor que posso, assim como ele cuida de mim. Também ajuda que todos acreditem na história que espalhamos."
+041C|90|história
+041C|91|"Rocco fez todos acreditarem que ele e Torrissio chegaram a um acordo para eu trabalhar aqui e fazer propaganda da habilidade de Torrissio."
+041C|92|"Na verdade, meu talento na cozinha faz não pequeno crédito a Torrissio. E ouso dizer que também lhe rende muitos clientes."
+041C|93|"Mas ele ainda é um homem obstinado e cruel que não leva a bem quando se sente enganado. E temo sua vingança, tanto para mim quanto para Rocco."
+041C|94|"Sirvo a Rocco em qualquer função que eu possa... Garçonete, cozinheira, o que quer que precise ser feito. Já fiz todo trabalho que possas imaginar aqui na estalagem. Tudo, desde pintar o teto até impedir Mosh de roubar nosso peixe."
+041C|96|"Posso te trazer alguma coisa?"
+041C|97|"Chamam-na de Mulher-Rato, o que não é uma descrição muito gentil, mas é razoavelmente verdadeira, lamento dizer. Há outros na cidade que podem te contar sobre ela. Ela gosta de peixe, disso eu posso te assegurar."
+041C|98|"Sim, sei o que é ácido, 
+041C|99|. É um líquido corrosivo muito prejudicial à carne humana e à maioria dos metais... Exceto o meu."
+041C|100|"Desejas minha ajuda, 
+041C|101|"Deixa-me ver se te entendi direito. Desejas que eu te acompanhe até um templo antigo."
+041C|102|"Uma vez lá, tomarei tua forma, e tu tomarás a minha, por um breve período de tempo. Hum..."
+041C|103|"Parece intrigante. Descobrirei, nem que seja por um instante, o que é ser verdadeiramente humana."
+041C|104|"Não, devo recusar tua oferta. Embora tenha apreciado tua companhia, preciso voltar aos meus deveres. Manterei o Javali Azul aberto, apesar de qualquer calamidade -- em memória de Rocco."
+041C|105|"Não, devo recusar tua oferta. Embora tenha apreciado tua companhia, preciso voltar a Moonshade. Devo enterrar meu amado Rocco."
+041C|106|"Se assim desejas, então te acompanharei. Talvez o perigo me faça esquecer minha dor."
+041C|107|"Não estás falando sério, 
+041C|108|! Com tantos companheiros, não precisas de mim."
+041C|109|"Acho que estás apenas tentando me animar. Por isso te agradeço, mas nada pode preencher um coração vazio."
+041C|110|"Mas eu não sou muito corajosa, 
+041C|111|! Eu não conseguiria enfrentar os perigos de um lugar desses, mesmo em tua companhia!"
+041C|112|"Se ao menos houvesse um jeito de colocar tua coragem no meu corpo de metal..."
+041C|113|"Ó, estou tão feliz! Eu não sou muito corajosa, 
+041C|114|"Assim que encontrarmos a Câmara de Transferência de Corpos, eu te atenderei."
+041C|115|"Se puderes prometer minha segurança, concordarei em te ajudar."
+041C|116|"Tu me dás tua palavra?"
+041C|117|"Esses templos são terrivelmente antigos. Espero que saibas o que estás fazendo."
+041C|118|"Então lamento, mas não correrei riscos desnecessários."
+041C|119|@Obrigada.@
+041C|120|@Feliz em poder ajudar.@
+041C|121|@Até mais!@
+041C|122|@Adeus...@
+041C|123|@Volta sempre!@
+041D|1|dele
+041D|2|dela
+041D|3|@Com licença...@
+041D|4|@Sim, 
+041D|6|@Mercadorias à venda!@
+041D|7|@Reagentes!@
+041D|8|@Poções! Pergaminhos!@
+041D|9|@Não toques nisso!@
+041D|10|@Por favor, entra.@
+041D|11|@O que farei?@
+041D|12|@Olá, 
+041D|14|"Sim, lembro-me de ti do banquete -- Rotoluncia queria te matar!"
+041D|15|"Bem-vindo à Loja do Boticário. Sou Pothos, o proprietário."
+041D|16|"Sou Pothos, o Boticário desta cidade."
+041D|17|"Se desejares poções, reagentes ou outros ingredientes habituais à prática da magia, vem à minha loja."
+041D|18|Loja do Boticário
+041D|20|banquete
+041D|21|"Tu tens o Musgo de Sangue! Maravilhoso!"
+041D|22|"Em troca do teu serviço, confiarei a ti a informação que te permitirá falar com Erstam.
+041D|23|"Estou esperando o Musgo de Sangue, 
+041D|25|"Procurando comprar algo, 
+041D|27|"O que posso fazer por ti?"
+041D|28|sobre Erstam
+041D|29|comprar
+041D|30|vinho estranho
+041D|31|chinelos
+041D|32|aparato
+041D|33|mão ensanguentada
+041D|34|Coração de Pedra
+041D|35|segredo
+041D|36|sequestro
+041D|37|adeus
+041D|38|"Não seria prudente te contar muito. Apenas te informarei como chegar às docas, como chamar teu transporte e a senha necessária."
+041D|39|mudar de assunto
+041D|40|senha
+041D|41|chamar transporte
+041D|42|chegar às docas
+041D|43|"Teu amigo foi levado por meios mágicos? É inacreditável. És novo nesta cidade..."
+041D|44|"Julia dos Patrulheiros talvez possa te ajudar, mas duvido. Este assunto envolve magia, e ela é apenas uma Mundana."
+041D|45|"Aconselho-te a falar com Fedabiblio -- ele pode te orientar bem. E ele tem contatos em lugares altos."
+041D|46|"Peço desculpas por interromper a festa, 
+041D|47|. Normalmente, eu não teria estado lá. Mas eu estava numa incumbência especial para o Lorde Mago."
+041D|48|incumbência
+041D|49|Não teria ido lá?
+041D|50|"Embora seja verdade que sou um Mago, não sou um Adepto. E Filbercio convida apenas Adeptos aos seus banquetes, via de regra."
+041D|51|Adepto
+041D|55|Liberdade
+041D|53|"Filbercio é o Lorde Mago! E farás bem em não te esquecer disso enquanto estiveres em Moonshade."
+041D|54|"Filbercio é um homem de grandes paixões. As Montanhas da Liberdade são um argumento poderoso contra contrariá-lo de qualquer forma."
+041D|56|"O nome foi dado em tom de escárnio, tenho certeza. Pois as Montanhas da Liberdade são uma prisão, 
+041D|57|. Uma prisão destinada a manter Mago e Mundano igualmente cativos."
+041D|58|"Dizem que se fores sentenciado àquele terrível poço de pedra, e conseguires abrir caminho de volta ao mundo exterior, então estarás livre. Ninguém te caçará pelos crimes cometidos antes de tua encarceração..."
+041D|59|"O único problema é que ninguém jamais escapou. E Filbercio reina incontestado."
+041D|60|incontestado
+041D|61|poço de pedra
+041D|62|"As Montanhas da Liberdade são uma mina que foi fechada há muito tempo, quando a qualidade do minério se tornou sem lucro para se extrair do coração da montanha."
+041D|63|"Filbercio bolou um novo uso para ela, e a transformou numa prisão. Agora seu valor não está no que se tira da mina, mas no que se coloca dentro dela."
+041D|64|"Há pouco crime verdadeiro aqui, 
+041D|65|"A maioria dos infratores que se encontram nos confins da Liberdade está lá porque irritou Filbercio de alguma maneira."
+041D|66|"A própria existência da Liberdade silencia a maioria dos detratores do Lorde Mago."
+041D|67|"Há diferentes níveis de competência na magia, 
+041D|68|. Tudo se baseia em que nível de feitiços consegues conjurar."
+041D|69|"Eu mesmo só consigo dominar o terceiro nível de feitiços. Um Adepto consegue dominar o nono nível de feitiços."
+041D|70|"Somente um Adepto pode se tornar Lorde Mago, ou ter assento no Conselho dos Magos. Então ganho a vida vendendo reagentes aos Adeptos."
+041D|71|"Com essas tempestades, tive pouco comércio com o continente, por isso estou quase sem a maioria dos reagentes. Filbercio queria que eu colhesse um pouco de Musgo de Sangue para ele."
+041D|72|"Eu tentei. Mas essas tempestades trouxeram monstros ferozes para aquela área... E não sou nenhum Adepto para lidar com eles."
+041D|73|"Filbercio ameaçou me jogar nas Montanhas da Liberdade se eu não obtiver o Musgo de Sangue! Eu trocaria meu segredo mais precioso para conseguir encontrar Musgo de Sangue!"
+041D|74|"Reconsideraste minha oferta?"
+041D|75|"És meu salvador! Aguardarei teu retorno ansiosamente."
+041D|76|"Meu destino está selado!"
+041D|77|@Estou perdido!@
+041D|78|"Tu sabes?!"
+041D|79|"É verdade. Sou filho de Erstam... Razão pela qual ainda continuo negociando com ele, mesmo sendo proibido. Se o Conselho soubesse, eu certamente seria exilado."
+041D|80|"Já que sabes, farei contigo um acordo. Se fores aos pântanos ao sul daqui e me trouxeres um pouco de Musgo de Sangue, eu te direi como contatar meu pai."
+041D|81|"Então não tenho nada para barganhar. Certamente terminarei minha vida nas Montanhas da Liberdade agora!"
+041D|82|"Como Filbercio, Rotoluncia tem uma vontade de aço e um temperamento fogoso."
+041D|83|"Ela está convencida de que alguma força externa é responsável por essas tempestades abomináveis."
+041D|84|"Pergunto-me... talvez Rotoluncia possa ter tido algo a ver com o fim de teu companheiro?"
+041D|85|"Se desejares visitá-la, ela mora numa mansão no canto nordeste da cidade."
+041D|86|"Ela te odeia porque pensa que estás escondendo conhecimento dela. Não é nada pessoal, 
+041D|87|tempestades
+041D|88|força
+041D|89|"Ora, certamente, 
+041D|91|"Bem, para ser preciso, devo dizer que ela suspeita de um visitante recente -- um Mago chamado Batlin."
+041D|92|"Reconheço que ele passou por aqui fazendo todo tipo de pergunta e importunando as pessoas para venderem seus Dentes da Serpente. Mas não vejo como ela pensa que ele tenha algo a ver com as tempestades."
+041D|93|"E receio que ela pense que todos os forasteiros estão mancomunados com Batlin. É claro que não ajudou em nada ele ter aquele Demônio, também..."
+041D|94|Demônio
+041D|95|Dentes da Serpente
+041D|96|perguntas
+041D|98|"Homenzinho gordo... Barba e bigode pequenos... Carranca zangada. Tenho certeza de que te lembrarás dele se já o conheceste."
+041D|99|"Não era uma pessoa particularmente agradável, pelo que me lembro. Parecia qualquer outro Adepto -- acostumado a fazer sua vontade, e furioso quando contrariado. Lidei com ele o menos possível."
+041D|100|"Batlin parecia muito interessado em aprender mais sobre a história do povo antigo desta terra -- aqueles que chamamos de Ofidianos."
+041D|101|"Como estou longe dos meus dias de noviço, não me lembro de tudo que o Magister nos ensinou. Não me interessava muito então, nem agora. Mandei-o a Fedabiblio."
+041D|103|Ofidianos
+041D|104|"Como te disse, não me lembro de muita história. Tudo o que sei é que os antigos parecem ter adorado serpentes. Se desejares saber mais, pergunta a Fedabiblio. Ele é muito erudito no assunto."
+041D|105|"Fedabiblio cuida da biblioteca aqui em Moonshade. Toda informação, seja de natureza histórica ou mágica, acaba chegando às mãos dele."
+041D|106|"Ele também é o mestre dos noviços, então tenho certeza de que poderá te ajudar com quaisquer perguntas que tenhas."
+041D|107|"É uma tradição, 
+041D|108|, roubar algum pequeno item de meu pai para provar que és um Mago digno. Nunca é nada de valor, então não disse nada até agora."
+041D|109|"Um item particularmente favorito para furtar é um Dente da Serpente da coleção de meu pai. Pelo que sei, são inúteis. Mas Batlin certamente queria comprá-los."
+041D|110|"Ninguém quis vender... Quem sabe, talvez ele esperasse fazer algum tipo de acordo com meu pai por eles."
+041D|111|, roubar algum pequeno item do Mago Louco para provar que és um Mago digno."
+041D|112|"Um item particularmente favorito para furtar é um Dente da Serpente da coleção do Mago Louco. Pelo que sei, são inúteis. Mas Batlin certamente queria comprá-los."
+041D|113|"Ninguém quis vender... Quem sabe, talvez ele esperasse fazer algum tipo de acordo com o Mago Louco por eles."
+041D|114|"Sim! Batlin tinha um Demônio andando atrás de seus calcanhares, tão manso quanto possas imaginar. Cumpria suas ordens sem uma palavra... Grande, imensa e feia criatura vermelha."
+041D|115|"É bem o tipo de coisa para chamar a atenção de Rotoluncia... Ela está muito interessada em aprender a domar um Demônio para ser seu servo pessoal. Ficou bem irritada porque Batlin não lhe contou como fizera."
+041D|116|"Mas tenho certeza de que Filbercio deu um suspiro de alívio quando Batlin se recusou a contar a ela. Todos sabem que Rotoluncia adoraria dar Filbercio de comer a um Demônio, em pedacinhos."
+041D|117|"Definitivamente nascidas da magia, sem dúvida alguma. Qualquer um pego lá fora durante uma delas corre o risco de ser teletransportado para o esquecimento."
+041D|118|"Gustacio tem trabalhado para encontrar uma maneira de deter as tempestades. Mas até agora, não teve sorte. Talvez agora que Mortegro o está ajudando, eles encontrem a resposta..."
+041D|119|"Certamente espero que sim. Moonshade está isolada até que o façam."
+041D|122|"Gustacio é um Adepto que se especializa em trabalhar com o clima... o poder da natureza, e tudo isso."
+041D|123|"Gustacio disse algo sobre precisar aprender o máximo possível sobre as tempestades. Chegou a balbuciar algo sobre aprender a ver as cores... Ao menos soou como balbucio para mim."
+041D|124|"Mortegro é um Adepto que se especializa em falar com os mortos. Ele não os obriga a servir nem nada, apenas conversa com eles."
+041D|125|"Por que Gustacio quer a ajuda de Mortegro, jamais saberei. A menos que os mortos sejam responsáveis pelas tempestades, ou algo assim."
+041D|126|"Vendo tudo de que precisarias para conjurar feitiços ou fazer magia..."
+041D|127|"Infelizmente, tenho um estoque muito limitado da maioria das coisas no momento."
+041D|128|"Ó -- esqueceste? Que constrangedor..."
+041D|129|"Não é interessante que o Musgo de Sangue seja tão potente, já que está ligado ao fluido da vida? Sangue... Mas estou tagarelando..."
+041D|130|"Erstam não te dirá uma palavra a menos que pronuncies a senha que te dou. Este será o sinal de que eu te enviei."
+041D|131|"A senha é @Iskatradeeth@."
+041D|132|"Deves ir às docas ao norte das Montanhas da Liberdade. Meu pai treinou uma criatura marinha para vir sob comando. Ela te levará até Erstam -- não temas. Mas lembra-te de não deixar nenhuma de tuas posses sobre ela, pois uma vez que ela parta não poderás chamá-la de volta."
+041D|133|"Para chamar a criatura, vai às docas. Lá, encontrarás um sino de navio."
+041D|134|"Depois que tocares o sino e entoares o mantra, teu transporte chegará. Ele só pode te levar à ilha de meu pai... a nenhum outro lugar."
+041D|135|mantra
+041D|136|"Nossa, como és impaciente! Eu estava prestes a te contar..."
+041D|138|"Para aprender seu significado, traduze-o da língua da Magia."
+041D|139|"Ai de nós -- como frequentemente ocorre, não é necessário entender o poder para usá-lo."
+041D|140|@Aprendi bem nos dias do Falso Profeta...@
+041D|142| aprendeu bem as lições 
+041D|143| nos dias do Falso Profeta.@
+041D|144|"Quem?"
+041D|145|@Deixa para lá...@
+041D|146|"Não, não, não -- deverias saber da senha primeiro! Precisas dela acima de tudo, pois Erstam não falará contigo sem ela!"
+041D|147|"Do que precisas?"
+041D|148|Itens Mágicos
+041D|149|Reagentes
+041D|150|Poções
+041D|151|"Que poção desejas comprar?"
+041D|152|"Que reagentes desejas comprar?"
+041D|153|"Que itens mágicos gostarias de comprar?"
+041D|154|"Isso só pode ser vinho de Moonshade, 
+041D|155|. Os Patrulheiros o fazem bem aqui na cidade, com uma prensa de vinho mágica -- naturalmente."
+041D|156|prensa mágica
+041D|157|Patrulheiros
+041D|158|"Os Patrulheiros são nominalmente os guardas da cidade. Eles lidam com quaisquer ameaças físicas que não mereçam incomodar um Mago. A comandante deles é uma mulher chamada Julia."
+041D|160|"Julia é uma mulher bastante intimidadora. Parece sempre estar procurando teu desejo secreto de causar problemas, se entendes o que quero dizer."
+041D|161|"Ela é bastante competente, mas não muito calorosa. Já a vi até repelir os avanços do Lorde Mago... Uma mulher formidável, de fato."
+041D|162|"A prensa de vinho mágica é outra peça do legado de meu pai, 
+041D|163|. Ele sempre gostou de bom vinho, mas odiava o trabalho necessário para fazê-lo. Então criou a prensa de vinho."
+041D|164|"A prensa de vinho mágica é outra peça do legado de Erstam, 
+041D|165|. Ele sempre gostou de bom vinho, mas odiava o trabalho necessário para fazê-lo. Então criou a prensa de vinho."
+041D|167|"Erstam foi o mentor da maioria dos Adeptos. Era um mestre duro, segundo dizem."
+041D|168|"A história popular é que Erstam nunca admitia que qualquer de seus alunos estivesse pronto para ser chamado de Adepto por mérito próprio. Aparentemente, ele queria trabalho gratuito pelo maior tempo que pudesse."
+041D|169|"Cada um se rebelou contra ele, até que ele ficou furioso e se retirou para sua pequena ilha -- renunciando a qualquer companhia além da de seus assistentes."
+041D|170|"Hum. Não acho que pertençam a um Mago, 
+041D|171|. A maioria dos Magos prefere algo um pouco mais... impressionante."
+041D|172|"Estes parecem mais algo que um Mundano usaria. Poderias verificar com Bucia lá no Cantão Capessii."
+041D|173|Cantão Capessii
+041D|175|"Se alguma pessoa pudesse ser considerada o coração de Moonshade, eu teria dificuldade em dizer se é Bucia ou Rocco."
+041D|176|"Bucia faz negócios tanto com Mago quanto com Mundano, então geralmente tem sua cota completa das fofocas mais recentes da cidade -- que ela junta como um navio junta cracas."
+041D|178|"Rocco é o proprietário da Estalagem do Javali Azul. A maioria das pessoas da cidade -- Mago e Mundano igualmente -- come lá."
+041D|179|"Rocco colhe fofocas daqueles bêbados demais para se importar com o que se diz a quem. Assim, entre Bucia e Rocco, eles ouvem tudo o que se passa em Moonshade."
+041D|180|Cantão Capessi
+041D|181|"Nome estranho, não é? Na verdade é a loja de Flindo, mas ele vive tão ausente que Bucia a administra."
+041D|183|"Flindo viaja com frequência para o continente e de volta para comprar mercadorias para a loja -- o que é outra razão para Bucia ser uma boa fonte de informações. Ela ouve o que Flindo descobre em suas viagens."
+041D|184|"É equipamento de um Mago. Mas não reconheço o estilo."
+041D|185|"Cada Mago prefere algo diferente dos outros. Este não é um com que eu esteja familiarizado, mas não sou tão bem relacionado assim."
+041D|186|"Deverias perguntar ao Mestre Ducio. Ou, melhor ainda, a Topo -- se desejares uma resposta."
+041D|189|"Ducio é um Mestre Artesão. Seu trabalho é incrivelmente bom -- quando ele faz algum trabalho."
+041D|190|"Na maior parte do tempo ele deixa o trabalho para seu aprendiz. Mas sei com certeza que ele faz todo o aparato de laboratório para os Adeptos. Ele deveria saber te dizer a quem pertence esta peça... se estiver acordado, isto é!"
+041D|191|"Topo é o pobre rapaz que Mestre Ducio tomou como aprendiz. É ele quem faz todo o trabalho na oficina."
+041D|192|"Apesar da preguiça de Ducio, Topo parece ter bastante talento e futuro. Na verdade, todos em Moonshade aprenderam a procurar Topo se precisarem de algo..."
+041D|193|"O serviço é mais rápido e muito mais amigável."
+041D|194|"Argh! Por favor, guarda isso!"
+041D|195|"Não preciso olhar mais para poder te dizer que é o produto maldito dos experimentos de meu pai! Admira que o chamem de Mago Louco?!"
+041D|196|"Não preciso olhar mais para poder te dizer que é o produto maldito dos experimentos de Erstam! Admira que o chamem de Mago Louco?!"
+041D|197|Mago Louco
+041D|198|experimentos
+041D|199|"Meu pai busca encontrar o segredo para criar vida. Suponho que seja sua tentativa de imortalidade -- Até feitiços sucumbem aos estragos do tempo no fim."
+041D|200|"Infelizmente, a busca de Erstam pelo conhecimento tem custado o sacrifício de seus assistentes. Vasel tem driblado o inevitável por muito mais tempo do que eu esperava..."
+041D|201|"Erstam busca encontrar o segredo para criar vida. Suponho que seja sua tentativa de imortalidade -- Até feitiços sucumbem aos estragos do tempo no fim."
+041D|203|"Vasel é o mais recente assistente de meu pai. É um corcunda sorridente a quem eu não dera crédito por muita inteligência. Mas parece ser mais astuto do que até meu pai previa."
+041D|204|"Vasel é o mais recente assistente de Erstam. É um corcunda sorridente a quem eu não dera crédito por muita inteligência. Mas parece ser mais astuto do que até Erstam previa."
+041D|205|"Como mais chamarias um homem que corta seus assistentes em pedaços para seus experimentos?!"
+041D|206|"Essa é outra razão pela qual ele vive apartado dos outros Magos. Ele nunca se curvará aos Preceitos deles... E duvido que qualquer dos Adeptos de Moonshade pudesse esperar fazê-los cumprir de todo modo!"
+041D|207|"Como conseguiste isso?!"
+041D|208|"Não! Não perguntei isso! Não quero saber!"
+041D|209|"Sabes que a posse dessa pedra é proibida? Sabes quanto certos Adeptos pagariam pelo reagente que essa pedra produz?"
+041D|210|reagente
+041D|211|proibido
+041D|212|"A exposição prolongada ao Coração de Pedra causa insanidade, 
+041D|213|. E ter o tipo de poder que o reagente gera nas mãos de um louco é impensável!"
+041D|214|"É claro que, como boticário, eu poderia comprá-la de ti... E encontrar um ou dois compradores com permissão para possuí-la."
+041D|215|"Eu poderia te fazer uma boa oferta... Digamos, 120 guilders. Queres vendê-la?"
+041D|216|"Maravilhoso! Isto será muito menos problema para ti..."
+041D|217|"Não contarei a ninguém que tens o Coração de Pedra, 
+041D|218|. Mas deverias ser igualmente discreto."
+041D|219|"Ela produz Cria de Sangue quando misturada com uma quantidade de sangue... Bem, estou me adiantando."
+041D|220|"Se tiveres um dispositivo ritual de sangria -- que tecnicamente também é proibido -- deves encher um pequeno recipiente com sangue."
+041D|221|"Depois deves usar o sangue no Coração de Pedra. Isso produz a Cria de Sangue de que precisarás para feitiços da morte. Deves ter muito cuidado. É muito poderosa."
+041D|222|@Bela loja.@
+041D|223|@Volta sempre!@
+041D|224|@Até mais...@
+041D|225|@Cuida-te!@
+041E|1|dele
+041E|2|dela
+041E|3|@Petra, traze vinho!@
+041E|4|@Num instante...@
+041E|5|@Estes são tempos difíceis...@
+041E|6|@Quartos para alugar!@
+041E|7|@Aceitas uma bebida?@
+041E|8|@Com fome?@
+041E|9|@Senta-te...@
+041E|10|@Poderia falar contigo?@
+041E|11|@Certamente, 
+041E|13|"Bem-vindo à Estalagem do Javali Azul. Sou o estalajadeiro. Meu nome é Rocco."
+041E|14|"Acho que ainda não nos conhecemos. Sou Rocco, o estalajadeiro do Javali Azul."
+041E|15|"É bom ter mais visitantes de novo. Estávamos desesperados, com essas tempestades e tudo mais."
+041E|16|"Tão bom te ver novamente, 
+041E|17|. Sempre bom ter visitantes."
+041E|18|visitantes
+041E|19|Javali Azul
+041E|20|quarto
+041E|21|bebida
+041E|22|comida
+041E|23|garrafa marrom
+041E|24|chinelos
+041E|25|sequestro
+041E|26|adeus
+041E|27|"Não posso dizer que esteja surpreso, 
+041E|28|. Tua vinda perturbou enormemente os Magos."
+041E|29|"Agora há muitos suspeitos -- Torrissio certamente é astuto, e Mortegro tem interesses estranhos -- mas ambos sabemos quem deve ser teu inimigo..."
+041E|30|"É aquela bruxa, Rotoluncia! Todos sabem que ela trabalha contra ti."
+041E|31|"Talvez 
+041E|32| devesse ir até a Julia, querido. Os Patrulheiros precisam investigar este crime."
+041E|33|"Nada disso -- ela só vai tentar extorquir dinheiro 
+041E|34|. A Julia é uma ladra..."
+041E|35|"Se eu fosse tu, 
+041E|36|, pensaria em sair da cidade. Rotoluncia não é uma inimiga com quem um Mundano possa lidar!"
+041E|37|"Nome interessante, não é?"
+041E|38|@Já ouvi esse nome antes.@
+041E|39|@Parece exatamente com o de Britannia!@
+041E|40|"Tudo é possível, suponho. Herdei esta estalagem de meus pais, e eles dos pais deles. É um nome antigo... talvez da época da travessia."
+041E|41|travessia
+041E|42|"Faz muito tempo desde que ouvi a história completa. Deixa-me ver se me lembro de algo... Em grande parte tinha algo a ver com um rei usurpador e os Magos. Mas para minha gente, era simplesmente por dinheiro, eu acho."
+041E|43|dinheiro
+041E|44|Magos
+041E|45|rei usurpador
+041E|46|"Lá nas terras antigas, um homem tirânico chamado... Brattish, ou Brutish, ou algo assim, usurpou o trono. Seu governo era duro e injusto, então muita gente fugiu pelos mares para esta terra."
+041E|47|@Parece que ele está falando de Lord British!@
+041E|48|esta terra
+041E|49|terras antigas
+041E|50|"Deixa-me pensar um momento. Sou péssimo com nomes assim... Aha! Lembrei! As terras antigas eram conhecidas como Sosaria."
+041E|51|"Bem, quando o povo chegou aqui, pensaram em batizar a terra com o nome de seu antigo lar... ah, um momento... New Sosaria. Mas então encontraram as ruínas espalhadas por toda parte, com todas aquelas cobras esculpidas nelas, então a maioria das pessoas chama isto de The Serpent Isle. Embora alguns ainda se refiram a ela pelo seu nome próprio, New Sosaria."
+041E|52|cobras
+041E|53|ruínas
+041E|54|"Bem, as ruínas ficam no continente de qualquer forma. Vi as dos arredores de Monitor quando era apenas um rapaz. Não há nada de especial nelas, meros montes de pedra velha de colonos muito anteriores aos novos sosarianos."
+041E|55|"Ou este lugar tinha muito mais cobras quando aquele povo vivia aqui, ou eles as adoravam, ou algo assim. Há cobras entalhadas por toda parte naquelas ruínas. Acho que nem os Magos sabem o que significam."
+041E|56|"Pelo que me lembro, a maioria das pessoas que fugiram do usurpador eram Magos. Não acho que algum deles ainda esteja vivo, mas nunca se sabe. Talvez o Mago Louco seja tão velho assim, quem sabe? Certamente não o atual Lorde Mago."
+041E|57|Lorde Mago
+041E|58|Mago Louco
+041E|59|"O Mago Louco é um velho doido que mora numa ilha não muito longe daqui. Acha que consegue criar vida... Pelo que ouvi dizer, ele já morou aqui em Moonshade -- era mestre ou algo assim, até enlouquecer."
+041E|60|"Filbercio é o Lorde Mago mais recente, 
+041E|61|. É um homem de paixões curiosas. Não é o que esperarias da maioria dos Magos."
+041E|62|paixões
+041E|63|"Direi apenas que estou muito feliz por minha Petra ser de metal. Só isso pode mantê-la a salvo do olhar cobiçoso dele."
+041E|64|"Sim, puro dinheiro. As pessoas que vieram para cá eram filhos e filhas menores que nunca poderiam esperar herdar nada. Vieram esperando começar seus próprios negócios, como o Javali Azul. Foi batizado em homenagem à estalagem do meu tataravô."
+041E|65|"É claro que não há muito movimento agora devido às terríveis tempestades. Mas em tempos melhores nossos quartos estão sempre cheios. Estavas interessado em alguém em particular?"
+041E|66|nada mais
+041E|67|a erudita Gwenno
+041E|68|o sábio Batlin
+041E|69|"Tal sujeito passou por aqui, talvez há dois meses."
+041E|70|@Foi há três meses, Rocco.@
+041E|71|"Sim, ela tem razão... foi há três meses."
+041E|72|"Houve algum tipo de escândalo, pelo que me lembro. Dizia-se que esse Batlin roubou um artefato antigo qualquer. Ele fugiu de navio -- talvez o Capitão Hawk possa te contar mais."
+041E|73|"Tu a conheces! Ela e eu somos os amigos mais próximos. Ela ficou hospedada aqui por muitas semanas."
+041E|74|@Gwenno é a esposa desaparecida do meu amigo.@
+041E|75|@O quão bem conheces Gwenno?@
+041E|76|"Juro que sou inocente! Éramos apenas amigos, 
+041E|78|mudar de assunto
+041E|79|Há quanto tempo?
+041E|80|Por que veio?
+041E|81|Para onde foi?
+041E|82|"Quando ela terminou de estudar todo o material disponível aqui, decidiu ir para a Ilha dos Monges ler os pergaminhos guardados lá."
+041E|83|Ilha dos Monges
+041E|84|"Os Monges de Xenka vivem ao norte daqui numa ilha florestada. Costumam ficar isolados, estudando as profecias de místicos mortos há muito tempo. Mas não podes ir até lá, pois não há marinheiro louco o bastante para fazer a viagem. As tempestades mágicas destruíram todos os barcos nesta costa, salvo o de Hawk -- e ele não vai navegar."
+041E|85|"A boa dama disse que era sua tarefa estudar todas as culturas e crenças que havia nas Serpent Isles. Planejava escrever um relatório, e disse que suas descobertas assombrariam seus conterrâneos."
+041E|86|"Faz muito tempo desde que vimos Gwenno pela última vez. Muitos meses."
+041E|87|@Oito meses, querido Rocco.@
+041E|88|"Lamento não ter sido mais útil..."
+041E|89|"Não servimos nada pretensioso, mas enche a barriga e aquece a alma."
+041E|90|"Petra é uma cozinheira surpreendentemente boa, considerando que é um autômato."
+041E|92|autômato
+041E|93|"Volta quando estivermos abertos!"
+041E|94|"Temos muitos deles por aqui -- criações mágicas, resgatadas das ruínas da Serpente e restauradas ao serviço por nossos Magos. Mas Petra é única, sendo um experimento de Torrissio, o Astuto. Enquanto todos os outros são meras máquinas, minha Petra é uma pessoa calorosa e afetuosa."
+041E|95|"Não menciones esse nome de novo, Rocco! Por que atrair mais problemas do que já temos?"
+041E|96|"Ela não gosta muito de Torrissio -- considerando que ele a criou por motivos vis e exploradores. Mas Petra fugiu, e agora eu cuido dela."
+041E|98|"Torrissio é chamado de Astuto por um bom motivo. Ele se encontra às escondidas com as esposas dos outros. E sente grande prazer em ferir as pessoas, mas nunca o bastante para chamar a atenção do Conselho... Torrissio não é um homem bom."
+041E|99|"Ela é minha garçonete, além de ser uma ótima cozinheira -- o que, considerando que não pode comer nem sentir gosto, é bastante incrível."
+041E|100|"Servimos apenas as melhores bebidas."
+041E|101|"Vem falar comigo quando estivermos abertos!"
+041E|102|"Não temos nada luxuoso -- apenas quartos limpos, e mantemos os arruaceiros do lado de fora."
+041E|103|"Mas pareces ser uma pessoa respeitável."
+041E|104|"O custo é de 12 guilders por pessoa. Gostarias de um quarto para a noite?"
+041E|105|"Aqui está tua chave."
+041E|106|"É o quarto do canto noroeste."
+041E|107|@Mas Avatar, nós não temos os guilders!@
+041E|108|"Então não podes ficar na estalagem. Nestes tempos difíceis, não posso me dar ao luxo de abrigar a ti e teus companheiros de graça."
+041E|109|"Não tens guilders suficientes para meus quartos."
+041E|110|"Outra hora, talvez."
+041E|111|"De fato reconheço a descrição. Tais garrafas são usadas para conter aquela bebida imunda que os marinheiros de Fawn preferem. Não suporto essa lavagem, nem nenhum dos meus clientes. É por isso que não a mantenho no estoque."
+041E|112|@Talvez devêssemos investigar esse lugar chamado Fawn.@
+041E|113|"Boa sorte para ti! Sem nenhum navio zarpando, não há como ir a Fawn partindo daqui."
+041E|115|"Fica em algum lugar na parte oeste do continente. Nunca estive lá. Embora tenha ouvido dizer que é uma cidade construída sobre grandes píeres dentro da água."
+041E|116|"Parece perigoso para mim..."
+041E|117|"Isso é porque não sabes nadar, Petra."
+041E|119|"Ele parecia pálido como um cadáver, 
+041E|120|. Balbuciou algo sobre um Cavaleiro da Morte e saiu correndo como se suas calças estivessem pegando fogo. Parece que se meteu em apuros de novo."
+041E|121|"De novo?! Quando é que Stefano não está em apuros?"
+041E|122|Cavaleiro da Morte
+041E|123|"Agradeceria se não repetisses isso aqui dentro. Como diz Petra, não adianta atrair problemas..."
+041E|124|"Eu sabia que estavas aprendendo, Rocco."
+041E|125|"Ora, deixa disso!"
+041E|126|"Uns dizem que é um Demônio invocado para caçar o infeliz. Outros dizem que é um autômato feito para matar. Não sei, nem desejo perguntar!"
+041E|127|"Não são nada que eu usaria, e os pés de metal de Petra nunca sentem frio... ao menos não que ela note."
+041E|128|"Eu saberia que está frio, querido Rocco, mas não me incomodaria."
+041E|129|"Vês só?"
+041E|130|"Mas poderias perguntar a Bucia. Talvez ela venda algo parecido."
+041E|131|"Boa ideia, Petra!"
+041E|133|"Bucia é a proprietária do Cantão Capessi no bazar. Ela é a única fornecedora de provisões de Moonshade."
+041E|134|"E sua maior fofoqueira também!"
+041E|135|"Petra, francamente!"
+041E|136|"Bucia talvez possa te dizer se vende algo parecido com eles. E quem os comprou."
+041E|137|@Passa bem@
+041E|138|@Volta sempre!@
+041F|1|@A bruxa está morta!@
+041F|2|"Com meu último suspiro, lanço a Maldição da Bruxa Vermelha sobre ti!"
+041F|3|"Arrgh..."
+041F|4|@Escuta, bruxa!@
+041F|5|@Cretino!@
+041F|6|"Então, vieste resgatar teu amigo? Bem, terás de me matar primeiro -- tenho a única chave da cela dele!"
+041F|7|"Ou vais me contar o segredo que desejo, a chave para controlar Demônios!!!"
+041F|8|@Mas eu nada sei sobre Demônios...@
+041F|9|@Mas nós nada sabemos sobre gárgulas... digo, Demônios.@
+041F|10|"Então morrerás, mentiroso."
+041F|11|@Matai o Avatar!@
+041F|12|"Estou cansada de brincar contigo, 
+041F|13|. Deves me dar teus segredos ou me matar -- tenho a única chave desta câmara!"
+041F|14|"Esta é tua última chance -- vais me contar o segredo que desejo, a chave para controlar Demônios!!!"
+041F|15|"Não viverás para te arrepender disto. Abre tua mente para mim!"
+041F|16|@Minha cabeça!@
+041F|17|@Ugh...@
+041F|18|"Então morrerás com teu segredo, Avatar..."
+041F|19|@Morre, tolo!@
+041F|20|@Surpreso, Avatar?@
+041F|21|"Falo contigo do além-túmulo. Eu terei vingança!"
+041F|22|"Saudações, Forasteiro de Outra Terra. Mais uma vez, falo contigo por meio de um pergaminho mágico."
+041F|23|"Se estás procurando teu companheiro, 
+041F|24|, não procures mais -- eu o sequestrei."
+041F|25|"Já que não me dás teus segredos, eu os obterei dele!"
+041F|26|"Adeus, 
+041F|28|"Saudações, Forasteiro de Outra Terra. Falo contigo por meio deste pergaminho mágico -- não há necessidade de temer."
+041F|29|"Temer? Ora, o Avatar não teme magia."
+041F|30|"Mas todos os bárbaros temem a feitiçaria."
+041F|31|"Quieto, 
+041F|32|. Aquela bruxa consegue te ouvir através desse pergaminho!"
+041F|33|"Quem disse isso! A morte se aproxima para aqueles que provocam Rotoluncia, a Bruxa Vermelha."
+041F|34|adeus
+041F|35|sem medo
+041F|36|Conselho
+041F|37|magia
+041F|38|"Sou a feiticeira mais poderosa desta cidade, e poderia te ensinar muitas coisas -- se não fosses um mero Mundano."
+041F|39|"Mas o Avatar não é um Mundano..."
+041F|40|"O que é isso que eles dizem?"
+041F|41|"Tu falas demais, 
+041F|43|"Tu não és um mago, ou já teria detectado teus poderes até agora."
+041F|44|"Ou... talvez ocultes tuas habilidades dos meus sentidos? Muito interessante..."
+041F|45|"Então meu servo te contou que tenho assento no Conselho dos Magos? Talvez eu o desmonte para corrigir uma língua solta..."
+041F|46|"De fato, sou uma dos Três que governam esta cidade, junto de Gustacio, o Decrépito, e aquele libertino de vontade fraca, Filbercio."
+041F|47|"Tu me surpreendes. A maioria dos Mundanos se assusta com a própria ideia de feitiçaria."
+041F|48|Mundanos
+041F|49|"De fato, és de uma terra distante se não conheces um termo tão comum."
+041F|50|"O mundo é dividido em dois tipos de Homens -- aqueles que sabem lidar com magias, e meros mortais comuns."
+041F|51|e companheiro
+041F|52|s
+041F|54|"Pessoas comuns como tu 
+041F|55|são conhecidas como Mundanos."
+041F|56|"Não tão depressa! Deves saber que me encontrei com teu aliado, o sábio gordo e repugnante chamado Batlin..."
+041F|57|"Ele viajava com um Demônio chamado Palos. Onde Batlin conseguiu tal poder? Se eu tivesse esse poder, poderia governar Serpent Isle!"
+041F|58|"Revela-me o segredo de controlar o povo demoníaco, e te recompensarei com poder além da tua compreensão."
+041F|59|"Então abre tua mente para mim, e deixa-me extrair o conhecimento que tanto cobiço!"
+041F|60|@Não, meu amigo. Não deves...!@
+041F|61|"Teus amigos devem aprender a não interferir nos interesses de magos. Que aprendam agora!!!"
+041F|62|"Entrarei em contato contigo novamente, quando talvez estejas mais receptivo às minhas ofertas. Adeus."
+041F|63|"O quê! O que está acontecendo..."
+041F|66|@Para onde ele foi!@
+041F|67|@Um pergaminho...@
+041F|68|@Olha! Um pergaminho!@
+041F|69|@Um pergaminho!@
+041F|70|@Tens um pergaminho!@
+041F|71|@Vê o que eu tenho!@
+0420|1|dia
+0420|2|noite
+0420|3|@Com licença...@
+0420|4|@Sim 
+0420|6|"Permite-me apresentar-me. Sou Topo, o Artesão, aprendiz de Mestre Ducio."
+0420|7|"Sou um homem de sorte por servir a um artífice tão talentoso."
+0420|8|@Ele é um bom rapaz.@
+0420|9|"Algum dia espero ser tão rico e preguiçoso quanto meu mestre!"
+0420|10|"Ele passa o tempo todo dormindo ou na estalagem, exceto quando vem aqui me enlouquecer com suas cobranças."
+0420|12|Artesão
+0420|13|"Mais uma vez, bem-vindo! Posso te ajudar hoje?"
+0420|14|@Não sejas tão prolixo.@
+0420|15|"Sim, mestre..."
+0420|16|"Mais uma vez, bem-vindo! Como podes ver, Mestre Ducio não está aqui no momento. Talvez eu possa te ajudar."
+0420|17|onde está Ducio
+0420|18|urna
+0420|19|aparato
+0420|20|chinelos
+0420|21|escova estranha
+0420|22|comprar
+0420|23|sequestro
+0420|24|vender gemas
+0420|25|adeus
+0420|26|"Sinto muitíssimo por ti neste momento delicado. O luto é uma emoção natural..."
+0420|27|@Podes nos ajudar?@
+0420|28|@Nosso amigo está desaparecido -- não MORTO!@
+0420|29|"Deverias levar este assunto à atenção dos Patrulheiros. Julia não deixaria tal injustiça passar, tenho certeza."
+0420|30|"Trabalho com Mestre Ducio há vários anos. Em breve poderei abrir minha própria loja... Tesouros do Topo, eu a chamarei."
+0420|31|"És um aprendiz, rapaz! Tu não trabalhas comigo. Tu trabalhas para mim! Entendido?"
+0420|32|"Trabalho com a cerâmica. Os autômatos têm dificuldade em lidar com a barbotina... Geralmente esmagam a peça antes que esteja totalmente moldada e pronta para ir ao forno. Depois da queima, ficam ótimos, mas antes -- é aí que eu trabalho."
+0420|33|queima
+0420|34|barbotina
+0420|35|autômatos
+0420|36|"Meu Mestre é um dos Mundanos mais ricos de Moonshade. Não há comparação com os Magos, é claro. Temos três autômatos -- um para costura, um para ferraria e um para panificação."
+0420|37|"É nisso que meu Mestre realmente se especializa... fazer todo mundo trabalhar por ele!"
+0420|38|Mundanos
+0420|39|Magos
+0420|40|"É aí que está o verdadeiro dinheiro em Moonshade, 
+0420|41|. Mas se não possuis magia, tens de trabalhar para viver..."
+0420|42|"A menos que sejas meu Mestre, é claro!"
+0420|43|"A única coisa que um humilde Mundano pode esperar é conseguir comprar um autômato de Torrissio, para ajudar na carga de trabalho."
+0420|45|"Torrissio é o Adepto que faz os autômatos. Ninguém sabe como ele faz..."
+0420|46|"És um Mago, Topo?"
+0420|47|"Não, mestre... sou um aprendiz Mundano."
+0420|48|"Então não sabes o que um Mago pode ou não pode saber!"
+0420|49|"Embora a maioria dos autômatos que Torrissio faz seja estritamente utilitária, ele é capaz de fabricar modelos muito mais sofisticados... Basta olhar para Petra."
+0420|50|Adepto
+0420|51|"Aqueles abençoados com habilidade mágica não são todos iguais, 
+0420|52|. Alguns, como Andrio, são noviços que ainda têm de aprender seu ofício. E alguns, como Stefano, têm pouco poder para comandar mesmo depois de aprender."
+0420|55|"Andrio é meu amigo... o que é surpreendente, já que ele também é um Mago noviço. Talvez a arrogância ultrajante ainda não tenha se desenvolvido nele."
+0420|56|"Chega de conversa! De volta ao trabalho!"
+0420|57|"Gostarias de Stefano, tenho certeza! Embora consiga conjurar um ou dois feitiços, ele não é muito bom nisso. Então ganha a vida roubando coisas de um Mago para outro."
+0420|58|"É realmente muito divertido. Ele rejeita sua magia e aqueles que o desprezariam precisam negociar com ele para adquirir as coisas que querem... Talvez haja alguma justiça no mundo, afinal."
+0420|59|"Quantas vezes já te disse para ficares longe daquele ladrão, rapaz?! Achas que roubar é engraçado?"
+0420|60|"Nãooo, mestre..."
+0420|61|"Assim espero! Ou eu quebraria tua cabeça!"
+0420|62|"Ora, se ao menos alguém transformasse Ducio numa bancada de trabalho, seria a coisa mais útil que ele já foi!"
+0420|63|"Esse é o título que os Magos dão àqueles que não conseguem conjurar feitiços, 
+0420|64|. Eles presumem que há pouco digno de nota na vida de uma pessoa se ela não for gasta na busca por magia e pompa."
+0420|65|"Contudo nunca conhecerão a emoção de ver um belo vaso tomar forma sob suas mãos a partir de um pedaço informe de barro..."
+0420|66|"Barro?! Barro! De volta ao trabalho! Deves estar sem o que fazer..."
+0420|67|"Sim, mestre... quer dizer, não, Mestre..."
+0420|68|"Barbotina é a argila úmida que é moldada em copos, ou pratos, ou jarros... Quase qualquer coisa! Se tiveres uma mão paciente o bastante, podes criar um mundo de mercadorias com mera argila."
+0420|69|"E os céus sabem que sou paciente o bastante... lidando com a lesma do meu Mestre!"
+0420|70|"Queima é quando uma peça de argila moldada é transformada nos utensílios de cerâmica que conheces. Aquecendo a argila a uma grande temperatura, a água seca da peça e ela se torna dura e resistente."
+0420|71|"Mas se a peça for aquecida ou resfriada rápido demais, torna-se quebradiça e frágil. É uma tarefa muito exigente."
+0420|72|"Quem te fez professor, aprendiz?! De volta ao trabalho!"
+0420|73|"Ducio é meu Mestre. Ele produz as melhores mercadorias de toda a cidade! Sua cerâmica é famosa pelas outras ilhas também..."
+0420|74|"Chega de vanglória. Humildade. Tens de aprender a humildade.@"
+0420|75|"Se algum dia acreditei em mudança de forma, acredito com Ducio! Esse homem é preguiçoso demais para ser humano... uma lesma, talvez. Mas humano, não."
+0420|76|"Se não fosse por mim e pelos autômatos, ele teria de se juntar à velha Mosh mendigando por aí!"
+0420|78|"Mosh é a mendiga da cidade. Ela é muito feia... e maluca também."
+0420|79|"Ela afirma ser irmã gêmea de Columna!"
+0420|81|"Ela também é conhecida como a Encantadora Verde. É bem bonita, ao seu modo. Para uma Maga..."
+0420|82|"O Mestre janta na estalagem a esta hora. Podes encontrá-lo lá."
+0420|83|"Podes imaginar? Ele deixa seu aprendiz aqui, com nada além de um pedaço de pão seco, enquanto se empanturra com o peixe assado da Petra!"
+0420|85|estalagem
+0420|86|"Sem dúvida o Mestre ainda está em casa, descansando após um longo dia."
+0420|87|"Enquanto eu, que trabalho muito mais duro e por mais tempo que ele, devo estar aqui pontualmente ao amanhecer."
+0420|88|"É um negócio sujo, essa coisa de aprendizado. Eu detesto."
+0420|89|"Não faço ideia, exceto que estou aqui fazendo todo o trabalho, e ele não."
+0420|90|"A estalagem do Javali Azul. Fica na parte norte da cidade, logo a oeste do Palácio. Muitos dos Magos comem lá também."
+0420|91|"Podes pechinchar com Rocco pelos preços dele, se tentares com bastante firmeza."
+0420|93|"Rocco é o estalajadeiro do Javali Azul. É um homem ríspido, cujo único prazer na vida parece ser regatear. Bem, além de Petra, isto é."
+0420|94|"Petra é um autômato. Ela é a obra-prima de Torrissio... Parece exatamente uma mulher de verdade, só que de metal. É bem notável."
+0420|95|"Petra cuida de Rocco e cozinha para a estalagem. Na verdade, ela serve o melhor peixe assado da região. Deverias provar qualquer dia."
+0420|96|"Como provavelmente deduziste, sou um artífice especialista -- particularmente com potes e urnas."
+0420|97|"Mostra-me tua urna, e revelarei os segredos dela para ti."
+0420|98|@Não sejas tão presunçoso. Estás fazendo papel de tolo!@
+0420|99|"Sim, mestre."
+0420|100|"De fato. Repara nos ornatos simples, no esmalte liso, no tom alaranjado da argila..."
+0420|101|"Agora olha por dentro. Vês as cinzas que enchem esta urna?"
+0420|102|"Carregas os restos funerários de um dos bons cidadãos de Monitor, a cidade guerreira."
+0420|103|@Eles vão querê-la de volta. Os monitorianos reverenciam seus mortos.@
+0420|105|@Não a trouxe comigo.@
+0420|106|@Mas não a temos conosco...@
+0420|107|"Traze-a aqui, e eu te darei tua resposta."
+0420|108|"Nunca saí de Moonshade, 
+0420|109|, então não sei muito sobre ela. Dizem-me que todos os cidadãos de Monitor são poderosos guerreiros. Embora isso soe um pouco estranho para mim."
+0420|110|"Consegues imaginar o que aconteceria se discordasses de um lojista sobre os preços de suas mercadorias? Ora, poderias acabar bem morto! Ou gravemente ferido no mínimo..."
+0420|111|"Poderias ver se Hawk está no Javali Azul. Ele é marinheiro e talvez saiba mais do que um homem que nunca deixou esta ilha."
+0420|112|"Desde quando és guia? De volta ao trabalho!"
+0420|113|"Céus, não sei... Não se parece com nada que eu já tenha visto."
+0420|114|"Definitivamente não parece algo que um Mago teria perdido. Eles têm gostos muito mais caros..."
+0420|115|"Poderias tentar perguntar a Bucia, porém. Se alguém pode saber de onde vieram esses chinelos, seria ela."
+0420|117|"Bucia dirige o Cantão Capessi para Flindo. Ela é a fornecedora de provisões aqui em Moonshade. Ela saberá te dizer quem compra o quê, tenho certeza. Bucia adora fofocas..."
+0420|118|"És um belo exemplo para falar! Trabalha! Ou te arrancarei a língua!"
+0420|119|"Como artífice especialista, posso te dizer do que a maioria dos materiais é feita, se eu puder examinar o item."
+0420|120|@És um fanfarrão. Estás pondo minha paciência à prova!@
+0420|121|"Escova estranha... Certamente não parece algo que uma dama iria querer."
+0420|122|"Olha. Vê como o cabo é poroso... Isto definitivamente não é madeira. E não acho que resistiria a um uso intenso."
+0420|123|"Pela aparência, 
+0420|124|, eu diria que foi feita de osso. Poderias perguntar a Mortegro, porém, para ter certeza."
+0420|126|@Mas não está aqui...@
+0420|127|"Traze-a contigo qualquer hora e eu te direi do que é feita."
+0420|128|"Mortegro é um Adepto que se especializa no reino dos mortos. Ele é um pouco sinistro, mas se isto for mesmo osso, ele saberá te dizer com certeza."
+0420|129|"Da última vez que ouvi, Mortegro estava ajudando Gustacio em algum tipo de experimento climático. Podes procurá-lo lá, ou no Javali Azul."
+0420|130|"Se falares comigo quando eu estiver no trabalho, terei prazer em te vender algo."
+0420|131|"Posso comprar tuas gemas quando eu estiver no trabalho, 
+0420|133|@Até mais!@
+0420|134|@Volta sempre!@
+0421|1|dia
+0421|2|noite
+0421|3|@Podemos conversar?@
+0421|4|@Sê breve...@
+0421|5|"Sou Torrissio, um Mago de Moonshade."
+0421|6|"Não sou um homem sociável, então isto será breve. O que desejas de mim, e a que preço?"
+0421|7|varinha mágica
+0421|8|aprisionar almas
+0421|9|aparato
+0421|10|chinelos
+0421|11|Gemas de Verme
+0421|12|sequestro
+0421|14|meias
+0421|15|ajudar Fedabiblio
+0421|17|adeus
+0421|18|"Então suspeitas que eu tenha levado teu companheiro, 
+0421|19|? E ousas confrontar a mim -- um Mago!"
+0421|20|"Sinto-me lisonjeado pelas suspeitas, mas infelizmente... sou inocente neste caso."
+0421|21|"Como certamente podes ver, teu companheiro não está sendo mantido prisioneiro em minha mansão. Procura à vontade."
+0421|22|"Vasculha minha mansão! Não tenho prisioneiros aqui..."
+0421|23|@Agora deixa-me em paz...@
+0421|24|"Que má sorte, 
+0421|25|... ter irritado um dos Magos de Moonshade..."
+0421|26|"Poderia ser Mortegro, aquele para quem as sensações frias da morte são mais vívidas do que a vida?"
+0421|27|"E quanto a Rotoluncia? Ela não gosta de ti -- todos sabem disso."
+0421|28|"Se eu fosse tu, falaria com o Lorde Mago Filbercio sobre este assunto. Magos estão envolvidos, então teu dever é claro."
+0421|29|"Sou Torrissio de Moonshade, Mago Adepto e mestre dos feitiços da vida."
+0421|30|feitiços da vida
+0421|31|Mago Adepto
+0421|33|"Moonshade é, de muitas maneiras, uma cidade perfeita, um exemplo perfeito de civilização com a mais elevada forma de governo -- uma Magocracia."
+0421|34|Magocracia
+0421|35|"Venho de uma das mais antigas linhagens de magos de toda Serpent Isle. É assim que se reconhece um bom mago, deves saber -- pela sua linhagem familiar. Bons magos são resultado de boa criação. Meu pai sempre dizia isso."
+0421|36|linhagem familiar
+0421|37|"Há mil anos, nossos ancestrais faziam truques para divertir camponeses. Há centenas de anos eram os conselheiros mais confiáveis de Reis e governantes da terra. Quando se trata de magia, a única linhagem mais pura que a minha é a da família governante. É claro que minha família foi dizimada na antiga guerra. Se não fosse por isso, eu poderia ser o governante hoje."
+0421|38|antiga guerra
+0421|39|família governante
+0421|40|"Isso parece o tipo de equipamento usado por Erstam, o Mago Louco! Ele vive no lugar chamado Ilha do Mago Louco."
+0421|41|"Se tivesses o item, tenho certeza de que poderia te contar mais sobre ele."
+0421|42|"Eu perguntaria sobre eles na Estalagem do Touro Adormecido, se fosse tu."
+0421|43|"Essa seria a linhagem do Lorde Mago de Moonshade, Filbercio."
+0421|44|"Segundo os registros da família, a maioria dos meus parentes foi morta lutando contra os Demônios. Essa é a guerra que pôs fim à Era dos Dois Reis."
+0421|45|"Minha especialidade pessoal são feitiços envolvendo cura e a sustentação das energias vitais."
+0421|46|comprar feitiços
+0421|47|"Um governo totalmente controlado por Magos é a única forma sensata de governo. Os Magos têm uma compreensão holística do mundo que os torna muito mais aptos às responsabilidades de governar do que qualquer mundano jamais poderia ser. Com Filbercio à frente do Conselho dos Magos, as coisas são realizadas rapidamente e com um mínimo de política."
+0421|48|política
+0421|50|Conselho dos Magos
+0421|51|"Tu me traíste e traíste minha amada ao entregar os bens roubados dela a Filbercio por um mero punhado de lucro! Agora esperas que eu te ajude?! Suma da minha vista!"
+0421|52|"É claro que posso te vender um feitiço! Vendi recentemente um feitiço a outra pessoa que passava por Moonshade. É justamente sobre tal comércio que a cidade de Moonshade foi construída. Com todos os experimentos e avanços que produzimos aqui nas artes mágicas, somos praticamente o centro do mundo."
+0421|53|experimentos
+0421|54|Vendido a quem?
+0421|55|"Ora, aquele sábio gordo que passou pela cidade há um tempo. Batlin. Não me lembro dos detalhes da transação."
+0421|56|"Não desejo violar a privacidade de um colega mago, mas há pelo menos um mago na cidade trabalhando para resolver o mistério dessas perturbadoras tempestades de teletransporte."
+0421|57|"Nem levantes este tópico -- não tenho estômago para os jogos políticos que é preciso jogar para conquistar um assento no Conselho."
+0421|58|"Ele é um governante astuto e severo. Um mago altamente habilidoso. Não é alguém que gostarias de contrariar."
+0421|59|"É claro que nada jamais se faz sem um pouco de política.
+0421|60|"Eu era aliado de Rotoluncia, mas a morte dela torna nossa parceria nula."
+0421|61|"Os inimigos e aliados de alguém estão constantemente mudando. É por isso que Rotoluncia e eu formamos uma espécie de coalizão, na qual ambos trabalhamos para proteger os melhores interesses um do outro."
+0421|62|aliados e inimigos
+0421|64|"É claro que nosso trabalho conjunto gerou alguns rumores -- assim é o caminho da política. Mas até parceiros discordam. Por exemplo, ela está convencida de que há algum tipo de ligação entre ti e esse outro forasteiro que nos visitou -- Batlin."
+0421|66|parceiros
+0421|67|"É claro que, tanto no reino da política quanto no reino da magia, o que é um hoje pode muito bem ser o outro amanhã!"
+0421|68|"Parceiro de Rotoluncia na política. Mas parceiro de Columna no amor."
+0421|70|"Rotoluncia sentia bastante repulsa e, ao mesmo tempo, fascínio por Batlin e seus segredos. Pensar nisso me faz desejar te oferecer uma palavra de conselho."
+0421|71|conselho
+0421|72|segredos
+0421|73|"Enquanto Batlin esteve aqui, exibiu algum tipo de poder, talento ou conhecimento. Rotoluncia está agora obcecada com isso, embora não fale muito sobre o assunto comigo."
+0421|74|"Rotoluncia não é o tipo de mulher que queres zangada contigo. Meu conselho a ti é que o que quer que ela queira, deverias dar a ela."
+0421|75|"Nosso amor deve permanecer em segredo. Isso a entristece, e a mim também. Há aqueles que se colocariam entre nós, que tramam contra nós. O coração dela foi tocado por uma canção entoada pela dama Gwenno."
+0421|77|tramam contra ti
+0421|78|"Não desejo sobrecarregar-te com meus problemas pessoais. Quanto menos se falar dessas coisas, melhor."
+0421|79|"Ela passou pela nossa cidade há várias semanas. Pelo que ouço, é uma mulher muito incomum e interessante."
+0421|80|"Columna e eu recebemos informações de que foi Stefano quem tentou destruir nosso amor roubando as meias dela da minha mansão."
+0421|81|"Agora que ele ousou mostrar a cara novamente, será ele quem será destruído. Columna e eu já providenciamos isso!"
+0421|82|"Quando Filbercio o sentenciou à morte nas Montanhas da Liberdade, eu ri até escorrer sangue dos meus olhos!"
+0421|83|"Será bem feito para aquele cretino, ser sepultado com os ratos e vermes naquela prisão."
+0421|84|"Suplico-te que me entregues aquilo que é o instrumento de humilhação contra uma mulher que não te fez mal algum. Pertencem à minha amada Columna e foram roubadas pelo bandido Stefano. As meias de Columna podem ser usadas como prova do nosso caso. Não sei nem me importo como entraste na posse delas. Mas sabe disto: eu as terei!"
+0421|85|"Essas meias não têm utilidade alguma para ti. Sei que farás a coisa certa. Dentro do teu peito bate um coração humano. És uma mulher de sentimentos."
+0421|86|"Assim também sou um homem movido por fortes emoções. Dá-me isto, e juntos compartilharemos uma noite de paixão como nunca antes foi contada em história ou canção."
+0421|87|"Entrega essas meias para mim."
+0421|88|"Excelente! Primeiro apreciemos um pouco de vinho! Aceitas esta taça de bom vinho?"
+0421|89|@Ai, minha cabeça...@
+0421|90|"Tu não confias em mim, hein? Que assim seja..." *"Ha! As meias agora são minhas!"
+0421|91|"Não confias em mim? Então segue teu caminho! Tudo o que eu queria eram as meias..."
+0421|92|"Afinal, Columna é mais mulher do que jamais poderás esperar ser."
+0421|93|"Bah! Estás apenas tentando me provocar! Deixa-me imediatamente!"
+0421|94|"Peço-te mais uma vez -- entrega essas meias para mim!"
+0421|95|"Serei franco contigo. Quero as meias para proteger a honra da mulher que amo. As meias pertencem por direito à minha amada Columna, mas foram roubadas pelo bandido Stefano. Não sei nem me importo como entraste na posse delas, mas devo tê-las de ti."
+0421|96|"Já que tens algo que quero, sou obrigado a te fornecer algo que possas querer."
+0421|97|"Ofereço-te um dos meus feitiços em troca das meias. Se aceitares, então dá-as para mim."
+0421|98|"Ha! Agora tenho o que quero e não precisei te dar coisa alguma! Não estás lidando com uma criança aqui!"
+0421|99|@Eu as tenho!@
+0421|100|"És tão insensível quanto qualquer homem que já conheci! Não posso mais tolerar tua companhia."
+0421|101|@Suma, patife vil.@
+0421|102|"Se achas que vou te ajudar, então a loucura que aparentemente infectou o mundo inteiro também infectou teu cérebro. Sugiro que o mandes remover."
+0421|103|@Suma!@
+0421|104|"Então buscas aprender a antiga arte de aprisionar almas dentro de gemas? Posso te dar isto, por um preço -- mas aviso-te, o resultado pode não ser o que esperas."
+0421|105|resultado
+0421|106|preço
+0421|107|arte antiga
+0421|108|pedir
+0421|109|"O conhecimento será teu, Avatar. O segredo é que almas podem ser aprisionadas dentro de gemas. Somente Gemas de Verme servem, e mesmo essas devem primeiro ser encantadas com o feitiço que te dou agora."
+0421|110|"Neste pergaminho, encontrarás o feitiço para criar Prismas de Alma. Transcreve-o para teu livro de magias na primeira oportunidade, pois não te darei outro!"
+0421|111|"Paga o preço, o Amigo do Libertino, e eu te recompensarei!"
+0421|112|"Por ora, direi apenas que este feitiço era usado pelos antigos habitantes desta terra. Eles removiam suas almas de seus corpos e as colocavam dentro de objetos inanimados."
+0421|113|"Ora, já te dei meu prêmio! O que mais esperas?"
+0421|114|"Por outro lado, tu me restituíste a varinha -- e o Amigo do Libertino é um grande prêmio..."
+0421|115|"Pagaste o preço, conceder-te-ei teus desejos. Basta pedir."
+0421|116|"Tens algo que quero muito, Avatar! Detecto que entraste em contato com um artefato mágico que foi tomado de mim -- o Amigo do Libertino, uma varinha de poderes misteriosos."
+0421|117|"Entrega a varinha para mim, e terás teus desejos!"
+0421|118|"Infelizmente, não tens nada que eu deseje. Não preciso de ouro, e não conheces nenhum feitiço que eu almeje..."
+0421|119|"Ah, mas és um forte guerreiro! Tenho uma ideia."
+0421|120|"Um item foi roubado de mim, uma varinha que é grandiosa na magia que controla. Traze-a para mim, e eu te ajudarei."
+0421|121|"A varinha é conhecida como o Amigo do Libertino. Não sei onde ela se encontra. Boa sorte, aventureiro!"
+0421|122|"Não és o primeiro a buscar este segredo comigo, aventureiro! Aquele tolo gordo do Batlin também o comprou de mim."
+0421|123|"E dei a ele este aviso: as gemas não são poderosas o bastante para conter qualquer alma de grande poder. Se falharem, a alma libertada ficará muito furiosa..."
+0421|124|"Tais gemas são fabricadas, não encontradas na natureza. Procura Ducio, o Artesão, se ainda estiver vivo -- ele forja as gemas para mim, quando preciso delas."
+0421|125|"É uma pena que a gema na tua espada esteja quebrada. Ela se parece notavelmente com as Gemas de Verme que Ducio forja. Talvez ele possa consertá-la para ti..."
+0421|126|"Não tenho mais o Amigo do Libertino, caso contrário certamente te auxiliaria a ajudar o bom Fedabiblio. Ele foi roubado de mim. Não sei com certeza, mas suspeito do meu velho inimigo Vasculio pelo crime."
+0421|127|"Percebo que tens o dispositivo roubado de mim anos atrás. Chama-se o Amigo do Libertino -- não sei bem por quê, mas um dia compreenderei seus segredos."
+0421|128|"Bom! Trouxeste-o contigo -- e agora eu o tomarei!"
+0421|129|@Eu o tenho!@
+0421|130|"É minha propriedade por direito e eu o terei de volta!"
+0421|131|@Até mais!@
+0421|132|@Não roubes nada...@
+0422|1|@Meu belo corpo!!@
+0422|2|@Ahem...@
+0422|3|@Falaste?@
+0422|4|sair do grupo
+0422|5|entrar no grupo
+0422|6|"Mestre, sou grato por ainda viveres! Afeiçoei-me a ti, quase como um filho olha para um pai..."
+0422|7|"Pode te agradar saber que há boas notícias!"
+0422|8|boas notícias
+0422|9|"Tenho um corpo! Tenho um corpo!"
+0422|10|"Olá!"
+0422|11|"Agora te vejo. Saudações! Sou Boydon, a Cabeça Viva."
+0422|12|A cabeça decepada fala!
+0422|13|"Sim, falo. Estranho, não é?"
+0422|14|devolver pertences
+0422|15|adeus
+0422|16|deveres
+0422|17|nome
+0422|18|"Mestre, tomei tempo para falar com os Magos deste lugar. Acredito que aquele conhecido como Gustacio esteja disposto a te ajudar."
+0422|19|"Ele disse que qualquer um que consiga sobreviver à Liberdade merece seu tempo!"
+0422|20|"Meu nome é Boydon."
+0422|21|"Mal sou capaz de cumprir meus deveres agora, lamento dizer. Eu era o assistente de Erstam, aquele que chamam de Mago Louco -- tu o conheces? Sujeito maravilhoso. Pois bem, certa noite ele me acordou para ajudá-lo em um de seus experimentos."
+0422|22|experimentos
+0422|24|"Parece que não sou mais capaz de cumprir quaisquer deveres além de ser um observador de tuas aventuras. Mas graças aos céus Erstam me escolheu como objeto de seu experimento! O homem já salvou minha vida duas vezes! Como seu antigo assistente, porém, posso te assegurar que meu corpo foi destruído além de qualquer reparo, e minha cabeça rejeitará qualquer novo corpo ao qual seja acoplada. Ó, bem! Lamento não poder te ser mais útil. Se eu encolher bem o rosto, tenho quase certeza de que mal ocuparei espaço na tua mochila."
+0422|25|"Na verdade, acredito que meu ofício agora é ser observado por um olhar atento para julgar o sucesso do experimento de Erstam. Embora agora eu seja certamente capaz de muitos ofícios."
+0422|26|@Meu primeiro ofício seria 
+0422|27|tomar um banho longo e quente. Juro que algumas daquelas 
+0422|28|partes de corpo deviam estar jogadas pela 
+0422|29|Mansão de Erstam há algum tempo!@
+0422|30|"Espero ser de alguma assistência a ti enquanto viajo contigo durante tuas aventuras! Estou me divertindo bastante, na verdade."
+0422|31|muitos ofícios
+0422|32|observado
+0422|33|"Achei trabalhar para Erstam extremamente interessante e muito educativo. Ora, por exemplo, meu conhecimento de anatomia melhorou tanto. Ele não é exatamente um sujeito amigável, o Mestre, mas nunca há um momento entediante."
+0422|34|"É claro que Erstam, tendo dominado a arte do teletransporte, voltou seus olhos para a criação da vida. Nessa noite em particular de que me lembro, descemos até seu laboratório. Ele puxou uma profusão de alavancas e coisas... minha memória começa a falhar um pouco depois disso. A próxima coisa de que me lembro é despertar nesta condição."
+0422|35|condição
+0422|36|criação da vida
+0422|37|teletransporte
+0422|38|"Ó, receio não poder te contar nada sobre isso. Afinal, eu era apenas o assistente do Mago Louco."
+0422|39|"Não é espantoso? Vai muito além da minha compreensão da vida e da morte. A mente chega a estontear com as ramificações disso."
+0422|40|"Não é tão ruim. Nunca sinto fome porque não tenho estômago. Não preciso respirar porque não tenho pulmões. Durmo ocasionalmente. Às vezes meu nariz coça. Nada me incomoda. A maioria das pessoas costuma achar uma cabeça decepada falante um tanto perturbadora. Neste momento estou gostando de conversar com alguém."
+0422|41|"Certamente alguém deveria ficar de olho em mim. Para garantir que meu novo corpo não comece a cair aos pedaços. Não te preocupes, sinto-me estranho, mas muito bem, de fato."
+0422|42|@Não é preciso observar. 
+0422|43|Não quando o cheiro chega 
+0422|44|primeiro! Ufa!@
+0422|45|sensações estranhas
+0422|46|"Bem, por um lado decidi algo sobre meu novo eu. Venho pensando nisso há algum tempo e cheguei à conclusão de que simplesmente não gosto de fogo. Simplesmente não gosto. Não sei dizer exatamente por quê. Simplesmente não gosto."
+0422|47|"Sinto que sou capaz de fazer quase qualquer coisa em minha condição atual."
+0422|48|"Na verdade, eu estava pensando se poderias usar alguém como eu para te acompanhar em tuas viagens e aventuras."
+0422|49|"Gostarias que eu me juntasse a ti?"
+0422|50|"Fico encantado em te ouvir dizer isso. Mas primeiro deverias perguntar a Erstam se posso ir. Afinal, sou criação dele. Foi ele quem fez de mim o que sou hoje."
+0422|51|@Tens certeza disso, 
+0422|52|? Boydon parece bem disposto, mas ele também está 
+0422|53|passando do ponto. Surpreende-me que não tenhas 
+0422|54|notado isso por ti mesmo.@
+0422|55|"Se algum dia mudares de ideia, ou te encontrares precisando de um companheiro, ficaria muito honrado se me considerasses."
+0422|56|"Essa foi por pouco. Não podia acreditar que considerarias ter aquele sujeito conosco. Só o cheiro dele já basta quase para matar um dragão! Fora isso é um sujeito muito agradável, admito."
+0422|57|"Isso é uma notícia maravilhosa! Mostra o caminho!"
+0422|58|@Longe de mim questionar teu julgamento, Avatar. 
+0422|59|Mas estão teus sentidos tão embotados que não notas 
+0422|60|o aroma potente que emana deste sujeito?@
+0422|61|"Mas há tantos no teu grupo de viagem! Não estou acostumado a multidões."
+0422|62|"Acho que devo permanecer onde estou. Desculpas, 
+0422|64|"Se é isso que realmente queres, partirei. Mas se algum dia mudares de ideia, pede-me para entrar no grupo de novo e eu irei."
+0422|65|@Também fico triste em vê-lo partir.
+0422|66|Mas na verdade, 
+0422|67|meus olhos lacrimejavam mais enquanto ele estava conosco do que 
+0422|68|quando ele partiu!@
+0422|69|@Boa sorte!@
+0422|70|@E a ti também!@
+0423|1|"Finalmente, o trabalho de uma vida inteira chegou à consumação! Acho que Boydon foi criado muito bem. Fizeste um excelente trabalho ao me auxiliar em sua criação."
+0423|2|"Pelo teu excelente trabalho eu te recompensarei. Aqui está a chave do meu depósito. Lá encontrarás o segredo do teletransporte. É uma velha mandíbula da serpente."
+0423|3|"Também, por favor aceita este dente da serpente como sinal da minha apreciação."
+0423|4|"Assim que tiveres encontrado a mandíbula, retorna a mim -- pois tenho algo mais para te dar também."
+0423|5|@Até breve...@
+0423|6|@Eu voltarei!@
+0423|7|@Podemos conversar?@
+0423|8|@Não!@
+0423|9|"Suma da minha vista! Tua intromissão nos meus assuntos é indesejada, forasteiro!"
+0423|10|"Tens o porte distinto de um britaniano! Sem dúvida és algum demônio mancomunado com aquela Besta maligna do British!"
+0423|11|"Ora, eu deveria lançar um feitiço em ti! Eu poderia te rasgar membro por membro e ainda te deixar vivo! Aliás, ainda posso fazê-lo! Agora, desembucha! Por que vieste me perturbar aqui?! Bah! Na verdade, não me importo! Suma!"
+0423|12|@A senha! Avatar, dize a ele a senha!@
+0423|13|"O que é isto que ouço?"
+0423|14|@Um amigo em comum me disse para mencionar Iskatradeeth a ti.@
+0423|15|"Iskatradeeth! A senha? Então não te darei de comer às baleias..."
+0423|16|"Falarei contigo... por enquanto."
+0423|17|"Por que retornaste? Por que perturbas meus experimentos nos segredos da imortalidade? O que poderia ser mais importante do que as respostas ao enigma da vida e da morte?!"
+0423|18|experimentos
+0423|19|imortalidade
+0423|20|enigma vida/morte
+0423|22|Apresenta-te
+0423|23|Perturbar?
+0423|24|mandíbula
+0423|25|ovo de fênix
+0423|26|instruções
+0423|27|criar vida agora
+0423|28|Tenho a mandíbula.
+0423|29|Boydon pode vir?
+0423|30|ovo azul
+0423|31|mão decepada
+0423|32|aparato de lab.
+0423|33|adeus
+0423|34|"Não me importa saber teu nome! Quanto a mim, minha fama cresceu a cada século que passa. Sou Erstam, aquele a quem alguns ousam chamar de Mago Louco!"
+0423|35|Mago Louco
+0423|36|"Eu disse que alguns me chamam de Mago Louco! Não te dei permissão para me chamares assim! Esse é um nome pelo qual tenho sido chamado desde os dias em que trouxe os dissidentes do reinado da Besta British para viverem aqui neste lugar."
+0423|37|"Sou um mestre feiticeiro e, como tal, dedico-me ao trabalho da minha vida -- meus experimentos! Estou buscando o segredo da imortalidade e para encontrá-lo devo ser capaz de responder ao enigma da vida e da morte."
+0423|38|"Agora que meu experimento inicial de Boydon foi concluído, meu verdadeiro trabalho apenas começou. Agora descansarei até ter aprendido todos os segredos do universo. O quê? Ainda estás aqui! Não tenho tempo para falar contigo! Tenho trabalho a fazer!"
+0423|39|@Para longe daqui!@
+0423|40|"Estes experimentos são perigosíssimos! Se fores fraco de coração eu te aconselharia a ficar longe! Como podes ver se olhares ao redor, estes experimentos são uma ameaça tanto à vida... quanto aos membros!"
+0423|41|membros
+0423|42|vida
+0423|43|"Graças a ti meus experimentos na criação da vida foram bem-sucedidos! Mas ainda há muito para eu fazer! Muita pesquisa! Agora que criei minha própria solução inteiramente única para o enigma da vida e da morte, devo começar a trabalhar para resolver o resto dos problemas do universo."
+0423|44|"A terrível ciência que persigo cobrou seu preço nas vidas de incontáveis assistentes. Mas se me levar ao segredo da vida eterna, o preço terá valido bem a pena."
+0423|45|"Sim, verás muitos deles espalhados por aí enquanto olhas pela mansão."
+0423|46|mudar de assunto
+0423|47|"Com a criação bem-sucedida de Boydon demos o primeiro pequeno mas vitalmente importante passo para alcançar aquele grande sonho de todos os homens -- a imortalidade!"
+0423|48|"Depressa! Deves terminar o experimento! Por minha honra, estarei morto de velhice antes de poder descobrir o segredo da imortalidade com um assistente como tu!"
+0423|49|"A imortalidade representa a derrota suprema da morte. É essencial que eu obtenha isto o quanto antes... Sem dúvida já ouviste falar ou talvez até testemunhado as tempestades de teletransporte."
+0423|50|"Parece que me lembro de uma adaga estranha aparecendo na Mansão mais ou menos na mesma época de uma tempestade de teletransporte. Talvez essa adaga ainda esteja por aí em algum lugar..."
+0423|51|"Vejo que descobriste a adaga estranha que apareceu em minha Mansão. Malditas tempestades de teletransporte! Reivindicaste-a como tua, hein? Muito bem então, se ela realmente te pertence, podes levá-la..."
+0423|52|tempestades mágicas
+0423|53|morte
+0423|54|"Desacorrentado para todo o sempre da morte e do medo da morte, não haveria nada que a humanidade não fosse capaz de realizar! HA, ha, ha, ha, ha!"
+0423|55|"O poder do teletransporte é certamente assombroso. Essas tempestades vêm causando estragos em nós há algum tempo. Temo que sua frequência e intensidade crescentes certamente sinalizem um fim do mundo."
+0423|56|fim do mundo
+0423|57|teletransporte
+0423|58|"Hmph... Não sei nada desse poder tolo e perigoso que chamam de teletransporte, estás me ouvindo? Nada! Não me perguntes sobre isso de novo! E não atormentes meu servo por causa disso também, aviso-te!"
+0423|59|"Mas Mestre, tu sabes algo sobre teletransporte! E quanto à...?"
+0423|60|"Cala teus desvarios imbecis, Vasel! Nem mais uma palavra tua! Não dês ouvidos ao meu servo tolo. Ele é biruta da cabeça. Não sei nada desse negócio de teletransporte. Não tenho segredos para compartilhar contigo!"
+0423|61|"Então revelei teu segredo? Não me batas! Por favor, Mestre! Não me batas!"
+0423|62|"Alguém deve sobreviver ao fim do mundo. Essa pessoa bem pode ser eu."
+0423|63|"Para obter o segredo de alcançar a imortalidade, devo primeiro desvendar a resposta para o segredo da vida e da morte. No passado, quando as pessoas buscaram a resposta, apenas meditaram sobre a natureza da própria morte. Que coisa tola de se fazer! Se há uma resposta para o enigma da vida e da morte, ela só pode estar na criação da vida!"
+0423|64|"Finalmente, os segredos do universo estão quase ao meu alcance!"
+0423|65|"É isso que estou buscando fazer!"
+0423|66|"Então, depressa!"
+0423|67|segredo imortalidade
+0423|68|criar vida
+0423|69|"Ultimamente meus experimentos foram interrompidos pois há um ingrediente necessário que me falta. Bah! Nada podes me contar sobre a criação da vida que me ajude a avançar em meus experimentos! Não há sentido em falar contigo sobre o assunto!"
+0423|70|"Meus experimentos em imortalidade levaram ao fim de todos os meus assistentes, salvo Vasel. Ó, eles não estão mortos! Ora, pode-se encontrá-los praticamente em toda parte pela mansão. Ou, pelo menos, pedaços deles."
+0423|71|"Podes ficar com ela."
+0423|72|"Então! Aquele pequeno patife do Vasel anda te contando da minha mandíbula da serpente mágica! Não a obterás sob pena de morte, tortura ou por qualquer preço. Tudo o que me interessa são meus esforços para criar vida. E nada há que possas fazer para me auxiliar nesse empreendimento. Hum, ou talvez haja..."
+0423|73|O que posso fazer?
+0423|75|"Não te dei a chave do meu depósito? Se não consegues encontrá-la, não és tão inteligente quanto eu pensava!"
+0423|76|"Vamos lá! Não me tomas por tolo, espero! Como saberei que é um ovo de fênix verdadeiro o que me trouxeste a menos que eu possa primeiro usá-lo em meus experimentos? Haverá tempo de sobra para esse caso da mandíbula depois que meu experimento de criar vida tiver sido realizado com sucesso. Não ouvirei mais nada sobre o assunto."
+0423|77|"Falaremos disso depois que tiveres me ajudado com meu experimento."
+0423|78|"Não te preocupes com ele. Eu lidarei com ele mais tarde!"
+0423|79|"Há algo que podes fazer por mim! Na ilha do norte há uma fênix. Recupera para mim seu ovo, que é o ingrediente que me falta. Eu mesmo iria, mas estou ficando velho demais para esse tipo de coisa. Há feras terríveis pelo caminho. E eu detesto feras, especialmente as terríveis."
+0423|80|fênix
+0423|81|ilha do norte
+0423|82|"Terás de descobrir o caminho de volta por conta própria. Não podes esperar que eu te conte tudo!"
+0423|83|"Certamente deves conhecer a lenda da fênix! Ela morre em chamas, apenas para ressurgir em renascimento a partir da chama. Pronto, pareceu-me ver um olhar de reconhecimento em teus olhos! Então está combinado. Traze-me o ovo da fênix e em troca eu te darei a mandíbula da serpente. Concordas em me ajudar?"
+0423|84|"Excelente! Então vai e traze-me meu ovo de fênix. Enviar-te-ei para lá imediatamente."
+0423|85|"Podes tirar da cabeça aquela mandíbula da serpente então!"
+0423|86|"Retornaste sem meu ovo de fênix! Isso é algum tipo de grande piada sem sentido para ti?"
+0423|87|Não tenho o ovo
+0423|88|Tenho o ovo
+0423|89|"Então traze-o para mim!"
+0423|90|@Tolo!@
+0423|91|"Então deves voltar à Ilha da Fênix!"
+0423|92|"Se for, não acho graça! Não estás jogando um jogo, tolo! Vai, e não retornes até teres concluído a tarefa prometida!"
+0423|93|"Podes começar reunindo todas as várias partes do corpo espalhadas pela Mansão. Isso inclui um torso, braços, pernas e, ó, sim, certifica-te bem de não esquecer a cabeça. Coloca-as uma a uma no topo da máquina de assimilação. Depois que tiveres colocado todas as partes e o ovo de fênix na máquina, Boydon finalmente ficará completo.
+0423|94|@Não esqueças o torso!@
+0423|95|"Tu tens meu ovo de fênix?"
+0423|96|"Agora tenho o que preciso para criar vida! Podes me ajudar a completar meus experimentos! Começaremos imediatamente!
+0423|97|"Podes começar reunindo todas as várias partes do corpo espalhadas pela Mansão. Isso inclui um torso, braços, pernas e, ó, sim, certifica-te bem de não esquecer a cabeça. Coloca-as dentro da tremonha, no topo da máquina de criação de vida no centro do meu laboratório. Assim que tiveres terminado isso, falaremos de novo.
+0423|98|"Depressa, coloca o ovo na máquina!"
+0423|99|@Para dentro da máquina!@
+0423|100|"Se tens meu ovo de fênix, por que não o dás para mim?"
+0423|101|"Então não temos mais nada a discutir até que vás e o tragas para mim."
+0423|102|"Muito bem! Então tens todas as partes do corpo na cuba! Dois braços, duas pernas e um torso?"
+0423|103|"Isso inclui a cabeça?"
+0423|104|"Excelente! Então espera até que a reação criadora de vida comece! Mas aviso-te, pode ser perigoso. Vou ficar aqui."
+0423|105|"Então deves encontrar a cabeça e colocá-la na tremonha antes que o experimento possa começar."
+0423|106|"És um cabeça-oca ainda pior que Vasel! Vai e termina tua tarefa e retorna a mim!"
+0423|107|@Cabeça-oca!@
+0423|108|"Acho que Boydon foi criado muito bem! Fizeste um excelente trabalho ao me auxiliar em sua criação."
+0423|109|"Aqui está a chave do meu depósito. Lá encontrarás o segredo do teletransporte. É uma velha mandíbula da serpente."
+0423|110|"Também, por favor aceita este dente da serpente como sinal da minha apreciação. Assim que tiveres encontrado a mandíbula, por favor retorna, pois tenho outros itens para ti."
+0423|111|"Sim. Muito bom. Já te dei meus dentes da serpente. Não tenho mais nenhum deles. Boa sorte para ti."
+0423|112|@Boa fortuna!@
+0423|113|"Sim, vejo que encontraste teu caminho até meu depósito e de volta."
+0423|114|"Aqui está um dente da serpente. Isto te permitirá viajar de volta de onde vieste."
+0423|115|"Quanto ao método de como funciona -- provaste ser inteligente. Descobre por ti mesmo."
+0423|116|"Aqui está outro dente. Ele te permitirá viajar de volta a esta ilha. Embora eu confie que não será necessário fazê-lo."
+0423|117|"Aqui está um dente que te permitirá viajar para outro lugar."
+0423|118|"Certamente que pode. Fará bem à minha criação ver o mundo. Boa jornada para ti. Mas toma cuidado. Minha criação pode ser muito durável e poderosa, mas se seu novo corpo for destruído não há força no universo que possa refazê-lo."
+0423|119|"Se desejas saber o mistério desse objeto, a resposta é simples."
+0423|120|"Olha pelo meu telescópio, e sua visão mágica penetrará o universo para ti!"
+0423|121|"Traze o item para mim, e eu discernirei sua origem. Ou talvez não. Veremos."
+0423|122|"Eu reconheço isso! Não o vejo há algum tempo, na verdade."
+0423|123|"Isso pertence por direito a mim, e acho muito suspeito que tenhas entrado na posse disso!"
+0423|124|"Mas, é claro! Deve ter sido uma tempestade de teletransporte!"
+0423|125|"Quero isso de volta! Pertence a mim!"
+0423|126|"Esse item se assemelha a um dos meus aparatos de laboratório -- mas não me lembro de nada estar faltando..."
+0423|127|"Isso é um resto de um dos meus experimentos, algo para Vasel limpar depois. O que estás fazendo carregando essa coisa por aí?"
+0423|128|"Não sei quanto a ti... És um sujeito estranho!"
+0423|129|"Traze-o para mim, e eu o inspecionarei! Pode ser de um dos meus experimentos..."
+0423|130|"Certamente..."
+0423|131|@Muito interessante...@
+0423|132|@Segue teu caminho!@
+0424|1|@Um momento, bom camarada.@
+0424|2|@Não me batas...@
+0424|3|@Eu te imploro!@
+0424|4|"O que queres, se não queres me bater?"
+0424|5|"Vieste me bater de novo, eu sei!"
+0424|6|deveres
+0424|7|nome
+0424|8|teletransporte
+0424|9|adeus
+0424|10|"Sou um órfão. Não tenho nome. Meus pais eram tão pobres que não podiam arcar com um para me dar!"
+0424|11|mudar de assunto
+0424|12|Como te chamas?
+0424|13|órfão
+0424|14|"Sim, mestre... digo, quer dizer, 
+0424|16|"Meus pais serviam a uma feiticeira maligna que me roubou e os mandou banir. Ela me criou como seu próprio cão -- digo, filho. Mas ela acabou sendo pega e enforcada por todos os seus crimes hediondos. Ainda sinto falta da minha madrasta, terrivelmente."
+0424|17|"Quando criança, eu era chamado de aberração porque colecionava insetos! Mas quando fui me desfazer da minha coleção, fui chamado de grotesco! Fiquei tão chateado que mal consegui terminar de comer! Mas agora sou chamado pelo nome de um honrado cavalheiro, dado a mim pelo Mestre."
+0424|18|@Avatar, conversar com este sujeitinho me embrulha o estômago.@
+0424|19|mestre
+0424|20|grotesco
+0424|21|aberração
+0424|22|"Apenas porque tive uma breve carreira num espetáculo de horrores, todo mundo me marcou para a vida! Ainda assim, ensinou-me coisas que me ajudaram no meu trabalho aqui. Deu-me estômago forte."
+0424|23|"Chamavam-me assim quando eu era jovem. Mas olhando para trás, acho que falavam como elogio."
+0424|24|"É meu mestre quem me chama de Vasel. Podes me tratar por esse nome também."
+0424|25|"Vão gravar esse nome na tua lápide se não voltares ao trabalho!"
+0424|26|Quem é teu mestre?
+0424|27|"Sirvo a Erstam. Ele é o mestre desta Mansão."
+0424|29|Por que servi-lo?
+0424|30|"Há algo nele que me lembra minha madrasta! Chama de loucura se quiseres!"
+0424|31|"Ele é aquele que chamam de Mago Louco!"
+0424|32|"Ousas pronunciar esse nome na minha presença, seu cretino?! Eu disse que não quero ouvir esse nome sair dos teus lábios nunca mais!"
+0424|33|"Nunca mais! Nunca mais! Eu prometo! Não me batas, Mestre!"
+0424|34|mago louco
+0424|35|"O Mestre não tem sido o mesmo desde que perdeu seu único amor verdadeiro, a encantadora Drogeni. Há muitos anos ela partiu para o que disse ser uma incumbência secreta para um patrono rico, e nunca mais voltou."
+0424|36|"Sou o zelador da Mansão. Auxilio o Mestre em seus experimentos. Também sou encarregado de fazer a limpeza."
+0424|37|limpeza
+0424|38|experimentos
+0424|39|Mansão
+0424|40|"A casa do Mestre é muito velha, e constantemente precisa de reparos."
+0424|41|"Isso está correto, Vasel! Deverias estar voltando às tuas tarefas designadas!"
+0424|42|"Os experimentos do Mestre são de natureza extremamente secreta. Também são bastante perigosos."
+0424|43|perigoso
+0424|44|secreto
+0424|45|"Como qualquer mago, o trabalho do Mestre envolve artefatos raros e feitiços arcanos. Podes procurar o quanto quiseres por eles. Mas nunca serás capaz de encontrá-los! Ha! Ha!"
+0424|46|"Vasel, és um tolo! Não tolerarei que entregues meus segredos preciosos! Para com isso imediatamente!"
+0424|47|"Sim, Mestre... desculpe... Por favor, não me batas...!"
+0424|48|"Não sou o primeiro a trabalhar como assistente do Mestre. Nem, receio, serei o último. Houve muitos de nós."
+0424|49|outros assistentes
+0424|50|último assistente
+0424|51|primeiro assistente
+0424|52|"Não sei o nome do primeiro assistente do Mestre. Seus restos parciais estão por aqui em algum lugar. Não sei onde. Não estão onde os deixei da última vez."
+0424|53|"Hmph! Um sujeito preguiçoso ele era, também. Não sentiremos falta dele!"
+0424|54|"O último assistente do Mestre -- antes de mim, isto é -- chamava-se Boydon. Na verdade, podes dizer que ele ainda é o cabeça dos assistentes. Heh-heh-heh-heh..."
+0424|55|"Ele era outro que estava morto do pescoço para cima!"
+0424|56|"Não queres dizer na verdade morto do pescoço para baixo?"
+0424|57|"Sim, muito bem, Vasel. Concedo esse ponto."
+0424|58|"Ó, pouco a pouco e pedaço por pedaço, eles aparecem de vez em quando. Nunca fui muito bom com nomes ou rostos... ou braços ou pernas, ou qualquer uma dessas outras partes."
+0424|59|"Chega dessa perda de tempo melancólica! De volta ao trabalho, Vasel!"
+0424|60|"Este lugar fica bastante... descuidado, e exige limpeza constante. É uma coisa pavorosa de fazer! Odeio as limpezas! Odeio!"
+0424|61|"Para com teu choramingo, Vasel! De volta ao trabalho!"
+0424|62|Odeias limpar?
+0424|63|Tanta limpeza?
+0424|64|"Os experimentos são, para dizer o mínimo, bastante sujos..."
+0424|65|"Porque eu tenho de... de tocar... em todas aquelas coisas! Tenho de pegá-las, com todos aqueles barulhinhos guinchantes... e se contorcendo!"
+0424|66|@Coisas?! Coisas se contorcendo?! Que tipo de coisas se contorcendo?! Não cobras!@
+0424|67|"Cobras seriam agradáveis comparadas ao que podes encontrar aqui..."
+0424|68|"Há uma maneira de viajar rápido de um lugar para outro, e sua magia é muito poderosa. A Mandíbula da Serpente permite caminhar pelo grande Vazio. Mas ela pertence ao Mestre."
+0424|69|@Queres dizer que é preciso realmente tocar numa coisa tão hedionda?! Simplesmente não suporto cobras!@
+0424|70|"Não é tão hedionda. Às vezes me divirto tirando os Dentes e colocando-os de volta na Mandíbula..."
+0424|71|@Bom dia para ti.@
+0424|72|@Por favor, não me batas!@
+0451|1|@Eu terei vingança!@
+0451|2|@Sou um Adepto!@
+0451|3|@Aguarda...@
+0451|4|@Eles verão...@
+0451|5|@Fica longe de mim!@
+0451|6|@Sim, meu lorde.@
+0451|7|@Eu prevalecerei!@
+0451|8|@O que ouço aqui?@
+0451|9|@Saudações!@
+0451|10|@Estás falando comigo?@
+0451|11|"Vês, 
+0451|12|? Eu te disse que os ensinaria a não subestimar Ensorcio! Eu te disse que um dia me receberiam de volta... Implorariam para eu voltar!"
+0451|13|adeus
+0451|14|receber
+0451|15|ensiná-los
+0451|16|"Ora, se não é outro tirano mesquinho!"
+0451|17|"Podes muito bem ir embora agora, lanceiro. Não tenho serventia para gente da tua laia... E nada podes fazer para vingar as injustiças que sofri."
+0451|18|"Portanto, vai embora antes que eu me canse de ti e sintas a ira de Ensorcio, o Adepto!"
+0451|19|injustiças
+0451|20|tirano
+0451|21|"Podes muito bem ir embora agora, herói. Já vi teu tipo antes e não tenho serventia para gente da tua laia... E nada podes fazer para vingar as injustiças que sofri."
+0451|22|herói
+0451|23|"Então, voltaste... Já fracassaste em tua mísera busca, lanceiro?"
+0451|24|"Então, voltaste... Já fracassaste em tua mísera busca, herói?"
+0451|25|feitiços
+0451|28|"Shamino, o Anarca, proclamou-me o melhor dos Adeptos! Finalmente alguém viu meus talentos e os expôs para o mundo ver... Não serei mais Ensorcio, o renegado, Ensorcio, o exilado! Agora sou o primeiro Adepto!"
+0451|29|"O governo injusto de Filbercio chegou ao fim!"
+0451|30|"Shamino, o Anarca, teu maravilhoso companheiro, tirou-o do poder e fui acolhido de braços abertos!"
+0451|31|"Ó, que alegria! Estar de volta a Moonshade e livre para experimentar como desejar!"
+0451|32|"Sim, tirano! E eu o direi na frente de Argus também, se é que isso importa!"
+0451|33|"Vós, lanceiros, ostentais vossa @bravura@ marcada no rosto para todos verem e esperais que o mundo trema aos vossos pés! Exiges tributo como um rei, mas tudo o que mereces é desprezo!"
+0451|34|"Não falas com um lanceiro comum!" *"Este é o Avatar!"
+0451|35|"Não podes julgar o Avatar apenas por esta marca!"
+0451|36|"Não o deixes dizer tais coisas sobre ti, Avatar!"
+0451|37|"Vejo-te empertigar... Eu te ofendi? E o que farás, lanceiro? Arrastar-me-ás para tua cadeia como teus camaradas arrastaram Hawk?"
+0451|38|tributo
+0451|40|"Apesar de ser filho de Devra, ainda é um cão!"
+0451|41|"Admito que voltou para casa quando Devra o chamou, ao contrário de Wilfred. Mas os dois são farinha do mesmo saco, de todo modo... Fanfarrões vaidosos e pomposos!"
+0451|43|"Wilfred é o filhote mais novo de Devra. E aposto que nunca encontrarás um exemplo melhor da atitude de que falo."
+0451|44|"Ele é um belo exemplo para falar de atitude..."
+0451|45|"Wilfred fugiu para provar ao mundo que era melhor que o irmão... Um valentão maior, um rufião maior e um assassino maior não encontrarás!"
+0451|46|"Ou talvez eu devesse dizer @doação@!"
+0451|47|"Onde está a honra em cobrar até do camponês mais pobre uma taxa ruinosa para usar a única estrada segura de todas as ilhas? Grande coisa essa de proteger os fracos e ajudar os pobres!"
+0451|48|"Hawk é o capitão do Arabella."
+0451|49|"Receio que Flindo ficou um pouco aborrecido ao saber que o bom capitão não tinha intenção de arriscar a si próprio ou seu navio para levar aquele distinto mercador de volta a Moonshade nestas malditas tempestades. Então comprou os músculos dos lanceiros para @persuadir@ Hawk de que permanecer aqui seria pouco saudável..."
+0451|50|mudar de assunto
+0451|52|tempestades
+0451|54|"Como quiseres..."
+0451|55|"Moonshade, a cidade das maravilhas! E a cidade dos charlatães!"
+0451|56|"Os céus te livrem de tentar algo inovador! Isso poderia pôr em risco os tolos incompetentes liderados por Filbercio e seu adestrado Conselho dos Magos!"
+0451|57|Conselho dos Magos
+0451|59|"Filbercio é um verme presunçoso que se intitula Lorde Mago de Moonshade!"
+0451|60|"Duvido que conseguisse acender uma vela magicamente! Mas tem o respaldo do Conselho e a ameaça das Montanhas da Liberdade para sustentar sua pretensão!"
+0451|61|"A única salvação para Moonshade é que Filbercio passa todo o seu tempo correndo atrás de saias! Seu conhecimento insignificante de magia tem pouco efeito nas alcovas de suas conquistas!"
+0451|62|Liberdade
+0451|63|"Liberdade! Que farsa!"
+0451|64|"As Montanhas da Liberdade são uma prisão, herói! Uma prisão cheia de armadilhas mágicas da qual ninguém pode escapar. E é lá que Filbercio põe todos os que o irritam ou se opõem a ele."
+0451|65|"É quase um milagre que eu não tenha ido parar lá..."
+0451|66|"O Conselho dos Magos é um punhado de Adeptos destinado a impedir o Lorde Mago de abusar de seu poder. Neste caso, porém, eles passam o tempo tomando as decisões que o Lorde Mago deveria estar tomando."
+0451|67|"Mas, quanto a mim mesmo, contentam-se em permitir que Filbercio continue suas @diversões@. Com sorte, será morto por uma de suas amantes."
+0451|68|"Bastante vistosas, se me perguntas... Mas com resultados deveras espetaculares. Aleatórias demais para o meu gosto, porém."
+0451|69|"É claro que não posso deixar de me perguntar qual mago está por trás delas. E me pergunto se aquele traidor do Batlin tem algo a ver com elas... As tempestades começaram depois que ele partiu daqui, sabes."
+0451|71|"Vejo que sabes dele."
+0451|72|"Batlin veio aqui há algum tempo, ele e seu demônio domesticado. Pareceu se interessar pela minha história e passamos muitas noites trocando saberes arcanos. Depois ele partiu em alguma incumbência."
+0451|73|"Quando voltou com seus outros dois capangas, Batlin parecia inquieto. Mas continuamos nossas discussões como se nada tivesse mudado. Pensei que fosse meu amigo..."
+0451|74|capangas
+0451|75|Demônio
+0451|76|"Absolutamente enorme... e feio!"
+0451|77|"Batlin o chamava de Palos. E o demônio andava por aí docilmente encapuzado e trajando manto, conforme seu mestre ordenava."
+0451|78|"Admito, fiquei impressionado. Não pude deixar de pensar no problema que Rotoluncia estava tendo."
+0451|80|"Desde que Filbercio substituiu Rotoluncia como seu brinquedo, Rotoluncia teve de encontrar algum outro interesse para ocupar seu tempo."
+0451|81|"E, pelo que ouvi dizer, parece que são demônios... Talvez eu possa ter esperança de que ela tenha planos de vingança. Eu ficaria satisfeito de imaginar Filbercio enchendo a barriga de um demônio."
+0451|82|"Portanto, tenho certeza de que ela se interessaria bastante pelo demônio de estimação daquele mago gordo. Quem me dera poder mandar recado a ela..."
+0451|83|"Eu deveria ter desconfiado que Batlin tramava algo escuso quando vi aqueles dois!"
+0451|84|"Tenho certeza de que Batlin os trouxe expressamente para roubar a velha mandíbula deixada a mim pelo meu mentor."
+0451|85|"Entre Brunt, o idiota, e Deadeye, o pirata caolho, tenho sorte de ainda estar vivo..."
+0451|86|mentor
+0451|87|mandíbula
+0451|88|"Era uma grande mandíbula da serpente que meu mentor recebeu do mentor dele, o Mago Louco."
+0451|89|"Nunca consegui descobrir qual era sua serventia, embora fosse claramente mágica. Era uma lembrança -- embora eu esperasse descobrir seu segredo algum dia."
+0451|90|"Acho que Batlin descobriu o segredo dela... e criou essas malditas tempestades."
+0451|91|Mago Louco
+0451|92|"Seu nome verdadeiro é Erstam. Ele ensinou a muitos dos Adeptos de Moonshade seu ofício. Mas, como costuma acontecer entre mestre e aprendiz, eles acabaram superando-o em habilidade e alcance."
+0451|93|"O velho mago não pôde suportar a ideia de que esses magos não eram mais seus alunos maleáveis, e enlouqueceu de vez... Passou a vê-los todos como ladrões empenhados em roubar seus segredos e mudou-se para uma ilha perto de Moonshade."
+0451|94|"Ele se recusa a ter qualquer trato com Moonshade até hoje. Fica em sua ilha tentando descobrir uma forma de criar vida."
+0451|95|"Ele era um homem muito grande. Seu nome era Vasculio."
+0451|96|"Infelizmente, Vasculio era um homem que vivia testando os limites das convenções. O Conselho dos Magos o considerou ameaçador, e tentou matá-lo quando ele se recusou a se curvar aos seus desejos..."
+0451|97|"Mas sua experimentação com Coração de Pedra lhe dera feitiços para escapar até daquele destino monstruoso. Ele está lá fora em algum lugar ainda, forcejando contra as correntes da sabedoria aceita."
+0451|98|Coração de Pedra
+0451|99|"Ah, que maravilha de se contemplar! Vem das profundezas das Montanhas da Liberdade, e é bastante raro..."
+0451|100|"O Conselho proibiu a posse de Coração de Pedra, porque teme seu poder. Mas uma pequena quantidade fica discretamente escondida -- senão como funcionariam os feitiços da morte?"
+0451|101|"Tu tens Coração de Pedra! Eu poderia..."
+0451|102|"Não, não sucumbirei à sua tentação. Serei forte. Mas deves tomar cuidado, pois este reagente tem um jeito de retorcer o coração de um homem de modo que ele não suporta se separar dele."
+0451|103|"Em sua forma bruta, é inútil para feitiços. Por uma taxa -- considerável, é claro -- eu poderia te ensinar seu segredo para que também possas conjurar feitiços da morte."
+0451|104|segredo
+0451|105|"Esta é uma informação muito valiosa, amigo."
+0451|106|"Quanto pagarias por ela?"
+0451|107|Moedas de Ouro
+0451|108|Guilders
+0451|109|"Não tens 
+0451|111|"Transmitir tal informação é arriscado. Ofereces muito pouco em troca da minha saúde..."
+0451|112|"Não conseguirias comprar nem ao menos um feitiço de luz de noviço por essa soma irrisória! Outra oferta talvez..."
+0451|113|"Falas sério? Oferecerias apenas 
+0451|114| pelo poder da destruição? Pensa bem..."
+0451|115|"Achas que sou um lojista para regatear comigo? Sou Ensorcio, o Adepto! Não zombes de mim..."
+0451|116|"Podes ser mais razoável do que isso..."
+0451|117|"Como posso ter certeza de que uso farás disto? Não sei..."
+0451|118|"És deveras sábio! Por 
+0451|120|, eu te ensinarei a usar teu Coração de Pedra. Combinado?"
+0451|121|"Primeiro, deves ter um dispositivo ritual de sangria... A maioria dos magos possui um, mesmo sendo tecnicamente ilegal."
+0451|122|"Depois deves encher um pequeno recipiente com sangue, usando esse dispositivo. O sangue pode ser teu ou de qualquer dos teus companheiros... O que achares mais conveniente."
+0451|123|"Depois que tiveres o sangue, deves usar o sangue no Coração de Pedra. Isso produz a Cria de Sangue de que precisarás para os feitiços da morte."
+0451|124|"Outra hora então..."
+0451|125|"Como qualquer aprendiz, aprendi tudo o que pude com meu mentor... Quer ele estivesse disposto a me ensinar ou não. Tudo é questão de não ser descoberto no ato."
+0451|126|"Estás interessado em comprar um feitiço, talvez? Sempre me cai bem mais dinheiro para cerveja..."
+0451|127|"Se algum dia te interessares, procura-me."
+0451|128|"Flindo gostaria de passar por uma pessoa notável da bela cidade de Moonshade, conhecida por todos. Mas na verdade não passa de um lojista barulhento com queda por fofocas."
+0451|129|"Flindo esvoaça de lá para cá, adquirindo mercadorias para Bucia vender, e tanta informação quanto puder. Acho que só por isso os Adeptos o entretêm de vez em quando com algum petisco de notícia..."
+0451|131|"Bucia administra a loja de Flindo para ele. Chama-se Cantão Capessi -- um nome pomposo, se me perguntas."
+0451|132|"Bucia cobra um tiquinho a mais em tudo que vende, pelo seu trabalho. E tem muito cuidado de mostrar a Flindo as contas alteradas."
+0451|133|"Sim, herói! E eu o direi na frente de Devra também, se é que isso importa!"
+0451|134|"Vós, aventureiros, andais cheios de empáfia como se pudésseis salvar o mundo! Esperas reverência e temor daqueles que encontras... Daqueles que enterram teu cadáver quando tua arrogância encontra seu par!"
+0451|135|"Não falas com um aventureiro comum!" *"Este é o Avatar!"
+0451|136|"Não podes julgar o Avatar assim!"
+0451|137|"Vejo-te empertigar... Eu te ofendi? E o que farás, herói? Aprisionar-me-ás? Ou simplesmente me assassinarás?"
+0451|138|"Devra é uma boa mulher, apesar de ser um pouco dominadora..."
+0451|139|"Devra é uma boa mulher, apesar de ser um pouco dominadora... Mas a maioria das mulheres é, não é?"
+0451|140|"Ela lidou com sua perda incrivelmente bem. Convenceu aquele filho imprestável dela a voltar e ajudar com algum trabalho honesto aqui na estalagem. Mas, se me perguntas, eu diria que ela é bondosa demais com os patifes e desajustados."
+0451|141|perda
+0451|142|"Bem triste, na verdade. Lembro que na manhã em que fui até ela relatar o roubo, ela estava terrivelmente perturbada."
+0451|143|"Parece que Angus tinha um pouco de Silverpate dentro de si, afinal, e desapareceu... Pensando bem, talvez tenha sido ele quem roubou a mandíbula de mim... Embora eu jamais vá saber por que isso lhe interessaria."
+0451|144|"Bem patético, na verdade. Quando relatei o roubo a ela naquela manhã estava transtornada demais até para prestar atenção à minha queixa... Nada profissional -- afinal, sou um hóspede pagante aqui."
+0451|147|"Angus é... digo, era... o marido de Devra. Parecia um sujeito direito. Gostava de uma ou duas canecas de cerveja à noite. Trabalhava duro -- Mas também, com as cobranças dela, não tinha como não trabalhar duro!"
+0451|148|"Nunca teria imaginado que ele tivesse coragem de partir daquele jeito. Mas suponho que todo homem tem seu limite..."
+0451|149|"Silverpate é o bisavô de Angus."
+0451|150|"Dizem que o velho Silverpate era um pirata sanguinário. Segundo os contos populares, ele se regenerou, pegou seus ganhos ilícitos e construiu esta estalagem..."
+0451|151|"Mas os Adeptos em Moonshade contam uma história diferente."
+0451|152|história
+0451|153|"Parece que Silverpate contratou Erstam para fazer algo na estalagem -- talvez esconder aquele lendário tesouro, quem sabe. Em todo caso, o pirata planejou enganar Erstam para não ter de pagar os honorários do mago."
+0451|154|"Mas Erstam o descobriu e prendeu o traiçoeiro @estalajadeiro@ num poço cheio de demônios. Ninguém nunca mais viu Silverpate, e as pessoas aprenderam a temer contrariar qualquer mago."
+0451|155|"Não sabes nem a metade! Aqui estou eu, um Adepto num casebre miserável, exilado da prática da magia que é o sangue da minha vida!"
+0451|156|"O Conselho fechou os olhos para as façanhas de Filbercio por tanto tempo que procurou fazer de mim seu bode expiatório... seu exemplo público."
+0451|157|exemplo
+0451|158|"Filbercio pulou de cama em cama pela cidade toda, usando todo meio de coerção possível. Mas basta descobrirem que o pobre Ensorcio usou magia para conquistar o favor da filha de um Adepto, e de repente sou um monstro indescritível!"
+0451|159|"Não podes saber o que é a humilhação até seres expulso de teu lar e proibido de voltar sob pena de morte!"
+0451|160|"Não podes saber a vergonha ardente de ouvir que tua falta foi proclamada a todos. Saber que onde quer que vás as pessoas dirão: @Não é Ensorcio aquele mago exilado de Moonshade?@!"
+0451|161|filha do Adepto
+0451|162|coerção
+0451|163|"O mínimo de que ouvi falar é chantagem... Quem sabe a que outros meios Filbercio se rebaixará para satisfazer suas cobiças?"
+0451|164|"Mas não tenho detalhes, pois procuro não dar ouvidos a tais histórias, já que elas sempre me levam a um acesso quase homicida... Terás de buscar tuas informações em outro lugar."
+0451|165|"Ó, não! Não terás o nome dela para arrastar na lama junto de Ensorcio! Nunca!"
+0451|166|"Eu me importava o bastante com ela para gastar minhas magias nela, esperando que ela viesse a se importar comigo. Não deixarei que manches o nome dela, apesar de tudo o que me fizeram!"
+0451|167|@Adeus!@
+0451|168|@Passa bem...@
+0451|169|@Salva-me deste louco!@
+0451|170|"Não interfiras comigo, Avatar!" ~"Sou o Lorde Mago agora..."
+0451|171|"Sabes que Filbercio é mais baixo que um porco..." ~"Ele merece ser torturado por todo o mal que fez."
+0451|172|"Não te intrometas naquilo que não compreendes, herói!" ~"Sou o Lorde Mago, e este homem é mau."
+0451|173|"Ele destruiu a vida de muitos." ~"Ele merece ser torturado por todo o mal que fez."
+04A8|1|dia
+04A8|2|noite
+04A8|3|@Olá!@
+04A8|4|@Felicitações, 
+04A8|6|sair do grupo
+04A8|7|entrar no grupo
+04A8|8|"Não sou um homem covarde, 
+04A8|9|, mas estou imensamente feliz em te ver de novo. Estou num apuro terrível."
+04A8|10|"Na verdade, acho que ficarei bem perto de ti -- será mais seguro para mim!"
+04A8|11|apuro
+04A8|12|"Espero que tua busca vá bem, 
+04A8|13|. Já recuperaste a Serpente de Rocha?"
+04A8|14|Serpente de Rocha
+04A8|15|. Como um homem humilde como eu poderia te ajudar?"
+04A8|16|"Se eu não estivesse tremendo de medo, 
+04A8|17|, cairia de joelhos diante de ti. Sou muito grato por tua ajuda."
+04A8|18|grato
+04A8|19|acontecimentos
+04A8|20|tua morte
+04A8|21|"Sou Stefano, ex-morador de Moonshade, e obtentor de raridades..."
+04A8|22|"Fui injustamente aprisionado aqui, 
+04A8|23|! Admito francamente que não sou guerreiro... Mas tenho raciocínio rápido e informações que devem nos ajudar a sair deste lugar imundo. Talvez se nos unirmos, tenhamos alguma pequena chance de escapar."
+04A8|24|"Como posso te ajudar, Avatar?"
+04A8|25|informações
+04A8|26|raridades
+04A8|28|"Vejo que ainda estás são e inteiro, Avatar!"
+04A8|29|pertences
+04A8|30|adeus
+04A8|31|"Tu te lembras corretamente -- eu estava morto da última vez que nos encontramos...
+04A8|32|"A próxima coisa de que me lembro é desta bela mulher de pé sobre mim. Ela me beijou, e um calor se espalhou pelo meu corpo..."
+04A8|33|"Ela disse que seu nome era Thoxa, e que eu tinha de viver para cumprir teu destino, 
+04A8|34|. E assim estou aqui."
+04A8|35|nada mais
+04A8|36|mudar de assunto
+04A8|37|"Hum... Peço desculpas por tagarelar sem parar. Sobre o que gostarias de falar?"
+04A8|38|"Minha conversa te entedia, hein? Então achas que fico divagando sem parar com minhas histórias compridas..."
+04A8|39|"Bem, na verdade, é pura verdade. Um mau hábito do qual eu gostaria de me livrar."
+04A8|40|"De qualquer forma, sobre o que desejas falar?"
+04A8|41|"Basta olhares dentro do cofre atrás da minha antiga casa, 
+04A8|42|. Não tocarei nisso de novo. Já me trouxe azar suficiente..."
+04A8|43|"Não sou um aventureiro audaz como tu, 
+04A8|44|. Não preciso de tais coisas, mas tenho certeza de que acharás útil."
+04A8|45|"E agradeço-te mais uma vez por salvares minha vida. Nunca me esquecerei de ti."
+04A8|46|"Um ser terrível e brilhante veio a Moonshade, e lutou contra todos os Magos! Acredito que estejam mortos..."
+04A8|47|"Não fiquei para ter certeza, mas vim aqui me esconder. É o fim do mundo, 
+04A8|49|"Agradeço-te mil vezes por salvares minha vida, 
+04A8|50|! Não há como te retribuir, mas algo que possuo pode te ser útil em tua busca."
+04A8|51|"Esta é a chave do cofre atrás da minha antiga casa, que fica a oeste da cidade. Com ela, poderás recuperar a amaldiçoada Serpente de Rocha que me causou tantos problemas. Toma-a com minhas bênçãos!"
+04A8|52|"Tudo isto começou com um trabalho que fiz para o falecido Lorde Mago, que envolvia obter umas meias..."
+04A8|53|"É uma longa história, mas resumindo, Columna, a Bruxa Verde, me odiava pelo que fiz. Ela está morta agora, mas sua maldição continua viva."
+04A8|55|meias
+04A8|56|maldição
+04A8|57|"Eu cuspiria no túmulo dela, se ela tivesse um, aquela megera!"
+04A8|58|"Das profundezas de algum inferno, ela invocou um guerreiro incansável para me perseguir!"
+04A8|59|"É um Cavaleiro da Morte, cujo único propósito é matar a vítima que lhe foi prometida. Columna penhorou minha alma a este."
+04A8|60|"Certamente, podes me salvar! Mata-o para mim, e terás minha recompensa mais inestimável!"
+04A8|61|Onde ele está?
+04A8|62|recompensa
+04A8|63|matar
+04A8|64|"Bem, não sei como matá-lo. Só sei que é muito, muito resistente. Talvez imortal."
+04A8|65|"Talvez nada possa deter um Cavaleiro da Morte."
+04A8|66|"Não deixes que eu te desencoraje de tentar matar a coisa. Minha vida depende disso, amigo!"
+04A8|67|"Bem, veja bem, tenho este item que pode te interessar. Na verdade, acho que te pertence. Suspeito que uma daquelas tempestades mágicas o trouxe para mim."
+04A8|68|"Se eu fosse um homem honrado, suponho que to daria imediatamente. Mas não sou. Então se puderes matar o Cavaleiro da Morte, a Serpente de Rocha é tua. Se não..."
+04A8|69|"E não penses em me matar e pegar a Serpente. Eu a tenho bem escondida."
+04A8|70|"Quem dera saber. Ele investe contra mim quando menos espero. Às vezes aparece do nada!"
+04A8|71|"Não, não sou mago... Embora me digam que tenho um pouco de aptidão. Mas de que serve isso quando a cidade inteira é governada por Adeptos? Não, não, não é para mim!"
+04A8|72|"Dá-me uma boa busca desafiadora qualquer dia! Quanto mais difícil algo é de encontrar, mais eu gosto."
+04A8|73|busca
+04A8|74|Adeptos
+04A8|75|aptidão
+04A8|76|"Filbercio me prometeu uma pequena porém substancial fortuna se eu conseguisse obter certo par de meias de seda lunar."
+04A8|77|"Ao que parece ele estava ansioso para desfrutar os prazeres de uma das Magas, e achava que essas meias lhe dariam argumento convincente -- se entendes aonde quero chegar..."
+04A8|78|"Então roubei -- digo, adquiri -- as meias para ele. Mas então o relâmpago as roubou de mim. Filbercio me acusou de tê-lo passado para trás, e me jogou na Masmorra da Liberdade!"
+04A8|79|"Se queres saber -- Columna é casada com Melino, um Mago velho e caduco, mas nenhum tolo. Não surpreende que ela cobice o jovem Torrissio!"
+04A8|80|"As meias eram a prova, já que só Columna usa desse tipo, e porque eu as encontrei na mansão de Torrissio."
+04A8|81|"Contudo, Columna descobriu que as roubei, e ela quer minha cabeça numa bandeja. Literalmente!"
+04A8|82|"Ainda bem que a velha bruxa está morta. Só queria que a maldição dela tivesse morrido com ela..."
+04A8|83|"Magia! Parece que alguma magia sombria anda me seguindo ultimamente..."
+04A8|84|"Às vezes carrego um ou dois pergaminhos de feitiço... É bom aproveitar qualquer vantagem que eu puder obter."
+04A8|85|"Na verdade, se escaparmos, sugiro que adquires tantos pergaminhos de feitiço quanto puderes -- eles vêm muito a calhar!"
+04A8|86|"Se Moonshade não fosse governada pelos Adeptos, consegues imaginar como seria tentar governar todos aqueles magos poderosos? Com todos aqueles egos frágeis? -- GRANDES egos frágeis."
+04A8|87|"Se há um problema central com os Adeptos, é que eles não têm consideração por aqueles com pouca ou nenhuma magia. Contudo, de certas formas, isso facilita minha vida."
+04A8|88|facilita
+04A8|89|egos
+04A8|90|"Não sabes nem a metade! Certa vez eu estava passando o tempo no Javali Azul enquanto Frigidazzi estava lá."
+04A8|91|"Rotoluncia entrou e observou de forma bastante mordaz que Frigidazzi parecia excessivamente amarrotada naquele dia. E de repente estavam atracadas uma com a outra..."
+04A8|92|"É claro que estavam bem parelhas. Até Celennia aparecer, isto é. Mas é a isso que me refiro... Egos frágeis e gênios quentes, e magia por cima. Não é uma combinação segura."
+04A8|96|"Conheces o tipo de beleza que os artesãos criam? É como Frigidazzi -- como uma fria escultura de mármore."
+04A8|97|"Ó, admito que há uma predadora ardente sob aquele manto de gelo, mas poucos o viram."
+04A8|98|"Como os feitiços de frio em que se destaca, Frigidazzi certamente sabe como baixar a temperatura de um aposento..."
+04A8|99|"É um milagre que Filbercio ainda não tenha morrido de queimadura de gelo! Não consigo discernir se ele é um homem corajoso... ou meramente estúpido!"
+04A8|100|"Morta, ela está? Pelas tuas mãos?"
+04A8|101|"Estou impressionado com tuas habilidades, 
+04A8|102|! A maioria não teria conseguido matar a Bruxa Vermelha."
+04A8|103|"Eu preferiria enfrentar a ira de Frigidazzi E Rotoluncia do que a de Celennia! Ela é pior que um gato, 
+04A8|104|! Ela vai brincar contigo antes de te matar -- Quer que tenhas tempo para refletir sobre o que vai te acontecer, e por quê."
+04A8|105|"Celennia era a amiga mais querida de Frigidazzi até terem uma briga. Não sei sobre o que foi, mas não me surpreenderia se tivesse sido causada por Frigidazzi estar amigável com o Lorde Mago... Acho que Celennia pensava que ela seria a próxima companhia dele."
+04A8|106|"Tudo o que sei é que a briga foi espetacular, e Celennia estava no navio de Hawk no dia seguinte, rumo ao Touro Adormecido. Dizem que ela tem parentes em Monitor..."
+04A8|108|"Não sei se posso falar disso aqui, neste lugar horrível. O velho Fedabiblio usa isso como história para assustar os noviços... E admito que me causou impressão."
+04A8|109|"Vasculio era um Adepto que vivia fora dos Preceitos. Ele torturava e matava sem restrição, usando a agonia da morte para alimentar poder em seus feitiços."
+04A8|110|"O Conselho o condenou à morte, mas o poder dele havia crescido além até dessa limitação. Encontraram o túmulo dele vazio pouco após o sepultamento... E dizem que ainda vagueia pelo mundo procurando novas vítimas."
+04A8|111|Preceitos
+04A8|112|"Os Preceitos são as regras que todos os magos devem obedecer, noviço e Adepto igualmente. Eles tratam de que experimentação pode ser feita, que reagentes podem ser usados ou vendidos... coisas assim."
+04A8|113|"Os Preceitos servem para impedir que magos abandonem todos os laços do comportamento civilizado na busca pelo conhecimento. Como deves saber, 
+04A8|114|, há certas coisas no mundo que seria melhor desconhecidas."
+04A8|115|"Como eu disse, 
+04A8|116|, eu adquiro raridades. E às vezes esses itens já... pertenceram a alguém antes, digamos assim?"
+04A8|117|"Mas os Adeptos, sendo o bando pomposo que são, falham em ver qualquer coisa além de um ataque mágico como ameaça."
+04A8|118|"A maioria dos Adeptos recorre a armadilhas físicas simples para guardar suas mansões. É claro que sempre há os autômatos com que lidar... Mas uma vez que sei esse segredo, a casa deles é praticamente minha!"
+04A8|119|autômatos
+04A8|120|armadilhas físicas
+04A8|121|"Ó, pode ser qualquer coisa desde paredes deslizantes, até bolas de fogo que disparam da parede, até portas secretas. E lidar com a maioria delas é bem fácil, se fores cuidadoso."
+04A8|122|"Os autômatos são mais difíceis de lidar..."
+04A8|123|"Esses são os construtos que Torrissio faz. São lutadores bem rápidos e ferozes. Definitivamente não é o que gostarias de encontrar num corredor escuro, digo-te! Ainda tenho as cicatrizes para provar..."
+04A8|124|"Quando as pessoas contratam meus serviços, sabem exatamente o que precisam e onde está. Ou talvez eu devesse dizer que sabem na mansão de quem está."
+04A8|125|"A partir daí devo determinar como entrar, e quando. E então tenho de ser mais esperto que o Adepto que queria mantê-lo oculto dos meus talentos. Ainda estou para ser superado, devo acrescentar."
+04A8|126|"Admito que esse título abrange bastante coisa... Pergaminhos, aparatos mágicos, equipamento de laboratório, reagentes. Qualquer coisa que um cliente ache valiosa -- é isso que quero dizer com raridades."
+04A8|127|cliente
+04A8|128|aparato mágico
+04A8|129|"Varinhas, bolas de cristal... coisas assim."
+04A8|130|"É claro que nunca admitirei nada em específico. Dou valor demais à minha vida. A menos que seja realmente pego no ato, ninguém pode provar nada... E fico vivo um pouco mais. Poderias dizer que é um jogo, de certo modo."
+04A8|131|"Ó, não! Não perguntes mais! Garanto aos meus clientes sigilo absoluto."
+04A8|132|"Se algum dia eu esquecer essa promessa, lidando com magos, estarei bem morto, bem depressa. Ou ao menos espero que esteja morto... Há algumas desvantagens em saber qualquer coisa sobre magia, 
+04A8|133|. Todas as alternativas a estar morto vêm facilmente demais à mente!"
+04A8|134|"Em algum lugar, dentro deste labirinto, há duas alavancas que devem ser puxadas... ao mesmo tempo, para continuar até a saída. Não sei exatamente onde ficam, mas tenho certeza de que será evidente."
+04A8|135|"Sem mim para te ajudar, não tens chance de escapar deste lugar apesar de toda a tua proeza. E sem ti, não tenho esperança de superar o que há na próxima sala."
+04A8|136|próxima sala
+04A8|137|"Uma das coisas que abençoo sobre meu peculiar ramo de trabalho é a capacidade de me mover em silêncio, 
+04A8|138|. Pode ser a única coisa que salvou minha vida desta vez..."
+04A8|139|"Quando entrei nesta sala, ouvi algum tipo de alvoroço na sala ao lado. Quando esgueirei até a entrada, tudo o que vi foi um mago e um monstro MUITO, MUITO grande antes de correr de volta para cá."
+04A8|140|"Da última vez que olhei, ainda estavam lá dentro..."
+04A8|141|monstro
+04A8|142|mago
+04A8|143|"Não o reconheci. Mas pelas vestes, julguei ser um mago. Ouvi dizer que alguns magos imprudentes tentaram se infiltrar nestes túneis em busca de Coração de Pedra. Poucos dos que tentam retornam ao mundo exterior."
+04A8|144|Coração de Pedra
+04A8|145|"É proibido possuir Coração de Pedra, 
+04A8|146|, e por um bom motivo. É a base do reagente que alimentava todos os feitiços de Vasculio -- e alguns dizem que pode roubar o juízo de um homem. É muito perigoso."
+04A8|147|"Eu... acho que era um... um dragão!"
+04A8|148|"Ó, por favor, 
+04A8|149|! Tens de me deixar ir contigo!"
+04A8|150|"Sem minha ajuda não podes esperar escapar, e eu não sou guerreiro! Sem ti sou um homem morto!"
+04A8|151|"Não, mas obrigado por perguntar."
+04A8|152|"Tu e eu, faremos bem juntos!"
+04A8|153|"Mas aquela coisa vai me matar, 
+04A8|154|"Mas tu precisas da minha ajuda, 
+04A8|155|"Espera. Quase me esqueci disto..."
+04A8|156|"Encontrei este objeto quando por acaso passava por uma das mansões, se entendes o que quero dizer..."
+04A8|157|"Deixa-me dar isto a ti, como sinal da minha grande estima por tua capacidade de salvar minha vida."
+04A8|158|"Parece ser um dos Dentes da Serpente que o Louco Erstam costumava colecionar."
+04A8|159|@Feliz em poder servir.@
+04A8|160|@Obrigado!@
+04A8|161|@Até mais!@
+04A8|162|@Por favor, protege-me...@
+04A8|163|@Até nos vermos de novo!@
+04A8|164|@Aii! Uma aranha!@
+04A8|165|@Mata ela, Avatar!@
+04A8|166|@Agora, Stefano!@
+04A8|167|@Tudo bem!@
+04A8|168|"Estamos de volta a Moonshade! Isto significa que conquistamos nossa liberdade!" *"Que equipe fizemos! Com teu músculo e meu intelecto mostramos a eles quem podem e quem não podem manter naquela prisão. Obrigado, Avatar." *"Devo partir agora, pois outros deveres chamam. Mas se algum dia precisares dos meus talentos, basta chamar e eu te atenderei."
+04A8|169|@Até algum dia...@
+04A8|170|@Até logo, Stefano.@
+04A8|171|@Morre, Stefano!@
+04A8|172|@Salva-me!@

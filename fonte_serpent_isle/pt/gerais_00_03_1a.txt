@@ -1,0 +1,673 @@
+0096|1|@As velas devem ser recolhidas antes de levantar as pranchas.@
+0096|2|@Creio que a prancha está bloqueada.@
+00D1|1|@Bonito@
+00D1|2|@Morrei, demônios malditos!@
+00D1|3|@Eu vos desprezo a todos!@
+00E4|1|@Lanceiro!@
+00E4|2|@Sim?@
+00E4|3|@Luta!@
+00E4|4|@Não sejas covarde!@
+00E4|5|"Suponho que desejas que eu opere o portão?"
+00E4|6|"Afasta-te enquanto giro o guincho. É pesado e perigoso. Nunca sabes quando pode cair sobre tua cabeça."
+00E4|7|"De bom grado o farei por um colega Cavaleiro. Tem um bom dia e que sangue de goblin manche tua espada em breve."
+00E4|8|"Então não me importunes! Devo cumprir meu dever!"
+00E4|9|@Cuidado com os goblins...@
+00E4|10|@Por favor, dá um passo à frente.@
+00E4|11|@Não te demores aqui!@
+00E4|12|@Paga a tarifa.@
+00E4|13|@Segue adiante.@
+00E4|14|@Cuidado com os Goblins.@
+00E4|15|@Já é hora da refeição?@
+00E4|16|@Saudações, Cavaleiro!@
+00E4|17|@Patife!@
+00E4|18|"Por que me interrompes? Sou um Lanceiro de Monitor."
+00E4|19|"Devo retornar aos meus deveres para que a horda goblin não nos tome."
+00E4|20|@Adeus!@
+00E4|21|@Fica vigilante!@
+00E4|22|"Eu conversaria contigo, mas meus deveres chamam."
+00E4|23|"Por favor, procura-me quando eu não estiver em serviço."
+00E4|24|"Saudações. Sou um Lanceiro de Monitor."
+00E4|25|"Os Goblins são perigosos. Toma cuidado com eles. Quanto a mim, devo retornar aos meus deveres agora."
+00E4|26|"Não discutirei assuntos com um forasteiro em Monitor. Deves falar com Lord Marsten."
+00E4|27|"Não és um Cavaleiro. Apenas guerreiros são bem-vindos aqui. Segue adiante antes que sintas o aço frio da minha alabarda."
+00E4|28|"Bem-vindo, Cavaleiro. Devo cuidar dos meus deveres."
+00E4|29|@Segue adiante!@
+00E4|30|@Encontra o traidor!@
+00E4|31|"Chamaste, Lord Caladin?"
+00E4|32|"Envia teus homens para prender Lord Marsten! Tenho provas de que ele é o nosso traidor!"
+00E4|33|"Prender... Lord Marsten?"
+00E4|34|"Escuta, homem, tu és um Urso como eu! Obedece-me agora, e tudo ficará bem."
+00E4|35|"Sim, milorde."
+00E4|36|@A caminho, então!@
+00E4|37|@Sim, milorde.@
+00E4|38|"Avatar, tenho o prazer de informar que meus homens estão vasculhando a cidade atrás daquele traidor do Marsten."
+00E4|39|@Encontrai Marsten!@
+00E4|40|"Por favor, poupa-me! Farei qualquer coisa! Não quero ser assado numa fogueira de goblin..."
+00E4|41|"Oh, er, olá. Meu nome é Johnson. Perdoa minha explosão, mas pensei que fosses um goblin. Eu estava tentando assustá-los, surpreendê-los, antes de avançar sobre eles."
+00E4|42|"És muito afortunado. Eu poderia ter-te matado acidentalmente se não te tivesse reconhecido como sendo de Monitor. Eu ia matar tantos daqueles diabos verdes quantos pudesse antes de voltar."
+00E4|43|"Retornemos a Monitor! Seremos recebidos com honras de heróis, pois seremos os primeiros a ter sobrevivido, quero dizer, enfrentado o covil dos goblins."
+00E4|44|@Para Monitor!@
+00E4|45|"Não há tempo para conversa fiada! Devemos estar a caminho de Monitor!" *"Não irias querer que fôssemos devorados antes de termos a chance de nos tornarmos heróis, irias?" *" Claro que não! Vamos logo!"
+00E4|46|@Não temerei goblins...@
+00E4|47|"Esta é a Torre do Touro, patife. Declara teu assunto ou vai embora. Não temos tempo para conversa fiada com Goblins por perto."
+00E4|48|Torre do Touro
+00E4|49|lanceiro
+00E4|50|Goblins
+00E4|51|Capitão Hawk
+00E4|52|pagar multa
+00E4|53|adeus
+00E4|54|"Sim, toda essa raça vil é o flagelo de todos os homens de Serpent Isle."
+00E4|55|"Recebi meu treinamento nos Campos de Lutas pelos melhores cavaleiros e instrutores de toda Monitor. Agora meu dever é proteger os cidadãos viajantes de todo tipo de perigo. Goblins, ladrões e afins."
+00E4|56|"A Torre do Touro foi erguida para proteger o povo de Touro Adormecido contra ataques de Goblins. Ouso dizer que desde que foi construída eles raramente ousaram desafiá-la."
+00E4|57|"Então, és amigo daquele criminoso? O resgate dele é de meros 
+00E4|58| Monetari."
+00E4|59|"Também aceitamos outros itens preciosos..."
+00E4|60|"Desejas pagar a multa do Capitão Hawk?"
+00E4|61|"Não creio que um malandro como tu tenhas riquezas para comprar a liberdade de Hawk! O que podes nos dar?"
+00E4|62|barras de ouro
+00E4|63|nada
+00E4|64|itens mágicos
+00E4|65|dinheiro de Fawn
+00E4|66|florins
+00E4|67|Monetari
+00E4|68|joias
+00E4|69|@Desperdiças meu tempo!@
+00E4|70|"Não aceitamos joias. Poderias nos enganar dizendo que valiam mais do que valiam!"
+00E4|71|"Ouro ou prata, sim. Joias, não."
+00E4|72|"Agora sim, isso é algo de que gostamos! Quanto tens?"
+00E4|73|@Eu tenho 
+00E4|74| Monetari.@
+00E4|75|@Nós temos 
+00E4|76| Monetari, senhor.@
+00E4|77|"Não é suficiente!"
+00E4|78|@Mas disseste que o resgate era de 
+00E4|79| Monetari!@
+00E4|80|"Bem, mudamos de ideia. Agora queremos 
+00E4|81| Monetari!"
+00E4|82|@Eles são ladrões!@
+00E4|83|"Não é suficiente. Traz-nos mais!"
+00E4|84|"Apenas 
+00E4|85|? Não é suficiente!"
+00E4|86|@Retira-te!@
+00E4|87|"Queres dizer aquele dinheiro estranho e brilhante que os magos usam?"
+00E4|88|"Bah! Leva isso ao Touro e troca por dinheiro de verdade -- como Monetari!!!"
+00E4|89|"Ha ha ha!!! Muito engraçado. Leva essas moedinhas de prata ao Touro, e troca por moeda de verdade!"
+00E4|90|"Pwah! Moradores de Monitor não precisam de magia -- especialmente não de armas mágicas!"
+00E4|91|"Tudo bem, podes levá-lo. Aqui está a chave."
+00E4|92|@Obrigado pelo ouro!@
+00E4|93|"Não pensei que tivesses dinheiro algum!"
+00E4|94|@Adeus!@
+00E4|95|@O quê!!?@
+00E4|96|@Quem disse isso?!@
+00E4|97|"Desculpa, mas já temos gente demais lá dentro."
+00E4|98|"Desculpa, mas não posso te ajudar até retornar à minha escrivaninha. Toda a papelada que tenho de preencher está lá."
+00E4|99|"Ora, que guerreiro imponente! Como posso te servir?"
+00E4|100|treinar
+00E4|101|lutar
+00E4|102|"Talvez quando te sentires mais corajoso, então."
+00E4|103|"O horário de atendimento é das 9h às 18h. Volta nesse horário."
+00E4|104|"Apenas um treino, então? Tudo bem, já basta...."
+00E4|105|"Qual de vós deseja lutar?"
+00E4|106|"Qual de vós deseja treinar?"
+00E4|107|ninguém
+00E4|108|"Bem, talvez em outra ocasião, então."
+00E4|109|"Onde ele está, afinal? Dize-lhe para dar um passo à frente antes de me incomodar de novo."
+00E4|110|"Desculpa, rapaz, mas não há ninguém por perto para treinares. Volta em outra ocasião."
+00E4|111|"Com quem desejas treinar?"
+00E4|116|9h e meio-dia
+00E4|117|15h e 18h
+00E4|118|meio-dia e 15h
+00E4|119|horário inválido
+00E4|120|"Então por que estás desperdiçando meu tempo?"
+00E4|121|Ela
+00E4|122|Ele
+00E4|123|"Desculpa, mas 
+00E4|124| não está por perto. 
+00E4|125| costuma ficar aqui entre 
+00E4|126|. Poderias retornar nesse horário."
+00E4|127|"O treinamento custa 50 Monetari. Tudo bem?"
+00E4|128|"Oh, 
+00E4|129|, este guerreiro aqui quer treinar contigo!"
+00E4|130|"Retorna quando estiveres pronto."
+00E6|1|dia
+00E6|2|noite
+00E6|3|dele
+00E6|4|dela
+00E6|5|"Acho que estou me apaixonando por ti, 
+00E6|6|! Como pude viver sem ti..."
+00E6|7|@Beija-me de novo, meu amor...@
+00E6|8|@Não consigo resistir!@
+00E6|9|@Uau...@
+00E6|10|"Não precisamos destas cobertas..."
+00E6|11|@Oh!@
+00E6|12|@Ah!@
+00E6|13|@Estou com frio...@
+00E6|14|"Nenhum mortal pode resistir à Dança da Paixão! Dize-me que teu sangue ferveu em frenesi!"
+00E6|15|@Igualmente...@
+00E6|16|@Não consigo esperar!@
+00E6|17|"Não, tu não entendes. Como eu disse, nenhum mortal pode resistir à Dança da Paixão..."
+00E6|18|@Oh-oh...@
+00E6|23|"Cuidado, 
+00E6|24|! Começarei agora a Dança da Paixão, à qual nenhum mortal pode resistir!"
+00E6|26|@Precisas de ajuda?@
+00E6|27|@Hummm...@
+00E6|28|@Uau!@
+00E6|29|@Não te machuques!@
+00E6|30|@Oh, céus!@
+00E6|31|@Nossa!@
+00E6|32|"Agora que provei teus lábios, acho que minha paixão por ti só cresce!"
+00E6|33|"Estranho -- estava tão frio aqui quando entraste, mas agora sinto um calor repentino..."
+00E6|34|"Não me sinto tão viva há muitos meses! Talvez... não sei bem como dizer isto, mas..."
+00E6|35|"Desejas o meu corpo, Avatar?"
+00E6|36|E quanto a Filbercio?
+00E6|37|não
+00E6|38|sim
+00E6|39|Não sou esse tipo de moça!
+00E6|40|"O Lorde Mago? Oh, como podes pensar nele quando nós dois estamos aqui juntos, ficando íntimos..."
+00E6|41|"Talvez isto desperte teu interesse!"
+00E6|43|"Então observa isto, meu amor..."
+00E6|44|"Oh... isso é tão embaraçoso!"
+00E6|45|@Eu queria morrer...@
+00E6|46|"Percebo uma nota de desaprovação? Pois bem, não tenho de aceitar isso de ninguém!"
+00E6|47|@Porco!@
+00E6|48|@Ai!@
+00E6|49|"Para ser franca, há algo incomumente... erótico em ti. Sinto-me muito atraída por ti, mulher."
+00E6|50|"Saber que és um Mago, e ainda assim ver que és tão viril -- isto é raríssimo em Moonshade!"
+00E6|51|"Vieste aprender feitiços, mas posso te ensinar um pouco de verdadeira magia..."
+00E6|52|"Eu morreria para ser tomada em teus braços fortes!"
+00E6|53|"Tu me beijarias, 
+00E6|55|Claro que não!
+00E6|56|"Tu me desapontas. Eu esperava que fosses mais receptivo..."
+00E6|57|@Ah, bem...@
+00E6|58|@Desculpa...@
+00E6|59|"Sinto-me tão à vontade perto de ti. É como se já nos conhecêssemos antes -- talvez em alguma outra existência?"
+00E6|60|"Não sejas formal comigo, 
+00E6|61|. Por favor, vem juntar-te a mim aqui junto à piscina."
+00E6|62|Sobre aqueles feitiços...
+00E6|63|"Por que estás com tanta pressa? Em Moonshade, sabemos misturar prazer e negócios."
+00E6|64|"Tenho certeza de que há tempo para nos conhecermos melhor, antes que esse assunto dos feitiços precise ser tratado."
+00E6|65|"Deverias aprender a relaxar."
+00E6|66|@Uia!@
+00E6|68|@Não sejas tímido comigo...@
+00E6|69|"Ah, mas como és tímido! Talvez eu possa te encorajar a se juntar a mim, usando um pequeno feitiço..."
+00E6|70|@Ei!@
+00E6|71|"Estou tão feliz que tenhas me encontrado aqui, doce Avatar. Acho forasteiros..."
+00E6|72|@...atraentes...@
+00E6|73|@tão escuro...@
+00E6|74|@tão silencioso...@
+00E6|75|@Eu amo a noite...@
+00E6|77|"Estou tão feliz que tenhas concordado em me encontrar aqui."
+00E6|78|"Tu vieste! Não consigo expressar o quanto estou satisfeita em te ver novamente, 
+00E6|80|"Mas este assunto dos feitiços deve ser discutido em particular. Apenas Magos podem ouvir os segredos que estou prestes a revelar."
+00E6|81|"Poderias por favor pedir aos teus subordinados que se retirem?"
+00E6|82|@Hum, acho que vou esperar lá fora...@
+00E6|83|@Divirtam-se...@
+00E6|84|"Então não posso te ser útil."
+00E6|85|@Ide!@
+00E6|86|"Mas devemos esperar, querido, até ficarmos a sós..."
+00E6|87|@Espera...@
+00E6|88|@Beija-me de novo!@
+00E6|89|@Certamente!@
+00E6|90|"Mas espera! Tu esqueceste isto..."
+00E6|91|@Hã?@
+00F9|1|seus
+00F9|2|seus
+00F9|3|"O que desejas, Mestre?"
+00F9|4|mudar revelação
+00F9|5|revelação
+00F9|6|"Perdoa-me por te denunciar, forasteiro. Eu estava sob compulsão dos Grandes Capitães, e não tive escolha."
+00F9|7|"Agora que Alyssand e Jorvin desmascararam os verdadeiros vilões, posso novamente falar a Verdade. Vai em paz, forasteiro. Desejo-te êxito em tua missão."
+00F9|8|"Teu amigo foi poupado, forasteiro. Segue teu caminho... Devo atender aos desejos de meus mestres."
+00F9|9|"Agradeço-te por me libertares do jugo dos Grandes Capitães, forasteiro. Teu amigo está a salvo e posso novamente falar a Verdade."
+00F9|10|"Vai em paz, forasteiro. Desejo-te êxito em tua missão."
+00F9|11|"Entristece-me falar-te a Verdade, forasteiro."
+00F9|12|"Teu antigo companheiro, Iolo, caiu vítima do desequilíbrio que assola esta terra. Ele arrancou a Beleza da alma de Fawn e a lançou aos ermos."
+00F9|13|"Procura aquele cuja Beleza jaz bem no íntimo. Ele te colocará no caminho para a alma perdida de Fawn."
+00F9|14|adeus
+00F9|15|"Haverá um Grande Julgamento em breve. Ao fim dos procedimentos, proclamarei o veredito."
+00F9|16|"Disseram-me para dizer o seguinte..."
+00F9|18| é inocente! 
+00F9|19| e 
+00F9|20| companheiros não têm nenhum desejo de destruir a Beleza!"
+00F9|21|"Libertai-os imediatamente!"
+00F9|22| é inocente! Libertai a ele e a seus companheiros!"
+00F9|23|"Os verdadeiros criminosos são a Sacerdotisa Kylista e o Grande Capitão Voldin, que conspiraram para condenar este homem inocente!"
+00F9|24| é culpado de se associar a Demônios para destruir nossa Beleza! O ser vil, 
+00F9|25|, também é culpado!"
+00F9|26|"Tal ofensa à Beleza não pode ficar impune... A mancha de sua presença deve ser lavada com o seu sangue."
+00F9|27|"Proclamarei o que me instruíres a proclamar. O que desejas que eu diga a respeito do suposto traidor, Mestre?"
+00F9|28|Não fazer mudanças.
+00F9|29|Julgamento viciado.
+00F9|30|Ele é inocente.
+00F9|31|"Farei como instruíste."
+00F9|32|"Direi que 
+00F9|33| é inocente."
+00F9|34|"Direi que o julgamento está corrompido, e denunciarei os verdadeiros traidores."
+00F9|35|"Esperei muitos anos por este momento. Agradeço-te, Mestre!"
+00F9|36|muitos anos
+00F9|37|"Tenho sido prisioneiro dos Grandes Capitães por muitas gerações, forasteiro."
+00F9|38|"Não sei quem és, mas alegra-me que tenhas vindo! Enfim, posso falar a Verdade."
+00F9|39|nada
+00F9|40|"Como desejares. Proclamarei o veredito que me foi instruído anteriormente."
+00F9|41|@É meu dever.@
+00FA|1|@A profetisa vem!@
+00FA|2|@Para a capela!@
+00FA|3|@Que alegria!@
+00FA|4|@Xenka vem!@
+00FA|5|@Os sinos sagrados!@
+00FA|6|@Chegou a hora!@
+00FA|7|@Ouvi os sinos!@
+00FA|8|@Depressa!@
+00FA|9|@Apressai-vos!@
+00FA|10|@É chegada a hora!@
+00FA|11|@O fim está próximo!@
+00FA|12|@Os sinos!@
+00FA|13|@Xenka chama!@
+00FB|1|@Esta embarcação pertence a outro.@
+00FB|2|@Esta embarcação não nos pertence.@
+0102|1|@Já era hora!@
+0103|1|@Patrulheiro!@
+0103|2|@Sim?@
+0103|3|@Prova nosso vinho!@
+0103|4|@Sim, senhora! De volta ao trabalho!@
+0103|5|@Trabalho, trabalho, trabalho...@
+0103|6|@O que estás fazendo?@
+0103|7|@Vem ver a prensa de vinho!@
+0103|8|@Vinho mágico!@
+0103|9|"Como posso te ajudar? Como Patrulheiro, devo te ajudar no que eu puder."
+0103|10|vinho estranho
+0103|11|garrafa marrom
+0103|12|escudo misterioso
+0103|13|sequestro
+0103|14|adeus
+0103|15|Patrulheiro
+0103|16|"Deverias relatar um crime como este a Julia. Ela pode te ajudar."
+0103|17|"Um Patrulheiro é muito parecido com qualquer outro guarda da cidade, 
+0103|18|. É nosso trabalho capturar ladrões e deter brigas. Nada muito empolgante..."
+0103|19|"...Até que um dos Magos consiga destruir uma parte da cidade com seus experimentos. Aí as coisas ficam agitadas."
+0103|20|agitadas
+0103|21|Mago
+0103|22|"Moonshade é a cidade dos Magos, 
+0103|24|"Magos são muito poderosos, e muitos deles sabem fazer coisas que me arrepiam a pele! E muitas vezes seus experimentos escapam e então os Patrulheiros precisam intervir e assumir o controle."
+0103|25|"Mas é o meu trabalho... limpar a sujeira dos Magos."
+0103|26|escapam
+0103|27|coisas
+0103|28|"Finjo que não vejo metade do que os Magos sabem fazer, 
+0103|29|. Acho que é mais fácil manter minha sanidade desse jeito."
+0103|30|"Alguns sabem conjurar fogo ou gelo. Outros sabem conjurar tempestades ou demônios. E de nada disso quero saber, para te falar a verdade."
+0103|31|"Ou o mago tenta um feitiço avançado demais para ele, ou simplesmente perde a concentração. Não sei."
+0103|32|"Só sei que de repente temos pessoas correndo pelas ruas tentando escapar do que quer que o Mago estivesse tentando conjurar..."
+0103|33|"E não é tarefa fácil para nós, pobres Patrulheiros, subjugar algo que venceu um Mago, podes acreditar!"
+0103|34|"Oh, sim! Pode ser algo tão simples quanto apagar um incêndio e reconstruir um ou dois trechos de muralha depois."
+0103|35|"Mas às vezes é bem mais perigoso... Como um dragão, ou um dos demônios de Rotoluncia, ou coisa do tipo. Nunca se sabe de um dia para o outro o que terás de enfrentar."
+0103|36|demônio
+0103|37|dragão
+0103|38|"Para ser sincero, eu mesmo nunca tive de enfrentar um. Mas minha comandante se lembra de quando era uma Patrulheira novata, quando os Preceitos haviam acabado de entrar em vigor. Um Mago conjurou um dragão que incendiou metade da cidade."
+0103|39|Preceitos
+0103|40|"Não posso te contar muito sobre eles... Não sendo um Mago e tudo mais. Talvez pudesses perguntar a um Mago."
+0103|42|"O forte de Rotoluncia são feitiços de fogo. Portanto, suponho que faça sentido ela buscar conjurar demônios a seu serviço."
+0103|43|"A bem da verdade, ela ainda não conseguiu aprisionar um demônio. Mas perturba-me pensar que possa conseguir... e que eu tenha de enfrentar um algum dia."
+0103|44|demônios
+0103|45|"Todos dizem que os demônios vêm das profundezas ardentes do mundo. Que são criaturas vis de chamas e carne derretida."
+0103|46|"Espero nunca descobrir se é verdade..."
+0103|47|"Parece ser vinho da nossa prensa, 
+0103|48|. Mas deverias perguntar à minha comandante, para ter certeza."
+0103|49|"É verdade que lidamos com vinho, 
+0103|50|. Mas sem ver a garrafa, não saberia como te ajudar."
+0103|51|comandante
+0103|52|"Julia é a nossa comandante, 
+0103|53|. Ela é uma mulher severa, mas digna do teu respeito."
+0103|54|"Há quem a considere uma mulher bem-apessoada, quando mantém a boca fechada... Se é que me entendes."
+0103|55|"Que garrafa estranha! Quem engarrafaria sua mercadoria num recipiente tão feio? Espero que o que havia dentro não seja tão grosseiro quanto a garrafa sugere."
+0103|56|"Nossa comandante supervisiona o engarrafamento do nosso vinho, 
+0103|57|. Poderias perguntar se ela sabe quem usa tal garrafa, mas eu não apostaria muito nisso, se fosse tu."
+0103|58|"Certamente é uma peça de equipamento muito bonita, 
+0103|59|. Queria que tivéssemos armas tão boas."
+0103|60|"Deverias perguntar a Ernesto se ele o reconhece. Ele é o especialista em armas entre os Patrulheiros."
+0103|61|"Por palpite, eu diria que veio de Monitor. Todos sabem que eles praticamente dormem com armas como esta."
+0103|64|"Ernesto é nosso segundo em comando, 
+0103|65|. Tu o encontrarás em algum lugar perto da prensa de vinho, garanto."
+0103|66|prensa de vinho
+0103|67|"Outra coisa que os Patrulheiros fazem, 
+0103|68|, é produzir o vinho vendido por toda Moonshade."
+0103|69|"Nossa prensa de vinho é muito especial. Tenho certeza de que Ernesto ou a comandante ficariam felizes em te mostrar. Todos temos muito orgulho dela."
+0103|70|"Monitor fica no continente. É a cidade dos guerreiros. Por isso pensei que o escudo pudesse ser de lá."
+0103|71|@Até logo!@
+0103|72|@Passa bem!@
+0103|73|"Meu nome é Ernesto, o Patrulheiro. Em que posso servir, 
+0103|75|pantufas
+0103|76|"Este é um crime tão terrível. E envolve magia!
+0103|77|"Não digas que fui eu quem te contou isto, mas não leves tal assunto a Julia -- "
+0103|78|"Ela apenas extorquirá um suborno e depois te mandará para outro lugar."
+0103|79|"Em vez disso, fala com um dos Adeptos. Talvez Gustacio, se te der ouvidos, ou Fedabiblio. Eles podem te ajudar."
+0103|80|"Um Patrulheiro serve ao Lorde Mago e ao Conselho. É nosso dever guardar a cidade e manter a ordem..."
+0103|81|"Também fazemos ótimo vinho que é vendido por toda Moonshade."
+0103|82|Conselho
+0103|83|Lorde Mago
+0103|84|"Shamino, o Anarca, é o atual Lorde Mago. Ele trouxe grandes mudanças à nossa cidade..."
+0103|85|"Nunca mais um Mago ou Mundano deve ficar preso a regras mesquinhas. É bastante empolgante!"
+0103|86|"O atual Lorde Mago é Filbercio, 
+0103|87|. Ele é um governante sábio, que garante a segurança do povo mantendo os Magos dentro dos limites dos Preceitos."
+0103|88|"Só posso te contar o que é de conhecimento comum, 
+0103|89|. Que os Preceitos servem para restringir o uso de feitiços perigosos dentro da cidade."
+0103|90|"Desse modo, caso algo dê errado durante a conjuração, os Patrulheiros não precisam se preocupar em salvar metade da população além de conter o desastre."
+0103|91|"O Conselho é composto de Adeptos que equilibram o poder do Lorde Mago. Eles representam a voz dos Magos dentro da cidade."
+0103|92|"Claro, os Mundanos têm pouca ou nenhuma voz no Conselho. Suponho que os Patrulheiros sejam o mais próximo de representantes dos Mundanos que Moonshade possui."
+0103|93|Mundanos
+0103|94|Magos
+0103|95|"Magos são aqueles que fazem qualquer uso de magia, 
+0103|96|... Adepto ou não. E como Moonshade é a cidade dos Magos, são os Magos que controlam a cidade."
+0103|97|"Mundanos são aqueles que não conseguem invocar magia sem o uso de itens mágicos que contenham um feitiço específico. Eles não possuem nenhuma habilidade mágica por si mesmos."
+0103|98|"E aqui em Moonshade, receio, Mundanos são pouco mais do que propriedade alheia."
+0103|99|"Pequenas demais para mim, receio. Não acho que pertençam a nenhum dos Patrulheiros. Poderias perguntar a Bucia."
+0103|101|"Ela é a mercadora de provisões de Moonshade, e saberia quem comprou tal par, tenho certeza... Bucia adora todo tipo de informação, se entendes o que quero dizer."
+0103|102|"Geralmente podes encontrá-la no Cantão Capessi."
+0103|103|Cantão Capessi
+0103|104|"O Cantão Capessi é a loja de Bucia. Bem, ao menos sei que ela a administra, quer seja dona ou não."
+0103|105|"Podes encontrar quase tudo lá. Mas lembra-te, Bucia adora conversar. Não digas que eu não te avisei."
+0103|106|"É nosso vinho, sem dúvida! Não dá para enganar meu nariz depois de todos esses anos trabalhando com a prensa de vinho do Mago Louco!"
+0103|107|"Pergunto-me se esta foi a garrafa que desapareceu... Deverias perguntar à minha comandante sobre o vinho."
+0103|108|Mago Louco
+0103|109|"Por mais que eu goste de um bom vinho, 
+0103|110|, não posso te ajudar a menos que eu veja a garrafa. Sem ofensa, mas tua descrição serviria para vários vinhos que conheço."
+0103|111|"Erstam é o Mago Louco, 
+0103|112|"Há muito tempo, ele era o mestre dos Adeptos aqui em Moonshade. Mas então, como qualquer homem suponho, ficou obcecado com a ideia da própria mortalidade."
+0103|113|"Suas tentativas de arrancar vida da morte foram bastante patéticas. E ele enlouqueceu por completo."
+0103|114|"Hummm. Não me lembro de ter visto uma garrafa como esta. Mas também não costumo provar nenhuma safra além da nossa."
+0103|115|"Deverias perguntar a Julia, contudo. Se alguém saberia, seria Julia."
+0103|117|"Talvez eu devesse ter me referido a ela como Comandante, pois é isso que ela é... Comandante dos Patrulheiros."
+0103|118|"Ela é um pouco amarga, receio, 
+0103|119|. Liderar os Patrulheiros é um trabalho ingrato, e ela ficou bastante desiludida nos últimos anos."
+0103|120|"Pensei que tivesses um desafio para mim! Este é fácil... É um escudo de Lanceiros de Monitor."
+0103|121|"Quisera que o Conselho nos desse fundos para armas como esta!"
+0103|122|Lanceiros
+0103|123|"Os Lanceiros estão para Monitor assim como os Patrulheiros estão para Moonshade, 
+0103|124|. Mas ainda mais..."
+0103|125|"Pois os Lanceiros mantêm torres de vigia ao longo de todas as estradas do continente. Então eles são muito mais respeitados do que os Patrulheiros."
+0103|126|"Monitor fica na extremidade sul do continente. Seus cidadãos são conhecidos pela bravura."
+0103|127|"Fui lá uma vez, quando jovem rapaz. Foi isso que me inspirou a me tornar um Patrulheiro."
+0103|128|@Adeus!@
+0103|129|@Que a paz esteja contigo.@
+0103|130|"Por favor, não posso falar contigo neste momento. Minha dor tira as palavras da minha boca e me deixa apenas com lágrimas." ~"Por favor, vai embora, não quero ser vista neste estado."
+0103|131|@Se ao menos eu tivesse flores...@
+0105|1|@Creio que se passa o fio no tear antes de usá-lo.@
+0109|1|suas
+0109|2|suas
+0109|3|"As energias de além do Vazio agora convergem para este lugar e tempo. É o momento em que Xenka atravessará as eras e nos trará a luz da profecia..."
+0109|4|@Sou eu...@
+0109|5|@Vem a nós, Xenka!@
+0109|6|@Xenka está próxima!@
+0109|8|@Invocai o nome dela!@
+0109|9|@O momento chegou!@
+0109|10|@O momento!@
+0109|11|@Xenka retorna!@
+0109|12|@Ela é pura.@
+0109|13|@Nossa vigília terminou!@
+0109|14|@Xenka vem!@
+0109|15|@Por muito tempo esperamos...@
+0109|16|@Não mais!@
+0109|17|"Deverias saber que não se deve interferir nos desígnios do Destino, Thoxa. Ao meramente conversar com o Herói, podes estar nos condenando."
+0109|18|"Devemos intervir, Karnax. O próprio tecido que tece a tapeçaria do Cosmos pode depender disso."
+0109|19|"És tão tola quanto sempre, jovem..."
+0109|20|"Os escritos de Xenka são cristalinos -- aqueles que buscam ajudar o Herói causarão 
+0109|21| maiores calamidades!"
+0109|22|"Devo te deter, antes que nos mandes todos para a perdição!"
+0109|23|@Devo te deter...@
+010E|1|@Não consigo me conter...@
+0112|1|@Rufião!@
+0112|2|@Prendam esse cão!@
+0112|3|@Detenham-no!@
+0112|4|@Assassino!@
+0112|5|@Cessa!@
+0112|6|@Alto lá!@
+0112|7|@Estou morrendo!@
+0112|8|@Demônio, para com isso!@
+0112|9|@Ai!@
+0112|10|@Oh, socorro!@
+0112|11|@Estou sangrando...@
+0112|12|@Oh, céus!@
+011C|2| horas
+011C|3|Meio-dia
+011C|4|@^<Avatar>, creio que a parte importante da palavra relógio-de-sol é `sol'.@
+011E|1|@Toma essa!@
+011E|2|@Aaaai!@
+011E|3|@Escuta...@
+011E|4|@Tambor de troll, bom...@
+0124|1|Esta é a barcaça de Filbercio!
+0128|1|Não toques no meu anel!
+013D|1|@O mundo morrerá...@
+013D|2|@Os Flagelos estão unidos!@
+013D|3|@O Caos reinará!@
+013D|4|@...do Dragão Branco!@
+013D|5|@no castelo abandonado...@
+013D|6|@Jamais seremos encontrados...@
+013D|7|"Agora que estamos juntos, meus irmãos no Caos, ninguém no mundo pode nos enfrentar! Esmagaremos esse Avatar insignificante... assim como matamos todos os outros!"
+013D|8|"Juntos... juntos... até o fim ardente e pacífico! Agora inimigos... outrora amigos!"
+013D|9|"Gira e revira e enlaça ao redor... O que era errado é certo, e o que estava dentro está fora..."
+013D|10|"Escondei-vos! Escondei-vos! Pois o Avatar procura!"
+013D|11|@Escondei-vos!@
+013D|12|@Então atacamos!@
+013D|13|@Que diversão!@
+013D|14|"Aqueles que seguiam agora lideram! Aqueles que eram mestres agora são escravos! O mundo voltará ao seu curso natural... assim que nos livrarmos daquele Avatar maldito!"
+013D|15|"Vamos pôr este mundo de joelhos! Que estes mortais patéticos nos adorem... mesmo enquanto morrem!"
+013D|16|"E eu tenho planos especiais para o Avatar...!"
+013D|17|@Sangue!@
+013D|18|@Mais sangue!@
+013D|19|@Sangra até a morte!@
+013D|20|"Não esquecerei que me venceste, humano vil!"
+013D|21|"Para!"
+013E|1|ele
+013E|2|ela
+013E|3|"Ora, ora, ora... Se não é o Avatar!" *"Tolo! Pensaste que eu estivesse morto... Mas agora é hora de morreres!"
+013E|4|@Não és páreo para mim!@
+013E|5|"Tolo! Pensas que podes realmente me matar?" *"Eu sou para sempre!" *"Eu sou a eternidade!"
+013E|6|"Avatar insignificante! Não podes derrotar o que é invencível!"
+013E|7|"Não! Não podes escapar tão facilmente!"
+013E|8|"Chegaste tarde demais, Avatar! Nada pode me deter agora! A garota está morta e o último Flagelo é meu!"
+013E|9|"Em breve rivalizarei com o próprio Guardião e te esmagarei como o inseto irritante que és!"
+013E|10|"Abrirei a Muralha de Luzes e destruirei o mundo! E tu és impotente para me seguir!"
+013E|11|"Vem, Palos! O destino aguarda além das montanhas congeladas!"
+013E|12|@Enfim...@
+013E|13|"Teu fogo aquecerá o coração da minha armadilha, Palos. Contarei contigo para garantir que o Avatar sinta o calor da nossa recepção."
+013E|14|"Será meu grande prazer. Aguardar ansioso o encontro..."
+013E|15|@Ah, Palos!@
+013E|16|"Serás o meu guardião da porta. Posso contar com tua força para atrasar o Avatar..."
+013E|17|"Tu queres 
+013E|18| sem vida ou em pedaços, Batlin?"
+013E|19|"Em pedaços bastará, poderoso Brunt. Mas faz como desejares..."
+013E|20|"Ótimo... Sem vida, então!"
+013E|22|@Preciso ter certeza...@
+013E|23|"A ti dou a tarefa de âncora... O Avatar não deve entrar no Santuário do Equilíbrio antes que a Muralha de Luzes esteja totalmente aberta. Deves deter o Avatar, caso os outros falhem."
+013E|24|"Vou partir 
+013E|25| de proa a popa antes de deixar 
+013E|26| passar, Batlin!"
+013E|27|"E é claro que há mais um anseio pela chance de me encontrar com 
+013E|28| de novo, também..."
+013E|29|"Ah, sim... Eu quase havia me esquecido."
+013E|30|@Deadeye! Vem cá!@
+013E|31|"Devo preparar uma recepção apropriada para meu velho inimigo!"
+013E|32|@...antes que o Avatar chegue.@
+013E|33|@Tão pouco tempo...@
+013E|34|"Ah, Avatar! Nunca foste páreo para mim..." *"Em breve terei poder para rivalizar até com o próprio Guardião! E estarás impotente, assim como estás agora." *"Cravarei minha lâmina fundo em tuas entranhas, girando-a bem devagar, saboreando cada um de teus gritos lamentáveis." *"Adeus, herói de Britannia. Embora implores por um fim rápido para tua vida, resistirei. Quero saborear tua morte..."
+013E|35|@Desfruta da tua morte!@
+0151|1|@Não tenho fé.@
+0151|2|@Estava a Ordem errada?@
+0151|3|@O Caos não tem respostas.@
+0151|4|@Buscai a morte, amigos!@
+0151|5|@A morte não é recompensa...@
+0151|6|@Não tenho certeza...@
+0151|7|@Não te desesperes, velho amigo.@
+0151|8|@O Desequilíbrio foi um erro.@
+0151|9|@Não tenho perguntas.@
+0151|10|@Mas nós somos a Morte.@
+0151|11|@O Vazio é a recompensa!@
+0151|12|@Nenhum de nós tem certeza.@
+0151|13|@Ainda assim, o Grande Ser adormece...@
+0151|14|@A guerra nunca acaba.@
+0151|15|@Lembrai as palavras do Hierofante.@
+0151|16|@Não sou um fantasma.@
+0151|17|@O Vazio é minha recompensa.@
+0151|18|@O Caos triunfará!@
+0151|19|@Silêncio, ele escuta agora...@
+0151|20|@Triste, mas verdade.@
+0151|21|@Palavras vazias.@
+0151|22|@Então o que somos?@
+0151|23|@O Vazio é nada.@
+0151|24|@Tudo é cinzas.@
+0151|25|@Escutai o Vazio...@
+0151|26|@Alguém se aproxima!@
+0151|27|@Não duvideis.@
+0151|28|@Tende fé, amigos.@
+0151|29|@Seremos libertados em breve.@
+0151|30|@Um Campeão se erguerá...@
+0151|31|@Sim, ele canta para mim!@
+0151|32|@Eu não vejo...@
+0151|33|@É difícil de acreditar.@
+0151|34|@Nós tentaremos.@
+0151|35|@Já faz tempo demais!@
+0151|36|@Promessas...@
+0151|37|@Estou tão cansado!@
+0151|38|@Eu desprezo a Ordem...@
+0151|39|@A batalha é agora!@
+0151|40|@Não há conciliação.@
+0151|41|@O Caos deve triunfar!@
+0151|42|@Matai os ofensores!@
+0151|43|@Somos almas antigas.@
+0151|44|@A Ordem não é maligna, amigo.@
+0151|45|@Não há inimigos.@
+0151|46|@Devemos concordar!@
+0151|47|@O Caos permanece sozinho.@
+0151|48|@Todos estão mortos, amigo.@
+0151|49|@Perdoa-me...@
+0151|50|@Simmm?@
+0151|51|"Só posso ser perturbado por um instante, pois os outros sentirão minha falta. Devemos continuar nosso Canto Fúnebre."
+0151|52|Canto Fúnebre
+0151|53|outros
+0151|54|nome
+0151|55|"Como ousas interromper a Cerimônia! Não reconheces a influência do Caos neste lugar?"
+0151|56|Caos
+0151|57|Cerimônia
+0151|58|"Enfim, um forasteiro! Oh, mas já nos encontramos antes? Esta existência é confusa..."
+0151|59|existência
+0151|60|encontramos
+0151|61|"És um espião? Vinde, amigos, devemos matar o espião enviado pelo Hierofante da Ordem!"
+0151|62|Ordem
+0151|63|Hierofante
+0151|64|espião
+0151|65|@Oh!@
+0151|66|@Um livro...@
+0151|67|@Olhai! Um livro...@
+0151|68|"Não consegues ver que estamos tentando te ajudar! Tudo o que dizemos tem significado. Deves vencer o inimigo..."
+0151|69|inimigo
+0151|70|nós?
+0151|71|ajuda
+0151|72|adeus
+0151|73|"Receio que me esqueci. Deves entender, estou morto há muito, muito tempo."
+0151|74|"A morte sussurra docemente, mas minha alma não tem permissão para responder. Não desejo persistir nesta vida."
+0151|75|"Devo ir agora. Os outros estão esperando..."
+0151|76|@Começai de novo!@
+0151|77|"Treme diante das minhas palavras, pois sou Sesyntho, Escriba do Hierofante do Caos! Os outros dizem que estou morto, mas não sou um fantasma."
+0151|78|"Não consegues ver que este é apenas um tempo de espera, antes da nossa ascensão ao Vazio? Portanto, não pode ser chamado de Morte."
+0151|79|"Em vida, eu era Sansalys, guardiã da Biblioteca do Caos. Infelizmente, os livros foram levados, exceto por alguns."
+0151|80|"Há outra que te aguarda lá. Ela te ajudaria, mas por necessidade sua ajuda será estranha para ti."
+0151|81|"Há uma lei que nos proíbe de te ajudar diretamente. Sei que és nossa esperança, contudo minha língua está aprisionada! Não consigo falar a verdade claramente."
+0151|82|"Há quatro de nós aqui, condenados a recitar as mesmas falas repetidas vezes até que a eternidade amanheça."
+0151|83|"Um era sacerdote, outra bibliotecária, e o último era soldado. Eu fui algo outrora, mas não me recordo."
+0151|84|"Devemos lamentar o destino do Caos, pois certamente foi destruído nesta terra. A Ordem venceu."
+0151|85|"Contudo, duvido que possa haver qualquer vitória. Como o Desequilíbrio pode ser vitória? Somos opostos, não inimigos."
+0151|86|"Oh, profiro blasfêmia! Mas não posso retirar minhas palavras..."
+0151|87|"Fica e escuta nossas palavras, pois estamos entoando uma grande Ode em honra à Serpente do Caos. Ela ouvirá e nos recompensará."
+0151|88|"Enquanto o Grande Ser ainda adormece, a Serpente do Caos tem o poder de prevalecer sobre a Ordem. Terei fé, ao contrário destes outros."
+0151|89|"Oh, a beleza do Caos puro! É a união de todos os elementos discordantes da Natureza, sem padrão nem ordem."
+0151|90|"Nós somos o Caos -- é nossa crença, e somos seus adeptos. Somos seguidores da Serpente Vermelha."
+0151|91|"Lamento, mas se nos encontramos antes, não consigo me lembrar. Parece que vivemos os mesmos momentos repetidamente, e as interrupções se desvanecem tão rápido."
+0151|92|"A vida como um ser espectral é tão tediosa. Outrora, fui uma mulher no auge da minha vida. Agora apenas existo..."
+0151|93|"Sinto falta da carne! Havia dores e tristeza, mas era muito melhor do que esta vida sem alegria."
+0151|94|"Estamos presos nesta existência, fantasmas recitando interminavelmente os mesmos argumentos, como se nossa sina estivesse de algum modo ligada ao ciclo maior."
+0151|95|"Se a Guerra do Desequilíbrio finalmente terminar, se o Caos sair vitorioso ou a Ordem alcançar a vitória, então seremos libertados para entrar no Vazio."
+0151|96|"Não posso evitar pensar que estás ligado ao nosso destino. Como, não sei dizer."
+0151|97|"Alguém enviado pelos Soldados da Ordem, para quebrar nossas vontades e deter a Ode ao Caos. Por que outro motivo escutarias com tanta atenção?"
+0151|98|"Prevejo isto: vejo-te caído morto aos pés daquele que espreita este labirinto."
+0151|99|"Não tens a arma para derrotá-lo! Os poderes dele te subjugam, e tu morres!"
+0151|100|"Mataste o espreitador destas profundezas, mas outros te aguardam! Não prevalecerás, forasteiro."
+0151|101|"Suas palavras eram as Palavras do Caos. Ele comungava com a Serpente, e trazia sua armadura sobre o peito. Ele era o nosso Pai da Serpente."
+0151|102|"Eles o mataram, e não há ninguém para substituí-lo. Não sei o local do seu sepultamento. Choro por ele."
+0151|103|"Falar da Ordem é profanar meus lábios! São o oposto da retidão, são a iniquidade, são anátema."
+0151|104|"Desprezo padrões, desrespeito todas as leis e prezo minha individualidade acima de tudo!"
+0151|105|"Não posso... não é permitido... as palavras não podem ser ditas..."
+0151|106|"É proibido te ajudar diretamente, forasteiro. Deves discernir as coisas por ti mesmo."
+0151|107|"Somos as Almas do Caos, os espíritos condenados a vagar por estes corredores até que o Caos seja restaurado."
+0151|108|"Em vida, fomos vítimas dos Soldados da Ordem. Fui queimado vivo."
+0151|109|"O intruso é teu inimigo, e não é um conosco. Ele não compreende o Caos. Se escutares os outros, eles podem te ajudar."
+0151|110|@Obrigado!@
+0151|111|@Adeus...@
+0154|1|@O que é isto!@
+0154|2|@Por favor, 
+0154|3|, não os desperdices!@
+0162|1|@Ei! Rei dos Goblins!@
+0162|2|@Que fazendo aqui?@
+0162|3|"Então, bravo guerreiro veio matar Rei Goblin? Ha! Nós fala primeiro..."
+0162|4|adeus
+0162|6|Elmo de Monitor
+0162|7|goblins
+0162|8|nome
+0162|9|"Eu Pomdirgun, Senhor da Guerra e Rei de todos os Goblins. Meu será último nome que tu ouvirá."
+0162|10|"Antes terra onde Monitor construída era terra Goblin. Então Homens veio e tomou. Então agora nós mata eles."
+0162|11|Homens
+0162|12|"Um dia nós mata todos Homens. Hoje nós mata tu. Ha! Depois come tu no jantar! Mmm... Saboroso!"
+0162|13|"Então! Simon contou pra tu que eu tinha. É meu e eu vai ficar com ele!"
+0162|14|"Tu sabe segredo de Simon? Toda Monitor sabe?"
+0162|15|"Então Simon morto. Era bom espião. Tu comeu ele?"
+0162|16|"Argh! Tu dá nojo em mim."
+0162|17|"Simon não ia ter gosto bom mesmo. Eu vai matar tu agora."
+0162|18|"Então tu precisa morrer pra guardar segredo dele!"
+0162|19|"Por que tu sabe disso?"
+0162|20|@Eu vai matar tu agora!@
+0162|21|@Tu mataste eu...@
+016B|1|@Esfolai-o vivo!@
+016B|2|@Não consigo esperar!@
+016B|3|@Quebrai os ossos dele...@
+016B|4|@Temos de nos apressar!@
+016B|5|@Sim, senhora!@
+016B|6|@Eu quero um olho!@
+0175|1|@Adeus...@
+0175|2|"Enfim, sou despertado do sono da morte. Eu te conheço, pois a Grande Serpente da Terra sussurrou-me sobre ti. Bem-vindo, nobre Avatar! Chegaste à beira do desastre. Cabe a ti restaurar a terra ao seu necessário Equilíbrio."
+0175|3|"Vejo que estás equipado com o Cajado da Serpente, a Armadura da Serpente e a Coroa da Serpente." *"Agora devo dizer-te o que precisa ser feito..."
+0175|4|"Mas primeiro, deves armar-te com os símbolos da minha autoridade --"
+0175|5|"o Cajado, a Armadura e a Coroa da Grande Serpente da Terra."
+0175|6|Coroa
+0175|7|Armadura
+0175|8|Cajado
+0175|9|adeus
+0175|10|missão
+0175|11|Grande Serpente
+0175|12|"Não O reconheces? Foi a ele que libertaste da tirania de Exodus, em tuas aventuras de muito, muito tempo atrás. É ele quem fala contigo agora, em seus sussurros vindos das profundezas."
+0175|13|"Era a Grande Serpente quem mantinha o Equilíbrio na terra, mas quando Exodus a raptou, as Serpentes do Caos e da Ordem ficaram entregues a si mesmas."
+0175|14|"Assim veio a Guerra do Desequilíbrio, e quando a Grande Serpente da Terra retornou, era tarde demais! A Ordem havia vencido, e o Caos fora dividido nos Flagelos mutilados!"
+0175|15|"Bom. Tens meu Cajado da Serpente... Era tanto um apoio quanto uma arma para ferir aqueles que tentassem desestabilizar o delicado equilíbrio."
+0175|16|"Infelizmente, pouco me valeu no fim..."
+0175|17|"Não tens meu Cajado da Serpente... Deves viajar às profundezas ardentes para encontrar onde ele agora jaz."
+0175|18|"Possuis a Armadura da Serpente... muito bem, muito bem. É mais do que um símbolo do poder da Grande Serpente da Terra."
+0175|19|"A Armadura da Serpente te ajudará a superar os desafios finais no Grande Santuário do Equilíbrio. Infelizmente, provou-se pouca proteção contra a traição..."
+0175|20|"Antes que possas completar tua missão, precisas ter a Armadura da Serpente. Deves aliviar o coração aflito do Amor antes de teres esperança de obtê-la. Ela já foi a própria Beleza, mas o Caos a pintou com feiura..."
+0175|21|"Vejo que possuis minha Coroa da Serpente. Muito bem! Esta é a coroa que meu povo colocou sobre minha cabeça, reconhecendo o poder da Grande Serpente da Terra através de mim." *"Embora eu não tivesse desejo algum por coroas, ela te ajudará a restaurar o equilíbrio da terra."
+0175|22|"Procura o local de descanso da Coroa da Serpente... Sem o símbolo do poder da Grande Serpente da Terra nesta terra, não podes esperar completar tua missão."
+0175|23|"Conheceste aquele que guardava este tesouro, mas ele foi morto pelos Flagelos do Caos. Contudo, deixou pistas que te mostrarão o caminho..."
+0175|24|"Fica avisado, 
+0175|25|. Ninguém além de ti pode prevalecer contra o Desequilíbrio. E o tempo se esgota..."
+0175|26|"Infelizmente, devo te dar amargas notícias! Antes que possas restaurar o Equilíbrio, deves reunir a Serpente do Caos."
+0175|27|"Lamento não poder te dizer como isso é feito... Tal conhecimento pertencia apenas ao Hierofante do Caos."
+0175|28|Equilíbrio
+0175|29|Serpente do Caos
+0175|30|Hierofante do Caos
+0175|31|"Assim como comigo, deves arrancá-lo de seu último sono para que revele suas verdades a ti... mas infelizmente, ele foi morto na Guerra, e não sei onde jazem seus restos mortais."
+0175|32|"Contudo, devo ter esperança de que encontrarás seu local de sepultamento... ou tudo estará perdido."
+0175|33|"Ouve a sabedoria! Os Flagelos do Caos não são teus inimigos, nem são maus em si mesmos. É a desunião deles que os levou à loucura cruel."
+0175|34|"Antes que a terra possa viver novamente em Equilíbrio, os Flagelos devem voltar a ser a Serpente do Caos, unida e inteligente."
+0175|35|"O modo de fazer isso é o segredo guardado pelo Hierofante do Caos. Agora deves procurá-lo!"
+0175|36|"Se por algum milagre fores capaz de tornar íntegra a Serpente do Caos, então apressa-te rumo ao Grande Santuário do Equilíbrio. Somente lá poderás completar tua obra, e pôr fim às pragas que afligem esta terra."
+0175|37|"Lembra-te de portar cada um dos símbolos de poder contigo, ou não entrarás nos recintos mais sagrados de lá."
+0175|38|"Não te apresses, Avatar! Só posso falar contigo esta única vez! Tens certeza de que compreendeste tudo o que eu disse?"
+0175|39|"Devo partir agora -- para o Vazio! Minhas bênçãos são dadas a ti, Herói de Outro Mundo!"
+0175|40|@Salve o Equilíbrio!@
+0175|41|"Então pergunta-me mais uma vez."

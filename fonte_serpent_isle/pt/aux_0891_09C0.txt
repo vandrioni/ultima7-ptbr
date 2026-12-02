@@ -1,0 +1,881 @@
+0891|1|sopa
+0891|3|erupção
+0891|4|atoleiro
+0891|5|burocracia
+0891|6|burocracias
+0891|7|enxada
+0891|8|tirania
+0891|9|tiranias
+0891|10|monarquia
+0891|11|monarquias
+0891|12|martelo
+0891|13|foice
+0891|14|imperialismo
+0891|15|eixo
+0891|16|roda
+0891|18|nuvem lenticular
+0891|19|relógio
+0891|20|saveiro
+0891|21|barcaça
+0891|22|s
+0892|1|gaiola
+0892|3|mastro
+0892|4|dígito
+0892|5|prego
+0892|6|epáfita
+0892|7|sicofanta
+0892|8|demagogo
+0892|9|profeta
+0892|10|lucro
+0892|11|pus
+0892|12|adubo
+0892|13|Gnomo de Jardim
+0892|14|crise pessoal
+0892|15|crises pessoais
+0892|16|perspicácia
+0892|17|batisfera
+0892|18|pudim
+0892|19|bola de origami
+0892|20|hóstia
+0892|21|armagedom
+0892|22|balão
+0892|23|s
+0893|1|constipado
+0893|2|fraturado
+0893|3|disfuncional
+0893|4|disléxico
+0893|5|diurético
+0893|6|glandular
+0893|7|hormonal
+0893|8|obtuso
+0893|9|obeso
+0893|10|partidário
+0893|11|bilateral
+0893|12|simétrico
+0893|13|frontal
+0893|14|supérfluo
+0893|15|saturado
+0893|16|molar
+0893|17|de baixa pressão
+0893|18|diagnóstico
+0893|19|ácido
+0893|20|empírico
+0893|21|básico
+0893|22|suicida
+0893|23|reconfortante
+0893|24|passivo
+0893|25|hedonista
+0893|26|pagão
+0893|27|filantrópico
+0893|28|operístico
+0893|29|encenado
+0893|30|afetado
+0893|31|grotesco
+0893|32|orgásmico
+0893|33|orgânico
+0893|34|pedante
+0893|35|imperialista
+0893|36|gumpiano
+0893|37|dependente
+0894|1|lactar
+0894|2|lactado
+0894|3|lactando
+0894|4|rastejar
+0894|5|rastejado
+0894|6|rastejando
+0894|7|fermentar
+0894|9|digerir
+0894|10|reclamar
+0894|11|gumpar
+0894|12|gargalhar
+0894|13|vadiar
+0894|14|solicitar
+0894|15|representar
+0894|16|conjugar
+0894|17|conjugado
+0894|18|conjugando
+0894|19|afundar
+0894|20|afundou
+0894|21|colher
+0894|22|fofocar
+0894|23|falsificar
+0894|24|falsificou
+0894|25|processar
+0894|26|processado
+0894|27|processando
+0894|28|girar
+0894|29|girado
+0894|30|girando
+0894|31|estender
+0894|32|desflorar
+0894|33|do
+0894|34|ndo
+0895|1|colacionar
+0895|2|colacionado
+0895|3|colacionando
+0895|4|chamuscar
+0895|6|coaxar
+0895|7|cochilar
+0895|8|cochilado
+0895|9|cochilando
+0895|10|trabalhar
+0895|11|conjurar
+0895|12|conjurado
+0895|13|conjurando
+0895|14|militar
+0895|15|protestar
+0895|16|jorrar
+0895|17|habitar
+0895|18|censurar
+0895|19|demitir
+0895|20|demitido
+0895|21|demitindo
+0895|22|borrifar
+0895|23|bronzear
+0895|24|bronzeado
+0895|25|bronzeando
+0895|26|do
+0895|27|ndo
+0896|1|entre os lençóis
+0896|2|com um melão
+0896|3|por certo
+0896|4|acima de tua casa
+0896|5|abaixo do solo
+0896|6|com muita consternação
+0896|7|gumpamente
+0896|8|fiscalmente
+0896|9|semelhantemente
+0896|10|por todo o universo
+0897|1|sem meu conhecimento
+0897|2|sem a devida licença
+0897|3|através das eras
+0897|4|contra todas as probabilidades
+0897|5|com tua mãe
+0897|6|de maneira sinuosa
+0897|7|implicitamente
+0897|8|explicitamente
+0897|9|ansiosamente
+0898|1|tatu
+0898|3|polvo
+0898|4|polvos
+0898|5|ungulado
+0898|6|cacatua
+0898|7|furão
+0898|8|doninha
+0898|9|bassálope
+0898|10|ornitorrinco
+0898|11|ornitorrincos
+0898|12|maruim
+0898|13|alpaca
+0898|14|vaca-lunar
+0898|15|alce-trovão
+0898|16|lhama
+0898|17|iguana
+0898|18|réptil
+0898|19|anfíbio
+0898|20|mamífero
+0898|21|invertebrado
+0898|22|s
+0899|1|dicotiledônea
+0899|3|conífera
+0899|4|lesma
+0899|5|preguiça
+0899|6|homem-toupeira
+0899|7|povo-toupeira
+0899|8|homem-vagem
+0899|9|povo-vagem
+0899|10|saxão
+0899|11|dominicano
+0899|12|basco
+0899|13|cigano
+0899|14|ciganos
+0899|15|juto
+0899|16|normando
+0899|17|mongol
+0899|18|eslavo
+0899|19|hindu
+0899|20|cristão
+0899|21|albigense
+0899|22|cefalópode
+0899|23|crítico de rock
+0899|24|s
+089A|1|garanhão
+089A|2|frouxinho
+089A|3|bêbado
+089A|4|moleque de rua
+089A|5|covarde
+089A|6|quatro-olhos
+089A|7|pateta
+089A|8|desgraçado
+089A|9|idiota
+089A|10|praga
+089A|11|graveto
+089A|12|camarada
+089A|13|benzinho
+089A|14|espertinho
+089A|15|bolinho
+089A|16|sabichão
+089B|1|Eu te mostrarei meu 
+089B|3| se me mostrares o teu.
+089B|4|Todos os meus 
+089B|5| são 
+089B|7|Para de 
+089B|8| meu 
+089B|9|, por favor.
+089B|10|Viste meu 
+089B|11|? Está 
+089B|12|Não há 
+089B|13| para ti hoje, pequeno 
+089B|14|, apenas morte.
+089B|15|Estou tendo 
+089B|16| já?
+089B|17|Onde está meu conselheiro? Preciso de 
+089B|18| imediatamente.
+089B|19|Tu salvaste meu 
+089B|20| de 
+089B|22|. Como poderei um dia te recompensar?
+089B|24|, meu reino por 
+089B|26|Francamente, minha querida, não ligo para 
+089B|27|Tendo 
+089B|28| por testemunha, nunca mais ficarei 
+089B|29| de novo.
+089B|30|Oh, céus, 
+089B|31|, acho que não estamos mais em Britannia.
+089B|32|Posso pegar emprestado teu 
+089B|33|? O meu parece estar 
+089B|34|Meu 
+089B|35|Conhecerás o 
+089B|36| e o 
+089B|37| te tornará 
+089B|38|Não deverás 
+089B|39| a 
+089B|40|Honra teu pai e teu 
+089B|41|Não cobiçarás do teu próximo o 
+089B|42|Nem devedor nem 
+089B|43| sejas.
+089B|44|Nunca 
+089B|45| um presente 
+089B|46| no 
+089B|47|Um tolo e seu 
+089B|48| logo são 
+089B|49|Trabalhadores do mundo, 
+089B|50|! Nada tendes a perder além de vossos 
+089B|51|Ich bin ein 
+089B|52|eiro.
+089B|53|Malditos sejam os 
+089B|55| velocidade à frente!
+089B|56|Não perguntes o que teu 
+089B|57| pode fazer por ti, mas o que tu podes fazer por teu 
+089B|59|! Teu maldito 
+089B|60|Deixa-me lembrar-te que os 
+089B|61| de 
+089B|62| podem ser mais 
+089B|63| do que parecem.
+089B|64|Destrói teu 
+089B|65| e 
+089B|66| vida antes que seja tarde demais, 
+089B|67|Minha cabeça parece 
+089B|68| com 
+089B|69| apontado para ela.
+089B|70|Lindo, 
+089B|71|, pedirei ao meu 
+089B|72| que chame teu 
+089B|73|Não, obrigado, estou moderando minha cota de 
+089B|74| na dieta.
+089B|75|Ode a 
+089B|77|Oh, como o 
+089B|78| em meio ao 
+089B|79|Devo comparar-te a 
+089B|80|? Tu és muito mais 
+089B|81|Ser 
+089B|82| ou não ser. Eis a 
+089B|83|. Se é mais nobre na 
+089B|84| o 
+089B|85| ou...
+089B|86|Esta manhã vi um pequeno 
+089B|87|. Como as estações de 
+089B|88| vêm e vão.
+089B|89| A morte recai sobre todos nós.
+089B|90|Enfurece-te, enfurece-te contra o 
+089B|91| do 
+089B|92|Amor no girar do 
+089B|93|. O pequeno 
+089B|94|.  O 
+089B|95| sussurram suas 
+089B|96| musas. Oh, o girar do 
+089D|1|Acho que a ponte está bloqueada.
+089E|1|@Acho que o piso está tentando subir. Sugiro que todos embarquem.@
+089F|1|@Acho que o piso está tentando descer. Sugiro que todos embarquem.@
+089F|2|@Acho que algo está bloqueando o elevador.@
+08A1|1|@Agradeço-te.@
+08A2|1|Isso foi bom...
+08A2|2|O que foi aquilo?!
+08A2|3|Estou rejuvenescido!
+08A2|4|Não estou mais cansado!
+08A2|5|Incrível!
+08A2|6|Sinto-me mais jovem!
+08A2|7|Sinto-me bem!
+08A4|1|Que sensação!
+08A4|2|Maravilhoso!
+08A4|3|Mais! Mais!
+08A4|4|É uma maravilha!
+08A4|5|Faz isso de novo!
+08A4|6|Isso é maravilhoso!
+08A4|7|Ohh, ahh!
+08A5|1|@Feliz, feliz!@
+08A5|2|@Alegria, alegria!@
+08AD|1|@Não preciso de comida.@
+08AD|2|@Eca!@
+08AD|3|@Blé!@
+08AD|4|@Ieeeca!@
+08AD|5|@Ohh!@
+08AD|6|@Eu deveria comer isso?@
+08AD|7|@Cru?@
+08AD|8|@Nem pensar!@
+08AD|9|@Não, obrigado.@
+08AD|10|@Mais!@
+08AD|11|@Preciso de mais!@
+08AD|12|@Ainda estou com fome.@
+08AD|13|@Posso comer um pouco mais?@
+08AD|14|@Humm, alho!@
+08AD|15|@Ah sim, bem melhor.@
+08AD|16|@Isso me satisfez!@
+08AD|17|@Arroto@
+08AD|18|@Ahh, muito saboroso.@
+08AD|19|@Arroto@
+08AD|20|@Logo ficarei rechonchudo.@
+08AD|21|@Está bem crocante...@
+08AD|22|@Gosto estranho...@
+08AD|23|@Como sustenta bem!@
+08BA|1|Perdição
+08BA|2|Javalis
+08BA|3|Ursos
+08BA|4|Lobos
+08BA|5|Aranhas
+08BA|6|Morghrim, envia-me 
+08BB|1|@Avatar, por favor, ajuda-me.@
+08BB|2|@Ninguém vai me ajudar?@
+08BB|3|@Por favor... ajuda-me.@
+08BB|4|@Eu te imploro, socorre-me.@
+08BB|5|@Nunca serei livre?@
+08BC|1|Arranha... arranha.
+08BF|3|@Espera!@
+08CA|1|@Ela amava tanto flores...@
+08CA|2|@Se eu tivesse flores...@
+08CA|3|@Retribuirei tua bondade.@
+08CA|4|@Oh, meu amor.@
+08CA|5|@O que eles fizeram?@
+08CA|6|@Eles hão de pagar!@
+08CA|7|@Nunca te esquecerei.@
+08CA|8|@Tua vida era a minha vida.@
+08CA|9|@Agora posso descansar!@
+08CA|10|@Consertarei esta alavanca.@
+08CB|1|@Bom dia.@
+08CD|1|@Perdoa-me, mestre Lorthondo.@
+08CD|2|@Tu me decepcionaste pela última vez.@
+08CD|3|@NÃOOOooooo!!!@
+08D0|1|@Prepara-te para morrer...@
+08D1|1|@Carne fresca!@
+08D2|1|@Leva-me ao meu pesadelo.@
+08D2|2|@Por favor... Ajuda-me...@
+08D4|1|@Desejas uma cenoura?@
+08D4|2|@Acorda, garota!@
+08D5|1|@Eu obedeço, mestre!@
+08D6|1|@Eu te mato!@
+08D7|1|@...e aqui está tua recompensa.@
+08D7|2|@Eu te agradeço...@
+08D9|1|@Perdão, mas a porta já está aberta. 
+08D9|2|Não é um tanto inútil trancá-la agora?@
+08D9|3|@Perdão, mas a porta parece trancada magicamente. 
+08D9|4|Não é um tanto difícil destrancá-la com uma chave?@
+08DA|1|@Isso fez alguma coisa.@
+08DA|2|@Espero que nada de ruim...@
+08DA|3|@clique@
+08DA|4|@Está emperrada.@
+08DA|5|@Está presa...@
+08DA|6|@Não consigo mexê-la!@
+08DB|1|@Afasta-te, Avatar!@
+08DB|2|"Não posso permitir que jogues tua vida fora! Deves viver para garantir a segurança de Britannia!"
+08DB|3|"Não posso viver com a vergonha das mortes que causei... Se eu puder me redimir tornando-me o mártir necessário, que assim seja!"
+08DB|4|"Que seja dito que Sir Dupre morreu bravamente!"
+08E3|1|@Agora sei o segredo!@
+08E3|2|"Não vês? Vermelho, verde e amarelo -- e observamos suas propriedades. Agora podemos relatar a Gustacio."
+08E4|1|@Sem porta!@
+08EC|1|@Meu bem, estou aqui...!@
+08ED|2|, somos todos guerreiros aqui. Não é necessário que tentes nos impressionar com contos exagerados..."
+08ED|3|"O que mais viste no Teste do Cavaleiro?"
+08ED|4|"Tens certeza de teus fatos?"
+08ED|5|"Lutaste contra um dragão também? Ela está cheia de gracejos."
+08ED|6|"Ouve os contos dele -- acho que ele está atraído por ti, Shazzana."
+08ED|7|"Quieto, Luther -- acho que algo estranho está acontecendo. Conta-me mais do que viste..."
+08ED|8|"Cavaleiros, tendes ouvido? Nosso novo guerreiro teve uma experiência terrível..."
+08ED|9|"Tenho certeza de que há uma explicação para tudo."
+08ED|10|"Desta vez, acho que estás errado, Spektor! O que mais viste na masmorra?"
+08ED|11|"Deve haver algo errado..."
+08ED|12|"Terei uma conversa com Shmed amanhã. Se metade do que este Cavaleiro diz for verdade, então o carcereiro tem sido gravemente negligente em seus deveres."
+08ED|13|, peço desculpas pelo que te foi feito no Teste do Cavaleiro. É um ultraje!"
+08EF|1|"Caladin já faleceu!"
+08F0|1|"Está na hora do teu banquete, Avatar. Deves te apressar."
+08F0|2|"Eu te verei no Salão de Banquetes, Avatar. Fica na parte sul da cidade."
+08F0|3|"Perdoa-me, Avatar. Preciso me preparar para o teu banquete."
+08F0|4|@O banquete!@
+08F5|1|"Basta, tolo arrogante! Não podes matar um Monge de Xenka!"
+08F5|2|"Contempla maravilhado o meu verdadeiro poder... Que haja PAZ!"
+08FA|1|"Restauramos a vida à tua carne, como prometido, Herói de Outro Mundo. Agora deves continuar tua busca."
+08FA|2|"Não sabemos ao certo de onde continuarás..."
+08FE|2|"Agora teu amigo 
+08FE|3| vive novamente."
+08FE|4|"Teu amigo 
+08FE|5| foi perdido para sempre."
+08FF|1|@Um momento, 
+0903|1|@A porta parece bloqueada.@
+0904|1|Trancado
+0905|1|Trancado magicamente
+0907|1|Clique
+0918|1|@Uma das pranchas de embarque parece estar bloqueada. Ela precisa ser baixada para navegar.@
+0919|1|@Mestre!@
+0919|2|@Vem depressa!@
+091A|1|"Eu sou o Rei Lagarto. Posso fazer qualquer coisa."
+091B|1|"Avatar! Liberta-me desta cela vil!"
+091B|2|"Alguma feitiçaria maligna me trouxe até aqui e nada do que eu faça consegue destrancar a porta. Liberta-me e juntos encontraremos a chave deste mistério!"
+091C|1|"Avatar! Salva-me!"
+091C|2|"Alguma feitiçaria maligna me trouxe até aqui e nada do que eu faça consegue destrancar a porta. Liberta-me, eu te imploro! -- Antes que o demônio que fez isto venha me buscar!"
+091D|1|@Agora eu me alimento!!@
+091D|2|@Agradeço-te!@
+0926|1|@Agradeço-te!@
+0926|2|@Abençoado sejas!@
+0926|3|@Estamos salvos!@
+0926|4|@Louvado seja o Herói!@
+0927|1|@Oh, benzinho...@
+0927|2|@Faz isso de novo!@
+0927|3|@Oh, céus!@
+0927|4|@Muito agradável!@
+0927|5|@Ohh! Sim!@
+0927|6|@Não consigo resistir...@
+0931|1|"Muito bem, muito bem," diz ele enquanto devolve teu equipamento.
+0931|2|"Bem, parece que extraviei teus pertences. Minhas desculpas. Como um favor a ti, deixarei que fiques com o que tens agora."
+0933|1|"Não tens experiência suficiente. Volta quando tiveres mais conhecimento do mundo!"
+0933|2|"Não tens dinheiro suficiente."
+0933|3|"Já és tão proficiente quanto eu. Poderias considerar consultar um dos outros treinadores que se especializam em outras áreas."
+0933|4|"Eu te treinarei agora."
+0935|1|"Que arma preferes?"
+0935|2|machado de batalha
+0935|3|alabarda
+0935|4|maça
+0935|5|estrela-da-manhã
+0935|6|martelo
+0935|7|lança
+0935|8|espada
+0935|9|nada
+0935|10|"De fato. Se é isso que desejas.... Boa sorte para ti."
+0935|11|"Toma cuidado com essa lâmina. Ela é afiada."
+0935|12|"Tem cuidado com essa lâmina."
+0935|13|"Só um covarde luta à distância, não que eu esteja me referindo a ti nem nada."
+0935|14|"Aaahh, uma bela arma é um martelo de guerra. Não há nada como a sensação de acertar alguém com uma marreta."
+0935|15|"É uma arma respeitável, essa aí. Porém, deixa uma bela bagunça."
+0935|16|"Ficas enjoado ao ver sangue, não é? A estrela-da-manhã é a verdadeira maça do guerreiro."
+0935|17|"Uma arma boa o bastante para um covarde. Nunca gostei dessa coisa de lutar à distância nem nada. Acho que o único caminho para a vitória é chegar perto e golpear, e disso eu entendo, pois já vi muitas batalhas em minha vida."
+0935|18|"Conheces bem as tuas armas."
+0935|19|"Doce é a visão de um machado de batalha girando no auge da batalha."
+0935|20|"Adorável é o som de ossos estalando sob seu arco poderoso."
+0935|21|"Tudo bem. Se quiseres me seguir, então."
+0935|22|@Segue-me...@
+0936|1|@Tu me venceste!@
+0936|2|"Bela exibição, 
+0936|3|, tu derrotaste a todos nós! Onde aprendeste a lutar assim?"
+0936|4|@Salve, 
+0936|6|"Tu me venceste. Estou impressionado."
+0936|7|"Realmente espantoso. Fui vencido por ti! Talvez seja hora de o mestre aprender com o aluno."
+0936|8|@Tu me superaste!@
+0936|9|"Boa exibição! Tiveste sorte e me superaste! Talvez seja hora de o mestre aprender com seu aluno!!!"
+0936|10|@Tu me superaste novamente!@
+0936|11|"Tiveste sorte e me superaste! Não consideres isto um retrato das terras selvagens. Os goblins são ferozes."
+0936|12|@Eu me rendo a ti!@
+0936|13|@Não aguento mais!@
+0936|14|"Foste vencido pela minha lâmina. Lembra-te deste dia e aprende."
+0936|15|"Foste vencido, como era esperado. Embora sejas insignificante, tenta lembrar das lições que te ensinei hoje."
+0936|16|"Fizeste uma boa exibição, mas sucumbiste à minha habilidade superior no fim. Com mais experiência, te tornarás um bom guerreiro."
+0936|17|"Eu te subjuguei com força pura. Aprende com esta lição, meu amigo."
+0936|18|"Perdeste este combate."
+0936|19|"Hah, eu te superei. Sai daqui!"
+0936|20|"Foste vencido num duelo justo. Talvez agora sejas mais humilde."
+0936|21|"Perdeste para a minha destreza."
+0936|22|"Eu te venci!"
+0936|23|"Eu não teria acreditado... tu me venceste... numa luta justa..."
+0936|24|"És um guerreiro e tanto, 
+0936|26|"És um homem melhor do que eu, 
+0936|28|@Salve o Avatar!@
+0939|4|@Este julgamento agora entrará em ordem.@
+0939|5|@Ouçam todos!@
+093A|1|seus
+093A|2|seus
+093A|3|"Agradeço-te, Capitão Voldin."
+093A|4|"Faremos um recesso até amanhã, e então retornaremos para ouvir a defesa de 
+093A|5|. Concordas com este curso de ação, Lady Yelinda?"
+093A|6|"Oh... ora, sim... claro. Que assim seja."
+093A|7|"
+093A|8|, sabe que podes defender a ti mesmo ou nomear qualquer pessoa disposta a falar em teu favor. Tens alguma preferência?"
+093A|9|"Sim, desejo que meu amigo -- 
+093A|10|, o Avatar -- apresente meu caso. Tenho fé de que serei absolvido."
+093A|11|"Muito bem, 
+093A|12| será teu campeão. Guarda, por favor leve o réu para sua cela."
+093A|13|@Sim, Sacerdotisa.@
+093A|14|@Vem comigo, prisioneiro.@
+093A|15|@Adeus...@
+093A|16|@Este julgamento está agora em recesso!@
+093A|17|@Que farsa!@
+093A|18|@O que devo fazer?@
+093A|19|@Ai de mim...@
+093A|20|"Ambos os lados apresentaram seus fatos e convocaram suas testemunhas. Que não se diga que não há justiça em Fawn!"
+093A|21|"Agora, diante da face da Beleza, peço um veredito sobre 
+093A|22|!"
+093A|23|@Todos de pé e voltem-se para o Oráculo!
+093A|24| é inocente! 
+093A|25| e 
+093A|26| companheiros não têm desejo algum de destruir a Beleza!"
+093A|27|"Libertem-nos imediatamente!"
+093A|28| é inocente! Libertem-no e a seus companheiros!"
+093A|29|"Os verdadeiros criminosos são a Sacerdotisa Kylista e o Grande Capitão Voldin, que conspiraram para condenar este homem inocente!"
+093A|30| é culpado de se associar a Demônios para destruir nossa Beleza! O malfeitor, 
+093A|31|, também é culpado!"
+093A|32|"Tal ofensa à Beleza não pode ficar impune... A mancha de sua presença deve ser lavada com seu sangue."
+093A|33|@Ele clama pelo sangue deles...@
+093A|34|@Apedrejem-nos!@
+093A|35|@Decapitem os demônios!@
+093A|36|@O que faremos?@
+093A|37|@Oh, céus...@
+093A|38|@Parem os procedimentos!@
+093A|39|"Encontramos os verdadeiros traidores!"
+093A|40|"O que significa tudo isto, Capitão Jorvin?"
+093A|41|"Agora sabemos a verdade sobre esta cidade..."
+093A|42|"Trago graves notícias, queridíssima Senhora. Atos infames foram cometidos neste Templo!"
+093A|43|"Agindo com base em informações fornecidas por Alyssand, entrei numa sala secreta dentro deste edifício. Lá, descobri a Sacerdotisa Kylista manipulando algum tipo de máquina."
+093A|44|@Guardas, tragam a traidora!@
+093A|45|"Agindo com base em informações fornecidas por Alyssand, entrei numa sala secreta dentro deste edifício. Lá, descobri a Sacerdotisa Kylista e o Grande Capitão Voldin manipulando algum tipo de máquina."
+093A|46|@Guardas, tragam os traidores!@
+093A|47|@Não me empurre!@
+093A|48|@Salve-nos, Lady Yelinda!@
+093A|49|"Voldin e Kylista fizeram de todos nós tolos! E nós os seguimos cegamente..."
+093A|50|"Silêncio, pirralha! O que sabes tu sobre estes assuntos?"
+093A|51|"Tenho certeza de que os céus construíram as alavancas na sala secreta! Kylista, tem sido uma grande dádiva para ti ser a porta-voz dos céus?"
+093A|52|"Delin, controla tua filha! Ela fala fora de hora."
+093A|53|"Quanto às alavancas -- ora, são alavancas de oração, pelas quais comungo com a Beleza! Elas são sagradas, não para serem profanadas por incrédulos como Alyssand."
+093A|54|"Então o resultado do julgamento não mudaria, digamos, se eu movesse essas alavancas de oração...?"
+093A|55|"Lady Yelinda, poderias por favor invocar mais uma vez o Oráculo, para sua decisão?"
+093A|56|@Ele já falou!@
+093A|57|@Vede o que ele diz agora!@
+093A|58|"Que mal há, Kylista, em falar novamente ao grande Oráculo?"
+093A|59|"Novamente, diante da face da Beleza, peço um veredito sobre 
+093A|60|"Kylista e Voldin profanaram estes procedimentos! Provas falsas foram apresentadas! Este julgamento é uma farsa!"
+093A|61| é inocente! Libertem 
+093A|62| e seus companheiros!"
+093A|63|"O que significa isto? O veredito mudou..."
+093A|64|"Isto significa, queridíssima Senhora, que o Oráculo proclamará qualquer resultado que as alavancas secretas pedirem. Eu vi Alyssand instruir o Oráculo a dar este veredito, com meus próprios olhos!"
+093A|65|"Fomos traídos! Tirem Kylista da minha vista! Tratarei de sua perfídia mais tarde..."
+093A|66|"Fomos traídos! Tirem-nos da minha vista! Tratarei de sua perfídia mais tarde..."
+093A|67|@Vem comigo...@
+093A|68|@A vingança será minha!@
+093A|69|@A verdade prevalecerá!@
+093A|70|@Ela mentiu para mim...@
+093A|71|, fomos injustos contigo. Não há nada que eu possa fazer para apagar nossa vergonha, mas ficaria grata se aceitasses uma prova de nosso arrependimento."
+093A|72|"Eis a Rosa de Cristal do Amor..."
+093A|73|@Boas notícias!@
+093A|74|"Capturamos a traidora pérfida, Lady Yelinda! Kylista está acorrentada, e o Grande Capitão Voldin foi encontrado morto..."
+093A|75|"Capturamos os traidores pérfidos, Lady Yelinda! Kylista e Voldin estão acorrentados."
+093A|76|"Agiste corretamente, Jorvin -- o Oráculo acabou de denunciá-los..."
+093A|77|"A Sacerdotisa da Beleza confessou-me que ela e o Grande Capitão Voldin estavam unidos numa conspiração maligna."
+093A|78|"Pelo uso de alavancas secretas, ousaram controlar os pronunciamentos do sagrado Oráculo! Somente pelas ações do bravo 
+093A|79| o Oráculo foi libertado para proferir a verdade!"
+093A|80|"Quem sabe há quanto tempo este engodo vinha sendo praticado! Será que os cidadãos de Fawn sempre foram vítimas dos Grandes Capitães e da Sacerdotisa?"
+093A|81|"Desconfiei de tuas palavras antes, Alyssand, mas agora que Kylista confessou... não sei mais em que acreditar."
+093A|82|"Tal perfídia me gela o sangue. Prendam a Sacerdotisa até que eu decida que destino ela merece!"
+093A|83|"Quanto à morte de Voldin -- isso me poupa o trabalho de mandá-lo executar. Louvado seja o feito!"
+093A|84|"Tal perfídia me gela o sangue. Prendam os traidores até que eu decida que destino merecem!"
+093A|85|"Lamento termos te atrasado em tua busca, 
+093A|86|. Por favor, perdoa-nos."
+093A|87|"Podes deixar Fawn livremente, e tem certeza de uma recepção calorosa caso retornes. Tu me mostraste que tenho muito a aprender sobre ser uma governante... E eu te agradeço."
+093A|88|"Guardas, libertem 
+093A|90|@Este julgamento está agora encerrado!@
+093B|1|"Que seja sabido que 
+093B|2|, companheiro de 
+093B|3|, está acusado de traição!"
+093B|4|"Em flagrante desrespeito à lei, 
+093B|5| buscou incitar uma rebelião contra Lady Yelinda."
+093B|6|"Pior ainda, ele admite lealdade àquele arquidemônio, a Besta British!"
+093B|7|@A Besta não!@
+093B|8|@Executem-no!@
+093B|9|@Blasfêmia!@
+093B|10|@O senhor de Britannia?@
+093B|11|@Purifiquem o Templo!@
+093B|12|"Onde está a Sacerdotisa da Beleza? E onde está o Grande Capitão Voldin?"
+093B|13|"Hum... Não tenho certeza, Vossa Senhoria. Tampouco Jorvin pode ser encontrado."
+093B|14|"É muito impróprio que nem Voldin nem Kylista estejam aqui... Mas não deixarei a justiça ser detida."
+093B|15|"Continuarei no lugar de Kylista..."
+093B|16|"Lady Yelinda, já que governas esta cidade, desejas conduzir o interrogatório?"
+093B|17|@Não...@
+093B|18|@Salve a Senhora!@
+093B|19|"Temo que as testemunhas sejam tentadas a poupar minhas sensibilidades, em vez de recitar os fatos nus e crus."
+093B|20|"Desejarias que um de teus Conselheiros atuasse em teu lugar?"
+093B|21|"Que assim seja! Como o mais antigo de meus Conselheiros, Voldin sempre tem meus melhores interesses no coração."
+093B|22|@Tu aceitas?@
+093B|23|@Sim.@
+093B|24|"Salve Lady Yelinda, que se dignou a conduzir esta parte do julgamento em pessoa."
+093B|25|@À Senhora!@
+093B|26|@Salve todos!@
+093B|27|@Oh grande Senhora!@
+093B|28|@Tanto faz...!@
+093B|29|"Será um prazer atuar em nome da Senhora."
+093B|30|"Ouviremos agora as provas contra o traidor."
+093B|31|@Um momento...@
+093B|33|, cujo representante, 
+093B|34|, apresentará agora os fatos para defender seu amigo."
+093B|35|, podes convocar qualquer cidadão presente no Templo e fazer quaisquer perguntas pertinentes a este caso."
+093B|36|@Perdão, Senhora...@
+093B|37|"Para os fins deste julgamento, foi necessário admitir certos personagens de má fama na cidade --"
+093B|38|"A saber, aqueles que pertencem à organização chamada A Irmandade, que ousa pregar contra a Beleza."
+093B|39|"Lembraria aos nossos convidados da Irmandade que eles estão aqui por tolerância, e que devem cuidar de seus modos."
+093B|40|"Nós nos comportaremos, milorde. A Irmandade é uma fraternidade esclarecida, não um grupo a ser temido."
+093B|41|"Veremos..."
+093B|42|"Com licença, Grande Senhora, mas devo tratar de uma questão de ordem."
+093B|43|"Como os arruaceiros da Irmandade foram tão desagradáveis em nossa reunião anterior, eles foram excluídos desta sessão do julgamento."
+093B|44|@Avatar...@
+093B|45|"Convoco Lady Yelinda para testemunhar diante do Oráculo."
+093B|46|@Espera aí, Voldin!@
+093B|47|@Vou tomar um drinque.@
+093B|48|@Já tive o bastante!@
+093B|49|@Se me permites...@
+093B|50|"Convoco 
+093B|51| para testemunhar diante do Oráculo."
+093B|52|@Sim, sim...@
+093B|53|@Sério mesmo, Voldin!@
+093B|54|@Ele é tão feio...@
+093B|55|@Oh, céus...@
+093B|56|@O quê!@
+093B|57|"Convoquei minha última testemunha e apresentei provas de que 
+093B|58| é culpado dos crimes de que é acusado."
+093B|59|"Passo a palavra à Sacerdotisa Kylista..."
+093B|60|@Ouçam todos!@
+093B|61|"Quem gostarias de convocar diante do Oráculo?"
+093B|62|ninguém
+093B|63|"Não convocaste sequer uma pessoa... Sem dúvida tua confiança na percepção do Oráculo será recompensada."
+093B|64|"Convocaste apenas uma pessoa... Sem dúvida tua confiança na percepção do Oráculo será recompensada."
+093B|65|"Tão poucos convocaste... Sem dúvida tua confiança na percepção do Oráculo será recompensada."
+093B|66|"Passo a palavra a Sua Graciosa Majestade, Lady Yelinda..."
+093C|2|, vem até aqui!@
+093C|3|, por favor, apresenta-te.@
+093C|4|, dá um passo à frente!@
+093C|5|, põe-te diante do Oráculo!@
+093C|6|, aproxima-te!@
+094E|1|"Slurp"
+094F|1|@Slurp@
+0954|1|meu senhor
+0954|2|minha senhora
+0955|1|Não
+0955|2|Sim
+0958|1|Ninguém
+0959|1|Ninguém
+095A|1|Ninguém
+0965|1|"A Irmandade é uma sociedade de buscadores espirituais que se esforçam para alcançar os mais altos níveis do potencial humano e compartilhar essa filosofia livremente com todas as pessoas. A Irmandade foi fundada há vinte anos por Batlin com a total aprovação e apoio de Lord British."
+0965|2|"A Irmandade é uma organização maravilhosa aberta a todo o povo de Britannia. Aprendi tanto estudando sua filosofia e ela me ajudou a viver minha vida ao máximo. Através da Irmandade sou capaz de alcançar o que me propus na vida e sou uma pessoa melhor por ter ingressado."
+0965|3|"A Irmandade é o grupo filosófico dedicado aos ensinamentos de um homem verdadeiramente grande chamado Batlin. Na ausência do Avatar, Batlin tornou-se uma espécie de pai espiritual para o povo de Britannia. Por meio de seus discursos e escritos ele mudou a vida de muitas pessoas, inclusive a minha própria."
+0965|4|"A Irmandade é um grupo que vem ganhando muita popularidade nos últimos anos entre o povo de Britannia. Embora na superfície possa parecer apenas uma sociedade erudita estudando sua filosofia particular, seus ensinamentos têm o poder de alterar para sempre a forma da sociedade britanniana. Suas cerimônias são experiências profundamente comoventes."
+0965|5|filosofia
+0966|1|"A Irmandade promove a filosofia da 'cognição sanguínea', uma forma de aplicar uma ordem confiante de pensamento à própria vida, por meio do que se chama a Tríade da Força Interior. A Tríade consiste simplesmente em três princípios básicos que, quando aplicados em uníssono, permitem que a pessoa seja mais criativa, satisfeita e bem-sucedida na vida. São eles: Buscar a Unidade, Confia em Teu Irmão e O Mérito Precede a Recompensa. Buscar a Unidade significa basicamente que as pessoas devem cooperar e trabalhar juntas. Confia em Teu Irmão implica que somos todos iguais e que não devemos nos odiar nem nos temer uns aos outros. O Mérito Precede a Recompensa sugere que cada um de nós deve se esforçar para ser digno daquilo que deseja da vida."
+0966|2|"Desejas entrar?"
+0966|3|"Então deves ir imediatamente procurar Batlin."
+0966|4|"Oh. Bem, talvez possas alcançar o esclarecimento noutra ocasião."
+0966|5|"Oh! Só agora reparei no teu medalhão! Já sabes tudo isto! És um dos nossos! Perdoa-me por ficar falando sem parar sobre o assunto!"
+0967|2|vender 
+0967|3|vende 
+0967|4|por 
+0967|5| de ouro
+0968|1|Vender 
+0968|2| por 
+0968|3| de ouro
+0969|1|"Os ferimentos foram curados."
+0969|2|"Pareces bem saudável!"
+0969|4| já está saudável!"
+096A|1|"Os ferimentos foram curados."
+096A|2|"Esse indivíduo não precisa de cura!"
+096B|1|"O alento retorna ao corpo. Teu camarada está vivo!"
+096B|2|"Ai de mim, não posso salvar teu amigo. Providenciarei um sepultamento digno. Deves seguir em frente e continuar tua própria vida."
+096C|1|"Qual de vós deseja treinar?"
+096D|1|"Algum de vós deseja treinar?"
+096D|2|"Qual de vós deseja treinar?"
+096D|3|Ninguém
+096D|4|"Talvez em outra ocasião."
+0970|1|"Para ser agradável?"
+0973|1|Aposto que isso funcionaria muito melhor se colocasses algum líquido dentro...
+0973|2|Talvez um pouco de CERVEJA, por exemplo.
+0973|3|Ou quem sabe um pouco de VINHO....
+0973|4|última coisa
+0973|5|coisa
+0973|6|cerveja forte
+0973|7|cerveja
+0973|8|vinho
+0973|9|sangue
+0973|10|água
+0973|11|Com mil demônios, aposto que aquela 
+0973|12| estava bem boa....
+0973|13|mmmm... Aposto que isso mataria a sede de qualquer um.
+0973|14|Por que não esperas até o jantar para beber isso aí, 
+0974|1|Aposto que isso funcionaria muito melhor se colocasses algum líquido dentro...
+0974|2|Talvez um pouco de CERVEJA, por exemplo.
+0974|3|Ou quem sabe um pouco de VINHO....
+0974|4|últimacoisa
+0974|5|coisa
+0974|6|cerveja forte
+0974|7|cerveja
+0974|8|vinho
+0974|9|sangue
+0974|10|água
+0974|11|Com mil demônios, aposto que aquela 
+0974|12| estava bem boa....
+0974|13|mmmm... Aposto que isso mataria a sede de qualquer um.
+0974|14|Por que não esperas até o jantar para beber isso aí, 
+0975|1|tua mão e bater em alguém com isso... Em outra pessoa, quero dizer.
+0975|2|Terias mais sucesso se colocasses isso em
+097A|1|@Parece que vai chover...@
+097A|2|@Saudações.@
+097A|3|@Oh, minhas costas doendo...@
+097A|4|@Hum...@
+097A|5|@Z-z-z-z...@
+097A|6|@Deverias provar o vinho.@
+097A|7|@O pão está fresco.@
+097A|8|@Prova o carneiro.@
+097A|9|@Eu recomendo a cerveja forte.@
+097A|10|@Buscar a Unidade.@
+097A|11|@Confia em Teu Irmão.@
+097A|12|@O Mérito Precede a Recompensa.@
+097A|13|@Junta-te à Irmandade!@
+097A|14|@Humm! Bom!@
+097A|15|@Saboroso!@
+097A|16|@Isto está bom!@
+097A|17|@Garçom! Garçom!@
+097A|18|@Ufa! Está quente!@
+097A|19|@Ai! Eu me cortei!@
+097A|20|@Trabalho... trabalho... trabalho...@
+097A|21|@Precisamos de chuva...@
+097A|22|@Peguei! Tu és o pegador!@
+097A|23|@Não consegue me pegar!@
+097A|24|@Nha nha! Tu és o pegador!@
+097A|25|@Pega-me se puderes!@
+097B|1|@Para dizer olá!@
+097B|2|@Para te cumprimentar!@
+097B|3|@Para te desejar um bom dia!@
+097B|4|@Para perguntar como estás?@
+097B|5|@Z-z-z-z...@
+097B|6|@Para sugerir que proves o vinho.@
+097B|7|@Para oferecer comida fresca.@
+097B|8|@Para recomendar o carneiro.@
+097B|9|@Para recomendar a cerveja forte.@
+097B|10|@Para Buscar a Unidade.@
+097B|11|@Para Confiar em Teu Irmão.@
+097B|12|@Para dizer que o Mérito Precede a Recompensa.@
+097B|13|@Para se juntar à Irmandade!@
+097B|14|@Para ser muito Bom!@
+097B|15|@Para ser saboroso!@
+097B|16|@Para ser delicioso!@
+097B|17|@Para chamar atendimento!@
+098A|1|Esgotado
+098C|1|"De acordo com o livro de Erstam, quantos feitiços estão disponíveis no Nono Círculo da Magia? (Resposta: 8)"
+098C|2|"De quantos materiais diferentes podem ser feitas as armaduras? (Resposta: 4)"
+098C|3|"Quantas feras são discutidas no Bestiário do livro de Erstam? (Resposta: 52)"
+098C|4|"Sobre quantos tipos diferentes de Reagentes Erstam escreve? (Resposta: 11)"
+098C|5|"Quantos reagentes são necessários para lançar o feitiço @Morte em Massa@? (Resposta: 6)"
+098C|6|"Quantas vezes o ginseng deve ser fervido antes de se tornar xarope? (Resposta: 40)"
+098C|7|"Em que Círculo da Magia aparece o feitiço Criar Autômatos? (Resposta: 6)"
+098C|8|"Por quantas razões Erstam colocou a história da terra por escrito? (Resposta: 1)"
+098C|9|"Quantos caracteres existem na escrita Ofidiana? (Resposta: 36)"
+098C|10|"No livro de Erstam, a seção intitulada @Outros Marcos@ abrange quantas áreas? (Resposta: 4)"
+098C|11|"Quantas cidades foram estabelecidas em Serpent Isle? (Resposta: 3)"
+098C|12|"Quantas forças, quando combinadas, formam os Princípios do Equilíbrio? (Resposta: 6)"
+098C|13|"Quantos clãs dividem a cidade de Monitor? (Resposta: 3)"
+098C|14|"Quantos tipos de armas são discutidos no livro de Erstam? (Resposta: 4)"
+098C|15|"Quantas Palavras de Poder existem? (Resposta: 27)"
+098C|16|"Ainda não estou convencido..."
+099B|1|"Estás tão sobrecarregado! Talvez algum de teus amigos esteja disposto a carregar isto?"
+099B|2|"Estás tão sobrecarregado! Deixa-me dar um pouco disto a teus amigos."
+099B|3|@Eu ajudo a carregar.@
+099B|4|"Já que estás tão sobrecarregado, colocarei isto no chão."
+099B|5|"Já que nenhum de vós pode carregar mais um, colocarei este último restante no chão."
+099B|6|"Já que estás tão sobrecarregado, colocarei os 
+099B|7| restantes no chão."
+09AE|1|@Preciso de uma bebida...@
+09AE|2|"Gostei de prosear contigo, companheiro, mas é melhor eu voltar aos meus deveres..."
+09AE|3|@O que vais querer?@
+09AE|4|@Quieto! A Beleza não é irreverente.@
+09AE|5|"Este não é o lugar para uma longa conversa, companheiro. Encontra-me mais tarde, lá na taverna, e conversaremos mais."
+09AE|6|@Agora não...@
+09AE|7|"Melhor conversarmos de manhã, companheiro. Quanto a agora, vou voltar a dormir..."
+09AE|8|@Hora de dormir!@
+09AE|9|@Tem um bom dia!@
+09AE|10|@Não te pago para ficares tagarelando, Bucia.@
+09AE|11|"Preciso voltar ao trabalho agora. Mas foi bom conversar contigo."
+09AE|12|"Se estiveres na Estalagem do Javali Azul às 10 desta noite, poderei discutir mais essas coisas contigo..."
+09AE|13|"Está ficando tarde! Gostei muito da nossa conversa, mas acho que vou jantar agora."
+09AE|14|@Lembra-te de Cantra...@
+09AE|15|@Coragem para ti!@
+09AE|16|"Preciso retornar aos meus deveres. Estas colheitas não vão esperar!"
+09AE|17|"Perdoa-me, mas meu jantar está esfriando. Podemos conversar novamente mais tarde."
+09AE|18|"Preciso dormir um pouco! Deverias voltar amanhã..."
+09AE|19|"Preciso retornar aos meus deveres..."
+09AE|20|"Sinto muito, mas meu jantar está esperando. Podemos conversar novamente mais tarde."
+09AE|21|"Preciso descansar! Volta amanhã..."
+09B0|1|"Há muito tempo, vivia uma donzela Tão bela quanto uma manhã de verão."
+09B0|2|"Ela amava um Rei, um nobre rei, Que a deixou em total solidão."
+09B0|3|"Ele jurou seu coração e partiu pelo mar Para nunca mais retornar."
+09B0|4|"Seu coração se partiu e desvaneceu No vento gélido do norte a soprar."
+09B0|5|"Eu te contarei um conto de ambição altiva abatida pelas mãos do tempo."
+09B0|6|"Muito longe, perto de onde o sol nasce, outrora uma montanha se erguia."
+09B0|7|"Chamava-se o pináculo da terra, até que os terremotos vieram."
+09B0|8|"E agora aquela montanha, provada pelo fogo e pelo gelo, jaz esmagada sob o sonho de outrem."
+09B0|9|"Muito longe, no norte branco e frio, Vive um bando feroz e vil."
+09B0|10|"Com macio pelo cinzento, andam por aí Sobre duas pernas como homens."
+09B0|11|"Não te enganes pensando que eles Possam virar um belo manto."
+09B0|12|"Pois se fores caçá-los, Nunca mais voltarás para casa."
+09B0|13|"Dentro da grande e vasta floresta, Bem sobre a neve e o gelo, Mora um homem chamado Mestre da Floresta Que governa tanto a planta quanto a fera."
+09B0|14|"Seu poder, por ladrões cruéis, Um dia lhe foi roubado. E agora a única grande árvore murcha Sem seu terno cuidado."
+09B0|15|"Portanto, se buscares favores, Do feroz Mestre da Floresta, Estejas preparado para devolver a ele O Orbe de Elerion."
+09B0|16|"Caminha com cuidado quando estiveres sonhando. Nunca te afastes demais. Pois há alguém que está esperando Para aprisionar tua própria alma."
+09B0|17|"Vê o equilíbrio vacilando Na luta entre o mal e o bem. Caminharás sobre a viga Para encontrar o tesouro que procuras."
+09B0|18|"Outrora esta terra era governada por reis, Um velho, um jovem, mas amigos leais."
+09B0|19|"Então um dia, o jovem rei partiu pelo mar, E o velho rei perdeu a razão."
+09B0|20|"Assolado por goblins e vil traição, O velho rei foi longe demais."
+09B0|21|"Matou aqueles que deveria proteger, E atirou-se da torre do Dragão Branco."
+09B1|1|"Se apreciaste minha canção, agradeceria uma pequena contribuição para meu quarto e comida."
+09B1|2|Moedas de Ouro
+09B1|3|Filari
+09B1|4|Guilders
+09B1|5|Monetari
+09B1|6|Nada
+09B1|7|"Muito obrigado, 
+09B1|8|. Talvez gostasses de ouvir outra canção. Ou, se estiveres cansado, posso voltar mais tarde..."
+09B1|9|adeus
+09B1|10|canção
+09B1|11|"Talvez noutra ocasião..."
+09B1|12|"Receio que tua bolsa esteja vazia de 
+09B1|15|"Muito bem... então não tocarei mais."
+09B4|1|"Devemos nos preparar para toda eventualidade, Avatar. Caso eu não possa permanecer aqui, aguardarei por ti na Ilha dos Monges."
+09B4|2|"Se eu não puder permanecer aqui, irei para casa, na estalagem. Podes sempre me encontrar lá."
+09B4|3|"Tentarei esperar por ti aqui, mas se eu não puder, onde nos encontraremos?"
+09B4|4|Ilha dos Monges
+09B4|8|"Então, numa emergência, eu te encontrarei na Prefeitura de Monitor."
+09B4|9|"Se eu não puder permanecer aqui, nos encontraremos na Estalagem do Javali Azul em Moonshade."
+09B4|10|"Se eu não puder ficar aqui, viajarei para Fawn. Podemos nos encontrar na taverna de lá."
+09B4|11|"Encontremo-nos na abadia na Ilha dos Monges, caso eu seja forçado a sair deste lugar. Sem dúvida Thoxa poderá me buscar lá."
+09B7|1|@Maldito sejas!@
+09BE|1|@Nada está acontecendo.@
+09BE|2|@Talvez exija alguma coisa.@
+09BE|3|@O céu ameaça chuva.@
+09BE|4|@Exatamente como Gustacio disse.@
+09BE|5|Está havendo tempestade de novo!
+09BE|6|Eu deveria ter trazido uma pipa.
+09C0|1|@Pelo menos aqui dentro está quieto...@
+09C0|2|@Para trás, vil verme vermelho!@
+09C0|3|@Não vou desistir!@
+09C0|4|@Matar Vermes pode ser entediante.@
+09C0|5|@Morre, Verme! Morre!@
+09C0|6|@Estes Vermes são patéticos.@
+09C0|7|@Aarrrgh!@
+09C0|8|@Um VERDADEIRO teste de paciência.@

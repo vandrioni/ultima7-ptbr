@@ -1,0 +1,644 @@
+# Nomes de itens e frases do STATIC\TEXT.FLX exclusivos do Serpent Isle (os que o nomes.dic do Black Gate nao cobre).
+# Fica fora de pt porque o u7trad merge le todos os .txt de la. Formato: indice hexadecimal|traducao. Aplicado pelo u7sitext.mjs depois do nomes.dic, por indice.
+# Plural no formato do jogo: artigo/nome/sufixo singular/sufixo plural.
+# Ficam em ingles: nomes proprios, a fala dos goblins (04C6-04D9), os prefixos/sufixos 0657 "lit ", 0658 "spent ",
+# 065E "'s ashes" e 066A "'s body" (o Exult cola o nome antes ou depois) e as entradas de depuracao (0686 em diante).
+0003|água gelada
+0006|água gelada
+0009|gelo gelo baby
+000b|gelo
+000f|piso de ladrilho
+0010|gelo
+0019|gelo
+001f|neve
+0020|neve
+0021|gelo
+0023|célula danosa
+0024|piso de madeira
+0025|Estrada da Serpente
+0026|piso de ladrilho
+002a|piso gelado
+002b|piso gelado
+002c|piso gelado
+002d|piso gelado
+002e|piso gelado
+0034|o piso
+0044|piso gelado
+0045|piso gelado
+0046|parede do abismo
+0047|parede do abismo
+004a|piso de madeira
+0050|uma longa queda
+0051|uma longa queda
+0099|fonte
+009a|Grama
+009b|batente
+009d|batente
+009f|lança-chamas
+00a0|portão da serpente
+00a1|telhado de palha
+00a2|telhado de palha
+00b1|lava
+00b3|monge
+00b8|lava
+00c2|chão
+00d6|gwani
+00d7|tartaruga
+00db|tartaruga
+00dd|tartaruga
+00de|flâmula
+00e4|lanceiro
+00e5|homem
+00e6|mulher
+00e7|espada antimagia
+00e8|parede de gelo
+00ea|gelo
+00eb|monte de neve
+00ed|monte de neve
+00f1|cajado
+00f2|serrote
+00f3|caixão
+00f4|crânio grande
+00f5|esqueleto de urso
+00f9|oráculo
+00fa|monge
+00fc|tartaruga
+0106|serpente de pedra-negra
+0108|pinha
+010b|pedra-pomes
+0112|mulher
+0116|gravetos
+011d|mato
+011e|tambor
+0121|fogo
+0122|venezianas
+0123|venezianas
+0127|montanha nevada
+0129|árvore oca
+012a|pinguim
+012c|utensílio de cozinha
+012d|barreira
+012e|urso
+012f|porta corrediça
+0130|homem
+0131|estátua de serpente
+0133|queimador
+0138|carniçal
+013d|Anti-Shamino
+0142|bacia
+0146|fonte
+0149|javali
+014a|runa da serpente
+014e|selvagem
+0162|Rei Goblin
+016b|gremlin mágico
+0174|troll do gelo
+0175|múmia
+0177|unicórnio
+017c|Muralha de Luzes
+017d|guarda de Fawn
+017e|homem-rato
+018a|telhado
+0194|comida
+019a|serrote
+019c|fonte
+01a3|peitoral
+01a7|talos
+01b4|montanha nevada
+01b5|montanha nevada
+01bc|montanha nevada
+01bd|prisma da alma
+01be|velha feia
+01bf|lobo
+01c0|montanha nevada
+01c1|urso
+01c2|orbe
+01c4|varinha
+01c8|analisador de fluxo
+01cb|tartaruga
+01cc|dragão esquelético
+01d2|montanha nevada
+01d3|plantas mágicas
+01d4|estranho
+01d5|mulher
+01d9|Muralha de Luzes
+01da|funda mágica
+01db|Muralha de Luzes
+01dc|varinha
+01dd|montanha nevada
+01de|goblin
+01e0|gárgula
+01e5|chaveiro
+01e6|Recipiente de Usecode
+01e9|bastão
+01ea|escudo de Dupre
+01ee|morto-vivo
+01f8|jangada de gelo
+01f9|lente mágica
+01fa|harpa mágica
+01fc|martelo
+0200|verme
+0206|balcão de vidro
+0207|Olho da Lua
+0208|espada de madeira
+0209|criatura do sonho
+0215|troll
+0217|espada mata-dragões
+0220|coluna quebrada
+0224|cetro
+0226|armadura completa
+022b|Mandíbula da Serpente
+022f|Dente da Serpente
+0230|sacerdotisa
+0231|chama azul
+0232|prisão do flagelo
+0238|/flecha/ do sono/s do sono
+0243|luvas
+0245|velho
+0246|passarela
+0249|escudo-porta
+024a|escudo de latão
+024c|vampiro
+024f|/flecha/ da serpente/s da serpente
+025c|espada de vidro
+0262|balança
+0266|tocador de música mágico
+0267|Muralha de Luzes
+0269|Poço do Entusiasmo
+026b|Passarela
+027b|Brincos da Serpente
+027c|/adaga/ da serpente/s da serpente
+027d|espada da serpente
+027e|Armadura da Serpente
+0280|Cajado da Serpente
+0287|lanceira
+0289|artefato
+028c|mulher
+028f|Planeta
+0292|autômato
+0294|mulher sem pele
+0295|morcego-mongol
+0299|monja sombria
+029c|metal
+02a1|planta estranha
+02a5|meias
+02ad|parreira
+02b0|entalhe de serpente
+02b3|goblin
+02be|fênix
+02bf|corpser do gelo
+02c4|tronco
+02c6|espada ofidiana
+02c7|arco do infinito
+02ca|bacia
+02cb|pergaminho mágico
+02ce|pedestal
+02d4|pedestal
+02d5|goblin
+02d6|objeto pulsante
+02d7|Cristal do Sonho
+02d8|Muralha de Força
+02d9|escudo de Monitor
+02da|bebê morto
+02de|autômato
+02e8|goblin
+02eb|autômato
+02ed|aparelho de alquimista
+02f1|harpia de pedra
+02f2|leopardo
+02f3|bloco de gelo
+02fb|verme do gelo
+02fe|mulher
+0309|Pilar
+030b|onda mágica
+0310|Teia do Destino
+0315|máquina de assimilação
+0316|engenho
+0318|varinha de mágico
+031a|membro decepado
+031e|filhote de dragão do gelo
+031f|parte do corpo
+032c|virgem de ferro
+032d|cavalete de tortura
+032f|monstro
+0331|homem
+0332|conselheiro
+0339|fogo
+033b|bandagem
+033c|Muralha
+033e|homem
+0340|serpente do gelo
+0346|gaiola
+0348|abismo
+034b|abismo
+034c|abismo
+034d|Muralha
+034e|naga
+0357|capitão
+035d|Elemental do Fogo
+035e|gwani
+035f|utensílio de cozinha
+0362|anjinhos
+0363|criança gwani
+036a|cão de caça
+036c|porta corrediça
+036d|dragão do gelo
+0370|Iolo Louco
+0371|estátua despedaçada
+0372|víbora alada
+0374|porta derretida
+0375|pesadelo
+0376|placa de pressão
+0382|altar
+038a|Anti-Dupre
+0392|urna
+0393|tentáculo
+0394|magozinho
+0395|Caçador
+039e|cetro da serpente
+039f|encaixe da serpente
+03a1|Amigo do Galanteador
+03a6|telescópio mágico
+03a7|porta corrediça
+03a8|porta corrediça
+03a9|joias
+03ad|cachoeira
+03ae|martelo da dedicação
+03b2|curandeiro
+03b3|homem
+03b8|/florim//s
+03ba|telhado de vidro
+03bd|homem-gato
+03be|poço de latão
+03c5|esfera brilhante
+03c8|criatura mágica de gelo
+03cf|louco
+03d0|alvo de dardos
+03d1|pele de animal
+03d3|homem-aranha
+03dc|bússola mágica
+03de|Machado de Erinon
+03e0|urna em chamas
+03e4|Cinto da Força
+03e9|Manoplas da Rapidez
+03ec|elmo
+03ed|Fole
+03ef|máquina do crematório
+03f2|máquina do crematório
+03f5|Elmo da Luz
+03f7|mulher
+03fb|máquina do crematório
+03fd|arbusto de frutas
+03ff|Árvore de Prata
+0424|"Cardápio!"
+042b|"Argh!"
+042f|"Unnhhh!"
+049b|"Não!! A antimagia acertou em cheio!"
+049c|"Meus lindos feitiços sumiram!"
+049d|"Minha magia?!!"
+049e|"Parece-me mais frio."
+049f|"Está fresquinho aqui fora."
+04a0|"Está meio frio."
+04a1|"Está mais frio!"
+04a2|"Meus dentes estão batendo!"
+04a3|"Está gelado aqui fora."
+04a4|"Está cada vez mais frio!"
+04a5|"Estou tremendo!"
+04a6|"Preciso me aquecer!"
+04a7|"Meus dedos dos pés!!"
+04a8|"Meu rosto ficou dormente!"
+04a9|"Estou congelando!"
+04aa|"Já não sinto frio."
+04ab|"Ufa, bem melhor."
+04ac|"Diria que está agradável."
+04ad|"Já não está tão frio."
+04ae|"O calor faz bem!"
+04af|"Sinto-me bem mais quente."
+04b0|"Está esquentando!"
+04b1|"Estou me aquecendo!"
+04b2|"Não está tão frio quanto antes!"
+04b3|"Sinto os dedos dos pés!"
+04b4|"Está esquentando!"
+04b5|"Estou descongelando!"
+04b6|"Vento cortante."
+04b7|"Esfriando."
+04b8|"Frio cruel."
+04b9|"F-f-f-frio."
+04ba|"Dentes rangendo."
+04bb|"Mais f-f-f-frio."
+04bc|"Carne congelada."
+04bd|"C-c-congelando."
+04be|"Já não está frio."
+04bf|"Melhor agora."
+04c0|"Está quentinho."
+04c1|"Está mais quente."
+04c2|"Dentes quietos."
+04c3|"Não tão f-f-frio."
+04c4|"Carne degelando."
+04c5|"Sinto os pés."
+04db|"Di di, di dá..."
+04dc|"Olá, pessoal!"
+04dd|"Bidi, bidi, oi Buck!"
+04de|"Reto? Que nada, foi de vez!"
+04df|"Opa!! Essa foi por pouco!"
+04e0|"Iodelei iodelei iuuhuuhuu!"
+04e1|"Deixa estar..."
+04e2|"Mamãe mandou te nocautear!"
+04e3|"Cuaac?"
+04e4|"Cuaac."
+04e5|"Cuaac!"
+04e6|"Cuaac!!"
+04e7|"Atacar!"
+04e8|"Despertar do sono!"
+04e9|"Ser um humano imundo!"
+04ea|"Grrrr..."
+04eb|"Gaarrrrr!"
+04ec|"Podes ficar com isto."
+04ed|"Considera-o teu."
+04ee|"Um presente..."
+04ef|"Sem exagero..."
+050a|/coração/ de verme/s de verme
+0509|/escama/ de serpente/s de serpente
+050f|/pedra/ rubra/s rubras
+0521|bananas
+0526|cebola
+052f|peixe seco
+0538|pergaminho
+053f|pergaminho
+0542|espelho de mão
+0547|relógio de bolso
+0548|orbe mágico
+0549|cubo brilhante
+054a|caixa zumbidora
+054b|botões rúnicos
+054c|livro arruinado
+054d|livro arruinado
+055b|balde vazio
+055c|balde de água
+055d|balde de sangue
+055e|balde de vinho
+055f|balde de cerveja
+0560|balde de cerveja escura
+0561|regador
+0562|balde de latão
+0563|oleado
+0564|balde de sangue de dragão do gelo
+0565|água da emoção
+0566|água do entusiasmo
+0567|água da tolerância
+0568|água da lógica
+0569|água da ética
+056a|água da disciplina
+056b|gema de verme
+056c|prisma da alma vazio
+056d|prisma da emoção
+056e|prisma do entusiasmo
+056f|prisma da tolerância
+0570|prisma da alma com loucura
+0571|prisma da alma com devassidão
+0572|prisma da alma com anarquia
+0573|pente da beleza
+0574|ovo ardente
+0575|pedra olho-de-gato
+0576|rosa de cristal
+0577|apito para cães
+0578|pedaço de gelo
+0579|instrumento de sangria ritual
+057a|gongo pequeno
+057b|livro de feitiços arruinado
+057c|chifre gwani
+057d|cristal do sonho
+057e|espelho da verdade
+057f|Semente de Prata
+0580|corda
+0581|salvação do rei
+0582|folha de varo
+0583|erva-de-gato
+0584|graveto
+0585|orbe de Elerion
+0586|globo de energia
+0587|globo de energia
+0588|bola de energia mágica
+0589|orbe da regeneração vazio
+058a|orbe da regeneração cheio
+058b|orbe espectral
+058d|orbe
+058e|orbe
+058f|orbe
+0590|orbe
+0591|orbe esgotado
+0592|símbolo da fé da serpente
+0593|serpente da ordem de pedra-negra
+0594|serpente do equilíbrio de pedra-negra
+0595|serpente do caos de pedra-negra
+0596|mapa de Serpent Isle
+0597|mapa do Caminho Sombrio
+0598|mapa do tesouro de Silverpate
+0599|mapa do tesouro de Hawk
+059a|mapa de Shamino
+059b|mapa de Ssylchar
+059c|botas de couro
+059d|botas mágicas
+059e|botas blindadas
+059f|botas de pele
+05a0|botas pretas
+05a1|chinelos
+05a4|elmo emplumado
+05a5|elmo viking
+05a7|chapéu de pele
+05a8|coroa da serpente
+05a9|peruca viva
+05aa|gorro de pele feminino
+05ab|ninho de pinguim
+05ac|ovo azul
+05ae|amuleto ankh
+05af|medalhão da Irmandade
+05b0|colar da serpente
+05b1|amuleto de proteção
+05b2|medalhão de Batlin
+05b3|colar de diamantes
+05b4|colar
+05b5|colar de ossos
+05b6|colar de diamantes brancos
+05b7|amuleto do Equilíbrio
+05b8|anel da invisibilidade
+05b9|anel da regeneração
+05ba|anel do lampejo
+05bb|anel dos reagentes
+05bd|anel da serpente
+05be|alaúde de Iolo
+05bf|ampulheta do destino
+05c0|gema de fogo
+05c1|cubo de gelo
+05c2|cubo de fogo
+05c3|flor
+05c4|corrente de ouro
+05c5|diamante de gelo
+05c7|coração
+05c8|adaga
+05c9|olho da serpente
+05ca|magnetita do ódio
+05cb|magnetita da felicidade
+05cc|magnetita do desespero
+05cd|magnetita do amor
+05ce|forquilha de quartzo
+05cf|forquilha de obsidiana
+05d0|forquilha de ouro
+05d1|cavidade em forma de Y
+05d3|olho da serpente do caos
+05d4|olho da serpente da ordem
+05d5|vela da serpente gasta
+05d6|vela da serpente apagada
+05d7|vela da serpente acesa
+05d8|crânio de urso
+05d9|crânio de gato misterioso
+05da|esquife de pedra
+05db|catre
+05dc|enxergão
+05dd|enxergão de pele
+05de|ácido
+05df|crânio podre
+05e0|perna em decomposição
+05e1|perna em decomposição
+05e2|braço podre
+05e3|torso podre
+05e4|cabeça decepada
+05e5|antebraço
+05e6|perna dilacerada
+05e7|perna dilacerada
+05e8|torso ensanguentado
+05e9|torso ensanguentado
+05ea|torso ensanguentado
+05eb|crânio
+05ec|mão
+05ed|cabeça sem corpo
+05ee|braço
+05ef|perna
+05f0|braço arrancado
+05f1|cabeça de Boydon
+05f2|garrafa de vinho
+05f3|cerveja de Fawn
+05f4|vinho de gelo
+05f5|vinho envelhecido
+05f6|odre
+05f7|cálice eterno
+05f8|garras
+05f9|amuleto gwani
+05fa|escova de cabelo estranha
+05fb|vidro quebrado
+05fc|trono
+05fd|caixa de latão
+05fe|baú de gelo
+05ff|capa vermelha
+0600|capa de urso
+0601|capa de leopardo-das-neves
+0602|capa de lobo
+0603|capa gwani
+0604|capa azul
+0605|esquife de pedra
+0606|altar
+0607|pedras
+0608|esteira de meditação
+0609|cálice mágico
+060a|cornija de ardósia
+060b|porta íris
+060c|quadro arruinado
+060f|crânio
+0610|muralha espiritual
+0611|pilar da pureza
+0612|obelisco ofidiano
+0613|botão
+0614|elmo da coragem
+0615|lente da tradução
+0618|flauta de osso
+0619|obelisco de pedra-negra
+061a|travessa da fartura
+061b|escarradeira
+061c|crucifixo
+061e|serpente com fenda
+061f|tapete de leopardo
+0620|poste de madeira
+0621|serpente roxa
+0622|serpente dourada
+0623|símbolo do equilíbrio
+0624|símbolo da ordem
+0625|símbolo do caos
+0626|cabeça de gato de pedra
+0627|esqueleto gigante
+0629|altar do ankh
+062a|meias finas
+062b|meias arrastão
+062c|planta nevada
+062d|mesa de embalsamar
+062e|mesa de tortura
+062f|chave de pedra-negra
+0630|chave de fogo
+0631|chave de gelo
+0632|urna com cinzas
+0633|pote de unguento
+0634|tonel de vinho
+0635|crânio grande
+0636|espátula
+0638|colher de pau
+0639|faca de cozinha
+063a|garfo
+063b|colher
+063c|faca
+063d|faca de manteiga
+063e|garfo de latão
+063f|faca de latão
+0640|peixe-chifre
+0641|assado de demônio
+0642|planta-aranha
+0643|carne de lobo
+0644|fruta silvestre
+0645|Avatar?
+0646|vela
+0647|círio
+0648|lanterna
+0649|candelabro
+064a|candelabro
+064b|candelabro
+064c|vela
+064d|vela
+064e|lamparina
+064f|vela
+0650|castiçal
+0651|castiçal
+0652|lanterna
+0653|castiçal
+0654|castiçal
+0655|lanterna
+0656|vela
+0659|cristal do sonho
+065a|pedra-espelho
+065b|coluna gelada
+065c|pó da invisibilidade
+065d|poção estranha
+065f|planta em vaso
+0660|crisântemos
+0661|calêndulas
+0662|flor-do-mar
+0663|buquê
+0665|rosa vermelha
+0666|rosa azul
+0667|papoulas matinais
+0668|planta morta
+0669|coxas de frango
+066b|saco de farinha
+066d|lata
+066e|panela
+066f|panela com massa
+0670|peneira de farinha
+0671|colher
+0672|colher
+0673|rolo de massa
+0674|rolo de massa
+0675|pá de pão
+0678|saco fechado
+0679|saco aberto
+067a|batedeira de manteiga
+067b|farinha
+067d|bola de massa
+067e|bonitão
+067f|gatinha

@@ -371,6 +371,28 @@ static class Intro {
 		Console.WriteLine("gravado {0}: {1} bytes", mainshpOut, new FileInfo(mainshpOut).Length);
 	}
 
+	// So acrescenta os acentos a uma fonte do MAINSHP.FLX, sem mexer no resto (usado no Serpent Isle, fonte 9).
+	static void SoFonte(string mainshpIn, string mainshpOut, int fn) {
+		byte[] hdr;
+		var flex = ReadFlex(mainshpIn, out hdr);
+		var f = ReadShape(flex[fn]);
+		int A0 = f.Max(g => g.YAbove), B0 = f.Max(g => g.YBelow);
+		while (f.Count < 256) f.Add(new Glyph());
+		foreach (var t in Tabela) f[(int)t[0]] = Compor(f, fn, (char)t[1], (Acc)t[2]);
+		flex[fn] = WriteShape(f);
+		var novo = ReadShape(flex[fn]);
+		int A1 = novo.Max(g => g.YAbove), B1 = novo.Max(g => g.YBelow);
+		Console.WriteLine("MAINSHP[{0}]: {1} quadros, altura {2}+{3} -> {4}+{5}", fn, novo.Count, A0, B0, A1, B1);
+		if (A1 != A0 || B1 != B0) throw new Exception("altura da fonte mudou em MAINSHP[" + fn + "]");
+		using (var w = new BinaryWriter(File.Create(mainshpOut))) {
+			w.Write(hdr);
+			uint o = (uint)(0x80 + 8 * flex.Count);
+			foreach (var e in flex) { w.Write(e.Length == 0 ? 0u : o); w.Write((uint)e.Length); o += (uint)e.Length; }
+			foreach (var e in flex) w.Write(e);
+		}
+		Console.WriteLine("gravado {0}: {1} bytes", mainshpOut, new FileInfo(mainshpOut).Length);
+	}
+
 	static Color[] Palette(string palFlx) {
 		byte[] h; var pals = ReadFlex(palFlx, out h);
 		var c = new Color[256];
@@ -418,7 +440,8 @@ static class Intro {
 		try {
 			if (a.Length >= 3 && a[0] == "build") { Build(a[1], a[2]); return 0; }
 			if (a.Length >= 4 && a[0] == "preview") { Preview(a[1], a[2], a[3]); return 0; }
-			Console.WriteLine("uso: u7intro build <MAINSHP.FLX> <saida.flx> | preview <mainshp.flx> <PALETTES.FLX> <saida.png>");
+			if (a.Length >= 4 && a[0] == "fonte") { SoFonte(a[1], a[2], int.Parse(a[3])); return 0; }
+			Console.WriteLine("uso: u7intro build <MAINSHP.FLX> <saida.flx> | preview <mainshp.flx> <PALETTES.FLX> <saida.png> | fonte <mainshp.flx> <saida.flx> <n>");
 			return 2;
 		} catch (Exception e) { Console.WriteLine("ERRO: " + e); return 1; }
 	}

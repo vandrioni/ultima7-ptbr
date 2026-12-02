@@ -1,0 +1,1235 @@
+0826|1|"Toma tua gema!"
+0827|1|bolo
+0827|2|pãezinhos
+0827|3|pão
+0827|4|tecido
+0827|5|lamparina
+0827|6|jarra
+0827|7|balde
+0827|8|picareta
+0827|9|tocha
+0827|10|pá
+0827|11|espada
+0827|12|manto
+0827|13|nada
+0827|14|Milady
+0827|15|Milord
+0827|16|"O que desejas comprar?"
+0827|17|"Talvez outra hora, 
+0827|19|Aceitas?
+0827|20|Achas este preço aceitável?
+0827|21|Pagas o meu preço?
+0827|22|, concordas?
+0827|23|, o preço é aceitável?
+0827|24|"Serão 
+0827|25| guilders por um belo manto bem quente."
+0827|27|mantos
+0827|28|"Por 
+0827|29| guilders posso te vender uma espada muito afiada."
+0827|30|espadas
+0827|31| guilders compram para ti uma pá muito bem trabalhada."
+0827|32|pás
+0827|33|"Posso te vender uma tocha por 
+0827|34| guilders."
+0827|35|tochas
+0827|36|"Meu autômato ferreiro as faz. Por 
+0827|37| guilders posso te vender uma."
+0827|38|picaretas
+0827|39|"Meus baldes custam 
+0827|40|baldes
+0827|41|"Posso te vender uma jarra por 
+0827|42|jarras
+0827|43|"Posso te vender uma bela lamparina a óleo por 
+0827|44|lamparinas a óleo
+0827|45|"Posso te vender um rolo de tecido tingido por 
+0827|46|rolos de tecido
+0827|47|"Hmmm... o pão assado pelo meu autômato padeiro é muito bom e sustenta bem. Posso te vender um pão por 
+0827|48|pães
+0827|49|"Os pãezinhos são assados frescos todos os dias. Por 
+0827|50| guilders posso te vender um."
+0827|51|"O bolo é muito bom mesmo. Bem docinho. Por 
+0827|52| guilders podes levar um."
+0827|53|bolos
+0827|54|"Que quantidade de 
+0827|55| desejas?"
+0827|56|"Aproveita tua compra!"
+0827|57|"Tuas mãos estão cheias!"
+0827|58|@Mas 
+0827|59|, não temos guilders para comprar isto.@
+0827|60|"Por favor, vai embora se não podes pagar."
+0827|61|"Não tens guilders suficientes para comprar isto..."
+0827|62|"Desejas mais alguma coisa?"
+0828|1|Milady
+0828|2|Milord
+0828|3|pechinchar
+0828|4|não
+0828|5|sim
+0828|6|"Tens mesmo muita astúcia, 
+0828|7|. Serias excelente como Mestre."
+0828|9|, esta é a primeira vez em anos que realmente perco dinheiro num negócio."
+0828|10|"Negocias muito bem, 
+0828|12|"Não deixes o Topo saber disto, 
+0828|13|! Não é sempre que baixo tanto os meus preços..."
+0828|14|, devo estar perdendo o juízo! Normalmente não ofereço um preço desses..."
+0828|15|"Tens honra, 
+0828|16|, posso perceber. Só para ti farei um preço desses!"
+0828|17|"Verás que os meus preços são mais que justos, 
+0828|18|, depois que tiveres viajado um pouco."
+0828|19|"É um prazer negociar contigo, 
+0828|20|"Por favor, vem me ver sempre que estiveres em Moonshade novamente."
+0828|21|, és excelente cliente!"
+0828|22|"Muito obrigado, 
+0828|24|"Receio ter de cobrar mais, agora que minhas matérias-primas estão tão escassas."
+0828|25|"Concordaste com o preço de 
+0828|26| guilders, 
+0828|28|"É de mau tom discutir depois de já termos combinado um preço!"
+0828|29|"E quanto ao nosso acordo? Eu esperava mais de ti..."
+0828|30|"Sai imediatamente! Não se trata assim um Mestre em Moonshade!"
+0828|31|"Eu disse que 
+0828|32| era minha oferta final. Aceitas?"
+0828|33| guilders é minha oferta final."
+0828|34|"És oponente à altura, 
+0828|35|. Como te parecem 
+0828|36| guilders?"
+0828|37|, gosto do teu rosto honesto. Como te parecem 
+0828|38| guilders?"
+0828|39|"Meu preço é 
+0828|40|. Aceitas?"
+0828|41|"Não tenho certeza. Pagarias 
+0828|42| guilders?"
+0828|43|"Pouco provável... 
+0828|44|"Tenho tão pouca matéria-prima... Talvez 
+0828|45| guilders seja o mínimo que posso fazer."
+0828|46|"O que dizes disto?"
+0828|47|"Não posso aceitar menos de 
+0828|48| guilders. Tens de entender a minha situação."
+0828|49| guilders. Não faço caridade."
+0828|50|"Meu preço anterior se mantém, em 
+0828|51| guilders. Não vão dizer que Mestre Ducio se deixa enganar tão facilmente!"
+0828|52| guilders, e nem menos! Tenho de alimentar aquele inútil do Topo de algum jeito!"
+0828|53|"Antes me tornaria um Patrulheiro do que aceitar tamanha oferta!"
+0828|54| guilders é o mínimo que aceito!"
+0829|1|"Estou carregando muitos itens, alguns dos quais podem te ser úteis. Gostarias de tê-los de volta?"
+0829|2|"Aqui estão."
+0829|3|"Teus amigos terão de ajudar a carregar estas coisas."
+0829|4|"Como não consegues carregar estes 
+0829|5| itens restantes, vou deixá-los aos teus pés."
+0829|6|"Como não tens espaço suficiente para este último item, vou deixá-lo aos teus pés."
+0829|7|"Se mudares de ideia, basta voltar e pedir novamente."
+082A|1|"Só posso aceitar moedas de ouro. Espero que isto te seja aceitável."
+082A|2|"Qual círculo te interessa?"
+082A|3|Nono
+082A|4|Oitavo
+082A|5|Sétimo
+082A|6|Sexto
+082A|7|Quinto
+082A|8|nada
+082A|9|Sono em Massa
+082A|10|Criar Munição
+082A|11|Vibrar
+082A|12|Laço da Serpente
+082A|13|Invocar Serpente
+082A|14|Desequilíbrio
+082A|15|"Qual feitiço desejas comprar?"
+082A|16|"Que assim seja..."
+082A|17|"Vendo-te 
+082A|18| por 
+082A|19| de ouro. Aceitas?"
+082A|20|"É teu!"
+082A|21|"Fala comigo de novo quando tiveres um grimório!"
+082A|22|"Não tens ouro suficiente para comprar esse feitiço!"
+082A|23|"Já possuis esse feitiço!"
+082A|24|"Gostarias de outro feitiço?"
+082B|1|pechinchar
+082B|2|não
+082B|3|sim
+082B|4|"Normalmente eu nunca aceitaria tal oferta, mas quem tenho eu para treinar aqui? Espero que esta guerra acabe logo..."
+082B|5|"Não tenho escolha senão aceitar pelo teu preço. Certamente não tenho outras ofertas."
+082B|6|"Aceitarei tua oferta. Mas negarei até o dia da minha morte... Tenho uma reputação a zelar, sabes bem."
+082B|7|"Os tempos estão estranhos, 
+082B|8|. Mas tu tens o feitiço, e eu tenho um pouco mais de ouro."
+082B|9|"Pechinchas bem, 
+082B|10|. Aceitarei este preço."
+082B|11|"Espero que percebas que estás fazendo uma pechincha com este preço."
+082B|12|"Só 
+082B|13|??! Está bem, está bem... Aceitarei este preço."
+082B|14|"Um preço decente."
+082B|15|"De que outro jeito vou ganhar dinheiro, hein? Aceitarei este preço."
+082B|16|"Aceito tua oferta!"
+082B|17|"Aceito tua oferta. Tens ótimo olho para uma pechincha!"
+082B|18|"Sim, é um bom preço!"
+082B|19|"Então, concordas com o preço de 
+082B|21|"Estou entediado, é verdade. Mas não gosto nada de perder meu tempo!"
+082B|22|"Agora tiraste toda a graça do negócio!"
+082B|23|"Onde estão os teus modos"?!"
+082B|25| é minha oferta final. Queres por este preço?"
+082B|26|. Não baixo mais que isto."
+082B|27|"Sabes negociar bem. Como te parece 
+082B|28|?"
+082B|29|"Vejo que compreendes o valor deste ótimo feitiço. Como te parece 
+082B|30|"Vou te fazer um acordo. Só para ti, ofereço por 
+082B|32|"Hmmm.... Pagarias 
+082B|33|"Sabes negociar duro. 
+082B|34|"O que dizes de 
+082B|35|"Antes eu jogasse meus feitiços às hordas do Caos! 
+082B|36|"Zombas dos meus anos de treino com tal oferta! Não posso baixar de 
+082B|37|"Não sou tolo! Este ótimo feitiço vale pelo menos 
+082B|38|"Minha oferta anterior se mantém, em 
+082B|39|. Este feitiço não é uma bugiganga qualquer que se encontra em todo lugar."
+082B|40|"Não me insultes! 
+082B|42|"Minha oferta se mantém em 
+082B|43|. És de fora, afinal. Não sei que uso farás disto."
+082C|1|"Cobro 150 moedas de ouro para te treinar no uso da magia. Concordas?"
+082C|2|Não
+082C|3|Sim
+082C|4|"Como quiseres... Quem perde és tu."
+082C|5|"Ainda não tens preparo para aprender!"
+082C|6|"Não tens 150 moedas de ouro! Fala comigo quando tiveres o dinheiro."
+082C|7|"Já possuis mais habilidade do que eu poderia te ensinar!"
+082C|8|"Deixa-me ver como manuseias os reagentes...
+082C|9|"Não, não! Isto não é ração de galinha que estás pegando!"
+082C|10|"Muito bem, agora pronuncia as palavras de poder...
+082C|11|"Devagar, devagar! Se as pronunciares errado, o feitiço sairá torto e terás desperdiçado os reagentes."
+082C|12|"Liberta o feitiço... AGORA!"
+082C|13|"Tens potencial, mas precisas praticar, ou terás teu fim quando a pressa se fizer necessária."
+082D|1|"Com que moeda desejas pagar?"
+082D|2|Moedas de Ouro
+082D|3|Guilders
+082D|4|"Qual círculo te interessa?"
+082D|5|Nono
+082D|6|Oitavo
+082D|7|Sétimo
+082D|8|Sexto
+082D|9|Quinto
+082D|10|Quarto
+082D|11|Terceiro
+082D|12|Segundo
+082D|13|Primeiro
+082D|14|nada
+082D|15|Localizar
+082D|16|Grande Apagar
+082D|17|Criar Comida
+082D|18|Moeda Falsa
+082D|19|Sono
+082D|20|Paralisar
+082D|21|Dissuadir
+082D|22|Surpresa de Erstam
+082D|23|Sono em Massa
+082D|24|Anel de Fogo
+082D|25|Vibrar
+082D|26|Golpe de Espada
+082D|27|Explosão Mental
+082D|28|Mísseis Espirais
+082D|29|Morte em Massa
+082D|30|Vórtice da Morte
+082D|31|"Qual feitiço desejas comprar?"
+082D|32|"Que assim seja..."
+082D|33|"Vendo-te 
+082D|34| por 
+082D|36|. Aceitas?"
+082D|37|"É teu!"
+082D|38|"Arranja um grimório antes de tentar comprar comigo de novo!"
+082D|39|"Não tens 
+082D|40| o bastante para comprar esse feitiço!"
+082D|41|"Se olhares bem, verás que já possuis esse feitiço!"
+082D|42|"Gostarias de outro feitiço?"
+082E|1|pechinchar
+082E|2|não
+082E|3|sim
+082E|4|"Sabes negociar duro mesmo. Mas preciso aceitar para poder continuar bebendo..."
+082E|5|"Vai doer, mas não tenho escolha senão aceitar por este preço."
+082E|6|"Devo ser tolo por fazer isto, mas aceitarei tua oferta. Por favor, não contes a ninguém sobre isto..."
+082E|7|"É preciso ter dinheiro para beber, não é? Aceitarei este preço."
+082E|8|"Pechinchas bem, herói. Aceitarei este preço."
+082E|9|"Hmpf. Estás fazendo um ótimo negócio com este preço."
+082E|10|"Só 
+082E|11|??! Está bem, está bem... Aceitarei este preço."
+082E|12|"Um preço decente."
+082E|13|"É preciso ganhar a vida, não é? Aceitarei este preço."
+082E|14|"Aceito tua oferta!"
+082E|15|"Aceito tua oferta. E eu já disse o quanto é um prazer fazer negócios contigo?"
+082E|16|"Sim, é um bom preço!"
+082E|17|"Então, concordamos com o preço de 
+082E|19|"Fizeste isto por brincadeira?!"
+082E|20|"Não gostei nada desta perda de tempo!"
+082E|21|"Não esperes tanta cortesia da próxima vez!"
+082E|22|"Eu disse que 
+082E|23| é minha oferta final. Queres por este preço?"
+082E|25| é minha oferta final. Não baixo mais."
+082E|26|"Ahhh, vejo que entendes muito bem de barganha. Como te parece 
+082E|27|?"
+082E|28|"Vejo que compreendes o valor deste ótimo feitiço. Como te parece 
+082E|29|"Que prazer negociar contigo. Ofereço-te por 
+082E|31|"Hmmm.... Pagarias 
+082E|32|"Sabes negociar duro. 
+082E|33|"Preciso ganhar a vida, sabes. O que dizes de 
+082E|34|"Cuspo nessa tua migalha! Porventura 
+082E|35| agrada melhor à tua natureza sovina?"
+082E|36|"Trabalhei mais anos do que tens de vida para adquirir este conhecimento! Não posso baixar de 
+082E|37|"Tomas-me por tolo? Este ótimo feitiço vale pelo menos 
+082E|38|"Não podes estar falando sério... Minha oferta anterior se mantém, em 
+082E|39|"Não aceito ser insultado! Não posso baixar de 
+082E|40|"Cão! Eu não compraria nem um copo decente de cerveja com o que ofereceste! Não baixarei meus preços para um demônio como tu. Minha oferta se mantém em 
+0830|1|Precisam do senhor com urgência, Lorde Mago.
+0830|2|Lorde Mago, o senhor é necessário para tratar de impostos.
+0830|3|Está na hora do teu compromisso, Lorde Mago.
+0830|4|Precisam de ti no tesouro, Lorde Mago.
+0830|5|A feiticeira Frigidazzi chegou, Excelência.
+0830|6|Lorde Mago, os documentos estão prontos para tua assinatura.
+0830|8|"Então devo ir imediatamente. Por favor, dá-me licença, 
+0830|10|"Certamente isso pode esperar! 
+0830|11|, como podes ver, o fardo de governar esta grande cidade deixou-me quase só pele e osso..."
+0830|12|"Em um instante, autômato."
+0834|1|"Como me ajudaste em meus experimentos, vou te ensinar feitiços sem cobrar nada."
+0834|2|"Qual círculo de magia te interessa?"
+0834|3|Nono
+0834|4|Oitavo
+0834|5|Sétimo
+0834|6|Sexto
+0834|7|Quinto
+0834|8|Quarto
+0834|9|Terceiro
+0834|10|Segundo
+0834|11|Primeiro
+0834|12|nada
+0834|13|Criar Comida
+0834|14|Detectar Armadilha
+0834|15|Cura em Massa
+0834|16|Rajada Gélida
+0834|17|Encantar Mísseis
+0834|18|Destrancar Magia
+0834|19|Cura Maior
+0834|20|Conjurar
+0834|21|Campo de Fogo
+0834|22|Restauração
+0834|23|Explosão Retardada
+0834|24|Parar Tempestade
+0834|25|Mísseis Espirais
+0834|26|"Qual feitiço desejas aprender?"
+0834|27|"Como desejares..."
+0834|28|"O feitiço 
+0834|29| é teu."
+0834|30|"Não tens um grimório! Volta quando tiveres um."
+0834|31|"Acredito que já tenhas esse feitiço."
+0834|32|"Talvez gostarias de aprender outro feitiço?"
+0835|1|"Tenho comigo muitos itens que podem te ajudar em tuas jornadas. Gostarias de pegá-los?"
+0835|2|"Aqui estão."
+0835|3|"Teus companheiros terão de te ajudar com este peso."
+0835|4|"Como não consegues carregar estes 
+0835|5| itens restantes, vou deixá-los aos teus pés."
+0835|6|"Como não tens espaço suficiente para este último item, vou deixá-lo aos teus pés."
+0835|7|"Se mudares de ideia, basta voltar e pedir."
+0836|1|"Cobro 30 monetari, e nada menos, para realizar minha cura. Isto é aceitável?"
+0836|2|"Não tens os monetari para me pagar!"
+0836|3|"Quem desejas curar?"
+0836|4|ninguém
+0836|5|"Os ferimentos do corpo foram curados."
+0836|6|"Pareces estar com ótima saúde!"
+0836|8| já está saudável!"
+0836|9|"Antes que eu possa curar esta aflição, precisas me trazer cinco folhas de Varo de Delphynia, a horticultora em Fawn!"
+0836|10|"Sofreste envenenamento! Felizmente, o veneno pode ser removido facilmente do teu corpo."
+0836|11| está sob efeito de veneno! Pelo menos é um veneno simples de curar."
+0836|12|"Curei teu corpo dos estragos do veneno, mas os efeitos continuarão voltando até tua morte. Precisas me trazer cinco folhas de Varo de Delphynia, a horticultora em Fawn, antes que eu possa te curar de forma definitiva desta aflição!"
+0836|13|"O envenenamento foi curado."
+0836|14|"Outra hora, então."
+0836|15|"Assim como me ajudaste, também te ajudarei, 
+0836|16|. Realizarei minha cura gratuitamente."
+0837|1|uvas
+0837|2|banana
+0837|3|cenoura
+0837|4|maçã
+0837|5|cebola
+0837|6|ginseng
+0837|7|alho
+0837|8|nada
+0837|9|Milady
+0837|10|Milord
+0837|11|Talvez mais tarde,
+0837|12|Outra hora, então,
+0837|13|Volta sempre,
+0837|17|Aceitas?
+0837|18|Pagas o meu preço?
+0837|19|Concordas?
+0837|20|O preço é aceitável?
+0837|21|"Posso te vender três dentes por 
+0837|22| monetari."
+0837|23|dentes de alho, em maços de três,
+0837|24| monetari é o que peço por dois maços de raízes de ginseng."
+0837|25|raízes de ginseng, em maços de dois,
+0837|26|"Por uma cebola, peço 
+0837|27|cebolas
+0837|28| monetari compram três maçãs para ti, 
+0837|29|maçãs, em grupos de três,
+0837|30|"Minhas cenouras estão excepcionalmente boas nesta estação! 
+0837|31| monetari é o preço."
+0837|32|cenouras
+0837|33|, deverias provar minhas bananas! Posso te vender duas por 
+0837|34|bananas, em pares,
+0837|35|"Posso te vender um cacho de uvas por 
+0837|36|cachos de uvas
+0837|37|"Que quantidade de 
+0837|38| desejas?"
+0837|39|, espero que aprecies tua compra!"
+0837|40|"Acredito que tuas mãos estejam cheias, 
+0837|42|@Mas 
+0837|43|, não temos os monetari para comprar isto.@
+0837|44|"Então receio que não possas comprar nenhum dos meus produtos, 
+0837|45|"Receio que não tenhas o bastante para pagar por isto..."
+0837|46|"Desejas fazer outra compra?"
+0838|1|Milady
+0838|2|Milord
+0838|3|pechinchar
+0838|4|não
+0838|5|sim
+0838|6|"Por favor, não contes a ninguém na cidade sobre isto, 
+0838|7|! Senão não conseguirei mais ganhar a vida..."
+0838|9|, tens o coração de quem realmente sabe negociar..."
+0838|10|"Devo estar perdendo a cabeça para aceitar um preço desses!"
+0838|11|"Podes ver que os meus preços são justos..."
+0838|12|, certamente me encantaste! Eu jamais ofereceria preços tão baixos!"
+0838|13|"Quem diria que eu perderia o juízo tão jovem! Aceitar um preço desses..."
+0838|14|"Um bom negócio, se posso dizer assim."
+0838|15|"És excelente cliente, 
+0838|17|"É um prazer fazer negócios contigo, 
+0838|18|"Fizeste de mim uma mulher feliz, 
+0838|20|"Agradeço tua preferência, 
+0838|22|"Detesto cobrar preços assim, mas os tempos estão difíceis..."
+0838|23|"Concordas com o preço de 
+0838|24| monetari, 
+0838|26|"Mas e o nosso acordo?"
+0838|27|"Por que mudaste de ideia?"
+0838|28|"Pensei que precisasses dos meus produtos!"
+0838|29|"Não estavas ouvindo, 
+0838|30|, eu disse que 
+0838|31| era minha oferta final. Aceitas?"
+0838|32|"Muito bem. 
+0838|33| monetari é minha oferta final."
+0838|34|"É um desafio negociar contigo... Como te parecem 
+0838|35| monetari?"
+0838|36|"Então, fechamos em 
+0838|37| monetari?"
+0838|38|"Ofereço-te por 
+0838|39| monetari. Aceitas?"
+0838|40|"Preciso ganhar a vida... Pagarias 
+0838|41|"Deixa-me pensar... 
+0838|42| monetari, então? Preciso ter algum lucro ou virar mendiga."
+0838|43|"Não posso aceitar menos de 
+0838|44| monetari!"
+0838|45|"Concordas?"
+0838|46|"Certamente vês que não posso baixar de 
+0838|47| monetari. É difícil cultivar a horta por causa dos ataques dos goblins..."
+0838|48|"Minha colheita não vale menos de 
+0838|49| monetari."
+0838|50|"Meu preço anterior se mantém, em 
+0838|51| monetari. Corro risco com os goblins enquanto cuido da horta!"
+0838|52| monetari, e nada menos! Não encontrarás ninguém com preço melhor, eu garanto."
+0838|53| monetari é o meu limite. Tenho de pagar alguém para montar guarda enquanto trabalho na horta."
+083A|1|"Eu vos aconselho a segurar firme e manter o olho atento naquele horizonte! Vamos correr a favor do vento com força bastante para estilhaçar o mastro assim mesmo."
+083B|1|@Au au! Rrrau!@
+083B|2|@Devemos estar perto!@
+083B|3|@Au au! Au!@
+083B|4|leste
+083B|5|oeste
+083B|6|sul
+083B|7|norte
+083B|10|@O cão aponta para o 
+083C|1|"Estou carregando muitos itens, alguns dos quais podem te ser úteis. Gostarias de pegá-los antes que eu parta?"
+083C|2|"Aqui estão."
+083C|3|"Teus amigos terão de ajudar a carregar estas coisas."
+083C|4|"Como não consegues carregar estes 
+083C|5| itens restantes, vou deixá-los aos teus pés."
+083C|6|"Como não tens espaço suficiente para este último item, vou deixá-lo aos teus pés."
+083C|7|"Se mudares de ideia, basta voltar e pedir novamente."
+083D|1|tarpão
+083D|2|robalo
+083D|3|pãezinhos
+083D|4|presunto
+083D|5|carneiro
+083D|6|nada
+083D|7|"O que desejas, 
+083D|9|"Avisa-me se mudares de ideia, 
+083D|11|Aceitas?
+083D|12|Pagas este preço?
+083D|13|Achas o preço razoável?
+083D|14|Concordas?
+083D|15|O preço é aceitável?
+083D|16|"Não vemos muita carne aqui em Fawn, então o preço é meio salgado. Vendo carneiro por 
+083D|17| filari."
+083D|19|postas de carneiro
+083D|20|"O prato de presunto custa 
+083D|21| filari. Não é nada mau..."
+083D|22|pratos de presunto
+083D|23|"Os pãezinhos estão duros, mas sustentam. Custam 
+083D|24|"Pescado fresco todo dia, 
+083D|26| filari é o meu preço."
+083D|27|"O tarpão custa 
+083D|28| filari. É pescado da praia agora que a frota se foi."
+083D|29|"Que quantidade de 
+083D|30| desejas?"
+083D|31|"Bom apetite, 
+083D|33|"Tuas mãos estão cheias, 
+083D|34|@Mas 
+083D|35|, não temos os filari para pagar por isto.@
+083D|36|"Não permito mendigos aqui dentro!"
+083D|37|"Se não podes pagar, então podes ir embora!"
+083D|38|"Desejas mais alguma coisa?"
+083E|1|cerveja
+083E|2|nada
+083E|3|"O que posso te servir?"
+083E|4|"Então por que perguntaste, afinal?"
+083E|5|"Serão 
+083E|6| filari por uma garrafa da boa cerveja de Fawn. Vais querer?"
+083E|7|"Quantas garrafas desejas?"
+083E|8|"Saúde, 
+083E|10|"Não deverias viajar com tanto peso -- acho que não consegues carregar as garrafas que desejas!"
+083E|11|@Mas 
+083E|12|, não temos os filari para pagar por isto.@
+083E|13|"Não quero mendigos aqui dentro!"
+083E|14|"Se não podes pagar, então podes ir embora!"
+083E|15|"Desejas mais alguma coisa?"
+083F|1|pechinchar
+083F|2|não
+083F|3|sim
+083F|4|"Psiu! Não deixes o Olon ouvir o preço que pagaste. Ele nunca me deixaria esquecer!"
+083F|5|"Sabes negociar duro, 
+083F|6|. Eu devia vender a estalagem e virar um daqueles monges!"
+083F|7|"Passado para trás na barganha por alguém de fora! O que vem depois, um goblin?"
+083F|8|"Os preços mais justos que encontrarás por aqui..."
+083F|9|"Devo estar ficando mole da cabeça para te oferecer um preço desses!"
+083F|10|"Tens certeza de que não fazes feitiçaria... Para me convencer a aceitar um preço desses?"
+083F|11|"Nada mal... Nada mal mesmo."
+083F|12|"Se é o melhor que consigo, melhor aceitar."
+083F|13|"Lembra de mim se precisares de mais alguma coisa, 
+083F|15|"Nada mau esse negócio, 
+083F|16|"Tens casca grossa... feito um velho marinheiro!"
+083F|17|"Quem me dera que as coisas estivessem melhores, 
+083F|18|. Acharias meus preços mais justos, com certeza."
+083F|19|"Concordas com um preço de 
+083F|20| filari, 
+083F|22|"Já esqueceste? Tínhamos um acordo!"
+083F|23|"Então desaparece daqui -- não tenho tempo para joguinhos."
+083F|24|"Achas que sou bobo, de discutir comigo só para mudar de ideia? Vou espalhar tua fama por esta cidade, espera só e vê!"
+083F|25|"Olha, 
+083F|26|, eu disse que 
+083F|27| era minha oferta final. Aceitas?"
+083F|28|"Bem... 
+083F|29| filari é minha oferta final."
+083F|30|"Dá gosto fazer negócios com uma alma tão honrada. Como te parecem 
+083F|31| filari?"
+083F|32|"Que a Beleza te abençoe, camarada. Então, fechamos em 
+083F|33| filari?"
+083F|34|"Meu preço é 
+083F|35| filari -- um preço que eu nunca daria a forasteiros. Aceitas?"
+083F|36|"Tenho poucos clientes hoje em dia... 
+083F|37|"Pagarias 
+083F|38|"Talvez 
+083F|39| filari? Não encontrarás melhor..."
+083F|40|"Não aceito menos de 
+083F|41|. O que achas?"
+083F|42|Não chegam suprimentos com estas tempestades. 
+083F|43| filari, nada menos."
+083F|44|"Gente mais esperta que tu já tentou me passar a perna! 
+083F|45| filari."
+083F|46|"Preferia ser comido por ratos a aceitar uma oferta tão miserável. Meu preço anterior se mantém, em 
+083F|47|"Por quem me tomas? 
+083F|48| filari, e nada menos!"
+083F|49|"Ora, se eu aceitasse um preço desses, era melhor vender a estalagem pro Olon!"
+083F|50|"Parece bom para mim!"
+083F|52| filari é onde me mantenho."
+0840|1|vinho reserva
+0840|2|vinho gelado
+0840|3|vinho
+0840|4|nada
+0840|5|"O que gostarias de provar, 
+0840|7|"Se sentires sede de novo, volta, 
+0840|9|"Nosso vinho é o melhor de toda Serpent Isle! Posso te vender uma garrafa por 
+0840|10| guilders."
+0840|11|"Aceitas?"
+0840|12|garrafas de vinho
+0840|13|"O vinho gelado é especial mesmo! Não te contarei o segredo de como é feito, mas podes crer que é muito saboroso!"
+0840|14|"Cobro 
+0840|15| guilders por uma garrafa."
+0840|16|"Concordas?"
+0840|17|garrafas de vinho gelado
+0840|18|"O vinho reserva foi envelhecido por mais de dez anos e é delicioso. Por 
+0840|19| guilders, posso te vender uma garrafa."
+0840|20|"O preço é aceitável?"
+0840|21|garrafas de vinho reserva
+0840|22|"Que quantidade de 
+0840|23| desejas?"
+0840|24|"À tua saúde, 
+0840|25|"Não consegues carregar tua compra, 
+0840|26|@Mas 
+0840|27|, faltam-nos fundos suficientes!@
+0840|28|"Não tens os guilders para comprar isso!"
+0840|29|"Gostarias de mais?"
+0841|1|pechinchar
+0841|2|não
+0841|3|sim
+0841|4|"Se disseres uma palavra sobre este preço a alguém, eu negarei!"
+0841|5|"Talvez eu devesse distribuir isto nas ruas, depois de aceitar um preço desses!"
+0841|6|"Tens mesmo muita lábia. Vou ter de ficar de olho em ti..."
+0841|7|"Um bom preço para um vinho tão fino, hein?"
+0841|8|"Estou me sentindo generosa hoje... Tens sorte!"
+0841|9|"Vou ter de contar os dedos depois que partires. Tens muita manha para negociar!"
+0841|10|"Bom preço. Bom vinho."
+0841|11|"Parece que não terei lucro hoje."
+0841|12|"Conta a todos que encontrares sobre o nosso vinho, 
+0841|13|... e sobre os nossos preços justos!"
+0841|14|"Um negócio bem fechado, 
+0841|16|"Aproveita tua estadia aqui em Moonshade, 
+0841|17|. Tenho certeza de que não terei nenhum problema contigo."
+0841|18|"Nosso vinho é muito procurado nestes tempos difíceis, 
+0841|19|. Por isso nossos preços estão mais altos que antes."
+0841|20|"Concordas com 
+0841|21| guilders, 
+0841|23|"Bela figura tu és! Pensei que tínhamos um acordo."
+0841|24|"Estás prestes a me tirar do sério, 
+0841|25|. É perigoso quebrar um acordo..."
+0841|26|"Sou uma mulher ocupada, 
+0841|27|. Não gosto quando alguém me faz perder tempo. É bom andares com cuidado aqui em Moonshade de agora em diante."
+0841|28|"Esses 
+0841|29| foram minha oferta final. Não tenho mais tempo para negociar contigo. Aceitas?"
+0841|31| guilders... Ou leva teus negócios para outro lugar."
+0841|32|"Gostei de ti... Como te parecem 
+0841|33| guilders?"
+0841|34|"És boa gente. Que tal 
+0841|35| guilders?"
+0841|36|"Vou te fazer um trato especial -- Como te parecem 
+0841|37|"Considerarias 
+0841|38| guilders? Afinal, tenho de pagar o Lorde Mago."
+0841|39|? Qualquer valor menor e terei de encarar o Conselho."
+0841|40|"Talvez 
+0841|41| guilders? Não é uma quantia alta."
+0841|42| guilders é o mínimo que posso fazer. Não ouso aceitar menos, se quiser pagar os impostos."
+0841|43|"Este é o único vinho mágico que encontrarás, 
+0841|44|. Certamente vês que não posso baixar de 
+0841|45| guilders."
+0841|46|"Até o Lorde Mago paga 
+0841|47| guilders. Não posso baixar disso."
+0841|48|"Meu preço anterior se mantém, em 
+0841|49| guilders. Não sou boba, 
+0841|51| guilders, e nem menos! Não vais te aproveitar assim da minha boa índole!"
+0841|52|"Tenho uma reputação a zelar... 
+0841|53| guilders é o meu limite."
+0842|1|Milady
+0842|2|Milord
+0842|3|suprimentos
+0842|4|artigos de couro
+0842|5|nada
+0842|6|"Talvez outra hora, 
+0842|8|calças de couro
+0842|9|elmo de couro
+0842|10|botas de couro
+0842|11|luvas de couro
+0842|12|armadura de couro
+0842|13|biscoito duro
+0842|14|charque
+0842|15|picareta
+0842|16|saco de dormir
+0842|17|tocha
+0842|18|pá
+0842|19|mochila
+0842|20|cinturão
+0842|21|Aceitas?
+0842|22|Achas este preço aceitável?
+0842|23|Achas o preço razoável?
+0842|24|, concordas?
+0842|25|, o preço é aceitável?
+0842|26|"Serão 
+0842|27| monetari pela melhor armadura de couro da cidade!"
+0842|29|armaduras de couro
+0842|30|"Vendo minhas luvas por 
+0842|31| monetari cada."
+0842|32|pares de luvas de couro
+0842|33|"Com certeza vais precisar de botas se quiseres te aventurar, 
+0842|34|. Posso te vender um par pelo preço justo de 
+0842|35| monetari."
+0842|36|pares de botas de couro
+0842|37|"Meus elmos de couro são resistentes e vão durar muito tempo, 
+0842|38|. Posso te vender um elmo por 
+0842|39|elmos de couro
+0842|40|"Ah, se desejas proteção acessível para tuas pernas, deves comprar minhas calças de couro, 
+0842|41|! Posso te vender um par por apenas 
+0842|42|pares de calças de couro
+0842|43| monetari pelos melhores cinturões de Monitor é pouco a pagar!"
+0842|44|cinturões
+0842|45|"As mochilas que tenho são feitas dos melhores materiais! Posso te vender uma por 
+0842|46|mochilas
+0842|47|"Ah, pelo baixo preço de 
+0842|48| monetari, posso vender uma bela pá."
+0842|49|pás
+0842|50| monetari é um preço pequeno por uma das minhas tochas."
+0842|51|tochas
+0842|52|"Dormirás com todo o conforto em um dos meus sacos de dormir." ~"Eu juro!" *"Posso te vender um por 
+0842|53|sacos de dormir
+0842|54|"Posso te vender uma bela picareta por 
+0842|55| monetari que não quebra nem na pedra mais dura!"
+0842|56|picaretas
+0842|57|"Meu charque é bem conservado e dura muitos meses, 
+0842|59| monetari é o meu preço por duas tiras."
+0842|60|tiras de charque, em pacotes de duas,
+0842|61|"Posso te vender dois biscoitos duros por 
+0842|62|biscoitos, em pacotes de dois,
+0842|63|"Que quantidade de 
+0842|64| desejas?"
+0842|65|"Foi um prazer, 
+0842|66|! Aproveita tua compra!"
+0842|67|, tuas mãos estão cheias!"
+0842|68|@Mas 
+0842|69|, não temos as moedas para comprar isto.@
+0842|70|"Se não podes pagar, por favor, vai embora!"
+0842|71|"Não tens monetari suficientes para comprar isto..."
+0842|72|"Desejas fazer outra compra?"
+0843|1|Milord
+0843|2|Milady
+0843|3|"Compro artigos de couro de ti, se tiveres algum."
+0843|4|nada
+0843|5|armadura de couro
+0843|6|luvas de couro
+0843|7|botas de couro
+0843|8|elmo de couro
+0843|9|calças de couro
+0843|10|"O que desejas vender, 
+0843|12|"Talvez mais tarde."
+0843|13|É pegar ou largar!
+0843|14|Vendes pelo meu preço?
+0843|15|Achas o meu preço razoável?
+0843|16|O que achas?
+0843|17|, o preço é aceitável?
+0843|18|Não tenho certeza...
+0843|19|Hmmm... estão bem malfeitos!
+0843|20|Tem mofo nisto!
+0843|21|Estão mofados! Onde desenterraste isto?!
+0843|22|Está caindo aos pedaços!
+0843|23|Hmpf! Estão caindo aos pedaços!
+0843|24|, é isto que queres vender?
+0843|25|Não está em muito bom estado!
+0843|26|, estes artigos estão em estado horrível!
+0843|27|Tiraste isto do corpo de um goblin?
+0843|28|Aposto que encontraste isto em goblins mortos?
+0843|29|"De quantas armaduras de couro queres te desfazer?"
+0843|30|"Talvez outra hora, 
+0843|33|"Para ti, 
+0843|34|, posso dar 
+0843|35| monetari pelas 
+0843|36| armaduras de couro."
+0843|37|"Muito bem, comprarei tua armadura de couro por 
+0843|38| monetari."
+0843|39|"Quantos pares de luvas de couro desejas vender?"
+0843|40|"Hmmm... pelos teus 
+0843|41| pares de luvas de couro posso te oferecer 
+0843|42|"Posso te pagar 
+0843|43| monetari por um par de luvas de couro."
+0843|44|"Então, quantos pares de botas de couro gostarias de vender?"
+0843|45|"Posso dar 
+0843|46| monetari pelos teus 
+0843|47| pares de botas de couro."
+0843|48|"Por este par de botas de couro posso oferecer 
+0843|49|"Bem, quantos elmos de couro desejas vender?"
+0843|50|"Teus 
+0843|51| elmos de couro vão te render 
+0843|52|"Posso oferecer 
+0843|53| monetari por este elmo de couro."
+0843|54|"Quantos pares de calças de couro gostarias de vender?"
+0843|55| pares de calças de couro vão te render 
+0843|56|"Que assim seja, comprarei teu par de calças de couro por 
+0843|57|"Se não queres vender, por mim tudo bem."
+0843|58|"Desejas vender mais itens?"
+0843|59|"Não tens nada que eu queira comprar!"
+0844|1|Milady
+0844|2|Milord
+0844|3|pechinchar
+0844|4|não
+0844|5|sim
+0844|6|"Tens muita astúcia na barganha, 
+0844|7|. Eu teria muita dificuldade para lucrar com um preço desses."
+0844|9|, tua habilidade para barganhar é excelente. Acho que na verdade perdi dinheiro neste negócio."
+0844|10|"Tua habilidade de negociação é afiadíssima, 
+0844|12|"Tens sorte que estou de tão bom humor hoje, 
+0844|13|! Não é sempre que baixo tanto os meus preços..."
+0844|14|, que grande patife! Eu ficaria sem um tostão bem rápido se fechasse um preço desses muitas vezes!"
+0844|15|"Não é sempre que praticamente dou minha mercadoria de graça! Sabes negociar como ninguém, 
+0844|17|"Meus preços são justos, 
+0844|18|. Deverias viajar até Fawn se achas os meus altos."
+0844|19|"É um prazer negociar contigo, 
+0844|20|, vou lembrar de ti! Por favor, vem à minha loja sempre que estiveres em Monitor!"
+0844|21|, tens a minha gratidão!"
+0844|22|"Que a sorte te abençoe, 
+0844|23|"Meus preços são altos, 
+0844|24|, pois os suprimentos estão muito escassos por causa dos ataques dos goblins."
+0844|25|"Concordaste com um preço de 
+0844|26| monetari, 
+0844|28|"Não devias discutir comigo só para mudar de ideia quando já firmamos um preço!"
+0844|29|"E o nosso acordo? Tu me decepcionaste, 
+0844|30|"Isto não é honrado! Não tenho tempo para joguinhos contigo! Desaparece!"
+0844|31|"Eu disse que 
+0844|32| era minha oferta final. Aceitas?"
+0844|33| monetari é minha oferta final."
+0844|34|. Como te parecem 
+0844|35| monetari?"
+0844|36|, só para ti farei um preço especial. Como te parecem 
+0844|37| monetari?"
+0844|38|"Meu preço é 
+0844|39|. Aceitas?"
+0844|40|"Não tenho certeza. Considerarias 
+0844|41| monetari?"
+0844|42|"Hmmm... Não tenho certeza... 
+0844|43|"O custo da minha mercadoria aumentou. Talvez 
+0844|44|"Se eu não te conhecesse, acharia que estás zombando de mim. 
+0844|45| monetari é o mínimo que posso fazer."
+0844|46|"O que dizes disto?"
+0844|47|"Mesmo com as tempestades afastando meus clientes, ainda não posso aceitar menos de 
+0844|48| monetari."
+0844|49|"Achas demais de ti, camarada. Não posso aceitar menos de 
+0844|50|"Ficaste fora de si com as tempestades se achas que aceitaria uma oferta tão ridícula! Meu preço anterior se mantém, em 
+0844|51|"Não dou minha mercadoria de graça! 
+0844|52| monetari, e nada menos!"
+0844|53|"Preferia pertencer ao Comando do Urso a aceitar tal oferta!"
+0844|54| monetari é o mínimo que aceito!"
+0845|1|bolo
+0845|2|linguiça
+0845|3|peixe
+0845|4|pão
+0845|5|costelas
+0845|6|carne bovina
+0845|7|ave
+0845|8|nada
+0845|9|"Diz o que te dá apetite, 
+0845|11|"Como desejares."
+0845|12|"Como desejares, amor."
+0845|13|Parece-te bom?
+0845|14|Aceitas este preço?
+0845|15|Achas o preço razoável?
+0845|16|Concordas?
+0845|17|O que achas?
+0845|18|Concordas com o meu preço?
+0845|20| monetari pelas aves mais deliciosas que já provaste."
+0845|21|aves
+0845|22|"O prato de carne bovina custa 
+0845|23| monetari, uma pechincha mesmo pelo dobro do preço."
+0845|24|pratos de carne bovina
+0845|25|"As costelas são especialidade minha. Temperos especiais, sabes... Custam 
+0845|26| monetari."
+0845|27|"Meu pão é assado fresco todo dia. 
+0845|28| monetari é o meu preço."
+0845|29|pães
+0845|30|"O prato de peixe custa 
+0845|31| monetari. É truta grelhada com um bom molho de manteiga por cima. Muito deliciosa, 
+0845|32|pratos de peixe
+0845|33| monetari pelo meu belo prato de linguiça, 
+0845|34|linguiças
+0845|35| monetari é um preço baixo a pagar pelo meu bolo, 
+0845|36|, se gostas de coisas doces..."
+0845|37|bolos
+0845|38|"Que quantidade de 
+0845|39| desejas?"
+0845|40|"Bom apetite!"
+0845|41|"Acredito que não consigas carregar tanta comida, 
+0845|42|@Mas 
+0845|43|, não temos os monetari para pagar por isto.@
+0845|44|"Sinto muito mesmo, mas não tens dinheiro suficiente para pagar por isso, 
+0845|45|"Ao que parece, não tens monetari suficientes para isso..."
+0845|46|"Desejas mais alguma coisa?"
+0846|1|cerveja
+0846|2|hidromel
+0846|3|vinho
+0846|4|nada
+0846|5|"Então, do que tens sede, 
+0846|7|"Se sentires sede, pede-me de novo, 
+0846|9|"Pede-me de novo, lindão, se ficares... com sede."
+0846|10|"O vinho é um pouco seco e levemente doce. Posso te vender uma garrafa por 
+0846|11| monetari."
+0846|12|"Aceitas?"
+0846|13|garrafas de vinho
+0846|14|"Nosso hidromel é saboroso e bem encorpado, 
+0846|16|"Pelo preço de 
+0846|17| monetari, aceitas um pouco?"
+0846|18|garrafas de hidromel
+0846|20| monetari por uma caneca de cerveja. Todos os homens parecem gostar! Vais querer?"
+0846|21|canecas de cerveja
+0846|22|"Que quantidade de 
+0846|23| desejas?"
+0846|24|"À tua saúde, 
+0846|25|"Não deverias viajar com tanto peso -- acho que não consegues carregar as garrafas que desejas!"
+0846|26|@Mas 
+0846|27|, faltam-nos fundos suficientes!@
+0846|28|"Então tua sede não será matada aqui."
+0846|29|"Parece que não tens fundos para me pagar..."
+0846|30|"Desejas mais alguma coisa?"
+0847|1|Milady
+0847|2|Milord
+0847|3|Milady Cavaleira
+0847|4|Meu bravo cavaleiro
+0847|5|Meu valoroso cavaleiro
+0847|6|Meu doce cavaleiro
+0847|7|pechinchar
+0847|8|não
+0847|9|sim
+0847|11|, levas muito jeito para isto... Se eu te desse ouvidos por muito mais tempo, ficaria sem um tostão."
+0847|12|"Barganhas tão bem quanto qualquer um, 
+0847|13|. É realmente um preço muito baixo que aceitei!"
+0847|14|"Oh, se eu fosse melhor nisto, talvez ganhasse mais monetari."
+0847|15|"Se barganhas tão bem a ponto de baixar tanto meu preço, talvez sejas ainda melhor em outras coisas também..."
+0847|16|, tuas palavras são muito poderosas... Talvez queiras lutar de um jeito um pouco diferente?"
+0847|17|"Ah, meu doce... Tens a mente bem rápida para me fazer baixar tanto. Outras partes tuas são tão bem dotadas quanto tua língua?"
+0847|18|"Um preço baixo, mas barganhaste bem, não achas?"
+0847|19|, barganhaste com justiça, mas este preço está muito baixo."
+0847|20|"Um pouco abaixo do que eu esperava, 
+0847|21|, mas serve."
+0847|22|, estás levando algo de ótimo valor pelos teus monetari, mesmo que tua língua esperta tenha baixado meu preço..."
+0847|23|"Não é sempre que um homem leva a melhor sobre mim! Aproveita bem, 
+0847|24|, tirando proveito assim de uma pobre moça..."
+0847|25|"Oooh..."
+0847|26|"Com certeza arrancaste um bom preço de mim! Que atrevimento..."
+0847|27|"Um preço bem justo, 
+0847|29|"Foi um prazer negociar contigo, 
+0847|30|"Fizeste uma boa barganha, 
+0847|31|"Tu me deixaste arrepiada, 
+0847|32|. Talvez gastes mais?"
+0847|33|"Foi um prazer negociar contigo! A maioria dos homens tentaria se aproveitar da minha natureza doce e baixar ainda mais meu preço!"
+0847|34|"Ah, meu doce, sabes bem como fazer uma moça se sentir querida!"
+0847|35|, podes comprar comigo quando quiseres!"
+0847|36|"Tens muita generosidade ao aceitar um preço desses, 
+0847|38|"Aproveita tua estadia em Monitor, 
+0847|39|. Boas-vindas sempre na Lâmina Cortante!"
+0847|40|, fizeste-me chorar! Quanta generosidade da tua parte!"
+0847|41|"Dás todo o teu dinheiro para outras moças também, 
+0847|42|, ou só para mim?"
+0847|43|"É doce da tua parte aceitar este preço, amor..."
+0847|44|"Concordaste com o preço de 
+0847|45| monetari, 
+0847|47|"Então, lindão, concordaste com 
+0847|48| monetari?"
+0847|49|"És uma mulher vingativa de discutir comigo e depois mudar de ideia por despeito!"
+0847|50|"Nós em Monitor não esquecemos quem nos atravessa o caminho!"
+0847|51|"Não acho que serei tua amiga se não aprenderes melhores modos!"
+0847|52|"Estás com inveja de mim para mudar de ideia assim? Se estiveres, não tem graça nenhuma!"
+0847|53|"Oooh! Tu me deixas furiosa! Bem típico de um homem iludir assim uma pobre moça!"
+0847|54|"Não penses que me engano com teu rosto bonito! És apenas um homem mesquinho, igual a qualquer outro!"
+0847|55|, e quanto ao nosso acordo?! Pensas em tirar vantagem de mim?"
+0847|56|"Eu disse que 
+0847|57| era minha oferta final. Aceitas?"
+0847|58| monetari é minha oferta final."
+0847|59|"É um prazer barganhar contigo, 
+0847|61|, somos duas mulheres e sabemos reconhecer bons preços quando os vemos. Como te parecem 
+0847|62| monetari?"
+0847|63|"De mulher para mulher, considerarias 
+0847|64|"Meu bem, é um prazer negociar contigo... Como te parecem 
+0847|65| monetari?"
+0847|66|"Bem, lindão, como te parecem 
+0847|67|, fizeste uma boa oferta... Pagarias 
+0847|68| monetari em vez disso?"
+0847|69|"Não tenho bem certeza, embora não seja má oferta. Eu pediria 
+0847|70|"Preciso ter algum lucro... Como te parecem 
+0847|71|"Tu entendes melhor que os homens como nós mulheres ganhamos menos nos negócios... Talvez 
+0847|72|"Bem, meu doce, não é a maior quantia que poderias oferecer a uma moça. Talvez 
+0847|73|"Certamente meu belo guerreiro poderia oferecer um preço melhor que esse! Como te parecem 
+0847|74|, como saltam esses teus músculos! És certamente o homem mais forte de Monitor..."
+0847|75|"Talvez concordes com 
+0847|76|"Que tipo de oferta é esta?! Como te parecem 
+0847|77| monetari aos teus ouvidos de megera?"
+0847|78|"Não ofereces mais do que um homem egoísta ofereceria! 
+0847|79|"És uma mulher muito enganadora! E eu que pensei que fosses melhor que a maioria! Não posso oferecer menos de 
+0847|80| monetari."
+0847|81|"Certamente não me farias uma oferta tão baixa... Como te parecem 
+0847|82|"E eu que pensei que fosses diferente dos outros homens de Monitor! Este não é um preço aceitável. 
+0847|83| monetari é o que te ofereço."
+0847|84|"O que dizes?"
+0847|85|"Achaste que podias me enrolar com conversa doce como uma simples moça do campo e me convencer a baixar o preço?"
+0847|86|"Não quero menos de 
+0847|87| monetari. O que achas?"
+0847|88|"Não tens generosidade nenhuma! Meu preço anterior se mantém, em 
+0847|89|"Mulherzinha despeitada! Ofereço 
+0847|90| monetari, e nada menos!"
+0847|91|"Não posso aceitar tal oferta!"
+0847|92|"Mantenho meu preço de 
+0847|93| monetari, e nada abaixo!"
+0847|94|"Hmpf! Bem típico de homem oferecer um preço ridículo! Pois não sou boba para aceitar isso! Meu preço anterior se mantém, em 
+0847|95|"Não aceitaria tal preço nem se fosses o homem mais belo de Monitor! Quero 
+0847|96|"Argh! Tens os modos de um homem -- se não de um goblin, para oferecer a uma moça uma quantia tão miserável!"
+0847|97|"Vou deixar isto bem claro -- 
+0847|98| monetari é o mínimo que aceito!"
+0848|1|"Certamente ficarei triste em me separar dele, mas se o reivindicas, então devo entregá-lo a ti."
+0848|2|"Agora terei de arranjar outro escudo para mim..."
+0848|3|@Mas podes ficar com este escudo que encontramos!@
+0848|4|"Quanta gentileza a tua! Sim, este é o meu escudo que desapareceu tão estranhamente durante aquela tempestade!"
+0849|1|"Chega, bode! Encontra-me no Campo de Lutas! Lá vou enfiar tuas palavras goela abaixo!"
+084A|1|"Ninguém pode fazer o Teste da Cavalaria sem a permissão do Lorde de Monitor. Buscas a minha permissão?"
+084A|2|"Muito bem. Shmed te pedirá a senha. Diz-lhe isto --"
+084A|3|"'Coragem é a Alma da Vida.'"
+084A|4|"Não faças o Teste antes de te preparares, guerreiro forasteiro. Mas não deixes o medo abalar tua determinação."
+084B|1|"Com que moedas vais me pagar?"
+084B|2|Moedas de Ouro
+084B|3|Guilders
+084B|4|"Qual círculo te interessa?"
+084B|5|Oitavo
+084B|6|Sétimo
+084B|7|Sexto
+084B|8|Quinto
+084B|9|Quarto
+084B|10|Terceiro
+084B|11|Segundo
+084B|12|Primeiro
+084B|13|nada
+084B|14|Curar
+084B|15|Telecinese
+084B|16|Cura em Massa
+084B|17|Luz Maior
+084B|18|Encantar Mísseis
+084B|19|Clarão
+084B|20|Revelar
+084B|21|Explosão
+084B|22|Traição
+084B|23|Dissipar Ilusão
+084B|24|Despertar em Massa
+084B|25|Campo de Energia
+084B|26|Buscar
+084B|27|"Qual feitiço desejas comprar?"
+084B|28|"Como desejares..."
+084B|29|"O feitiço 
+084B|30| custará 
+084B|32|. Isto é aceitável?"
+084B|33|"O preço para comprar 
+084B|34| é 
+084B|35|. Concordas?"
+084B|36|"Agora tens 
+084B|37| em teu grimório!"
+084B|38|"Não tens um grimório."
+084B|39|"Não tens 
+084B|40| o bastante para isso!"
+084B|41|"Já possuis esse feitiço!"
+084B|42|"Gostarias de outro feitiço?"
+084C|1|pechinchar
+084C|2|não
+084C|3|sim
+084C|4|"Negocias com muita astúcia e sagacidade, para me convencer a aceitar este preço..."
+084C|5|"Tens certeza de que não lançaste um encantamento sobre mim? Normalmente não baixo tanto os meus preços."
+084C|6|"É realmente espantoso... tens uma língua ágil para me fazer baixar tanto o preço."
+084C|7|"É menos do que eu esperava... mas concordarei com este preço."
+084C|8|"Negocias muito bem. Aceitarei este preço."
+084C|9|"Entendo." *"Pois bem, aceitarei este preço, embora seja mais baixo do que eu desejava."
+084C|10|"Hmm..." ~"Suponho que seja preciso aceitar um preço desses -- embora pudesse ter sido maior."
+084C|11|"Não é uma oferta tão indecente." ~"Aceito."
+084C|12|"Aceitarei este preço." ~"Sempre posso usar os fundos extras para pesquisa."
+084C|13|"Pois bem." *"Aceito tua oferta!"
+084C|14|"Foi um prazer!" *"Aceitarei tua oferta."
+084C|15|"Sim..."*"É um preço muito bom."
+084C|16|"Então, concordamos com o preço de 
+084C|18|"Rogo-te, decide tua mente!"
+084C|19|"Desperdiças o tempo de outros magos também?"
+084C|20|"É muita grosseria voltar atrás numa oferta!"
+084C|22| é minha oferta final. Queres por este preço?"
+084C|23| é minha oferta final. Não baixo mais."
+084C|24|"É agradável encontrar-te acessível. 
+084C|25|"Pareces apreciar os feitiços mais finos e o que realmente valem. Como te parece 
+084C|26|?"
+084C|27|"Que prazer negociar contigo. Ofereço-te por 
+084C|29|"Não tenho total certeza.... Talvez 
+084C|30|"Não obterás o feitiço tão barato. Faço-te por 
+084C|31|"Suponho que preciso aceitar teu dinheiro..." *"mas não por esse preço. Que tal 
+084C|32|"Este não é um preço que me inspire simpatia por ti. Por 
+084C|33| gostarei mais de ti."
+084C|34|"Por uma quantia tão miserável eu não recuperaria nem um décimo do que este feitiço me custou para aprender! Não posso baixar de 
+084C|35|"Não tenho certeza de quem age com mais tolice..."*"Tu por oferecer quantia tão miserável, ou eu por continuar barganhando contigo. Ofereço-te 
+084C|36|"Estás brincando? Minha oferta anterior se mantém, em 
+084C|37|"Não ouves, ou és apenas imbecil? Ofereço 
+084C|38|, e nada menos!"
+084C|39|"Tua oferta é um insulto a qualquer mago! Minha oferta se mantém em 
+084F|1|"Aceitarei apenas guilders em troca de te ensinar feitiços."
+084F|2|"Qual círculo te interessa?"
+084F|3|Nono
+084F|4|Oitavo
+084F|5|Sétimo
+084F|6|Sexto
+084F|7|Quinto
+084F|8|Quarto
+084F|9|Terceiro
+084F|10|Segundo
+084F|11|Primeiro
+084F|12|nada
+084F|13|Telecinese
+084F|14|Rajada Gélida
+084F|15|Paralisar
+084F|16|Maldição
+084F|17|Maldição em Massa
+084F|18|Piscar
+084F|19|Surpresa de Erstam
+084F|20|Causar Medo
+084F|21|Força em Massa
+084F|22|Laço da Serpente
+084F|23|Invocar Serpente
+084F|24|Explosão Mental
+084F|25|Desequilíbrio
+084F|26|Morte em Massa
+084F|27|Vórtice da Morte
+084F|28|"Qual feitiço desejas comprar?"
+084F|29|"Como desejares..."
+084F|30|"Vendo-te 
+084F|31| por 
+084F|32| guilders. Aceitas?"
+084F|33|"O feitiço 
+084F|34| é teu!"
+084F|35|"Precisas de um grimório!"
+084F|36|"Não tens guilders suficientes para comprar 
+084F|38|"Já possuis esse feitiço!"
+084F|39|"Talvez outro feitiço?"
+0850|1|pechinchar
+0850|2|não
+0850|3|sim
+0850|4|"Negocias bem, camarada."
+0850|5|"Dói-me concordar... Mas o que mais posso fazer?"
+0850|6|"Devo estar passando tempo demais falando com os mortos. Não acredito que estou aceitando isto!"
+0850|7|"Tenho poucos negócios hoje em dia. Terei de aceitar."
+0850|8|"Tens talento para barganhar. Aceitarei este preço."
+0850|9|"Eu devia me aposentar da magia. Estou perdendo meu jeito."
+0850|10|"Só 
+0850|11|??! Suponho que seja o melhor que posso esperar."
+0850|12|"Uma quantia modesta. Nada mal..."
+0850|13|"Simplesmente não há lucro em vender feitiços..."
+0850|14|"Aceito tua oferta!"
+0850|15|"É um prazer fazer negócios contigo!"
+0850|16|"És de grande generosidade! Aceito."
+0850|17|"Então, concordamos com o preço de 
+0850|19|"Então por que te deste a tanto trabalho?!"
+0850|20|"Lembrarei desta afronta!"
+0850|21|"Todo este tempo gasto à toa?! Enlouqueceste!"
+0850|22|"Eu disse que 
+0850|23| é minha oferta final. Concordas?"
+0850|25| é minha oferta final. Eu lucraria mais com uma sombra..."
+0850|26|"Como te parece 
+0850|27|? Gostei de ti..."
+0850|28|"Posso confiar-te os meus feitiços, certamente. Como te parece 
+0850|29|?"
+0850|30|"Tens mérito para o meu conhecimento. Ofereço-te 
+0850|32|"Hmmm.... Possivelmente 
+0850|33|"Preciso pensar nisso... 
+0850|34|"O que dirias de 
+0850|35|? Preciso poder comprar reagentes..."
+0850|36|"Que roubo! Melhor que já o levasses de mim! 
+0850|37|, nada menos."
+0850|38|"Meu conhecimento vale mais que isso! Não posso baixar de 
+0850|39|"Este feitiço vale pelo menos 
+0850|40|"Não deves querer este feitiço... Minha oferta anterior se mantém, em 
+0850|41|"Ousas me insultar?! 
+0850|42|"Minha oferta se mantém em 
+0850|43|. Farás papel de tolo se não concordares."
+0851|1|"O custo é de 12 guilders por pessoa. Gostarias de um quarto para a noite?"
+0851|2|"Aqui está tua chave."
+0851|3|"É o quarto do canto noroeste."
+0851|4|@Mas Avatar, não temos os guilders!@
+0851|5|"Então não podes ficar na estalagem. Nestes tempos difíceis, não posso me dar ao luxo de hospedar a ti e teus companheiros de graça."
+0851|6|"Não tens guilders suficientes para os meus quartos."
+0851|7|"Outra hora..."
+0852|1|bolo de mel
+0852|2|cordeiro assado
+0852|3|linguiça
+0852|4|peixe
+0852|5|charque
+0852|6|nada
+0852|7|Milady
+0852|8|Milord
+0852|9|"Do que tens fome, 
+0852|11|"Não sabes o que estás perdendo..."
+0852|12|Queres um pouco?
+0852|13|Isto está bom para ti?
+0852|14|Achas o preço razoável?
+0852|15|, concordas?
+0852|16|, o preço é aceitável?
+0852|18| guilders compram para ti duas tiras de charque."
+0852|19|tiras de charque, em pares,
+0852|20|"A maioria das pessoas em Moonshade acha meu peixe excelente. Mas toma cuidado! Da última vez que preparei uma refeição de peixe, ela foi roubada pela Mosh, a caçadora de ratos! Então ouso dizer que ela gosta muito."
+0852|21|"O prato custa 
+0852|22| guilders."
+0852|23|pratos de peixe
+0852|24|"Minha linguiça é muito boa. 
+0852|25| guilders é o meu preço."
+0852|26|linguiças
+0852|27|"Acredito que o sabor vai te agradar. Cobro 
+0852|28| guilders pelo meu cordeiro assado."
+0852|29|cordeiros assados
+0852|30|"Se tens vontade de algo doce, 
+0852|31|, deverias provar meu bolo de mel. 
+0852|32| guilders te compram essa delícia."
+0852|33|bolos de mel
+0852|34|"Que quantidade de 
+0852|35| desejas?"
+0852|36|"Bom apetite, 
+0852|38|"Não consegues carregar tanta comida, 
+0852|39|@Mas 
+0852|40|, não temos os guilders para pagar por isto.@
+0852|41|"Sinto muito, mas Rocco não pode se dar ao luxo de te alimentar de graça, 
+0852|43|"Não tens dinheiro suficiente para isso..."
+0852|44|"Desejas mais alguma coisa?"
+0853|1|cerveja
+0853|2|hidromel
+0853|3|vinho
+0853|4|nada
+0853|5|"O que queres beber, 
+0853|7|"Se mudares de ideia, pede-me de novo!"
+0853|9| guilders é o que Rocco cobra pelo vinho, embora seja muito bom. Aceitas?"
+0853|10|garrafas de vinho
+0853|11|"O hidromel que Rocco importa tem o doce sabor do mel de abelhas criadas nas terras altas das montanhas."
+0853|12|"Pelo preço de 
+0853|13| guilders, aceitas um pouco?"
+0853|14|garrafas de hidromel
+0853|15|"Nossa cerveja é fraca, pois é importada do continente, mas Rocco ainda precisa cobrar 
+0853|16| guilders por ela. Achas o preço aceitável?"
+0853|17|frascos de cerveja
+0853|18|"Que quantidade de 
+0853|19| desejas?"
+0853|20|"Aproveita tua bebida, 
+0853|22|"Não consegues carregar tua bebida!"
+0853|23|@Mas 
+0853|24|, faltam-nos fundos suficientes!@
+0853|25|"Então tua sede terá de ser matada com água de poço, receio."
+0853|26|"Parece que não tens fundos para me pagar... Já pensaste em beber do poço público?"
+0853|27|"Desejas mais alguma coisa?"
+0854|1|pechinchar
+0854|2|não
+0854|3|sim
+0854|4|"Rocco me mandaria para o ferro-velho por baixar meus preços assim. Por favor, não conta a ele..."
+0854|5|"Tens muita firmeza, 
+0854|6|! Não ficaremos abertos por muito tempo nesse ritmo!"
+0854|7|"Rocco jamais teria sido superado assim na barganha!"
+0854|8|"O Javali Azul tem os melhores preços, não é?"
+0854|9|"O dia tem corrido bem, então serei generoso. Noutro dia podes não ter tanta sorte!"
+0854|10|"Talvez seja um traço humano... Barganhar tão bem assim."
+0854|11|"Até o Rocco consideraria este um negócio justo..."
+0854|12|"Não teremos lucro desse jeito..."
+0854|13|"Bom serviço e preços justos é o que tornou famoso o Javali Azul!"
+0854|14|"Fico satisfeito, 
+0854|16|"És uma ótima pessoa!"
+0854|17|"Se os tempos não fossem tão ruins, nossos preços seriam bem menores..."
+0854|18|"Concordas com 
+0854|19| guilders, 
+0854|21|"Pensei que tivesses concordado com esse preço!"
+0854|22|"Leva essa tua lábia para outro lugar, então! Tenho coisas mais importantes para fazer!"
+0854|23|"Vai embora... Antes que eu chame o Rocco para quebrar essa tua cabeça dura!"
+0854|25| é minha oferta final. Aceitas?"
+0854|26|"Está bem... 
+0854|27| guilders é minha oferta final."
+0854|28|"É tão interessante barganhar contigo. Como te parecem 
+0854|29| guilders?"
+0854|30|"És uma joia entre os clientes. Fechamos em 
+0854|31| guilders?"
+0854|32|"Ofereço-te um preço de 
+0854|33| guilders -- um trato especial para quem considero bom cliente. Aceitas?"
+0854|34|"Temos tão pouco em estoque... Talvez 
+0854|35|? Mas eu devia cobrar mais..."
+0854|36|"Devo considerar o que o Rocco dirá. Talvez 
+0854|37| guilders seja o mínimo que posso fazer. Concordas?"
+0854|38|"Certamente vês que não posso baixar de 
+0854|39| guilders. Precisamos pagar pela manutenção da estalagem."
+0854|40|"Posso ser um autômato, mas não sou tolo! Não aceito menos de 
+0854|41| guilders."
+0854|42|"Preferia que Rocco me vendesse como sucata! Meu preço anterior se mantém, em 
+0854|43| guilders! Não serei enganado para aceitar menos!"
+0854|44|"Deves me achar sem juízo!"
+0854|45|dele
+0854|46|dela
+0854|47|"Se esta pessoa está te incomodando, Petra, terei prazer em amolecer o crânio 
+0854|48| para ti."
+0854|49| guilders é o meu limite."
+0855|1|@Para trás...@
+0855|2|@Aaai, minhas costas...@

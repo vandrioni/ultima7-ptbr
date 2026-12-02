@@ -1,0 +1,1440 @@
+0442|1|"Tu me mataste! Meu sangue escorre... tudo por causa de Pomdirgun, aquele traidor!"
+0442|2|"Aproxima-te, para que eu me gabe de meus feitos antes de morrer."
+0442|3|adeus
+0442|4|Pomdirgun
+0442|5|feitos
+0442|6|"Sou um goblin! Vivi entre os tolos cavaleiros durante todos estes longos anos e ninguém jamais suspeitou!! Sim! Forneci a meus companheiros goblins todos os segredos militares de Monitor!"
+0442|7|segredos militares
+0442|8|"Isso mesmo! Repassei planos de patrulha e outras informações militares ao Rei Pomdirgun. O ataque à Torre de Fawn foi um sucesso graças a mim! O Campeão dos Cavaleiros de Monitor caiu numa emboscada por causa da minha engenhosidade!"
+0442|9|"Ele é nosso líder! Mas ele me traiu! É por isso que estou te contando isto! Ele prometeu A MIM o Elmo de Monitor, mas o bastardo ganancioso ficou com ele para si! Depois de todos os anos leais em que servi aos goblins, eu o mereço! Pois bem, terei de me vingar!"
+0442|10|vingança
+0442|11|anos leais
+0442|12|"Isso mesmo! Estou em Monitor há mais tempo que qualquer outro aqui! Vim para a cidade muitos e muitos anos atrás!"
+0442|13|disfarce
+0442|14|há muitos anos
+0442|15|"Foi o pai de Pomdirgun quem conseguiu a poção mágica que me permitiu mudar minha aparência. Mas agora... estou cansado de ser um Homem! Quero ser um goblin de novo! Joguei fora toda a minha vida! Quero morrer..."
+0442|16|"Um mago de Moonshade criou uma poção que nos permitiu assumir aparência humana. Mas ela vicia! Não consigo viver sem ela..."
+0442|17|"Hum... Talvez gostasses de saber a localização secreta do acampamento de Pomdirgun? Se me prometeres matar o Rei Pomdirgun, eu te direi!"
+0442|18|"Há uma Grande Árvore Morta na Floresta dos Cavaleiros, ao norte do Teste dos Cavaleiros. Tu a reconhecerás por estar cercada de rochas. Escondida por perto há uma antiga escadaria que leva às entranhas da terra."
+0442|19|"Ela leva a uma passagem que te conduzirá à aldeia do chefe, escondida num vale secreto. Nenhum Homem jamais pôs os pés lá..."
+0442|20|"Mas tem cuidado! Há muitos desafios para os incautos, e deves sobreviver para partir a cabeça de Pomdirgun ao meio!"
+0442|21|"A passagem é selada por uma porta de ferro, mas encontrarás a chave amarrada ao meu pescoço."
+0442|22|"Maldito sejas, então! Levarei o segredo dos goblins comigo para o túmulo..."
+0442|23|"Urrgh..."
+0442|24|@Ele está morto.@
+0442|25|"Descobriste meu segredo! Agora, deves morrer..."
+0442|26|@Morre!@
+0452|1|@Fala, autômato!@
+0452|2|@Obediência... Falhou...@
+0452|3|"Inacabada... Disciplina..."
+0452|4|"Mestre... Punição... Sem Ordem..."
+0452|5|"Alcovas... Dor... Impossível vencer..."
+0452|6|"Falhou... Dever... Punição..."
+0453|1|@Podemos falar?@
+0453|2|@Falar... Ranger... Desfalecer...@
+0453|3|"Soldados... Disciplina... fonte..."
+0453|4|"Buscar... Humilhar..."
+0453|5|"Morre no ácido!... autômato... busca Água!"
+0453|6|"Polido... Falar... Chiar..."
+045E|1|@Podemos falar?@
+045E|2|@Sim, 
+045E|4|"Fizeste bom uso da tua Lógica, 
+045E|5|. Eu não teria acreditado que alguém da nossa irmandade pudesse fazer tal coisa. Agradeço-te por encontrares o traidor em nosso meio."
+045E|6|"Usa a chave para obter as águas da Lógica. Mereceste bem essa honra."
+045E|7|"Eu sou o Número 1, 
+045E|8|. E sinto muito. Deves adiar tuas meditações, pois a chave da sala da fonte não pode ser encontrada."
+045E|9|"Temo que alguém tenha destruído o Número 7, o guardião da chave!"
+045E|10|adeus
+045E|11|acusar
+045E|12|destruído
+045E|13|meditações
+045E|14|"Tua busca pela Lógica não pode avançar até que possas beber das águas da Lógica. E até que a chave da sala da fonte seja encontrada, ninguém poderá provar das puras águas da Lógica."
+045E|15|"Não posso fazer acusações, mas somos incapazes de deixar nosso posto. Algo terrível deve ter acontecido ao Número 7."
+045E|16|"Estou impedido de agir contra qualquer um dos meus irmãos, portanto cabe a ti determinar o que sucedeu ao guardião da chave."
+045E|17|"De minha parte, posso dizer que eu estava com o Número 2 e o Número 6 quando vimos o Número 7 pela última vez."
+045E|18|"Devo advertir-te, 
+045E|19|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+045E|20|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+045E|21|"Tu me acusas?"
+045E|22|"Não tens provas! Tanto o Número 2 quanto o Número 6 podem atestar que eu estava com eles quando o Número 7 desapareceu!"
+045E|23|@O Número 1 estava comigo!@
+045E|24|@Não pode ser! Eu estava com o Número 1!@
+045E|25|"Cometeste uma injustiça contra mim!"
+045E|26|"Espero que descubras o que aconteceu ao Número 7, 
+045E|27|. Não podemos cumprir nosso dever sem a chave."
+045E|28|@Muito obrigado!@
+045E|29|@Usa tua Lógica!@
+045F|1|@Podemos falar?@
+045F|2|@Sim, 
+045F|4|"Fizeste bom uso da tua Lógica, 
+045F|5|. Eu não teria acreditado que alguém da nossa irmandade pudesse fazer tal coisa. Agradeço-te por encontrares o traidor em nosso meio."
+045F|6|"Usa a chave para obter as águas da Lógica. Mereceste bem essa honra."
+045F|7|"Podes chamar-me de Número 2, 
+045F|9|"Lamento que não possas meditar, 
+045F|10|. O estranho mago danificou o Templo e a chave da sala da fonte não se encontra em parte alguma!"
+045F|11|adeus
+045F|12|acusar
+045F|13|chave
+045F|14|danificou
+045F|15|estranho mago
+045F|16|"Ele era um sujeito pequeno e de aspecto asqueroso, 
+045F|17|. Ele e seus vis companheiros entraram aqui sem qualquer respeito pela santidade do Templo. Foi chocante!"
+045F|18|companheiros
+045F|19|"Não pude vê-los bem, pois o mago manteve a mim e a meus irmãos trancados num campo de energia enquanto realizava sua obra maligna."
+045F|20|"Tudo o que posso te dizer é que havia três deles. E um era muito grande e usava um manto pesado."
+045F|21|"O mago destruiu o recipiente-prisão que era nosso dever proteger... Por que em nome da Ordem ele faria coisa tão horrível, eu não sei."
+045F|22|recipiente-prisão
+045F|23|"Não sei que grande mal estava contido ali, 
+045F|24|. Mas sei que foi preciso toda a magia do Hierofante da Ordem para aprisioná-lo aqui."
+045F|25|"Quem sabe que mal agora anda solto pelo mundo!"
+045F|26|"Era dever do Número 7 guardar a chave da sala da fonte. Faz bastante tempo desde a última vez que vimos o Número 7."
+045F|27|"Tudo de que me lembro é que eu estava com o Número 1 quando vimos o Número 7 pela última vez. Pergunto-me para onde ele foi?"
+045F|28|"Devo advertir-te, 
+045F|29|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+045F|30|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+045F|31|"Tu me acusas?"
+045F|32|"Estás errado! O Número 1 pode te dizer onde eu estava quando o Número 7 desapareceu!"
+045F|33|@O Número 2 estava comigo, assim como o Número 6!@
+045F|34|"Tu pagarás!"
+045F|35|"Espero que descubras o que aconteceu ao Número 7, 
+045F|36|. Não podemos cumprir nosso dever sem a chave."
+045F|37|@Adeus!@
+045F|38|@Usa tua Lógica!@
+0460|1|@Podemos falar?@
+0460|2|@Sim, 
+0460|4|"Fizeste bom uso da tua Lógica, 
+0460|5|. Eu não teria acreditado que alguém da nossa irmandade pudesse fazer tal coisa. Agradeço-te por encontrares o traidor em nosso meio."
+0460|6|"Usa a chave para obter as águas da Lógica. Mereceste bem essa honra."
+0460|7|"Falhamos em proteger o Templo! Falhamos em te proporcionar a solidão para meditar! E ninguém vê o Número 7 há eras!"
+0460|8|"Não sou digno do meu Número 3! Onde está o Número 7, o guardião da chave?!"
+0460|9|adeus
+0460|10|acusar
+0460|11|Número 7
+0460|12|solidão
+0460|13|proteger
+0460|14|"Esse é o dever de meus irmãos e meu: proteger o Templo e auxiliar aqueles que vêm aqui meditar nas puras águas da Lógica. E nós falhamos!"
+0460|15|"Ninguém interferiria na tua comunhão com as águas da Lógica."
+0460|16|"Algo deve ter acontecido ao Número 7. Deixa-me pensar, eu estava com o Número 5 na última vez em que qualquer um de nós viu o Número 7... e isso faz bastante tempo."
+0460|17|"Temo que jamais encontremos a chave da sala da fonte agora."
+0460|18|"Devo advertir-te, 
+0460|19|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+0460|20|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+0460|21|"Tu me acusas?"
+0460|22|"Estás louco! Eu estava com o Número 5 quando o Número 7 desapareceu!"
+0460|23|@O Número 3 estava comigo!@
+0460|24|"Vou fazer-te sangrar!"
+0460|25|"Espero que descubras o que aconteceu ao Número 7, 
+0460|26|. Não podemos cumprir nosso dever sem a chave."
+0460|27|@Passa bem!@
+0460|28|@Usa tua Lógica!@
+0461|1|@Podemos falar?@
+0461|2|@Sim, 
+0461|4|"Tu arruinaste tudo! Morre!"
+0461|5|"O Número 7 abandonou seu posto! A chave se foi!"
+0461|6|"Ninguém jamais voltará a buscar a fonte para meditar!"
+0461|7|adeus
+0461|8|nome
+0461|9|acusar
+0461|10|fonte
+0461|11|abandonou
+0461|12|"Por que outro motivo o Número 7 não estaria aqui, senão porque alguém o destruiu? Se o Número 7 estivesse cumprindo seus deveres, teríamos a chave para te permitir meditar... como é nosso dever jurado."
+0461|13|"Na última vez em que qualquer um de nós viu o Número 7, eu estava com o Número 2... E isso faz algum tempo."
+0461|14|"A fonte contém as preciosas águas da Lógica, puras, doces e cristalinas. É nosso dever protegê-la de todos os que turvariam suas águas."
+0461|15|"Podes chamar-me de Número 4, 
+0461|17|"Devo advertir-te, 
+0461|18|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+0461|19|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+0461|20|"Tu me acusas?"
+0461|21|"O que estás dizendo?! Eu estava com o Número 2 quando o Número 7 desapareceu!"
+0461|22|@Isso é mentira! Eu estava com o Número 1 e o Número 6, não com o Número 4!@
+0461|23|"Tu me apanhaste! Muito bem... a chave é tua."
+0461|24|"Eu confesso. Fui eu quem destruiu o Número 7... assim como destruirei a ti! Eu devia ter sido o guardião da chave desde o início! O Número 7 errou em não ma dar!"
+0461|25|"Espero que descubras o que aconteceu ao Número 7, 
+0461|26|. Não podemos cumprir nosso dever sem a chave."
+0461|27|@Até mais tarde...@
+0461|28|@Usa tua Lógica!@
+0462|1|@Podemos falar?@
+0462|2|@Sim, 
+0462|4|"Fizeste bom uso da tua Lógica, 
+0462|5|. Eu não teria acreditado que alguém da nossa irmandade pudesse fazer tal coisa. Agradeço-te por encontrares o traidor em nosso meio."
+0462|6|"Usa a chave para obter as águas da Lógica. Mereceste bem essa honra."
+0462|7|"Onde há justiça no mundo quando um estranho mago vem destruir nosso Templo e perturbar nossa paz?! Onde está o guardião da chave?"
+0462|8|adeus
+0462|9|acusar
+0462|10|guardião da chave
+0462|11|perturbar
+0462|12|estranho mago
+0462|13|justiça
+0462|14|"Podes chamar-me de Número 5, pois já não carrego um nome mortal. Abri mão dele quando me consagrei ao serviço eterno na fonte da Lógica."
+0462|15|"Estou preso por todo o tempo e eternidade num corpo que jamais envelhecerá, e agora não posso cumprir meus votos! Onde está a justiça em viver para sempre com votos quebrados?"
+0462|16|"Ele era um homem rude e gordo, 
+0462|17|. Presumi que viesse em busca de Lógica, mas eu deveria ter percebido que alguém como ele não se interessaria pela clareza da Lógica."
+0462|18|"Há muito tempo, o Hierofante da Ordem prendeu uma força de grande mal numa prisão e a colocou aqui para que a guardássemos."
+0462|19|"Que paz nos resta aqui, guardiões de uma casca vazia agora que o mago soltou o que antes estava cativo?"
+0462|20|força maligna
+0462|21|"Não sei o que era, 
+0462|22|. Sinto muito. Não cabia a mim perguntar se o Hierofante não escolheu me contar."
+0462|23|"Só posso esperar que o fracasso de meus irmãos e meu não tenha posto o mundo em perigo grande demais."
+0462|24|"Talvez o mago tenha emboscado o Número 7 para roubar a chave..."
+0462|25|"Mas não, isso não pode ser. Pois o Número 7 desapareceu no dia em que eu estava com o Número 3, muito antes da vinda do estranho mago."
+0462|26|"Devo advertir-te, 
+0462|27|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+0462|28|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+0462|29|"Tu me acusas?"
+0462|30|"Mentiras! O Número 3 há de lembrar que estávamos juntos quando o Número 7 desapareceu!"
+0462|31|@É verdade, o Número 5 estava comigo!@
+0462|32|"Arrancar-te-ei a cabeça por esta afronta!"
+0462|33|"Espero que descubras o que aconteceu ao Número 7, 
+0462|34|. Não podemos cumprir nosso dever sem a chave."
+0462|35|@Muito obrigado!@
+0462|36|@Usa tua Lógica!@
+0463|1|@Podemos falar?@
+0463|2|@Sim, 
+0463|4|"Fizeste bom uso da tua Lógica, 
+0463|5|. Eu não teria acreditado que alguém da nossa irmandade pudesse fazer tal coisa. Agradeço-te por encontrares o traidor em nosso meio."
+0463|6|"Usa a chave para obter as águas da Lógica. Mereceste bem essa honra."
+0463|7|"Podes chamar-me de Número 6, 
+0463|8|. Há muito procuramos por aquele que guardava a chave da sala da fonte, 
+0463|9|. Mas o Número 7 desapareceu e nós somos fracassados."
+0463|10|adeus
+0463|11|acusar
+0463|12|fracassados
+0463|13|Número 7
+0463|14|"O Número 7 era o guardião da chave da sala da fonte, 
+0463|15|. O seu era o maior dever -- assegurar que ninguém profanasse as águas da Lógica."
+0463|16|"Nenhum de nós viu o Número 7 desde o dia em que eu estava com o Número 1."
+0463|17|"Embora as águas da Lógica estejam a salvo, sem a chave da sala da fonte já não podemos auxiliar os que vêm em busca da Lógica. Portanto, fracassamos."
+0463|18|"Devo advertir-te, 
+0463|19|, cada um de nós jurou proteger o outro. Se me acusares falsamente, nós te atacaremos."
+0463|20|"Se falaste com cada um de nós e determinaste que um de nós é culpado, acusa de acordo. Mas não sejas precipitado em teu julgamento."
+0463|21|"Tu me acusas?"
+0463|22|"Onde está tua Lógica?! Tanto o Número 2 quanto o Número 1 podem atestar que eu estava com eles quando o Número 7 desapareceu!"
+0463|23|@O Número 1 estava comigo!@
+0463|24|@Não pode ser! Eu estava com o Número 1!@
+0463|25|"Arrepender-te-ás de tuas palavras!"
+0463|26|"Espero que descubras o que aconteceu ao Número 7, 
+0463|27|. Não podemos cumprir nosso dever sem a chave."
+0463|28|@Até mais tarde...@
+0463|29|@Usa tua Lógica!@
+0464|1|"Sou o Educador daqui, buscador. É minha tarefa determinar até onde tua Ética já progrediu antes que o teste possa começar."
+0464|2|"Desejas iniciar o teste?"
+0464|3|"Pois bem... Considera cada pergunta com cuidado antes de responder."
+0464|4|"Pergunta Um: Se te deparasses com alguém que certamente morreria, seria Ético arriscar a morte tentando salvar a pessoa condenada? Ou seria mais Ético fugir antes que o mesmo destino te atingisse?"
+0464|5|Fugir
+0464|6|Arriscar a morte
+0464|7|"Estás certo. A Ética exige que procures preservar a vida dos outros, assim como farias com a tua própria." *"O destino de ninguém é certo enquanto ainda vive. Tuas ações podem mudar o curso do destino..."
+0464|8|"Pergunta Dois: Se entrasses numa sala de riquezas incontáveis dentro de uma construção onde não soubesses se o dono vive, seria Ético tomar o dinheiro se estivesses em extrema necessidade? Ou deixarias o dinheiro para ser possivelmente usado para fins malignos?"
+0464|9|Deixar o dinheiro
+0464|10|Pegar o dinheiro
+0464|11|"Não importa qual seja a necessidade, buscador, a Ética exige que nada tomes sem permissão. Às vezes é difícil pesar essas coisas, mas acharás mais fácil com o passar do tempo..."
+0464|12|"Estás certo, buscador. Não terias ideia do fim para o qual o dinheiro seria usado." *"A Ética exige que nada tomes sem permissão, não importa a necessidade. Se pretendes julgar a outro, deves estar seguro da tua Ética."
+0464|13|"Finalmente, Pergunta Três: Se enfrentasses a certeza da tua morte às mãos de um homem sem ética, render-te-ias a ele para salvar tua vida? Ou exigiria a Ética que continuasses a luta até a morte?"
+0464|14|Continuar
+0464|15|Render-se
+0464|16|"Não, buscador. Se te renderes a alguém que é mau, mesmo para salvar tua vida, então estás admitindo o domínio desse mal."
+0464|17|"Tua vida tem pouco valor se abandonares tua virtude. A Ética exige que te oponhas ao mal de todas as formas, mesmo ao custo da tua própria vida."
+0464|18|"Estás certo, e és bravo também, buscador. Sabes que render-se ao mal é admitir o domínio desse mal." *"A Ética exige que mantenhas tua virtude e te oponhas ao mal, mesmo ao custo da tua vida."
+0464|19|"Respondeste bem... De todas as virtudes, a Ética é frequentemente a mais subjetiva e tênue." *"És digno de iniciar o teste..."
+0464|20|"Estás errado, buscador. Embora nunca devas procurar desperdiçar tua vida, a Ética exige que procures preservar a vida dos outros como farias com a tua própria." *"O destino de ninguém é certo enquanto ainda vive. Tuas ações podem mudar o curso do destino..."
+0464|21|"Sinto muito, buscador. É necessário que penses mais sobre estas questões antes de passar pelos testes. Por favor, retorna após mais meditação."
+0464|22|"Como desejares..."
+0464|23|"É um prazer ver-te novamente, buscador. Mas não há mais nada que possa ser feito aqui..." *"Ensinei-te tudo o que pude. Deves buscar outras virtudes para abraçar."
+0464|24|"Retornaste, buscador! Estou satisfeito." *"Espero que tenhas tirado proveito de tuas meditações... Contempla!"
+0464|25|"Mais meditação deve ser feita antes que estejas pronto para enfrentar os testes mais uma vez..."
+0464|26|"Sinto muito, buscador. Falhaste em compreender o significado da Ética nisto." *"Estuda e medita mais... Podes retornar amanhã para tentar de novo, se desejares."
+0464|27|"Aprendeste verdadeiramente a Ética de salvar os outros! És digno de continuar o teste... Contempla!"
+0464|28|"Aprendeste a valorizar a Ética acima do dinheiro... És digno de continuar o teste! Contempla!"
+0464|29|"Retiveste tua virtude! A própria essência da Ética flui dentro do teu coração!" *"Congratulo-te, buscador. Realizaste o que muitos falharam em fazer."
+047C|1|"Por que interrompes meu sonho? Não vês que tenho assuntos importantes a tratar?" *"Argh! Estou acordando..."
+047C|2|"Ah, Avatar!" ~"É assim que deve ser... A comida é boa, o vinho é doce e a companhia é calorosa! Gostarias de te juntar a mim?"
+047C|3|"Ainda preso à tua missão, pelo que vejo." ~"Bem, se mudares de ideia, serás bem-vindo aqui a qualquer hora." *"Ah, e Avatar?" ~"Sinceramente, devias relaxar um pouco..."
+047E|1|Um guarda de metal!@
+047E|2|@Tu és um tolo!@
+047E|3|"Avatar, tu fracassarás!"
+047E|4|@Reconheço essa voz! Batlin!@
+047E|5|@Ora, Avatar! Não consegues ouvir?! Este autômato fala com a voz de Batlin!@
+047E|6|"Podes ouvir-me, Avatar? Chegaste tarde demais! Quando encontrares o Santuário da Ordem, eu já terei me tornado tão poderoso quanto o próprio Guardião!"
+047E|7|"Vem! Vem testemunhar minha ascensão ao poder."
+047E|8|"Vem, Avatar... Vem ao encontro da tua morte!"
+0482|1|@Um homem de metal!@
+0482|2|@Quem vai aí?@
+0482|3|"Alto! É nosso dever interrogar-te. Serves à Ordem ou serves ao Caos?"
+0482|4|Sirvo ao Caos
+0482|5|Sirvo à Ordem
+0482|6|"Muito bem. Fomos deixados aqui para vigiar quaisquer sobreviventes do Caos que possam vir das profundezas destas passagens. Não há saída deste lugar exceto por estas portas e ainda assim ninguém pode obter passagem por elas."
+0482|7|adeus
+0482|8|passagem
+0482|9|saída
+0482|10|"Como viste ou certamente verás, este não é um lugar que sustente a vida. Não há caminho seguro para fora deste lugar."
+0482|11|"Estas portas não se abrirão sem as chaves devidas. Nem mesmo nós as temos. Esta não é uma saída."
+0482|12|"Obrigado pela tua identificação."
+0482|13|@Já ouvi o bastante.@
+0482|14|@Sempre servindo.@
+0495|1|@Um prazer ver-te...@
+0495|2|@É bom ver-te!@
+0495|3|@Preciso saciar minha fome!@
+0495|4|@Vem, permite-me alimentar-me de ti!@
+0495|5|@Sangue! Sangue por toda parte!@
+0495|6|@Deixa-me sentir tua carne nua!@
+0495|7|sair do grupo
+0495|8|entrar no grupo
+0495|9|"Iolo! Meu amado Iolo!"
+0495|10|"Oh, eu temia nunca mais te ver!"
+0495|11|"Minha adorável Gwenno!"
+0495|12|"Agora meu coração pode cantar, ao te ver!"
+0495|13|"Pareces pálido, querido Iolo."
+0495|14|"Nunca cuidaste de ti mesmo quando estive fora..."
+0495|15|"A Dama de Fawn deu-me este colar para te entregar, quando por fim te encontrasse, meu amor."
+0495|16|"Toma-o como prova do meu amor."
+0495|17|"A Dama de Fawn deu-me um colar para te entregar, meu amor. Mas em todas as minhas provações para te encontrar, parece que o perdi."
+0495|18|"Eu pensara em dar-to como prova do meu amor."
+0495|19|"Eu o estimarei para sempre, Iolo."
+0495|20|"Mas não precisavas me dar nada para provar teu amor. O fato de estares aqui agora já é prova suficiente."
+0495|21|"Não importa, Iolo."
+0495|22|"Não precisas me dar nada para provar teu amor. O fato de estares aqui agora já é prova suficiente."
+0495|23|"Mil agradecimentos por trazeres meu marido de volta, 
+0495|25|"Lamento que seu juízo pareça tê-lo abandonado. Mas ao menos ele está a salvo comigo."
+0495|26|"Farei tudo o que puder para te ajudar a restaurá-lo. Ou cuidarei dele com alegria pelo resto dos meus dias... mesmo assim como está."
+0495|27|"Que alívio ver-te novamente, 
+0495|28|"Temo que teu trabalho tenha apenas começado. Os atos de Batlin só agravaram as tempestades."
+0495|29|"Conforme a areia diminui na Ampulheta do Destino, o perigo só aumentará. Deves encontrar a resposta depressa, Avatar!"
+0495|30|"Tenho estudado muito, 
+0495|31|"Há muito que devo te contar antes que a areia se esgote na Ampulheta do Destino."
+0495|32|resposta
+0495|33|perigo
+0495|34|atos de Batlin
+0495|35|"Avatar! Encontrei um pergaminho deveras intrigante que fala de algum tipo de conexão mística entre os Flagelos e os templos antigos!"
+0495|36|conexão mística
+0495|37|"Agora entendo o que Xenka quis dizer com ser auxiliado por espectros. Mas, a menos que encontres o túmulo do último Hierofante do Caos, não sei como restaurarás o Equilíbrio."
+0495|38|"Talvez se perguntares a um dos monges -- talvez Thoxa -- ela possa tentar adivinhar onde jaz o Hierofante do Caos."
+0495|39|pertences
+0495|40|adeus
+0495|41|"Se achas que posso ser útil..."
+0495|42|"Dificilmente acho que precises de mim, Avatar. Olha para todos os teus excelentes companheiros!"
+0495|43|"Em vez disso, permanecerei aqui. Afinal, o que uma velha mulher pode fazer por ti?"
+0495|44|"Mas devo permanecer aqui e estudar! Devo ajudar-te a encontrar um meio de restaurar meu querido Iolo!"
+0495|45|"Serei mais útil a ti se permanecer aqui. Parece que tenho talento para encontrar as informações de que precisas."
+0495|46|"Eu compreendo, 
+0495|48|"Até Batlin interferir, esta terra não tinha Equilíbrio, mas o caos completo era mantido sob controle... Até que ele soltou os Flagelos."
+0495|49|"A menos que o Equilíbrio seja restaurado, esta terra morrerá... E levará todo mundo que a toca também para o pó do esquecimento."
+0495|50|todo mundo
+0495|51|Flagelos
+0495|52|"Os Flagelos são a força estilhaçada do Caos."
+0495|53|"Terás de enjaulá-los novamente, como estavam antes da vinda de Batlin. É apenas uma solução temporária, na melhor das hipóteses."
+0495|54|"Talvez eu possa consultar os materiais aqui na Ilha dos Monges e descobrir um meio de livrar esta terra da ameaça por completo."
+0495|55|mudar de assunto
+0495|56|materiais
+0495|57|enjaulá-los
+0495|58|"Deverias ir a Moonshade."
+0495|59|"Se puderes descobrir quem deu a Batlin o segredo de aprisionar almas, tentarei descobrir o que pode torná-las capazes de resistir às forças que desejamos conter."
+0495|60|segredo
+0495|61|Moonshade
+0495|62|"Não acredito que enjaular almas fosse possível em Britannia. Portanto, o feitiço deve ter vindo desta terra."
+0495|63|"E onde mais senão em Moonshade encontrarás um feitiço nesta terra? Mas eles são gente de boca fechada -- desejo-te sorte."
+0495|64|"Embora eu tenha passado bastante tempo em Moonshade, nada ouvi sobre tal feitiço."
+0495|65|"Já que os Magos são todos basicamente vaidosos, isso deve significar que o feitiço é um segredo... ou ao menos não é conhecimento comum."
+0495|66|"Os Monges disseram que têm uma vasta biblioteca aqui. Talvez, com tudo o que aprendi nas minhas viagens por esta terra, eu possa usar seus livros e pergaminhos para achar a resposta."
+0495|67|"Britannia -- até mesmo teu lar, Avatar -- corre perigo mortal!"
+0495|68|"Nenhum mundo existe sem influenciar outro. Portanto todos podem ser destruídos se New Sosaria morrer."
+0495|69|New Sosaria
+0495|70|"Segundo os Magos de Moonshade, New Sosaria é o nome desta terra, 
+0495|71|, embora seja frequentemente chamada de Serpent Isle."
+0495|72|"Os antepassados de todo o povo daqui eram dissidentes do governo de Lord British."
+0495|73|governo de British
+0495|74|Serpent Isle
+0495|75|"Deparei-me com as ruínas de uma civilização em muitos lugares durante minhas viagens."
+0495|76|"Todas ostentavam a marca de algum desenho de serpente. Notei que parecia haver um motivo de serpente diferente em áreas diferentes."
+0495|77|motivo de serpente
+0495|78|"Uma serpente sempre parece rastejar para a esquerda. Outra serpente sempre rasteja para a direita, e a serpente restante sempre rasteja em linha reta."
+0495|79|"Não faço ideia se significa algo, mas havia uma diferença entre as diferentes ruínas."
+0495|80|"Parece difícil de acreditar que estivessem falando do Lord British que conhecemos."
+0495|81|"Mas talvez o tempo corra diferente aqui do que em Britannia."
+0495|82|"Já experimentaste o poder das Tempestades do Desequilíbrio. Com o passar do tempo, elas aumentarão em frequência e força."
+0495|83|"Após mais algum tempo, terremotos começarão a rasgar a terra em pedaços... Até que ela por fim se destrua."
+0495|84|algum tempo
+0495|85|Tempestades
+0495|86|"As Profecias de Xenka falam das Tempestades do Desequilíbrio."
+0495|87|"Tempestades diferentes de tudo o que qualquer homem vivo já viu. Tempestades cujos resultados homem algum pode prever..."
+0495|88|"Sinto muito, as profecias são crípticas, na melhor das hipóteses."
+0495|89|crípticas
+0495|90|profecias
+0495|91|"Os monges registraram todas as visões de Xenka. Guardam este tomo de sabedoria dentro da sua Capela, sobre o altar."
+0495|92|"É muito confuso de ler."
+0495|93|"A linguagem é vaga e difícil de entender."
+0495|94|"Grande parte soa como má poesia... Na verdade, se as canções de Iolo fossem tão ruins, eu quebraria seu alaúde antes de permitir que as infligisse aos outros!"
+0495|95|"Não sei! Estas malditas profecias são tão mal escritas que não consigo avançar em encontrar referência alguma a qualquer outra!"
+0495|96|"Não sei quem é o responsável, os monges ou a própria Xenka, mas às vezes sinto vontade de bater em alguém!"
+0495|97|"Segundo as visões de Xenka, 'O Herói de Outro Mundo vencerá mediante o uso de magia poderosa, a ajuda de espectros e os instrumentos do Hierofante.'"
+0495|98|"Antes que as areias se esgotem, devemos encontrar o significado destes malditos enigmas!"
+0495|99|instrumentos
+0495|100|espectros
+0495|101|magia poderosa
+0495|102|"Não sei o que uma esposa de fazendeiro consideraria grande magia!"
+0495|103|"Pelo que sei pode ser tão simples quanto acender uma vela! Ou talvez ela esteja se referindo ao poder de aprisionar almas."
+0495|104|"Seria muito mais simples se Xenka retornasse e explicasse ela mesma estes enigmas infernais! Ela é pior que o Chuckles!"
+0495|105|"Pelo que sei, Xenka está falando de si mesma!"
+0495|106|"Todos estes monges estão convencidos de que ela retornará para te ajudar a concluir tua missão... Enquanto eu me debato por entre todos estes devaneios insanos!"
+0495|107|"O que preciso é falar com o espectro dela e ver se consigo extrair algum sentido dela em vez destes escritos!"
+0495|108|"Pelo que Karnax me contou, um Hierofante era algum tipo de sacerdote ou homem santo destes Ofidianos."
+0495|109|"Que ferramentas um homem santo usaria? Algo para abençoar as pessoas, talvez... Não sei. Devo procurar mais pistas."
+0495|110|"Antes que possas redimir teus fiéis companheiros, deves tomar as jaulas de alma e banhá-las na água do templo ligado àquele Flagelo."
+0495|111|"E enquanto estiveres em cada templo, segundo o pergaminho, há algum tipo de dispositivo através do qual podes adivinhar a localização de cada Flagelo."
+0495|112|dispositivo
+0495|113|templo
+0495|114|banhar
+0495|115|"As jaulas de alma... digo, prismas... que tens não suportam os poderes de seres como os Flagelos."
+0495|116|"Apenas um prisma purificado pela água do templo apropriado pode conter cada Flagelo. Caso contrário, o prisma será ineficaz."
+0495|117|"Karnax me disse que Miggim tem mapas para os vários templos..."
+0495|118|"Aparentemente cada templo era dedicado a uma das seis virtudes dos Ofidianos. Deverias procurar o templo correto antes que possas derrotar os Flagelos."
+0495|119|Ofidianos
+0495|120|Miggim
+0495|121|Karnax
+0495|122|"Karnax é bastante pomposo. Ele é mais inclinado a me dar sermões do que a ajudar."
+0495|123|"Mas suportarei de bom grado os discursos dele se puderem me ajudar a encontrar o meio de restaurar meu marido."
+0495|124|"O conhecimento dele da história destas ilhas tem sido inestimável!"
+0495|125|"Miggim é muito calado e prestativo."
+0495|126|"Ele tem sido muito prestativo lendo livros e pergaminhos que possam conter alguma pista. Sou grata pelo conhecimento dele desta biblioteca... sem ele eu nunca encontraria nada!"
+0495|127|"'Ofidianos' é a palavra que Karnax usa para o povo que outrora habitava as ruínas de serpente por toda a terra."
+0495|128|"Não sei se é o nome que davam a si mesmos, ou se é um nome que ele inventou para eles."
+0495|129|"Mais uma vez, Avatar, não tenho nada mais que te possa dizer. Não consegui encontrar mais nenhuma referência a dispositivos dentro dos templos."
+0495|130|"Consigo achar registros de grãos dados aos templos, ou listas de cantaria contratada por cada zelador de templo. Mas não consigo achar nada mais que te ajude... Continuarei procurando."
+0495|131|"Certamente..."
+0495|132|@Eu retornarei...@
+0495|133|@Volta depressa!@
+04A0|1|@Não roubarás o ouro!@
+04A0|2|@Sem novos chegados...@
+04A0|3|@Parece um monte de entulho!@
+04A0|4|Malditos criminosos...@
+04A0|5|"Sim, criminoso?"
+04A0|6|"É gratificante ver que ainda não terei de recolher teu crânio. Tal vigor certamente te será útil aqui."
+04A0|7|"Mas deverias adentrar mais a montanha logo, criminoso. A única fonte de comida e água fica mais fundo no coração da Liberdade... se puderes pagar por ela."
+04A0|8|"Perdoa-me se não me demoro. Tenho muitas coisas a atender antes de poder começar minha ronda. Lembra-te, se encontrares a saída, estarás livre!"
+04A0|9|@Até logo, criminoso!@
+04A0|10|"Saudações, criminoso!"
+04A0|11|"Estás nas Montanhas da Liberdade... Uma prisão mágica da qual ninguém escapou."
+04A0|12|"Sou o zelador daqui. É meu dever registrar teu nome e crime."
+04A0|13|Eu sou 
+04A0|15|Não é da tua conta.
+04A0|16|Sou o Avatar.
+04A0|17|"Minhas condolências pela tua sentença aqui, 
+04A0|19|"Entendo... Talvez pudesses ter alegado insanidade e evitado ser mandado para cá, criminoso."
+04A0|20|"Com essa tua atitude, entendo por que estás aqui."
+04A0|21|"De que crime és acusado?"
+04A0|22|Não sei.
+04A0|23|Irritar Filbercio.
+04A0|24|Sou inocente!
+04A0|25|"Ahh, ficarias surpreso com quantos inocentes passam por aqui, criminoso. Ainda ontem tivemos outro desses inocentes... Vejamos. Stefano era seu nome."
+04A0|26|"Ahh, estás em boa companhia então, criminoso. Ainda ontem chegou outro criminoso assim... Vejamos. Stefano era seu nome."
+04A0|27|"Estou certo de que o discernirás enquanto estiveres aqui. Talvez o criminoso de ontem ainda esteja vivo para te ajudar na tua busca por esclarecimento... Vejamos. Stefano era seu nome."
+04A0|28|"Dir-te-ei como disse a ele. Dormir faz passar teu tempo aqui, e pode dar-te novas ideias para conquistar tua liberdade."
+04A0|29|"Deverias ter cautela com dois magos renegados que vagam por estas passagens. Vieram para cá em busca do reagente proibido, Pedra-Coração, e nunca escaparam."
+04A0|30|"Cuida-te com os outros criminosos... A maioria já está bastante desesperada e te matará pelo que possuis. De fato, podem revelar-se teu maior perigo."
+04A0|31|"Há outro zelador dentro da prisão com um pequeno estoque de comida e poções de cura à venda, se precisares... E se chegares tão longe, é claro."
+04A0|32|"Faço rondas periodicamente, para anotar nos registros quem morreu. Notarás mais tarde que tenho grande cuidado em homenagear todos os que perecem aqui. Assim tua morte não passará despercebida..."
+04A0|33|"Lembra-te, se encontrares a saída, estarás livre!"
+04A0|34|@Adeus, criminoso!@
+04A1|1|@Poções de cura!@
+04A1|2|@Comida!@
+04A1|3|@Bandagens!@
+04A1|4|"Saudações, criminoso!"
+04A1|5|"Estás precisando de comida ou cura?"
+04A1|6|"Tais itens são muito valiosos aqui, criminoso. Podes achar os preços salgados..."
+04A1|7|"O que desejas, comida ou cura?"
+04A1|8|cura
+04A1|9|comida
+04A1|10|"És sempre bem-vindo aqui, criminoso... Contanto que tenhas dinheiro, é claro."
+04A1|11|@Adeus, criminoso!@
+04A1|12|"Então terás de seguir adiante..."
+04A2|1|@Muito bem!@
+04A2|2|"Chegaste até aqui... Desejas comprar comida ou poções de cura?"
+04A2|3|"Tais itens são muito valiosos aqui, criminoso. Podes achar os preços salgados..."
+04A2|4|"O que desejas, comida ou poções de cura?"
+04A2|5|cura
+04A2|6|comida
+04A2|7|"Mas ainda é minha tarefa barrar tua saída. Se puderes me derrotar, podes pegar a chave e ser livre!"* "Mas se não puderes, permanecerás aqui. Para sempre!"
+04A2|8|@Às armas, criminoso!@
+04A2|9|"Parabéns, 
+04A2|10|! Provaste tua inocência..."
+04A2|11|"Pega a chave e desfruta tua liberdade!"
+04A3|1|@Morre, mortal!@
+04A3|2|@Liberta-me, Avatar!@
+04A3|3|@Ouve tua espada!@
+04A3|4|@Solta-me, Avatar!@
+04A3|5|@Faz o que tua espada diz!@
+04A3|6|@Emancipa-me, Avatar!@
+04A3|7|@Faz logo! Faz logo! Faz logo!@
+04A3|11|@Eu te matarei!@
+04A3|12|@Não és páreo para o meu poder.@
+04A3|13|@Ajoelha-te diante de mim, verme.@
+04A3|14|@Talvez eu tenha uso para ti, afinal...@
+04A3|15|@E agora, temo que devo partir.@
+04A5|1|"Enfim me encontraste, Avatar... Pensei que estava livre de ti quando aquele estranho relâmpago me teleportou para este lugar..." ~"Mas agora estamos ligados e permanecerei contigo até que me libertes!"
+04A5|2|"Cumpri a tarefa que me impuseste lá em Britannia. Não te servi bem na Ilha do Fogo? Não me prendeste para servir em outra terra. Deverias libertar-me da minha prisão para ser livre de novo. Tu o farás?"
+04A5|3|"Livre! Livre! Enfim livre!"
+04A5|4|"Tolo! Não fazes ideia do que perdeste..."
+04A5|5|"A jornada até este reino enfraqueceu teu domínio sobre mim, Avatar. Cuidado! Se não me libertares com honra, terei minha vingança contra ti se eu escapar!"
+04A5|6|"Mas talvez ainda precises de mim..."
+04A9|1|@Morre, ladrão!@
+04A9|2|@Não roubarás meu broto de sangue!@
+04A9|3|@Não revelarei meu segredo!@
+04A9|4|@Não terás o reagente!@
+04A9|5|@Não terás meus reagentes!@
+04A9|6|@Deixa-me em paz!@
+04AB|1|@Salva-nos, forasteiro!@
+04AC|1|@Mais tarde...@
+04AC|2|@O botão esquerdo não!@
+04AC|3|@És tão másculo!@
+04AC|4|@Beija-me!@
+04AC|5|@Vamos fazer de novo...@
+04AC|6|@Vem mais perto...@
+04AC|7|@Oh, Shamino!@
+04AC|8|@Estou arrebatada...@
+04AD|1|@Por favor, liberta-me...@
+04AE|1|@Teu amigo mente...@
+04AF|1|@Poupa-nos!@
+04B0|1|@Água, por favor!@
+04B0|2|Preciso de água!
+04B0|3|Água! Estou com sede!
+04B0|4|Dá-me um pouco de água!
+04B0|5|@Água!@
+04B1|1|@Preciso de água!@
+04B1|2|Minha garganta está tão seca...
+04B1|3|Eu te imploro!
+04B1|4|Água! Por favor!
+04B2|1|"Graças aos céus eu te encontrei! Tu desapareceste..."
+04B2|2|"Quando o Guardião apareceu, tememos que tivesses sido levado. Deves te apressar, encontrei um jeito de voltares para casa!"
+04B2|3|voltar para casa
+04B2|4|Guardião
+04B2|5|desapareceste
+04B2|6|"Num momento estavas entre os pilares... No seguinte, tinhas sumido!" *"Aquele demônio Zhelkas riu e disse que a terra estava bem livre de ti. Dupre tentou matá-lo, mas não foi páreo para a força do gárgula. E então o Guardião veio..."
+04B2|7|não foi páreo
+04B2|8|"Dupre lutou bravamente, Avatar. Mas Zhelkas o lançou de lado e correu para as cavernas." *"Ouvi uma das portas corrediças se abrir logo antes dos tambores começarem."
+04B2|9|tambores
+04B2|10|portas corrediças
+04B2|11|"A ponte levadiça, Avatar! Ela era a única coisa entre nós e os trolls! Zhelkas deve tê-la abaixado..." *"Devemos fugir, enquanto ainda há tempo!"
+04B2|12|"Zhelkas disse que os tambores eram sinal de que os trolls estavam avançando." *"Precisamos escapar, Avatar, os tambores estão ficando mais altos!"
+04B2|13|"Queres fugir com teu velho amigo Iolo?"
+04B2|14|"Vais reconsiderar quando ouvires o que o Guardião disse..."
+04B2|15|"Zhelkas disse que a terra ficaria melhor sem ti. O Guardião disse que o fim é inevitável. Por que ficar quando todos morreremos?"
+04B2|16|"Segue-me pelo portal, Avatar! Logo estarás em casa..."
+04B2|17|"O Guardião falou conosco depois que desapareceste."
+04B2|18|"O Guardião disse que se cansou do jogo aqui em Serpent Isle. O fim é inevitável agora..."
+04B2|19|"O Guardião mandou dizer-te que estava mudando o local..."
+04B2|20|local
+04B2|21|inevitável
+04B2|22|"O Guardião disse que o Equilíbrio jamais poderia ser restaurado agora. Disse que a terra logo se destruirá... E a nós junto."
+04B2|23|se destruirá
+04B2|24|"Sem Equilíbrio, os terremotos e tempestades continuarão até que não reste pedra sobre pedra. Logo os mares engolirão tudo o que restar da terra."
+04B2|25|"Não há nada que possas fazer aqui, Avatar! Seremos esmagados e arrastados sob as ondas se ficarmos!"
+04B2|26|"O Guardião disse que te aguardaria na Terra, Avatar! Teu lar..." *"Disse que ia lançar males horríveis sobre o teu povo."
+04B2|27|males
+04B2|28|"O Guardião disse que enviaria pragas vis e persistentes a todos os líderes da tua terra. Depois poria lacaios em seus lugares para destruir tudo o que prezas." *"O Guardião até ameaçou tua família..."
+04B2|29|família
+04B2|30|"O Guardião mandou dizer-te que não daria grande trabalho descobrir quem eram todos os teus amigos e familiares, Avatar. Disse que devíamos avisar-te que ele tinha planos especiais para eles."
+04B2|31|"Queres seguir-me? Posso ajudar-te a escapar para salvar aqueles que amas."
+04B2|32|"Permitirás que o Guardião mate teus amigos como seus lacaios mataram o pobre pai de Spark? Como podes pensar em ficar numa terra condenada quando tua família está em perigo?"
+04B2|33|"Quando o Guardião desapareceu, começamos a te procurar. A interferência do Guardião neste lugar abriu um portal... Para o teu lar, eu acho."
+04B2|34|portal
+04B2|35|"É muito parecido com o Portal da Lua que te trouxe a Britannia da última vez. Shamino achou que talvez a passagem do Guardião não tivesse se fechado por completo." *"Não creio que seja uma armadilha, Avatar! Não creio que o Guardião saiba que o portal aqui ainda existe..."
+04B2|36|armadilha
+04B2|37|"Por que o Guardião se daria a tanto trabalho, Avatar? Ele já te tem preso aqui... Numa terra que ele diz que logo rasgará o próprio coração."
+04B2|38|"Vens comigo agora? Tenho certeza de que podes voltar para casa enfim."
+04B2|39|"Reconsidera, Avatar! Poderias passar o resto da tua vida esperando por outra chance de voltar para teu lar e tua família..."
+04B2|40|@Mas o quê...?@
+04B3|1|@Gosto deste lugar!@
+04B3|2|@Dá-me prazer, mulher!@
+04B3|3|@Dança, dança, dança!@
+04B3|4|@Agora!@
+04B3|5|@Vem a mim!@
+04B3|6|@Tu és linda...@
+04B3|7|@Velho amigo...@
+04B3|8|@O que desejas?@
+04B3|9|"Tememos por ti quando desapareceste dentre os pilares. Enquanto te procurava, fiquei preso aqui. Não consigo achar a saída. Embora eu suspeite que aqueles botões na parede sejam parte da resposta."
+04B3|10|adeus
+04B3|11|botões
+04B3|12|preso
+04B3|13|desapareceste
+04B3|14|@Obrigado...@
+04B3|15|@Aperta o botão esquerdo!@
+04B3|16|"Examinaste o pilar flamejante, como Zhelkas te instruiu... E então sumiste!"
+04B3|17|"Acho que o Gárgula nos enganou, Avatar. Nunca confies na laia deles..."
+04B3|18|enganou
+04B3|19|"Quando fomos interrogá-lo sobre teu desaparecimento, ele não estava em parte alguma. Então nos dividimos para te procurar..."
+04B3|20|"Fiquei confuso ao tentar voltar aos pilares. E aqui estou eu... Com todas estas pessoas adoráveis."
+04B3|21|pessoas
+04B3|22|"Elas também parecem estar presas aqui."
+04B3|23|"Têm tentado me desencorajar de usar o botão da esquerda... mas há recompensas poderosas por apertar aquele botão!"
+04B3|24|recompensas
+04B3|25|"Bem, essas pessoas parecem estar aqui há muito tempo. Estão... solitárias... por companhia."
+04B3|26|"Há muito que poderíamos fazer para que se sintam menos solitárias, Avatar, se é que me entendes..."
+04B3|27|"Podes ver por ti mesmo... Não há saída daqui. Não encontro portas ocultas."
+04B3|28|"É perfeitamente razoável que estes botões guardem a saída. Embora também guardem muito mais..."
+04B3|29|que mais
+04B3|30|"Aparentemente os botões também controlam as portas dos aposentos privados."
+04B3|31|"E também as paixões privadas destas pessoas! Isto é tão divertido, Avatar."
+04B3|32|aposentos privados
+04B3|33|"Posso te mostrar, se quiseres... Ou podes apertar o botão no poste da esquerda e ver por ti mesmo."
+04B3|34|"Gostarias que eu fizesse isso?"
+04B3|35|@Olha isto!@
+04B3|36|"Talvez mais tarde, quando estiveres mais relaxado, hein?"
+04B3|37|"Há dois botões nos postes atrás de mim."
+04B3|38|"Quando fui apertar o da esquerda, esta bela gente me implorou que não o fizesse."
+04B3|39|implorou
+04B3|40|"Sim, imploraram. Mas não explicavam, e tive certeza de que estavam escondendo algo de mim..."
+04B3|41|"O que eu podia fazer?"
+04B3|42|"Apertei o botão da esquerda... E fiz uma descoberta bastante fascinante."
+04B3|43|descoberta
+04B3|44|"Descobri quão solitárias certas pessoas daqui têm estado -- particularmente as mulheres..."
+04B3|45|"Elas têm sido muito convincentes."
+04B3|46|"Aperta o botão, e poderás ver por ti mesmo!"
+04B3|47|"Vês, Avatar? Quando aperto este botão, as mulheres ficam tão amigáveis comigo..."
+04B3|48|"Agora eu e uma das minhas novas amigas iremos a um aposento privado para socializar um pouco... se é que me entendes..."
+04B3|49|"Não acho que voltarei por um bom tempo, Avatar. Terás de achar a saída sozinho."
+04B3|50|"Se desejares..."
+04B3|51|@Acho que é a TUA vez...@
+04B3|52|@Sim, Shamino...@
+04B3|53|@Ei, volta aqui!@
+04B3|54|"Vês, o desejo delas de te agradar nublou suas mentes..."
+04B3|55|"Abre a porta dos aposentos privados delas e deixa que te mostrem o quanto gostariam que ficasses..."
+04B3|56|"Elas podem ser... muito... persuasivas."
+04B3|57|@Vem, Avatar...@
+04B3|58|"Os escravos, Avatar! Tu os libertaste todos! Maldito sejas!"
+04B4|1|"Sem tempo para conversa, Avatar. Há exploração a fazer!"
+04B4|2|@Tanto tesouro!@
+04B4|3|@Uma espada de vidro!@
+04B4|4|@Olha!@
+04B4|5|"Avatar! Tens de vir olhar o que encontrei! Vem agora... Zhelkas pode não te dar tempo de ver isto. Queres vir olhar? Podes acabar com o último Verme quando voltares."
+04B4|6|"É logo por aqui..."
+04B4|7|@Segue-me!@
+04B4|8|"Parece importante, embora eu não seja entendedor dessas coisas. Deverias vir olhar enquanto tens chance..."
+04B4|9|@Tu é que perdes...@
+04B4|10|"Não há vinho, Avatar. Mas devias ver as armas! Se não terminares logo, não prometo dividir..."
+04B4|11|@Isto é maravilhoso!@
+04B4|12|"Avatar! Devias ver o tesouro que encontrei! Fica e termina o Jogo. Vou tentar trazer um pouco para ti..."
+04B4|13|@Espera aqui...@
+04B4|14|"Isto é tedioso, de fato. Vou deixar-te com o Jogo, Avatar. Vou explorar..."
+04B4|15|@Até mais...@
+04B4|16|"Maldito sejas, Avatar! Maldito! Tu destruíste os vermes. Talvez com tal arma não tenhas necessidade alguma do que encontrei aqui..."
+04B4|17|@Maldito sejas!@
+04B4|18|"Zhelkas me nomeou moderador do Jogo, Avatar. Ele também me deu licença para explorar..." *"Estás pronto para começar?"
+04B4|19|começar
+04B4|20|explorar
+04B4|21|Jogo
+04B4|22|moderador
+04B4|23|"É meu dever como moderador zelar para que saibas as regras. Depois que eu te informar, não posso te ajudar... De forma alguma."
+04B4|24|ajudar
+04B4|25|regras
+04B4|26|"As regras são poucas..." *"Enfrentarás dez Vermes. Não podes sair até que o último Verme tenha sido despachado."
+04B4|27|despachado
+04B4|28|Verme
+04B4|29|"Enfrentarás cada Verme sozinho, um após o outro. Cada Verme buscará tua morte, Avatar. Portanto prepara-te."
+04B4|30|"Os Vermes só podem ser mortos por um martelo. Cada Verme só pode ser abatido por golpes de martelo."
+04B4|31|martelo
+04B4|32|"São Vermes, Avatar! Todo mundo sabe que se usares uma espada contra um Verme, enfrentarás o dobro de inimigos após cada golpe." *"Há um pequeno martelo no chão perto de ti..."
+04B4|33|todo mundo sabe
+04B4|34|"É conhecimento comum, Avatar! Estou surpreso contigo... Cessa tais perguntas e volta tua atenção ao Jogo!"
+04B4|35|"Não posso auxiliar-te na tua luta contra os Vermes, nem direta nem indiretamente."
+04B4|36|indiretamente
+04B4|37|diretamente
+04B4|38|"Não posso me juntar à tua luta contra os Vermes. Se eu o fizer, perderás o Jogo."
+04B4|39|"Não posso dar-te nada do que encontrar enquanto exploro. Se eu te der qualquer coisa, perderás o Jogo."
+04B4|40|"Foi assim que Zhelkas se referiu a ele, Avatar. Talvez seja um teste da tua habilidade ou versatilidade como guerreiro."
+04B4|41|versatilidade
+04B4|42|habilidade
+04B4|43|"Se és o Herói que Zhelkas procura, certamente és um lutador hábil o bastante para enfrentar os Vermes sozinho. Se não consegues vencer os Vermes, como esperas deter a própria destruição do mundo?"
+04B4|44|destruição
+04B4|45|"Por que me perguntas? Todos temem que o mundo acabe logo se estas tempestades não forem detidas..." *"Volta tua mente para a tarefa em mãos. Quanto antes terminares este Jogo, antes poderemos seguir nosso caminho..."
+04B4|46|"Um verdadeiro guerreiro não depende de apenas uma arma, Avatar. O que aconteceria se não tivesses tua espada e precisasses enfrentar o Guardião? Um verdadeiro Herói faria de qualquer coisa uma arma, se preciso..."
+04B4|47|"Zhelkas disse que havia salas nesta área que eu acharia interessantes. Agindo como moderador, talvez eu encontre algo que beneficie nossa missão."
+04B4|48|beneficie
+04B4|49|interessantes
+04B4|50|"Bem, a menos que Zhelkas estivesse falando de barris de vinho... eu diria que ele devia estar se referindo a armas."
+04B4|51|armas
+04B4|52|barris de vinho
+04B4|53|"Não te preocupes, velho amigo! Tentarei guardar uma gota ou duas para ti." *"Mas devias ser rápido, para que eu não esqueça..."
+04B4|54|"Se houver tempo depois do Jogo, talvez possas juntar-te a mim. Se eu conseguir carregar... Talvez te traga algo."
+04B4|55|"Informações, armas..." *"Trago de volta o que puder... Contanto que não haja vinho demais!"
+04B4|56|@Então que comece o Jogo!@
+04B5|1|@Com licença...@
+04B5|2|@Quem és tu?@
+04B5|3|"Viste a morte do pássaro de fogo ou seguiste teus sonhos em busca de poder? Podes tocar o rosto de um sonho que te agarra com garras ossudas? Como saberias do poder que salta de sonho em sonho, devorando a morte pelo caminho?"
+04B5|4|"Tens a proteção da Coragem para enfrentar teus sonhos? Pode teu elmo encarar o poder e beijar os lábios da doce morte?"
+04B5|5|"Maldita seja a proteção de latão barato que chamas de Coragem! Não dançaste com o criador de sonhos sobre o frio túmulo de pedra do poder..."
+04B5|6|"Tens as pétalas de vidro do Amor para atar teus sonhos? Podes nadar nos mares da morte e emergir como o pai do poder?"
+04B5|7|"Mil pragas sobre a flor pútrida que chamas de Amor! Não podes caminhar entre as nuvens dos sonhos e ceifar as almas murchas dos fracos..."
+04B5|8|"Tens o reflexo da Verdade para tornar reais teus sonhos? Podes espelhar a cavalgada da serpente espiralada da morte até o pico dos sonhos enluarados?"
+04B5|9|"Maldição ao falso reflexo que chamas de Verdade! Não voaste às tumbas abobadadas de santos vilipendiados para agarrar as rédeas do sol..."
+04B5|10|"Nãooooo!"
+04B6|1|@Olá!@
+04B6|2|@Sim?@
+04B6|3|@Que sonhos!@
+04B6|4|"Edrin! Tu vieste..."
+04B6|5|"Siranush! Eu já desesperava de tornar a ver-te! Como queria poder estar contigo para sempre..."
+04B6|6|"Encheste meu mundo com o amor que jamais conheci enquanto meu corpo vivia. Por isso, chamei-te aqui para um último olhar teu..."
+04B6|7|"Então o Herói conseguiu destruir o Cristal dos Sonhos?"
+04B6|8|"Não, querido, só eu posso desfazer o que Rabindrinath fez... O Herói derrotou Rabindrinath e trouxe-me o Cristal." *"Cabe a mim destruí-lo."
+04B6|9|"Embora eu saiba que seria errado, desejo de todo o meu coração que não o faças. Se eu pudesse juntar-me a ti, o faria de bom grado."
+04B6|10|"Eu sei disso, querido Edrin. Mas ainda tens uma vida a viver." *"Devo destruir o Cristal. Meu povo e eu devemos seguir para o que há além... Procurarei por ti, e espero que te juntes a mim no que nos aguarda adiante."
+04B6|11|"Não tenho desejo de prender-te aqui, por mais que te ame. Viverei minha vida e rezarei para reencontrar-te além deste mundo."
+04B6|12|"Podes somar minhas preces às tuas, Edrin. Eu te amo, agora e sempre." *"Embora não nos encontremos aqui novamente, sonha comigo... Adeus, meu amor."
+04B6|13|"Eu te amo... E sonharei contigo por todos os dias que me restam." *"Adeus..."
+04B6|14|"Libertaste as almas atormentadas do meu povo, Avatar. Teu bom feito será recompensado como prometido." *"Desejo-te sorte na tua missão. Que teu sono seja tranquilo..."
+04B6|15|"Reconsideraste meu pedido, Avatar? Dar-me-ás o Cristal dos Sonhos?"
+04B6|16|"Eu sabia que Edrin não podia estar tão enganado..."
+04B6|17|"Depois de todos estes séculos de espera... Eu quase havia perdido a esperança." *"Mas há alguém que devo ver uma última vez, antes que nossos caminhos se separem para sempre."
+04B6|18|"Então não retornes a menos que tenhas mudado de ideia! Estou entristecida além do suportável!"
+04B6|19|"Reconsideraste meu pedido, Avatar? Trar-me-ás o Cristal dos Sonhos?"
+04B6|20|derrotar
+04B6|21|"Sou Siranush. Eu estava à tua espera..."
+04B6|22|"Agora que o vil mago Rabindrinath está morto, temos alguma esperança de escapar ao seu feitiço maligno."
+04B6|23|feitiço maligno
+04B6|24|Rabindrinath
+04B6|25|à espera
+04B6|26|"Enfim vieste! Sou Siranush. Eu estava à tua espera... Sabia que eras o destinado a libertar-nos do feitiço maligno de Rabindrinath."
+04B6|27|"Retornaste. Trouxeste-me o Cristal dos Sonhos, 
+04B6|29|"Talvez estivesses sonhando, Avatar. Não vejo o Cristal dos Sonhos." *"Sem o Cristal, nossas almas permanecem presas. Traz-me o Cristal dos Sonhos e o Colar da Serpente será teu..."
+04B6|30|"Sem o Cristal, nossas almas permanecem presas. Traz-me o Cristal dos Sonhos e o Colar da Serpente será teu..."
+04B6|31|"Não deves entrar no reino dos sonhos antes de teres transformado o irmão perdido! Sua verdadeira forma não tem asas.... Busca as respostas, pois preciso de tua ajuda!"
+04B6|32|"Para sair deste lugar, deves lembrar que da morte um sonhador desperta. Busca o pilar de chamas."
+04B6|33|"O irmão perdido perdeu suas asas, mas não buscaste as memórias de um pássaro. Não deves entrar neste reino sem esse conhecimento. Busca as respostas, pois preciso de tua ajuda!"
+04B6|34|"Lembra-te, a morte é a porta flamejante do sonhador para a vida."
+04B6|35|@Vai depressa!@
+04B6|36|"Assim como Edrin te falou de mim, ele sonhou contigo. Eu sabia que virias... Era apenas uma questão de tempo."
+04B6|37|questão de tempo
+04B6|38|"Em meus próprios sonhos, vi que precisarias do Colar da Serpente. Sabia que terias de vir aqui antes que pudesses concluir tua missão."
+04B6|39|missão
+04B6|40|Colar da Serpente
+04B6|41|"É um objeto de poder do povo que habitou esta terra depois que a aldeia de Gorlab existiu. Há de ser tua recompensa."
+04B6|42|recompensa
+04B6|43|Gorlab
+04B6|44|objeto de poder
+04B6|45|"Não sei o que ele fará... Só sei que fazia parte de um conjunto de tais joias. E era algum tipo de símbolo de autoridade."
+04B6|46|autoridade
+04B6|47|"Estive presa por muito tempo, Avatar." *"Tudo o que sei é que os Ofidianos pareciam cultuar serpentes e que artefatos com o símbolo da serpente eram frequentemente de origem mágica. Não faço ideia do que ele fará."
+04B6|48|"As ruínas que jazem no pântano são as da minha aldeia. Embora Gorlab nem sempre tenha sido um pântano." *'Há muito tempo, Gorlab foi uma comunidade próspera, Avatar."
+04B6|49|pântano
+04B6|50|"Quando eu era a curandeira de Gorlab, a aldeia erguia-se em terra firme. Contínhamos o pântano e cultivávamos o solo fértil." *"Mas depois que ficamos presos neste lugar abandonado, os diques que havíamos construído ruíram e o pântano subiu para engolir a aldeia."
+04B6|51|"Tu eras nossa única esperança, Avatar. Nossas almas estão presas aqui, incapazes de partir para o que aguarda além do reino da vida."
+04B6|52|"Tu tens o que nos libertará... Se nos ajudares, eu te recompensarei com o Colar da Serpente."
+04B6|53|"Se empreenderes a tarefa que peço, eu te recompensarei com o colar da Serpente."
+04B6|54|"Tu és nossa única esperança, Avatar. Nossas almas estão presas aqui, incapazes de partir para o que aguarda além do reino da vida." *"Se empreenderes a tarefa que peço, eu te recompensarei com o colar da Serpente."
+04B6|55|"És o único que pode ter esperança de impedir a terra de se despedaçar, Avatar."
+04B6|56|"Não sei o que deves fazer... Só sei que deves possuir o Colar da Serpente antes de teres esperança de vencer."
+04B6|57|"Mas primeiro, deves libertar-nos."
+04B6|58|libertar
+04B6|59|"Embora tenha sido o feitiço de Rabindrinath que nos prendeu no Reino dos Sonhos, é o Cristal dos Sonhos que nos impede de partir."
+04B6|60|"É também o Cristal que aprisiona qualquer um que entre no pântano."
+04B6|61|"Se me deres o Cristal dos Sonhos, seremos todos libertados."
+04B6|62|"Traz-me o Cristal dos Sonhos e seremos todos libertados."
+04B6|63|Cristal dos Sonhos
+04B6|64|"Antes de matares Rabindrinath, havias visto uma pequena parte do todo..."
+04B6|65|"O cristal que Edrin usa é um fragmento do Cristal dos Sonhos. Foi assim que pude falar com ele."
+04B6|66|"O cristal inteiro é o que encontraste na Fortaleza de Rabindrinath quando o mataste."
+04B6|67|"Já viste uma pequena parte do todo... O cristal que Edrin usa é um fragmento do Cristal dos Sonhos. Foi assim que pude falar com ele."
+04B6|68|"Para encontrar o Cristal dos Sonhos, deves aventurar-te na Fortaleza de Rabindrinath, em algum lugar do Reino dos Sonhos."
+04B6|69|Fortaleza dele
+04B6|70|"Eu iria contigo, se pudesse. Mas sou tudo o que mantém a loucura de Rabindrinath à distância. Sem minha oposição, todas as nossas almas teriam sido destruídas há muito tempo." *"Rabindrinath terá o Cristal bem escondido, e duvido que possas tomá-lo da fortaleza dele sem matá-lo. Tem cautela, Avatar. Ele está completamente louco."
+04B6|71|"Rabindrinath era um mago arrogante que se mudou para nossa cidade pouco depois de eu me tornar a curandeira de lá. Ficou furioso quando não o nomeamos imediatamente ao Conselho da aldeia." *"Rabindrinath voltou marchando para sua fortaleza, jurando que logo veríamos que ele não era alguém para se subestimar. Quisera eu ter entendido o que ele planejava quando começou a reunir os cristais."
+04B6|72|cristais
+04B6|73|"Rabindrinath comprou uma vasta quantidade de Cristais dos Sonhos. Eu os julguei inofensivos..." *"Pequenos Cristais dos Sonhos eram frequentemente trocados por amantes. Para que pudessem ver um ao outro nos sonhos. Eu não fazia ideia de que ele pudesse pervertê-los assim."
+04B6|74|pervertê-los
+04B6|75|"Não sou maga, Avatar. Os Cristais dos Sonhos eram pouco mais que magia rústica. Eu não fazia ideia de que Rabindrinath pudesse usá-los para algo sinistro." *"Senão o teria levado diante do Judicador... E feito seus poderes lhe serem arrancados."
+04B6|76|"Rabindrinath pensou em aproveitar os sonhos dos aldeões, esperando obter grande poder. Pretendia usar esse poder para submeter a aldeia ao seu domínio." *"Mas seu feitiço deu errado..."
+04B6|77|deu errado
+04B6|78|"Não sei se Rabindrinath pensava que exploraria nossos sonhos e aquilo que temíamos. Ou se planejava roubar parte da nossa essência enquanto dormíamos." *"Fossem quais fossem seus planos, quando lançou seu feitiço o poder foi tão grande que uma fenda se abriu para o Reino dos Sonhos. O povo de Gorlab, incluindo o próprio feiticeiro, ficou preso nesta terra de realidade alterada."
+04B6|79|preso
+04B6|80|"Ficamos presos aqui, incapazes de retornar aos nossos corpos que ainda jaziam na aldeia. A maioria dos aldeões logo enlouqueceu aqui -- onde coisas que não são, são."
+04B6|81|"Os que resistiram inicialmente logo se juntaram aos vizinhos na insanidade quando seus corpos morreram. Fiz o que pude por eles. Mas não posso curar a insanidade."
+04B6|82|"E foi tudo o que pude fazer impedir que a insanidade de Rabindrinath nos destruísse."
+04B6|83|"E pouco mais posso fazer senão impedir que a insanidade de Rabindrinath nos destruísse."
+04B6|84|destruísse
+04B6|85|"Rabindrinath logo descobriu que podia alterar o Reino dos Sonhos apenas pela vontade. Repeli seus ataques até que seu corpo por fim também morreu. E com isso, o pouco de sanidade que tinha se esvaiu."
+04B6|86|"Rabindrinath culpou o povo de Gorlab e jurou destruir a todos nós..." *"Nossos corpos há muito apodreceram, e nossas almas permanecem presas aqui. Se algum de nós morrer aqui, estará perdido para sempre."
+04B6|87|"Dar-me-ás o Cristal dos Sonhos para que possamos enfim encontrar paz?"
+04B6|88|"Edrin julgou-te bondoso... Vejo que ele foi enganado."
+04B6|89|"Sem tua ajuda estamos condenados a um limbo eterno, nem mortos e jamais vivos novamente. Presos para sempre na insanidade."
+04B6|90|"Retorna se reconsiderares... Duvido que possas concluir tua própria missão sem minha ajuda."
+04B6|91|"Trar-me-ás o Cristal dos Sonhos para que possamos enfim encontrar paz? Temo que logo minhas forças falhem, e o povo de Gorlab e eu fiquemos em estado bem pior que a morte."
+04B6|92|"És verdadeiramente tão bravo quanto Edrin te descreveu! Posso dizer-te como derrotar Rabindrinath..."
+04B6|93|"Edrin julgou-te bravo... Vejo que ele foi enganado." *"Sem tua ajuda estamos condenados a um limbo eterno, nem mortos e jamais vivos novamente. Presos para sempre na insanidade."
+04B6|94|"Rabindrinath proclamou-se um deus aqui. Não pode ser morto como matarias um homem comum. Só pode ser subjugado pela aplicação da Verdade, do Amor e da Coragem."
+04B6|95|"Para fazer isso, deves estar armado com três artefatos... o Artefato da Coragem, o Artefato do Amor e o Artefato da Verdade."
+04B6|96|"Traz-me o Cristal dos Sonhos da fortaleza de Rabindrinath e seremos enfim livres!"
+04B7|1|@Maldição, preciso de água!@
+04B7|2|Eu preciso de água!!!
+04B7|3|Água, droga!
+04B7|4|Só uma gota!
+04B8|1|@Podemos falar?@
+04B8|2|@Sim, 
+04B8|4|"O que... aconteceu? Onde... estou? Quem sou eu?"
+04B8|5|"Lembro-me! Sou o Número 7!"
+04B8|6|"Oh, vil traição! O Número 4 me assassinou e tomou a chave!"
+04B8|7|"Não se deve permitir que ele retenha a chave sagrada!!"
+04B8|8|@Detém-no!@
+04BA|1|@Olá!@
+04BA|2|@Intruso!@
+04BA|3|"Estas portas foram seladas pela Serpente da Ordem, e ninguém entrará. Aproximando-te até aqui, mostraste ser meu inimigo."
+04BA|4|"Agora devo matar-te, para que a Serpente não me julgue indigno. Abençoa minha lâmina, mestre!"
+04BA|5|@Eu prevalecerei!@
+04BC|1|@Saudações!@
+04BC|2|@Afasta-te!@
+04BC|3|@Afasta-te!@
+04BC|4|"Não tens permissão para estar aqui. É perigoso aqui. As forças além destas portas não são de compreensão mortal."
+04BC|5|@Segue teu caminho!@
+04BC|6|@Pedi com educação...@
+04BC|7|@Por favor, vai embora.@
+04BC|8|@Rogo-te que vás...@
+04BC|9|@Deves partir!@
+04BC|10|@Perigos espreitam aqui.@
+04BC|11|@Segue em frente!@
+04BD|1|@Olá!@
+04BD|2|@Morre, tolo!@
+04BD|3|@Morre, intruso!@
+04BE|1|@Com licença...@
+04BE|2|@Alto!@
+04BE|3|"Não tens permissão para estar aqui! Eu e os meus somos os únicos seres autorizados a rondar estes túneis. Estamos aqui para manter a Ordem."
+04BE|4|"A menos que possas mostrar-me teu Medalhão da Ordem, terei de matar-te. Tens um?"
+04BE|5|@Mas 
+04BE|6|, não temos tal coisa!@
+04BE|7|"Aha! Então morre, Cria do Caos!"
+04BE|8|@À batalha!@
+04BE|9|"Tu mentes! Agora certamente devo matar-te."
+04BE|10|@Morre, Cria do Caos!@
+04BE|11|"Então morre, Cria do Caos!"
+04C9|1|"Por que me atacas? Teus olhos te enganam tanto assim?" *"Mata antes o vil flagelo que deseja devorar-me! Se não for detido, destruirá a todos nós!" *"Não suporto mais este pesadelo..."
+04C9|2|@Faz parar!@
+04C9|3|@Vai me matar!@
+04C9|4|@Não consegues vê-lo!@
+04C9|5|@É pura maldade!@
+04C9|6|"Iieeeee.... Ajuda-me!" ~"Não consigo escapar..." ~"Vai me pegar e devorar!" *"Não consegues vê-lo? Por favor, ajuda-me!"
+04C9|7|"Estás cego! Não consegues ver a besta imunda?" *"Tem piedade! Rogo-te que mates tal horror! Por favor, deves matá-lo antes que me leve!"
+04CA|1|"Alto! Apenas um verdadeiro seguidor da Ordem pode cruzar este portal. És tal discípulo?"
+04CA|2|Sigo o Caos
+04CA|3|Sigo a Ordem
+04CA|4|"É bom ver-te novamente, estudioso da Ordem."
+04CA|5|"Presumo que tenhas atravessado com os outros."
+04CA|6|adeus
+04CA|7|outros
+04CA|8|porta trancada
+04CA|9|"Oh, és apenas tu. Espero que tenhas aprendido mais sobre os caminhos da Ordem, ou não terás permissão para entrar no grande santuário."
+04CA|10|grande santuário
+04CA|11|Fazer o teste
+04CA|12|"Pode ser, mas devo testar teu conhecimento antes de permitir-te acesso ao grande santuário."
+04CA|13|teste
+04CA|14|"Embora eu duvide que alguém como tu tentasse enganar-me, muitos 'seguidores' ultimamente não parecem ser verdadeiramente devotos à Ordem."
+04CA|15|"Na verdade, creio serem impostores, embora tenham respondido à pergunta que lhes fiz."
+04CA|16|pergunta
+04CA|17|impostores
+04CA|18|"Para assegurar que és um verdadeiro estudante da Ordem, pedir-te-ei que completes um trecho de um dos nossos maiores livros e deves nomear o livro."
+04CA|19|"Apenas um estudante devoto da Ordem saberia a resposta."
+04CA|20|"Qual livro nos diz: ~'Ser sincero e justo em todos os teus tratos dar-te-á mais poder do que jamais tiveste.'"*
+04CA|21|"'Foste forte, tornar-te-ás mais forte. Tua força será exaltada na verdade.'"
+04CA|22|Regras da Disciplina
+04CA|23|Diretrizes da Vida
+04CA|24|Força pela Ética
+04CA|25|Estrutura da Ordem
+04CA|26|Alegria da Ordem
+04CA|27|"Um livro excelente, que pode guiar um discípulo da Ordem a uma nova consciência. Eu recomendaria que o lesses. Então perceberias que a resposta que deste estava incorreta."
+04CA|28|"Shushuro foi de fato um grande homem. Quem dera minha cabeça oca pudesse ser tão iluminada. Mas ao menos percebo que minha citação não era das páginas daquele livro. Talvez devesses retornar à cidade e examinar melhor teus livros."
+04CA|29|"Uma obra-prima! De fato, suas palavras de sabedoria poderiam educar-te muito bem. Então ficarias esclarecido ao saber que o livro que nomeaste não contém tal citação."
+04CA|30|"Talvez precises estudar mais na biblioteca do Hierofante. É um lugar maravilhoso, repleto da sabedoria da Ordem."
+04CA|31|"Curioso, nunca ouvi falar desse livro. Parece-me que estás tentando enganar-me. Por favor, faz um serviço a ambos e retorna à biblioteca para mais estudos."
+04CA|32|"Ah, então és um verdadeiro acólito da Ordem. Permitirei que entres no Grande Santuário."
+04CA|33|@Busca a Ordem.@
+04CA|34|"Ao fim deste corredor fica o grande santuário da Ordem. É lá que o Hierofante realiza a cerimônia para abrir a Muralha de Luzes."
+04CA|35|"Embora eu não devesse falar tal coisa, eles pareciam ser, digamos, pouco inteligentes. Pareciam ter grande dificuldade em responder às mais modestas das minhas indagações."
+04CA|36|"Um do grupo chegou a ameaçar arrancar meus membros se eu não abrisse este portal. Mas foi o grandalhão quem respondeu corretamente a todas as perguntas. Só ele não era um tolo."
+04CA|37|grandalhão
+04CA|38|"Os outros de quem falei antes. Ou não os mencionei? Pensei ter mencionado que os 'discípulos' ultimamente não parecem verdadeiramente devotos."*
+04CA|39|"Na verdade, acreditei que fossem impostores, embora tenham passado no teste que lhes impus."
+04CA|40|"Ele era um homem impressionante, tanto em tamanho quanto em intelecto. Parecia possuir o intelecto combinado que faltava ao resto do grupo."*
+04CA|41|"Respondeu às minhas perguntas com facilidade, embora na verdade eu não me lembre do que lhe perguntei."
+04CA|42|"Sinto muito mesmo, mas só posso operar estas portas. Nada sei sobre quaisquer outras portas neste lugar."
+04CA|43|"Então não passarás."
+04CA|44|@Dever.@
+04CA|45|@Já ouvi o bastante.@
+04CA|46|@Segue sempre a Ordem.@
+04CB|1|Com licença...
+04CC|1|Com licença...
+04CD|1|Poderíamos falar?
+04CD|2|@É ele!@
+04CD|3|@Estou com fome!@
+04CD|4|@Onde está a comida?@
+04CD|5|@Nada além de pó...@
+04CD|6|@Preciso comer...@
+04CD|7|@Deve haver comida!@
+04CD|8|@Tanta fome!@
+04CF|1|meu filho
+04CF|2|dele
+04CF|3|dela
+04CF|4|minha filha
+04CF|5|@Que maravilha!@
+04CF|6|"Estou honrado por ter presenciado tal milagre! Nem eu havia esperado algo tão grandioso.
+04CF|7|"Agora que a Árvore do Equilíbrio prospera nesta clareira sagrada, suas fortes raízes começarão a curar as fissuras em nossa terra.
+04CF|8|"Uma vez que tenhas restaurado o Equilíbrio ao nosso mundo, quem sabe que milagres poderão ocorrer? Já ouvi até dizer que as almas dos mortos serão devolvidas à vida quando o Equilíbrio for restaurado.
+04CF|9|"Só o tempo dirá. Mas agora, 
+04CF|10|, é hora de eu te devolver à tua missão."
+04CF|11|"Com a Árvore do Equilíbrio firmemente enraizada nesta clareira sagrada, tua tarefa de restaurar o Equilíbrio ao mundo será muito mais fácil, 
+04CF|13|"Agora, 
+04CF|14|, é hora de voltares à tua missão."
+04CF|15|@Muito bem, 
+04CF|17|"Encontraste a Semente de Prata! Agora tudo o que resta é plantá-la aqui nesta clareira sagrada.
+04CF|18|"As profecias de Xenka falavam do Herói restaurando a Árvore do Equilíbrio. Mas nem a própria Xenka sabia dizer onde a semente de tal árvore poderia ser encontrada.
+04CF|19|"Quando o Mestre da Floresta entrou pela primeira vez em nosso mundo, pensamos que talvez ele fosse o Herói de Outro Mundo. Mas soubemos que a semente que ele possuía fora deformada por sua passagem pelo Vazio. Ela nunca crescerá..."
+04CF|20|"Até Miggim encontrar o Amuleto do Equilíbrio, não havíamos sequer considerado que os Ofidianos soubessem algo sobre a Árvore do Equilíbrio.
+04CF|21|"Planta-a aqui neste trecho escuro de terra fértil em frente à cachoeira, 
+04CF|22|. Parece grande o bastante para a semente, como se fosse o próprio berço dela. A água aqui a nutrirá bem."
+04CF|23|@Planta-a agora.@
+04CF|24|@Com licença...@
+04CF|25|@Sim, 
+04CF|27|"Os sinos estão anunciando o retorno de Xenka!"
+04CF|28|"Tu és o Herói de Outro Mundo. É por ti que ela retorna. Devemos nos apressar!"
+04CF|29|"Preparai-vos para a vinda de Xenka!"
+04CF|30|"Sou Karnax, um monge de Xenka. Por favor, perdoa nosso encontro anterior, 
+04CF|32|"Nada tenho contra ti, mas temo que a interferência obstinada de Thoxa será a ruína de tudo para o que nos preparamos."
+04CF|33|interferência
+04CF|34|Thoxa
+04CF|35|encontro anterior
+04CF|36|"Retornaste com o pergaminho?"
+04CF|37|"Muito bem! Agora, se eu puder vê-lo, talvez consiga desvendar o segredo para restaurar tua amiga."
+04CF|38|"Eu o tenho agora."
+04CF|39|o segredo
+04CF|40|"Não tens o pergaminho da serpente!"
+04CF|41|"Sem acesso àquele pergaminho não posso ter mais serventia para ti. Não te lembras do que te disse?"
+04CF|42|"Fedabiblio tinha algo a que se referia como o Pergaminho da Serpente. Creio que ele possa conter a informação de que preciso para ajudar a restaurar tua amiga. Traz-mo, e ajudar-te-ei no que puder."
+04CF|43|"O tempo urge, 
+04CF|44|. Ajudar-te-ei no que puder."
+04CF|45|profecias
+04CF|46|Gwenno
+04CF|47|deixar Ilha Monges
+04CF|48|adeus
+04CF|49|"Oh! Um de teus amigos teve um fim prematuro. Não deveria ser assim..."
+04CF|50|"Se estás pronto para ver teu amigo novamente, pede e eu o devolverei a ti."
+04CF|51|ressurreição
+04CF|52|Flagelo do Caos
+04CF|53|"Para que eu não esqueça... Fizemos recentemente uma descoberta que creio que te ajudará, 
+04CF|54|descoberta
+04CF|55|Amuleto Equilíbrio
+04CF|56|"Enquanto procurava mais materiais para a biblioteca, Miggim descobriu um baú antigo nas passagens sob nossa abadia, perto do portão da Serpente.
+04CF|57|"Dentro deste baú havia um estranho amuleto e um pedaço de pergaminho em decomposição. O pergaminho indicava que este é o Amuleto do Equilíbrio. É nosso parecer que este amuleto era destinado a ti, 
+04CF|58|"Devo prevenir-te de que não sabemos que poderes ele possui, pois o pergaminho se desfez antes que Miggim pudesse traduzi-lo por completo.
+04CF|59|"Mas tenho certeza de que está ligado às ruínas da Serpente de alguma maneira. Talvez se o usares perto do portão da Serpente tu atives seu poder."
+04CF|60|"Estamos consultando todas as nossas referências em busca de mais informações sobre teu Amuleto, 
+04CF|61|. Mas, até o momento, nada descobrimos além do que já te contei...
+04CF|62|"Ele era usado nos portões da Serpente, mas não sabemos o que faz."
+04CF|63|"Se perdeste o Amuleto, 
+04CF|64|, não sei como te ajudar. Até onde qualquer um de nós sabe, havia apenas um... Aquele que te dei.
+04CF|65|"Sinto muito. Terás de procurá-lo por conta própria. Temo não poder te ajudar nisto."
+04CF|66|"Quando vim tentar dissuadir Thoxa de te ajudar diretamente, não foi um ataque contra ti."
+04CF|67|"As profecias declaram que aqueles que buscam ser teus amigos trarão a ruína da tua missão. Não é para isso que dedicamos nossas vidas."
+04CF|68|dedicamos
+04CF|69|dissuadir
+04CF|70|"Procurei convencê-la a abandonar sua tolice por meio de argumentos racionais. Infelizmente, tornou-se um teste de magias."
+04CF|71|"Como podes ver, Thoxa e eu somos ambos hábeis o bastante para que ambos ainda vivamos."
+04CF|72|hábeis
+04CF|73|magias
+04CF|74|"Ao contrário dos Magos ignorantes de Moonshade, nossos poderes não vêm de reagentes mofados."
+04CF|75|"O poder de um monge de Xenka vem de uma conexão com o Vazio ilimitado que cerca o universo."
+04CF|76|Vazio
+04CF|77|Magos
+04CF|78|"Os Magos de Moonshade não passam de meras crianças brincando com artes que não têm paciência para aprender."
+04CF|79|"A verdadeira magia vem após longos anos de meditação e autossacrifício."
+04CF|80|"Considera o Vazio a moldura dentro da qual nosso Cosmos está contido. Ele é a fonte de um poder inimaginável..."
+04CF|81|"Poder do qual podes beber livremente, se forjaste um portal para ele através de longa meditação."
+04CF|82|"Ao contrário dos noviços silenciosos que vês entre nós, Thoxa e eu forjamos portais para o poder do Vazio."
+04CF|83|"Acessando essa corrente, qualquer monge confirmado de Xenka pode superar a própria morte. Mas ainda há algumas coisas que permanecem além do poder de um só monge e requerem o esforço conjunto de todos nós."
+04CF|84|algumas coisas
+04CF|85|"A manipulação do tempo e do espaço requer mais poder do que um só monge pode canalizar."
+04CF|86|"Portanto o teleporte e a ressurreição exigem que todos os monges unam seu poder."
+04CF|87|"A Xenka foram concedidas visões do fim do nosso mundo."
+04CF|88|"Contudo, ela mal sabia ler e escrever, e precisava de outros para servirem de escribas para suas visões intricadas."
+04CF|89|Xenka
+04CF|90|fim do mundo
+04CF|91|"Xenka previu que as pessoas se afastariam de sua bondade básica até que a própria terra se erguesse em revolta contra seus caminhos pervertidos."
+04CF|92|@Más notícias, de fato.@
+04CF|93|"Mesmo agora as tempestades açoitam a terra. Logo os terremotos liberarão o fogo que engolirá o mundo."
+04CF|94|terremotos
+04CF|95|tempestades
+04CF|96|"As tempestades foram o que te trouxe até aqui, 
+04CF|97|"Acaso o relâmpago natural faz algo além de matar? Acaso o relâmpago comum transporta um objeto a milhares de léguas de onde outrora esteve?"
+04CF|98|"E as tempestades estão ficando mais frequentes e ferozes a cada dia que passa."
+04CF|99|"A terra é uma entidade viva, 
+04CF|100|"Não tenhas dúvida de que ela convulsionará conforme a morte se aproxima, tal como um homem."
+04CF|101|"E onde estaremos nós, mortais insignificantes, quando a terra que nos nutre der seu último e explosivo suspiro?"
+04CF|102|"Xenka era uma esposa de fazendeiro ranzinza que via suas visões como um meio de fazer os outros trabalharem para ela."
+04CF|103|"Ainda assim, apesar de suas falhas humanas, suas visões são verdadeiras... Tu estás aqui, mesmo que ela não esteja."
+04CF|104|ela não esteja
+04CF|105|"Xenka desapareceu há bastante tempo. Muitos pensam que ela retornará para entregar a chave final para salvar nosso mundo condenado."
+04CF|106|"Eu acho que suas visões a deixaram e ela se esgueirou quietamente para morrer na obscuridade."
+04CF|107|"Os que vivem nesta abadia acreditam que as profecias de Xenka guardam a chave para desviar o fim flamejante que aguarda o mundo."
+04CF|108|"Nosso número diminuiu com o tempo, pois até os monges de Xenka morrem de velhice. E poucos jovens estão dispostos a servir a uma profecia tão niilista."
+04CF|109|a chave
+04CF|110|"Não sei se as visões de Xenka eram cheias de imagens diversas ou se ela as formulava em tais termos por pura rabugice."
+04CF|111|"Seja como for, suas profecias rodeiam o que precisa ser sabido e pode levar anos para decifrar o significado de uma única visão."
+04CF|112|"Thoxa é uma jovem muito brilhante, que gostaria de sentir que salvou o mundo sozinha."
+04CF|113|"Vai contra a natureza da juventude dela sentar e esperar que cada evento aconteça. O pior, porém, é que ela arrastou Miggim também para sua imprudência."
+04CF|114|Miggim
+04CF|115|"Miggim é por natureza um jovem calado, pouco dado à impetuosidade. Ele é ideal para ser nosso bibliotecário."
+04CF|116|"Seu maior desejo é ser prestativo, bem como ordeiro. De fato, foi ele quem descobriu a passagem que previa tua vinda."
+04CF|117|bibliotecário
+04CF|118|"Ele tomou o caos da nossa biblioteca e transformou-o numa área imensamente mais organizada."
+04CF|119|"De fato, creio que temos a coleção mais concisa de livros e pergaminhos Ofidianos que ainda existe."
+04CF|120|"É claro, ajuda o fato de termos a Lente de Tradução."
+04CF|121|Lente
+04CF|122|Ofidiano
+04CF|123|"Os Ofidianos são comumente chamados de povo da Serpente por causa das serpentes em relevo encontradas nas ruínas de suas cidades."
+04CF|124|"Eles tinham uma civilização plenamente desenvolvida aqui muito antes de nossos antepassados fugirem do invasor British. Creio que se destruíram numa sangrenta guerra civil."
+04CF|125|guerra civil
+04CF|126|invasor British
+04CF|127|"Nossos registros são incompletos quanto ao tempo da colonização. Para isso, deverias ver Fedabiblio em Moonshade."
+04CF|128|"Deves ter em mente que os relatos deles provavelmente são altamente tendenciosos em favor próprio."
+04CF|129|Fedabiblio
+04CF|130|"Fedabiblio é o mestre arquivista na cidade dos Magos. Ele também é professor, e poderá ajudar-te."
+04CF|131|"Creio que o governo Ofidiano desintegrou-se e sua sociedade dividiu-se em dois grupos opostos."
+04CF|132|"No fim, uma facção aparentemente massacrou a outra. Mas todos os vestígios dos vencedores desaparecem logo após a batalha final ter ocorrido. É um mistério para onde foram."
+04CF|133|"Foi determinado por todos os monges que a hora do Herói de Outro Mundo estava próxima."
+04CF|134|"Também foi decidido que não tomaríamos nenhuma ação direta para influenciar o Herói de forma alguma..."
+04CF|135|"Thoxa ultrapassou seus limites ao dar-te a Ampulheta do Destino."
+04CF|136|Ampulheta
+04CF|137|Herói
+04CF|138|"Todas as referências àquele que pode alterar o curso do destino aludem ao Herói de Outro Mundo."
+04CF|139|"És desta terra, de New Sosaria?"
+04CF|140|"Estás vendo? Quando tomado junto aos outros sinais, aponta para ti como o único que pode salvar nossa terra."
+04CF|141|"Hum. Talvez tenhamos interpretado mal a passagem."
+04CF|142|"Meditarei mais sobre este assunto."
+04CF|143|"O estrago já foi feito. Agora ela é tua para guardar."
+04CF|144|"Ela foi projetada para que pudéssemos avaliar quando certos eventos estavam próximos. Talvez te sirva melhor. Não sei dizer."
+04CF|145|"É o grande dispositivo que fica no centro da biblioteca. Qualquer um que o use consegue decifrar a escrita Ofidiana críptica por um curto período."
+04CF|146|"Compartilho da tua dor pela perda da boa senhora Gwenno. Tenho certeza de que podemos ressuscitá-la, se desejares."
+04CF|147|"Tem sido um grande prazer ter Gwenno aqui, 
+04CF|148|. Ela tem muito conhecimento, e partilha sua sabedoria de bom grado."
+04CF|149|"Tua preocupação com esta jovem mulher é bem justificada, temo."
+04CF|150|"Algo a afetou profundamente, pois não creio que ela pudesse estar tão perturbada de outra forma."
+04CF|151|"Gwenno foi nossa última visitante aqui, 
+04CF|152|. Depois que ela partiu, as tempestades tornaram impossível viajar até nossa ilha. Não pude conversar com ela tanto quanto desejava. Ela passou bastante tempo em nossa biblioteca."
+04CF|153|"Curioso, o Flagelo do Caos é um termo Ofidiano."
+04CF|154|"Tudo fica claro!"
+04CF|155|"Os Ofidianos baseavam todas as suas crenças em seis virtudes. E as consequências de um desequilíbrio dessas virtudes são gravíssimas..."
+04CF|156|"Na verdade, parece que poderiam destruir o mundo!"
+04CF|157|consequências
+04CF|158|seis virtudes
+04CF|159|"As virtudes são: Tolerância, Ética, Entusiasmo, Disciplina, Emoção e Lógica."
+04CF|160|"As antivirtudes -- quando não há equilíbrio -- são: Amoralidade, Libertinagem, Insanidade, Preconceito, Apatia e Crueldade."
+04CF|161|"Desenhar-te-ei um diagrama, para que fique mais claro."
+04CF|162|"Tens em tua posse o diagrama que explicará isso melhor."
+04CF|163|"Por fim o mundo se destruirá... Muito parecido com o que está acontecendo agora."
+04CF|164|"Numa pessoa, como tua amiga Gwenno, a falta de Disciplina produziria Libertinagem... Muito parecido com o comportamento que ela exibe agora."
+04CF|165|"Contudo, parece haver uma cura."
+04CF|166|cura
+04CF|167|"Segundo isto, deves fazer a vítima beber a água do templo dedicado àquela virtude que falta à pessoa."
+04CF|168|"Parece que deves trazer água de um dos templos... Acho que Miggim tem um livro com mapas daqueles templos antigos."
+04CF|169|@Muito obrigado!@
+04CF|170|@Boa sorte!@
+04D0|1|@Ela fez um voto.@
+04D2|1|@Ele é surdo.@
+04D3|1|meu filho
+04D3|2|minha filha
+04D3|3|@Agora não...@
+04D3|4|@Com licença...@
+04D3|5|@Sim, 
+04D3|7|"Está escrito que 'O Herói de Outro Mundo enfrentará o fim como o princípio'! Entraste em nossa terra com teus três companheiros, eles devem estar presentes no momento final para evitar o desastre!"
+04D3|8|@Rezarei por ti!@
+04D3|9|"Não deves cruzar esta porta sem teus três bravos companheiros, Herói de Outro Mundo!"
+04D3|10|"Não importa se outros se aventurarem contigo, mas por este portal os quatro devem passar!"
+04D3|11|"Agirei como um canal para o poder que restaurará teu grupo como deve ser."
+04D3|12|"Encontramo-nos novamente. Teu destino aproxima-se depressa... Como posso servir-te?"
+04D3|13|"Oh! Um de teus amigos teve um fim prematuro. Não deveria ser assim... ["Se estás pronto para ver teu amigo novamente, basta pedir e eu o devolverei a ti."
+04D3|14|ressurreição
+04D3|15|"Boas-vindas à Ilha dos Monges, 
+04D3|17|"Podes demorar-te conosco pelo tempo que desejares, mas lembra-te... As Areias do Tempo não esperam por ninguém, nem mesmo por ti."
+04D3|18|"Enquanto estiveres aqui, aprenderás que a vida de um monge é regida pelos sinos. Nem todos os nossos membros podem falar contigo, os noviços estão ligados por um voto de silêncio para melhor contemplarem os mistérios."
+04D3|19|mistérios
+04D3|20|sinos
+04D3|21|Areias do Tempo
+04D3|22|"Vejo... Fizeste grande progresso em tua missão, 
+04D3|23|. Mas antes que possas continuar, deves buscar a sabedoria do último filho do Caos. Só ele guarda a chave para a localização do Hierofante do Caos."
+04D3|24|"Tu o encontraste em seu cativeiro, 
+04D3|25|. Contudo ele permanece prisioneiro fora do tempo. Procura-o no Santuário que é seu lar."
+04D3|26|"Ele permanece prisioneiro fora do tempo, aprisionado no Santuário que é seu lar."
+04D3|27|adeus
+04D3|28|retorno
+04D3|29|"Xenka desapareceu há vários séculos. Ninguém sabe para onde foi."
+04D3|30|"Entretanto, em seus escritos, Xenka prometeu retornar a nós quando o fim estiver próximo. Ela então nos guiará mais uma vez."
+04D3|31|"Dentro da Ampulheta do Destino jazem as Areias do Tempo. A cada grão que cai, outro momento nos apressa para nossa ruína."
+04D3|32|ruína
+04D3|33|"Se falhares em tua missão, nosso mundo acabará... despedaçado pelas tempestades e terremotos que agora o assolam."
+04D3|34|"Se falhares em tua missão, nosso mundo acabará... despedaçado pelos terremotos que logo o assolarão."
+04D3|35|"Eles dobram, embora ninguém os toque. E diz-se que quando todos os sinos dobrarem isso anunciará o retorno de Xenka. Até lá, marcam a ordem da nossa vida diária. Da Capela ao campo, do campo à biblioteca, e assim por diante."
+04D3|36|biblioteca
+04D3|37|campo
+04D3|38|Capela
+04D3|39|"A Capela é onde vamos meditar. É também onde todos os monges se reúnem para realizar ressurreições. O livro das profecias de Xenka repousa sobre o altar para todos verem."
+04D3|40|"Como somos tão isolados do resto da terra, cultivamos nosso próprio alimento. E como a comida diz respeito a todos nós, todos partilhamos as tarefas de cuidar da horta e do pomar."
+04D3|41|horta e pomar
+04D3|42|"És bem-vindo a pegar o que precisares de nossos campos. Partilharemos com alegria a fartura da terra que te esforças para salvar."
+04D3|43|"Ao longo dos anos reunimos muitos livros e pergaminhos que julgamos que nos ajudariam a iluminar o sentido das profecias de Xenka. Só recentemente Miggim assumiu a tarefa de tentar pôr a biblioteca em ordem. É ele quem ajuda os visitantes que vêm até nós em busca de informações."
+04D3|44|informações
+04D3|45|visitantes
+04D3|46|livros e pergaminhos
+04D3|47|"Temo não saber tudo o que possuímos. Estás livre para olhar, é claro. Mas se tiveres perguntas específicas, deves dirigi-las a Miggim."
+04D3|48|"Tais visitantes são raros, pois a viagem até aqui não é fácil. Pelo que me lembro, Gwenno foi nossa última visitante."
+04D3|49|"Tais visitantes são raros, pois a viagem até aqui não é fácil. Pelo que me lembro, nossa última visitante foi a pobre Gwenno."
+04D3|50|"Tais visitantes são raros, pois a viagem até aqui não é fácil. Pelo que me lembro, nossa última visitante foi aquela mulher, Gwenno."
+04D3|51|Gwenno
+04D3|52|"É um prazer tê-la aqui, 
+04D3|53|, agora que seu juízo foi restaurado."
+04D3|54|"Espero conversar com Gwenno sobre seu tempo com o Povo do Gelo. Seria muito instrutivo, tenho certeza."
+04D3|55|"É uma pena vê-la tão desorientada. Espero que encontres logo um meio de restaurá-la ao seu juízo normal."
+04D3|56|"Eu esperava poder conversar com ela sobre seu tempo com o Povo do Gelo. Seria muito instrutivo, tenho certeza."
+04D3|57|"Ela ficou conosco por um curto período. Acho que estava buscando informações sobre o Povo do Gelo do norte. Mas deverias falar com Miggim... Gwenno passou a maior parte do tempo na biblioteca."
+04D3|58|Povo do Gelo
+04D3|59|"Sei muito pouco sobre o Povo do Gelo, 
+04D3|60|. Sei apenas que não são como eu e tu, mas cobertos por um couro espesso -- como o de um urso, só que branco."
+04D3|61|"Eles costumavam vir até nós para tudo, desde artes de cura até previsões do tempo. É claro, isso foi antes de as tempestades começarem."
+04D3|62|"As profecias de Xenka são muito obscuras, 
+04D3|63|. Sem a visão celestial de Xenka, devemos lutar para arrancar o sentido de cada passagem. Alguns dedicam a vida inteira a encontrar o significado de apenas um punhado de passagens."
+04D3|64|@Adeus!@
+04D3|65|@Fortuna!@
+04D3|66|"Devo retornar à Ilha dos Monges."
+04D4|1|meu filho
+04D4|2|minha filha
+04D4|3|"Muito bem, 
+04D4|4|. Levarei Yelinda de volta ao lugar que lhe pertence."
+04D4|5|"Oh, obrigada, bondoso monge!"
+04D4|6|"Quanto a ti, 
+04D4|7|, deves continuar rumo à tua união com os Poderes..."
+04D4|8|@Paz.@
+04D4|9|"Choramos contigo, Herói de Outro Mundo, por esta morte sem sentido da moça outrora conhecida como Cantra."
+04D4|10|"Levaremos seu corpo sem vida à Ilha dos Monges, onde talvez possamos restaurar a vida onde agora reina a morte."
+04D4|11|"Continua tua missão. Não te atormentes por esta moça, pois faremos tudo o que for possível por ela."
+04D4|12|@Agora não...@
+04D4|13|@Com licença...@
+04D4|14|@Sim, 
+04D4|16|"Não passo de um humilde monge. Não posso ser de ajuda alguma para ti, temo."
+04D4|17|Raiz de Mandrágora
+04D4|18|Xenka
+04D4|19|marés de sal
+04D4|20|"Oh! Um de teus amigos teve um fim prematuro. Não deveria ser assim..."
+04D4|21|"Se estás pronto para ver teu amigo novamente, basta pedir e eu o devolverei a ti."
+04D4|22|ressurreição
+04D4|23|adeus
+04D4|24|deveres
+04D4|25|nome
+04D4|26|"Não acredito mais em nomes. Acaso o milho no campo tem um nome? Consegues ouvir o clamor do milho?"
+04D4|28|, este monge é um homem místico mesmo...@
+04D4|29|milho
+04D4|30|crenças
+04D4|31|"Há energias invisíveis que permeiam os mundos. Um monge da Ordem de Xenka busca sintonizar-se com esses vapores etéreos."
+04D4|32|"No meu próprio caso -- sendo eu apenas o menor dentre meus irmãos -- posso extrair do Poder do Vazio para fomentar o crescimento das plantas."
+04D4|33|"Xenka, a Vidente, é a maior de todos nós."
+04D4|34|"Xenka era a maior de todos nós."
+04D4|35|"Foi ela quem dominou as Energias do Vazio, até que por fim já não era deste mundo."
+04D4|36|"Xenka é nosso exemplo -- todos gostaríamos de dominar os Poderes como ela fez."
+04D4|37|"Sou incapaz de falar mais -- sou incapaz de expressar tudo o que Xenka é e foi."
+04D4|38|"E agora ela retornou! A Vidente voltou de além do Vazio."
+04D4|39|"Deverias falar com o Monge Draxta, se desejas perceber o mistério de Xenka."
+04D4|40|"O milho está no centro do reino dos vegetais."
+04D4|41|"O milho é alto e verde, rei das gramíneas, e seu fruto é doce quando assado."
+04D4|42|"Busco encontrar união com o milho. Sou um Filho do Milho."
+04D4|43|@Como eu disse, 
+04D4|45|"A fim de tornar-me um com o solo, foi-me confiada a tarefa de nutrir as colheitas."
+04D4|46|colheitas
+04D4|47|"Nossa colheita é variada. Há bagas ocres na primavera, milho no verão e nozes no outono."
+04D4|48|"Também cultivamos muitas raízes, e fazemos farinha de seus tubérculos."
+04D4|49|"Agora os campos estão morrendo, conforme a praga se espalha pela terra. As tempestades sugam a vida da terra, e as colheitas falham."
+04D4|50|"Mas as colheitas não têm estado saudáveis, não desde que as estranhas tempestades afligiram a ilha."
+04D4|51|"Podes partilhar de quaisquer frutas e vegetais desta ilha, contanto que não te entregues à gula."
+04D4|52|"Não és o primeiro a vir a esta ilha em busca das Mandrágoras, pois a planta é fonte de poderosa magia."
+04D4|53|"Há uma reserva de raízes na minha cabana, se precisares de alguma."
+04D4|54|"Por favor, pega tudo o que precisares, pois as Mandrágoras só crescem nos pântanos, e são extremamente raras em qualquer outro lugar."
+04D4|55|raras
+04D4|56|pântanos
+04D4|57|"As Mandrágoras só são encontradas nos pântanos, e apenas quando as marés de sal estão propícias."
+04D4|58|"Tenho apenas raízes secas no meu estoque -- se desejas raízes frescas, deves ir ao pântano quando as marés estiverem propícias."
+04D4|59|"As marés estão em convergência. Se desejas Raízes de Mandrágora, deves correr aos pântanos."
+04D4|60|"As marés já se foram. Passarão muitos dias antes que as raízes possam ser colhidas novamente."
+04D4|61|"As Raízes de Mandrágora só aparecem quando as marés estão propícias -- caso contrário, jazem sob a lama e não podem ser vistas."
+04D4|62|"Agora não é o momento, mas as marés logo subirão -- exatamente quando, não posso prever."
+04D4|63|"Eu poderia dizer-te quando as marés estiverem propícias, se perguntares mais tarde."
+04D4|64|"Mandrágoras só crescem em certos pântanos, dos quais há um nesta ilha."
+04D4|65|"Devido aos perigos das tempestades mágicas, os navios não vêm mais."
+04D4|66|"Apenas tu, o Forasteiro de Outro Mundo, podes visitar-nos agora."
+04D4|67|"Portanto, ninguém pode levar as Raízes de Mandrágora aos magos de Moonshade."
+04D4|68|"Com certeza haverá uma grave escassez de reagentes naquela cidade em breve."
+04D4|69|@Adeus@
+04D5|1|meu filho
+04D5|2|dele
+04D5|3|minha filha
+04D5|4|dela
+04D5|5|@Não vaciles!@
+04D5|6|@Perdão, Draxta.@
+04D5|7|@O Ritmo é puro!@
+04D5|8|@Caminha no Ritmo.@
+04D5|9|@Podemos parar?@
+04D5|10|@Não é hora...@
+04D5|11|@Com vigor!@
+04D5|12|@Vigor é bom.@
+04D5|13|@Não falhes com Xenka!@
+04D5|14|@Estou fraco...@
+04D5|15|@Xenka está satisfeita!@
+04D5|16|@Salve a Profetisa!@
+04D5|17|@Paz a todos.@
+04D5|18|@Silêncio...@
+04D5|19|@Poderíamos falar?@
+04D5|20|@Sim, 
+04D5|22|"Tremo diante do Herói de Outro Mundo! Tu és exatamente como Xenka disse!"
+04D5|23|Xenka
+04D5|24|Herói Outro Mundo
+04D5|25|nome
+04D5|26|"Boas-vindas novamente, Herói de Outro Mundo! Teu destino trouxe-te de novo ao lugar da sabedoria de Xenka!"
+04D5|27|destino
+04D5|28|Gwenno
+04D5|29|"Oh! Um de teus amigos teve um fim prematuro. Não deveria ser assim... Se estás pronto para ver teu amigo novamente, basta pedir e eu o devolverei a ti."
+04D5|30|ressurreição
+04D5|31|visão
+04D5|32|adeus
+04D5|33|"Meu nome é insignificante, ó grande ser. Sou apenas uma sombra em teu destino e na glória de Xenka."
+04D5|34|@Outro místico...@
+04D5|35|"Mas, se consentires em chamar-me pelo nome, sou Draxta."
+04D5|36|"Xenka viu os destinos de cada homem, mulher e criança! Estão escritos em seu livro abençoado. Não posso contar-te teu destino, pois jurei não interferir, mas podes olhar na sabedoria de Xenka por conta própria, como qualquer um pode."
+04D5|37|não interferir
+04D5|38|livro abençoado
+04D5|39|"Uma obra de sabedoria divina, certamente! É onde Xenka inscreveu todas as suas visões."
+04D5|40|@Tal sabedoria pode ajudar-te na tua missão, Avatar.@
+04D5|41|"Podes encontrar o livro aqui na Capela, sobre o altar."
+04D5|42|"Podes encontrar o livro sobre o altar dentro da Capela."
+04D5|43|Capela
+04D5|44|altar
+04D5|45|"Procura o ankh, o antigo símbolo da vida. É muito justo que as palavras de Xenka repousem diante do símbolo de tudo o que suas palavras divinamente inspiradas hão de salvar!"
+04D5|46|"A Capela é onde meditamos. É a câmara central da abadia. É aqui que nos reunimos para ponderar o mistério das profecias de Xenka."
+04D5|47|"Está escrito que 'Para o Herói de Outro Mundo, os amigos 
+04D5|48| se tornarão inimigos.'"
+04D5|49|"Não buscarei ser teu amigo, pois não desejo provocar o fim do mundo!"
+04D5|50|fim do mundo
+04D5|51|"As visões de Xenka eram do fim do mundo, ó grande ser."
+04D5|52|"Está escrito que 'Se o Herói de Outro Mundo falhar, o mundo estremecerá até a morte.'"
+04D5|53|"Xenka viu que a única esperança para o nosso mundo era que Um Herói de Outro Mundo navegasse um navio em terra firme."
+04D5|54|"Thoxa nos contou que teu navio foi encontrado além da costa. E estavas acompanhado por três excelentes companheiros, como predito."
+04D5|55|três companheiros
+04D5|56|Thoxa
+04D5|57|"Thoxa é outra seguidora da maravilhosa Xenka, embora não se contentasse em sentar e esperar tua chegada. Ela buscou ser tua amiga e levar-te a Ampulheta do Destino. Espero que não seja ela quem se volte contra ti."
+04D5|58|Ampulheta do Destino
+04D5|59|"As areias dentro da ampulheta são a força vital da nossa terra. Cada grão cai mais e mais perto da ruína se falhares em tua missão."
+04D5|60|"Está escrito que -- 'O Herói de Outro Mundo deve ter os Três para que a missão 
+04D5|61| se cumpra.'"
+04D5|62|"Xenka era uma mulher muito sábia, ó grande ser. Visões divinas vieram a ela para alertar-nos do fim do nosso mundo."
+04D5|63|"Foi ela quem previu tua vinda no Lugar das Visões. Embora nunca nos tenha dito que previu deixar-nos..."
+04D5|64|deixar-nos
+04D5|65|Lugar das Visões
+04D5|66|"Este é o Lugar das Visões, Herói. Pisas em solo sagrado."
+04D5|67|"O Lugar das Visões fica na extremidade noroeste dos campos, ó grande ser. Tu o reconhecerás pelos bancos postos diante da grande muralha."
+04D5|68|"Recordo a última noite em que vimos Xenka... Eu estive lá para suas últimas três visões. Gostarias que eu te mostrasse uma visão?"
+04D5|69|"Vai até o Lugar das Visões, e lá me encontrarei contigo."
+04D5|70|"Como desejares. Mas lembra-te de que as visões podem ser-te de auxílio."
+04D5|71|visões
+04D5|72|"Na primeira visão Xenka disse: 'O Herói de Outro Mundo deve triunfar -- até nos sonhos 
+04D5|73|.' Posso dizer que terás sucesso. A própria voz do universo canta enquanto caminhas por ele."
+04D5|74|"Após a segunda visão Xenka disse: 'O Herói de Outro Mundo deve deixar o preconceito 
+04D5|75| de lado e seguir os da Irmandade rumo à Verdade da Beleza.'
+04D5|76|"Depois da terceira visão Xenka disse: 'O Herói de Outro Mundo precisará de um ladrão e de um fanfarrão por aliado 
+04D5|77|.' Devo admitir que acho isso difícil de acreditar."
+04D5|78|"Foi um golpe terrível, ó grande ser, quando não conseguimos encontrá-la em lugar algum onde procuramos."
+04D5|79|"Mas creio que algum grande evento, alguma grande crise trará à tona a profetisa e sua sabedoria psíquica para salvar este mundo cambaleante."
+04D5|80|cambaleante
+04D5|81|"Já sobreviveste às estranhas tempestades que açoitam nossa terra. Não concordarias que estamos cambaleando sob seus golpes ferozes?"
+04D5|82|"Tua amiga Gwenno não parece bem, ó grande ser."
+04D5|83|@Logo ela para falar...@
+04D5|84|"Karnax poderia adivinhar o que a aflige, com certeza."
+04D5|85|Karnax
+04D5|86|"Karnax é um sujeito orgulhoso, ó grande ser. Mas não tão orgulhoso que interferisse em tua missão. Ele sabe muito da história da terra. Será de grande ajuda para ti, se perguntares. Mas apenas se perguntares."
+04D5|87|história
+04D5|88|orgulhoso
+04D5|89|"A capacidade de adivinhação de Karnax só perde para a da própria Xenka. Ele pode ser um pouco mordaz se não sentir que está recebendo o devido respeito."
+04D5|90|"Karnax fez um estudo exaustivo da história do povo da Serpente. Ele pode contar-te quase tudo sobre eles."
+04D5|91|povo da Serpente
+04D5|92|"O povo da Serpente habitou esta terra muito antes de nossos antepassados se estabelecerem aqui. Não sei o que lhes aconteceu, mas Karnax talvez saiba."
+04D5|93|"Silêncio, por favor! Agora ouviremos a canção do Vazio, que sussurra sobre eventos tanto do passado quanto do presente..."
+04D5|94|@Contempla a visão!@
+04D5|95|"Aproximemo-nos da grande muralha..."
+04D5|96|@Até a muralha...@
+04D5|97|@Passa bem!@
+04D5|98|@Bênçãos de Xenka!@
+04D6|1|@Ele não pode falar.@
+04D7|1|Mais honrado ser...
+04D7|2|@O quê?@
+04D7|3|"Encontramo-nos novamente, 
+04D7|4|. Como posso ajudar-te?"
+04D7|5|"Que dobrem os sinos... pois Xenka retornou!!!"
+04D7|6|"Então, 
+04D7|7|, és tu quem me causou toda esta dor de cabeça..."
+04D7|8|"E vós, meus monges cabeça-dura! É assim que servis às minhas visões?! Não conseguis sequer anotar as palavras direito!"
+04D7|9|"Eu sabia que precisarias de mim para desembaraçar a confusão que estes monges fizeram com minhas profecias."
+04D7|10|desembaraçar
+04D7|11|dor de cabeça
+04D7|12|retornou
+04D7|13|instruções
+04D7|14|jornada
+04D7|15|Cajado da Serpente
+04D7|16|sacrifício
+04D7|17|"Não resta mais tempo! Vai para a Ilha do Amanhecer!"
+04D7|18|@Depressa!@
+04D7|19|tarefa final
+04D7|20|"Oh! Um de teus amigos teve um fim prematuro. Não deveria ser assim..."
+04D7|21|"Se estás pronto para ver teu amigo novamente, basta pedir e eu o devolverei a ti."
+04D7|22|ressurreição
+04D7|23|adeus
+04D7|24|"Eu sabia que se não prometesse voltar, estes monges preguiçosos se afastariam da tarefa que lhes dei."
+04D7|25|"Do jeito que está, quase trouxeram desastre sobre todos nós... inclusive sobre ti, Herói de Outro Mundo."
+04D7|26|Herói
+04D7|27|desastre
+04D7|28|tarefa
+04D7|29|"Eles deviam vigiar tua chegada, ó poderoso Herói, e preparar o povo para o perigo que se aproximava."
+04D7|30|perigo
+04D7|31|"Acho que tempestades mágicas e terremotos se qualificam como perigo suficiente, mas afinal não sou uma Heroína."
+04D7|32|"Atolando irremediavelmente minhas visões no brejo da linguagem empolada, eles te atrasaram até ficar quase tarde demais."
+04D7|33|tarde demais
+04D7|34|atolando visões
+04D7|35|"Sou uma mulher franca e de fala simples, nobre Herói. Simples demais para os que queriam sentir que seguiam as palavras de algum santo sábio."
+04D7|36|"Assim minhas visões tornaram-se enigmas crípticos e poesia ruim, como a de algum menestrel meio bobo. E pior ainda, esqueceram o verdadeiro sentido por trás de suas palavras floreadas!"
+04D7|37|"O mundo é uma coisa pesada, Herói. Depois que junta força bastante para tentar sacudir da pele os que o adoecem, achas que voltar atrás será fácil?"
+04D7|38|"Melhor tentar ficar sob um rochedo que cai e ordenar-lhe que pare."
+04D7|39|"Teus companheiros queridos ao teu coração não te chamam de Avatar?"
+04D7|40|"Não és de uma terra estranha que chamas de Terra?"
+04D7|41|"Acho então que fazes jus ao título de Herói de Outro Mundo."
+04D7|42|Terra
+04D7|43|"Nunca vi essa terra maravilhosa. Apenas senti sua presença na borda do Vazio."
+04D7|44|"Mas senti grandes marés de poder sendo direcionadas para ela."
+04D7|45|poder
+04D7|46|Vazio
+04D7|47|"Não consigo explicar como foi que cheguei lá, ou sequer que não é vazio..."
+04D7|48|"Não conseguirias compreender. Pois ele abrange mundos incontáveis e extrai poder das forças vitais de cada um. É... assombroso!"
+04D7|49|"Não tenho nome para o que era aquele poder. Não sei se a intenção era hostil ou boa."
+04D7|50|"Apenas senti o poder mover-se, como um nadador sente as correntes dentro de um riacho."
+04D7|51|"Eu era esposa, e mãe, Herói. Não pedi para me tornar profetisa."
+04D7|52|"Meu pobre marido levou-me diante dos grandes Magos de Moonshade quando estas visões me sobrevieram. E aqueles sábios me dispensaram dizendo: 'Ela é louca.'"
+04D7|53|"Meu marido, meus filhos... até os filhos dos meus filhos há muito viraram pó. Enquanto eu permaneço viva, escravizada a visões que nunca pedi!"
+04D7|54|visões
+04D7|55|Magos de Moonshade
+04D7|56|"Manipuladores arrogantes! Nem uma única vez tentaram averiguar se minhas visões eram verdadeiras!"
+04D7|57|"Nem uma única vez se ofereceram para tentar curar minha suposta loucura, pois éramos pobres demais para pagar seus honorários."
+04D7|58|"É de admirar que não tenham suportado viver sob o governo de um homem honesto?!"
+04D7|59|homem honesto
+04D7|60|"Certamente sabes de quem falo... Pois é o governante que te enviou ao encontro do teu destino aqui."
+04D7|61|"Teu Lord British exigiu honestidade dos patifes que se chamam de Magos. E quando isso lhes caiu mal no estômago, fugiram para onde pudessem trapacear o povo em paz!"
+04D7|62|"No começo eram apenas pesadelos... Até que temi fechar os olhos. E então a morte e a destruição que eu via seguiram cada passo meu enquanto desperta."
+04D7|63|"O povo da minha aldeia mandou meu marido expulsar-me, pois temiam que minha loucura se espalhasse. Então vim para esta ilha para ficar livre dos sussurros e olhares."
+04D7|64|"Posso ver que não tens certeza de como prosseguir, grande Herói... É por isso que estou aqui."
+04D7|65|"Retorna aqui se não tiveres certeza de como proceder. Eu te guiarei de alguma pequena maneira."
+04D7|66|"Toma este Dente da Serpente... Deves buscar os Mortos na Ilha das Criptas."
+04D7|67|"Usa o dente que te dei! Busca os Mortos na Ilha das Criptas."
+04D7|68|"Bom, tens o dente que te levará à Ilha do Amanhecer!"
+04D7|69|"Deves viajar às terras geladas e falar com aqueles considerados selvagens. Eles detêm os meios para avançar tua missão com o Dente da Serpente que te falta."
+04D7|70|"Sem os devidos armamentos, não podes buscar a sabedoria dos mortos. Procura o Cajado da Serpente nas entranhas da Fornalha."
+04D7|71|"Compartilho tua tristeza pela perda de teu amigo, 
+04D7|72|. Consola-te sabendo que suas cinzas serão o cimento que unirá novamente os pedaços fendidos da nossa terra."
+04D7|73|"Mas devemos nos apressar... Restam apenas alguns grãos por cair. O tempo foge. Leva as cinzas do teu amigo contigo, 
+04D7|74|, pois os Três devem estar contigo no Santuário do Caos nas profundezas do coração de Esmaga-Crânios."
+04D7|75|"Não te demores demais nas despedidas a teus amigos, Herói. Nossa terra tem pouco tempo restante para sentimentalismos."
+04D7|76|"Como eu temia, o desequilíbrio tornou-se poderoso demais..."
+04D7|77|"Apenas o sacrifício final de alguém que esteja em equilíbrio pode ajudar-te agora. Para isso, apenas teus três companheiros, a senhora Gwenno e tu mesmo se qualificam."
+04D7|78|"Deveis tirar a sorte nas palhas para ver a quem o crematório de Monitor aguarda."
+04D7|79|"Sinto muito, Herói. Tiraste a palha mais curta. Consola-te sabendo que tuas cinzas fecharão as feridas da terra. Vai depressa, pois a Ampulheta está quase vazia."
+04D7|80|"Tua hora chegou, 
+04D7|82|"Teu destino e nossa sorte serão encontrados na ilha conhecida como Ilha do Amanhecer. Toma esta Espada da Serpente como meu auxílio final a ti... Nada mais posso fazer."
+04D7|83|"Vai depressa! O fim está próximo!"
+04D7|84|@Adeus!@
+04D7|85|@Cumpre teu destino!@
+04D9|1|@Eu te imploro...@
+04D9|2|@Guia-me ao meu pesadelo.@
+04DA|1|"Estás louco? Por que me atacas? Este é o meu sonho!" *"Se eu tivesse uma espada de duas mãos, faria picadinho de ti!" *"Preciso acordar..."
+04DA|2|@Salve, menestrel!@
+04DA|3|@Saudações, 
+04DA|5|"Eu me perguntava quando te encontraria aqui, Avatar." ~"Imagino que gostarias de algumas respostas, sem dúvida." *"Ou talvez eu possa cantar-te uma canção para aliviar teu caminho."
+04DA|6|"Boas-vindas, companheiro sonhador!" ~"Sou Byrin, um menestrel de ofício." *"Pareces perplexo. Aposto que gostarias de algumas respostas." ~"Ou talvez eu possa cantar-te uma canção para aliviar teu caminho."
+04DA|7|adeus
+04DA|8|canção
+04DA|9|respostas
+04DA|10|"Podes descobrir que as respostas apenas geram mais perguntas." ~"Mas farei o melhor para te ajudar." *"Primeiro deves saber que caminhas na terra dos sonhadores." ~"Há apenas duas maneiras de entrar ou sair daqui."
+04DA|11|duas maneiras
+04DA|12|"A primeira maneira de entrar neste reino é do conforto da tua cama..." ~"Em teu sono noturno." *"A segunda maneira de entrar aqui é bem mais perigosa..." ~"Caindo presa dos encantamentos no Pântano de Gorlab."
+04DA|13|Pântano de Gorlab
+04DA|14|"Há muito tempo -- antes mesmo de o povo da serpente fazer desta terra seu lar -- um feiticeiro chamado Rabindrinath jurou destruir a pacífica cidade de Gorlab." ~"Mas a curandeira da cidade, Siranush, opôs-se a ele e o feitiço maligno deu errado." *"Os habitantes da cidade não foram destruídos, mas sim aprisionados no reino dos sonhos..." ~"Junto com o feiticeiro louco..." ~"E qualquer um que ouse adentrar os arredores de Gorlab."
+04DA|15|Siranush
+04DA|16|Rabindrinath
+04DA|17|"Rabindrinath lutou poderosamente contra Siranush ao longo da extensão do tempo." ~"Cada um de seus ataques foi repelido..." ~"Muito a contragosto dele."
+04DA|18|contragosto
+04DA|19|"Rabindrinath descarrega sua fúria perturbando os pensamentos daqueles que se aventuram aqui em seus sonhos."
+04DA|20|"Siranush é uma mulher de vontade forte que repeliu todos os ataques de Rabindrinath contra seu povo." ~"Ela não é feiticeira, e temo que sua força um dia lhe falhe." *"Se Siranush fosse vencida, tenho certeza de que Rabindrinath voltaria seu intento maligno contra os sonhadores errantes." ~"Sem a orientação de Siranush, aqueles que entram aqui talvez nunca mais partissem."
+04DA|21|partir
+04DA|22|"Como disse antes, há duas maneiras de entrar na terra dos sonhadores." ~"Se vieste para cá do conforto da tua cama, podes simplesmente despertar e retornarás à terra dos homens acordados." *"Mas, se vieste para cá pelos encantamentos no Pântano, deves morrer aqui para retornar ao teu corpo."
+04DA|23|morrer
+04DA|24|"Por morrer, não quero dizer que devás cessar de viver." ~"Quero dizer que tua vida percebida aqui deve findar..." *"Tua morte aqui te devolve ao teu corpo." ~"Enquanto Siranush prevalecer e teu corpo viver, podes retornar ao mundo dos homens acordados." *"Mas se Siranush cair, ou teu corpo morrer..." ~"permanecerás preso aqui por todo o sempre."
+04DA|25|"Conheço muitas canções..." ~"Desejas ouvir uma que já cantei?" ~"Ou desejas ouvir uma canção nova?"
+04DA|26|canção nova
+04DA|27|canção antiga
+04DA|28|"Sinto muito... ~Já ouviste todas as minhas canções."
+04DA|29|contos
+04DA|30|"Para os de espírito aventureiro, posso contar-te sobre os selvagens do norte."
+04DA|31|"Para os que desejam ouvir sobre uma civilização perdida, posso contar-te sobre o povo que deixou as ruínas neste continente."
+04DA|32|"Para os que gostariam de ouvir um conto de bravura amarga, posso contar-te sobre o rei perdido."
+04DA|33|rei perdido
+04DA|34|cultura perdida
+04DA|35|selvagens do norte
+04DA|36|"Assim que deixas as terras quentes do Homem, entras no reino dos selvagens do norte." ~"Essas criaturas têm rostos que lembram muito o de um homem normal, mas são cobertas da cabeça aos pés por um pelo felpudo."
+04DA|37|"Alguns dizem que essas criaturas são alguma tribo perdida do Homem que se adaptou ao frio." ~"Outros ainda afirmam que os selvagens são uma raça criada por magos que guarda algum grande segredo místico."
+04DA|38|"Ninguém sabe dizer se são inteligentes." ~"Não constroem estruturas nem falam língua reconhecível."
+04DA|39|"Há também uma canção sobre os selvagens do norte. ~Gostarias de ouvi-la?"
+04DA|40|"Tudo bem, então..."
+04DA|41|"Talvez noutra ocasião, então."
+04DA|42|"Há muito tempo, antes que qualquer das cidades que conheces hoje fosse erguida, havia uma raça de Homens que cultuava três grandes serpentes elementais." ~"Alguns seguiam uma de fogo. Outros seguiam uma de gelo. E outros ainda seguiam uma de terra."
+04DA|43|"Como apenas a serpente da terra podia suportar tanto o fogo quanto o gelo das outras serpentes, ela possuía o maior poder." ~"As serpentes de fogo e gelo opunham-se violentamente uma à outra, mas eram contidas pela serpente da terra."
+04DA|44|"Então a serpente da terra perdeu poder. As serpentes de fogo e gelo guerrearam pela supremacia." ~"Quando a batalha terminou, não importava qual serpente havia vencido..." ~"pois a terra foi destruída e todos os adoradores jaziam mortos."
+04DA|45|"Ao norte daqui erguem-se dois castelos, aparentemente vazios pelas devastações do tempo." ~"Mas nenhum está verdadeiramente vazio, pois ambos guardam os fantasmas da confiança traída."
+04DA|46|"Num majestoso castelo uma dama espera por seu amante infiel que jurou amor e jamais retornou." ~"No outro, um pai e governante, enlouquecido pela perda da filha e do antigo amigo, levou seu povo além das agruras do tempo."
+04DA|47|"Todas as almas presas aguardam o retorno daquele cuja deserção mudou para sempre a terra que jurara proteger." ~"Todos aguardam o retorno do rei perdido... e vingança!"
+04DA|48|"Há uma canção sobre a dama." ~"Gostarias de ouvi-la?"
+04DA|49|"É uma balada triste, de fato..."
+04DA|50|"Outra hora, então."
+04DA|51|"Há uma canção sobre o outro castelo, também." ~"Gostarias de ouvi-la?"
+04DA|52|"Preparai-vos..."
+04DA|53|melodias
+04DA|54|"Para ti, brava dama, eu cantaria de sonhos, ou talvez de tragédia." ~"É claro, embora eu cante para entreter os outros, espero algum pequeno sinal de apreço..." ~"se possível. Cantar dá muita sede."
+04DA|55|tragédia
+04DA|56|sonhos
+04DA|57|"Para ti, nobre senhor, eu cantaria uma balada de partir o coração, ou talvez lendas há muito perdidas." ~"É claro, embora eu cante para entreter os outros, espero algum pequeno sinal de apreço..." ~"se possível. Cantar dá muita sede."
+04DA|58|lendas
+04DA|59|balada
+04DA|60|"Sinto que gostas de aventura." ~"Para ti eu cantaria de seres estranhos e lugares estranhos." ~"É claro, embora eu cante para entreter os outros, espero algum pequeno sinal de apreço..." ~"se possível. Cantar dá muita sede."
+04DA|61|lugares estranhos
+04DA|62|seres estranhos
+04DA|63|"Creio que já ouviste essa." ~"Gostarias de ouvi-la de novo?"
+04DA|64|"Com prazer..."
+04DA|65|"Talvez eu pudesse achar outra canção para ti..."
+04DA|66|"Espero que gostes..."
+04DA|67|"Parece-me lembrar de ter cantado esta para ti antes..." ~"Gostarias de ouvi-la de novo?"
+04DA|68|"Mais uma vez, então..."
+04DA|69|"Relaxa e fica à vontade..."
+04DA|70|"Tenho certeza de que já ouviste antes..." ~"Gostarias de ouvi-la de novo?"
+04DA|71|"Como desejares..."
+04DA|72|"Espero lembrar-me dela..."
+04DA|73|"Temo que já conheças esta..." ~"Gostarias de ouvi-la de novo?"
+04DA|74|"Podes cantar junto se desejares..."
+04DA|75|"Acho que estou no tom certo..."
+04DA|76|"Já fiz esta para ti antes..." ~"Gostarias de ouvi-la de novo?"
+04DA|77|"Muito bem..."
+04DA|78|"Vais gostar do andamento desta..."
+04DA|79|"Conheces esta..." ~"Gostarias de ouvi-la de novo?"
+04DA|80|"Alegra-me que gostes dela..."
+04DA|81|"Escuta com atenção..."
+04DA|82|@Adeus, menestrel!@
+04DA|83|@Que teu caminho seja suave!@
+04DB|1|"Não interfiras comigo, Avatar!" ~"Sou o Lorde Mago agora...
+04DB|2|"Sabes que Filbercio é mais baixo que um porco..." ~"Ele merece ser torturado por todo o mal que fez."
+04DB|3|"Ajuda-me, por favor! Eu te imploro..." *"Não consigo sobreviver a muito mais disso..." *"Uunnggghhh!"
+04DB|4|"Não te intrometas naquilo que não compreendes, herói!" ~"Sou o Lorde Mago, e este homem é maligno."
+04DB|5|"Ele destruiu a vida de muitos." ~"Ele merece ser torturado por todo o mal que fez."
+04DB|6|"Ajuda-me, por favor! Eu te imploro... É ele quem é maligno, não eu." *"Não consigo sobreviver a muito mais desta tortura..."
+04DB|7|Ha, ha, ha, ha, ha!
+04DB|8|@Ha, ha, ha!@
+04DB|9|@Tem piedade!@
+04DE|1|@Estou salvo!@

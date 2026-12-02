@@ -84,66 +84,66 @@
 0x549:
 0x54A:
 #SI intro
-0x54B:Lord British's Castle
-0x54C:Dick British's Castle
-0x54D:Eighteen months after the destruction
-0x54E:of the Black Gate and the
-0x54F:dismantling of The Fellowship
-0x550:My liege
-0x551:Yo, homes
-0x552:All we found among Batlin's
-0x553:belongings was this enchanted scroll...
-0x554:and a map showing the way to
-0x555:a place called the Serpent Isle.
-0x556:Indeed.
-0x557:Put it on the table.
-0x558:Iree. Slap it down there!
-0x559:Stand Back!
-0x55A:Jump Back!
-0x55B:Batlin! In the event that the
-0x55C:Avatar destroys the Black Gate
-0x55D:you shall follow the unwitting
-0x55E:human Gwenno to the Serpent Isle
-0x55F:There I shall outline my plan
-0x560:to destroy Britannia!
-0x561:Batlin! Know that my face is most
-0x562:muppet like!
-0x563:You must go to the Serpent Isle
-0x564:to learn the secret of Acne Medication
-0x565:Soon I and my horde of muppets will
-0x566:destroy Britannia!
-0x567:'Tis my worst fear!
-0x568:I must send the Avatar through
-0x569:the pillars to the Serpent Isle!
+0x54B:Castelo de Lord British
+0x54C:Castelo de Dick British
+0x54D:Dezoito meses depois da destruição
+0x54E:do Portal Negro e do
+0x54F:desmantelamento da Irmandade
+0x550:Meu senhor
+0x551:E aí, mano
+0x552:Entre os pertences de Batlin
+0x553:só achamos este pergaminho mágico...
+0x554:e um mapa mostrando o caminho para
+0x555:um lugar chamado Serpent Isle.
+0x556:De fato.
+0x557:Põe sobre a mesa.
+0x558:Beleza. Joga aí!
+0x559:Afastai-vos!
+0x55A:Pula pra trás!
+0x55B:Batlin! Caso o
+0x55C:Avatar destrua o Portal Negro,
+0x55D:seguirás a ingênua
+0x55E:humana Gwenno até a Serpent Isle.
+0x55F:Lá revelarei meu plano
+0x560:para destruir Britannia!
+0x561:Batlin! Sabe que meu rosto
+0x562:parece muito com um muppet!
+0x563:Precisas ir à Serpent Isle
+0x564:descobrir o remédio para espinhas
+0x565:Logo eu e minha horda de muppets
+0x566:destruiremos Britannia!
+0x567:É o meu pior temor!
+0x568:Preciso mandar o Avatar pelos
+0x569:pilares até a Serpent Isle!
 #SI end
-0x56A:There, we are done.
-0x56B:Balance is restored
-0x56C:Serpent Isle, Britannia, your Earth,
-0x56D:the entire universe, all are saved.
-0x56E:Worry not about your friend Dupre.
-0x56F:He is one with us, and content.
-0x570:Goodbye, Avatar.
-0x571:We thank you.
-0x572:Well well well, Avatar. You
-0x573:have managed to thwart me once again.
-0x574:By restoring balance where
-0x575:once chaos reigned, you have
-0x576:saved your accursed world.
-0x577:But now here you are, poised
-0x578:at the edge of Eternity.
-0x579:Where would you go?
-0x57A:Back to Britannia?
-0x57B:To Earth?
-0x57C:Perhaps you would join me in
-0x57D:another world alltogether?
-0x57E:We do have a score to settle!
-0x57F:You have restored balance to
-0x580:the Serpent Isle in
-0x581: & |only |exactly | year| years| month| months| day| days| hour| hours|negative time!
-0x582:Unfortunately the Guardian has kidnapped you!
-0x583:Please write Lord British,
-0x584:@RichardGarriott on Twitter,
-0x585:telling him of your fate!
+0x56A:Pronto, terminamos.
+0x56B:O equilíbrio foi restaurado.
+0x56C:Serpent Isle, Britannia, tua Terra,
+0x56D:o universo inteiro, tudo está salvo.
+0x56E:Não te preocupes com Dupre.
+0x56F:Ele é um conosco, e está contente.
+0x570:Adeus, Avatar.
+0x571:Nós te agradecemos.
+0x572:Ora, ora, ora, Avatar. Conseguiste
+0x573:me frustrar mais uma vez.
+0x574:Ao restaurar o equilíbrio onde
+0x575:antes reinava o caos,
+0x576:salvaste teu mundo maldito.
+0x577:Mas agora aqui estás, parado
+0x578:à beira da Eternidade.
+0x579:Para onde irias?
+0x57A:De volta a Britannia?
+0x57B:Para a Terra?
+0x57C:Talvez te juntes a mim
+0x57D:em um mundo completamente diferente?
+0x57E:Temos contas a acertar!
+0x57F:Restauraste o equilíbrio da
+0x580:Serpent Isle em
+0x581: e |apenas |exatamente | ano| anos| mês| meses| dia| dias| hora| horas|tempo negativo!
+0x582:Infelizmente, o Guardião te sequestrou!
+0x583:Por favor, escreve a Lord British,
+0x584:@RichardGarriott no Twitter,
+0x585:contando a ele sobre o teu destino!
 0x586:
 0x587:
 #mixer gump popup error message
