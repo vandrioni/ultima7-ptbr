@@ -445,7 +445,7 @@
 04DD|9|"Olá. Tens certeza de que não queres mesmo falar com Roberto?"
 04DD|10|"Tudo bem, docinho. O que quer que faça teu sangue ferver... 
 04DD|11|"Então é melhor falares com Roberto! Ele provavelmente faz mais o teu tipo."*
-04DD|12|Quem és tu?"
+04DD|12|"Quem és tu?"
 04DD|13|"Bem, estou muito feliz em te conhecer, 
 04DD|14|."
 04DD|15|"Olá, 

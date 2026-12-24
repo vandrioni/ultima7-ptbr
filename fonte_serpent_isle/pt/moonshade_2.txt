@@ -163,9 +163,9 @@
 041C|78|"Nisto sou única, pois nenhum dos outros autômatos afirma sentir emoções como eu sinto. Mas não sei por que eu seria diferente."
 041C|79|"A maioria dos Magos não deseja ser perturbada pela presença de outros seres vivos. Por isso procuram Torrissio para que lhes forneça servos e guardas de metal pouco exigentes."
 041C|80|"Contudo, a magia não se originou com Torrissio --"
-041C|81|ele é meramente o mais recente mestre dos feitiços antigos que encontrou em certas ruínas soterradas. Diz-se que autômatos serviam aqueles que habitavam esta terra antigamente."
+041C|81|"ele é meramente o mais recente mestre dos feitiços antigos que encontrou em certas ruínas soterradas. Diz-se que autômatos serviam aqueles que habitavam esta terra antigamente."
 041C|82|"Mesmo com toda a sua magia, Torrissio não consegue construir novos autômatos --"
-041C|83|ele pode apenas reanimar os autômatos quebrados que são descobertos nas ruínas."
+041C|83|"ele pode apenas reanimar os autômatos quebrados que são descobertos nas ruínas."
 041C|84|"Que servos melhores se poderia ter? Autômatos podem existir por séculos sem nenhuma manutenção."
 041C|85|"Nada pedem. Nada esperam. Cumprem a tarefa que lhes foi designada até que sua magia enfim falhe, e então simplesmente param."
 041C|86|"Ó, 

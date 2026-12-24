@@ -129,7 +129,7 @@
 061A|9|"Deves cuidar dos teus modos, senão -- com Guia ou sem Guia -- não te ajudarei!"
 061A|10|Guia
 061A|11|"Não me admira que nunca tenhas ouvido falar do Guia antes. Mal serves para ser o peão da profecia. Por que encher tua mente com outras opções...
-061A|12|Ah, deixa para lá! Tu não entenderias!"
+061A|12|"Ah, deixa para lá! Tu não entenderias!"
 061A|13|outras opções
 061A|14|pouco apto
 061A|15|"Olha só para ti! Não tens ideia do que está acontecendo! Estás tão disposto a ouvir a mim quanto àqueles tolos na fortaleza!
@@ -423,7 +423,7 @@
 06CF|4|Quem és tu?
 06CF|5|"Meu nome é Fitch. Eu e meus companheiros éramos caçadores de peles para Hazard."
 06CF|6|"Há vários dias, estávamos acampados numa caverna próxima quando fomos atacados por uma terrível feiticeira."
-06CF|7|Maligna ela era, matando homens antes que soubéssemos o que caía sobre nós. Nós a matamos, embora ela tenha levado muitos homens consigo mesmo ao cair. Só eu sobrevivi, embora tema que não por muito tempo."
+06CF|7|"Maligna ela era, matando homens antes que soubéssemos o que caía sobre nós. Nós a matamos, embora ela tenha levado muitos homens consigo mesmo ao cair. Só eu sobrevivi, embora tema que não por muito tempo."
 06CF|8|Fica tranquilo.
 06CF|9|"Fico feliz que me tenhas encontrado. Eu odiaria ter morrido aqui fora sozinho..."
 06CF|10|@A dor!@

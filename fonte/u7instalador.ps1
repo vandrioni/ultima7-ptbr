@@ -57,7 +57,7 @@ $manifesto = Join-Path $tmp 'admin.manifest'
 [System.IO.File]::WriteAllText($manifesto, @'
 <?xml version="1.0" encoding="utf-8"?>
 <assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1">
-  <assemblyIdentity version="2.0.0.0" name="ExultPtBr.Instalador"/>
+  <assemblyIdentity version="2.1.0.0" name="ExultPtBr.Instalador"/>
   <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
     <security><requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
       <requestedExecutionLevel level="requireAdministrator" uiAccess="false"/>

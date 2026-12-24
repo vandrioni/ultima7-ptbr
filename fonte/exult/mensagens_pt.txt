@@ -23,17 +23,17 @@
 # Ending Messages
 0x513:O FIM DE ULTIMA VII
 0x514:O FIM DA BRITANNIA QUE CONHECES...
-0x515:Não. Não podes fazer isso! Não deves!
-0x516:Maldito sejas, Avatar! Maldito!
+0x515:Não! Não podes fazer isso! Não deves!
+0x516:Maldito sejas, Avatar! Maldito sejas!
 0x517:O Portal Negro foi destruído.
 0x518:O Guardião foi detido.
 # End1
 0x519:Avatar! Achas que venceste?
-0x51A:Pensa de novo! Não podes
-0x51B:sair de Britannia, mas eu sou livre
-0x51C:para entrar em outros mundos!
-0x51D:Talvez tua insignificante Terra seja
-0x51E:meu PRÓXIMO alvo!
+0x51A:Pensa de novo! Tu estás incapaz de
+0x51B:deixar Britannia, enquanto eu sou
+0x51C:livre para entrar em outros mundos!
+0x51D:Talvez a tua insignificante Terra
+0x51E:seja o meu PRÓXIMO alvo!
 0x51F:
 0x520:
 # End2

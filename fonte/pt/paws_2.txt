@@ -161,7 +161,7 @@
 04AE|33|"O abrigo? É o prédio grande cheio de hipócritas bajuladores. Não deve ser difícil achar!"
 04AE|34|"Podíamos ter entrado, mas é uma gente ruim. Quem é tão bonzinho assim só pode estar tramando algo. Há concessões que não fazemos, nem para sobreviver."
 04AE|35|"Podes me dar um dinheirinho?"
-04AE|36|Quanto?
+04AE|36|"Quanto?"
 04AE|43|"Obrigado,
 04AE|45|"Não consigo pegar teu dinheiro, por algum estranho motivo."
 04AE|46|"Hunf! Não tens todo esse ouro! És quase tão pobre quanto eu!"
@@ -209,7 +209,7 @@
 04AF|44|"É filho de Feridwyn e Brita, que cuidam do abrigo. Garritt atravessa a rua para nos evitar."
 04AF|45|"Também não queremos gente como ele andando do nosso lado da rua!"*
 04AF|46|"Podes me dar um dinheirinho?"
-04AF|47|Quanto?
+04AF|47|"Quanto?"
 04AF|55|"Obrigado,
 04AF|56|"Parece que também não tens dinheiro!"
 04AF|57|"Sinto muito se te incomodei,
@@ -327,7 +327,7 @@
 04B2|22|"Tu não és Avatar nenhum!" Tobias franze a testa.
 04B2|23|"Acho que talvez tenhas um pouquinho do jeito do Avatar. Há um pouco do Avatar em todo mundo, ou é o que minha mãe diz."
 04B2|24|"Eu sabia que não passavas de um impostor."
-04B2|25|"Minha mãe me levou ao Santuário do Sacrifício quando eu era mais novo. Foi logo depois que meu pai morreu, então não me lembro muito bem.~~Acho que não existe mais, pois ela nunca fala em voltar lá.~~Talvez não queira mencionar porque há muita gente na cidade que pertence à Irmandade. E porque isso a deixa triste."
+04B2|25|"Minha mãe me levou ao Santuário do Sacrifício quando eu era mais novo. Foi logo depois que meu pai morreu, então não me lembro muito bem."~~"Acho que não existe mais, pois ela nunca fala em voltar lá."~~"Talvez não queira mencionar porque há muita gente na cidade que pertence à Irmandade. E porque isso a deixa triste."
 04B2|26|Irmandade
 04B2|27|"Minha mãe planta grãos."
 04B2|28|"Não reconheces uma fazenda quando vês uma?"

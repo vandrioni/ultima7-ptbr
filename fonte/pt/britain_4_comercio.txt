@@ -149,14 +149,14 @@
 0435|34|@Roupas finas aqui!@
 0436|1|Coop está no palco com Os Avatares. Ele te vê e diz: "Hã, há alguém especial nos ouvindo hoje, e a próxima música é dedicada a essa pessoa."
 0436|2|Ele faz sinal aos parceiros, e eles começam a tocar. Ele canta a seguinte letra:
-0436|3|"Pelo país vamos voar ~É bom nosso grito escutar!
-0436|4|"Pelas virtudes, por todo lado, ~A donzela solta um suspiro apaixonado."
+0436|3|"Pelo país vamos voar" ~"É bom nosso grito escutar!"
+0436|4|"Pelas virtudes, por todo lado," ~"A donzela solta um suspiro apaixonado."
 0436|5|Então Neno e Judith se juntam no refrão:
-0436|6|"Ah, somos Avatares ~E virtuosos sem pares!
-0436|7|"Cuidado, ogro e fera sem fim, ~Ou irás para o nosso festim!
-0436|8|"Salvamos donzelas, tão belas e puras, ~E por desafio enfrentamos piratas às escuras!
-0436|9|"Nenhum lich maligno nos abala! ~Contra todos, nossa força não se cala!
-0436|10|"Somos os A-va-ta-res! ~Somos os A-va-ta-res! ~Somos os Aaaa-Vaaa-Taaa-res!"
+0436|6|"Ah, somos Avatares" ~"E virtuosos sem pares!"
+0436|7|"Cuidado, ogro e fera sem fim," ~"Ou irás para o nosso festim!"
+0436|8|"Salvamos donzelas, tão belas e puras," ~"E por desafio enfrentamos piratas às escuras!"
+0436|9|"Nenhum lich maligno nos abala!" ~"Contra todos, nossa força não se cala!"
+0436|10|"Somos os A-va-ta-res!" ~"Somos os A-va-ta-res!" ~"Somos os Aaaa-Vaaa-Taaa-res!"
 0436|11|Os aplausos são estrondosos.*
 0436|12|"Hmmm. Devem ter te visto chegar,
 0436|13|."*

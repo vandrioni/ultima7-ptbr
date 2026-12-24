@@ -247,14 +247,14 @@
 0450|22|De Maria interrompe o devaneio, suspira e sorri para ti. "Entendes o que quero dizer..."
 0450|23|"Cuida bem de ti!"*
 0877|1|"Vou te contar a história da única pessoa infeliz de Cove: Nastassia. É a única da cidade sem um amor. Não que lhe faltem pretendentes, pois é muito bonita! Ela só pensa no Santuário da Compaixão, onde provavelmente a encontrarias agora."~~De Maria dedilha o alaúde e canta:~~
-0877|2|"Era uma vez a jovem Ariana~ Que tinha o santuário por tesouro.~ Pediu que seus filhos fizessem igual~ E o guardassem por anos, como ouro.
-0877|3|"Seu filho Mikhail foi prefeito,~ Com a meta de manter em ação~ A velha e amada fama da vila~ De cidade do amor e da paixão!
-0877|4|"A filha mais velha foi Magda;~ Fez o Passeio dos Amantes, belo parque,~ Onde os jovens e velhos de Cove~ Se cortejavam no escuro, sem alarde!
-0877|5|Ah, mas as nuvens do infortúnio se escondem~ Onde o sol mais belo parece brilhar.~ E a pobre Nadia, filha de Magda,~ Teve infortúnio de sobra a enfrentar!
-0877|6|"Começou quando Nadia se casou um dia~ Com Julius, um rapaz sem muita riqueza.~ Ele a deixou grávida e partiu para longe.~ E o pobre coração de Nadia se encheu de tristeza.
-0877|7|"Um dia de Yew veio a notícia fatal:~ Julius por uma fera fora morto;~ A criança nasceu cedo, num parto difícil;~ E a alma de Nadia gelou, sem conforto.
-0877|8|"Com a adaga na mão e a criança no braço~ Ao Santuário Nadia correu.~ Cravou a adaga no próprio peito;~ E nunca mais o sol ela viu do céu.
-0877|9|"Nastassia cresceu órfã, entendes,~ Sem amor e sem ninguém que a queira;~ Hoje caminha envolta em solidão,~ À espera do destino, a vida inteira.
+0877|2|"Era uma vez a jovem Ariana" ~"Que tinha o santuário por tesouro." ~"Pediu que seus filhos fizessem igual" ~"E o guardassem por anos, como ouro."
+0877|3|"Seu filho Mikhail foi prefeito," ~"Com a meta de manter em ação" ~"A velha e amada fama da vila" ~"De cidade do amor e da paixão!"
+0877|4|"A filha mais velha foi Magda;" ~"Fez o Passeio dos Amantes, belo parque," ~"Onde os jovens e velhos de Cove" ~"Se cortejavam no escuro, sem alarde!"
+0877|5|"Ah, mas as nuvens do infortúnio se escondem" ~"Onde o sol mais belo parece brilhar." ~"E a pobre Nadia, filha de Magda," ~"Teve infortúnio de sobra a enfrentar!"
+0877|6|"Começou quando Nadia se casou um dia" ~"Com Julius, um rapaz sem muita riqueza." ~"Ele a deixou grávida e partiu para longe." ~"E o pobre coração de Nadia se encheu de tristeza."
+0877|7|"Um dia de Yew veio a notícia fatal:" ~"Julius por uma fera fora morto;" ~"A criança nasceu cedo, num parto difícil;" ~"E a alma de Nadia gelou, sem conforto."
+0877|8|"Com a adaga na mão e a criança no braço" ~"Ao Santuário Nadia correu." ~"Cravou a adaga no próprio peito;" ~"E nunca mais o sol ela viu do céu."
+0877|9|"Nastassia cresceu órfã, entendes," ~"Sem amor e sem ninguém que a queira;" ~"Hoje caminha envolta em solidão," ~"À espera do destino, a vida inteira."
 0877|10|"E essa é a história da pobre Nastassia. Talvez possas alegrá-la. Procura-a, eu te imploro!"*
 089E|1|"Posso curar, tratar envenenamento e ressuscitar. Tens interesse em algum destes serviços?"
 089E|2|"De qual dos meus serviços precisas?"

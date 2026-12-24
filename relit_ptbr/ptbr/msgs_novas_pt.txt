@@ -1,0 +1,278 @@
+# Traducoes das mensagens do Exult 1.13/Relit que o Exult PtBr (1.12) nao tinha. id:texto (UTF-8 aqui; vira Latin-1 no exultmsg.txt)
+0x590:Sem comida
+0x591:OK
+0x597:Cancelar
+0x5b3:Vertical
+0x5d2:Abrir no Android:
+0x5d3:Idioma:
+0x5d4:Inglês
+0x5d5:Francês
+0x5d6:Alemão
+0x5d7:Espanhol
+0x5d8:Fontes próprias:
+0x5d9:Original
+0x5da:Serifada
+0x5e7:Interface
+0x5f0:Aplicar assim mesmo?
+0x5f8:(Padrão)
+0x5f9:(Vazio)
+0x5fa:Todos os valores de
+0x5fb:precisam ser diferentes.
+0x5fc:Pelo menos um valor de
+0x5fd:precisa ser definido.
+0x602:Ajustes avançados de
+0x604:Mono
+0x606:Digital
+0x60c:Auto
+0x60e:Roland MT-32
+0x60f:Sound Blaster
+0x611:O mod
+0x612:exige música digital
+0x613:Desligar assim mesmo?
+0x614:Áudio:
+0x61e:    conversão
+0x620:Normal
+0x628:Manual
+0x629:Automático
+0x633:Alimentação:
+0x634:Melhorias:
+0x650:Ver inventário
+0x651:Conversar com
+0x652:Ver conteúdo
+0x653:Interagir com
+0x654:Pegar
+0x655:Mover para
+0x656:Nada
+0x658:Dia
+0x659:am
+0x65a:pm
+0x660:Avatar
+0x661:Exp
+0x662:Vida
+0x663:For
+0x664:Des
+0x665:Int
+0x666:Tre
+0x667:Dia
+0x668:Hora
+0x669:Salvos
+0x66a:Data
+0x66b:Hora
+0x66c:Arq.
+0x66d:ABRIR
+0x66e:SALVAR
+0x66f:APAGAR
+0x670:Jan
+0x671:Fev
+0x672:Mar
+0x673:Abr
+0x674:Mai
+0x675:Jun
+0x676:Jul
+0x677:Ago
+0x678:Set
+0x679:Out
+0x67a:Nov
+0x67b:Dez
+0x67c:º
+0x67d:º
+0x67e:º
+0x67f:º
+0x680:Auto
+0x687:Tamanho menor que 320x200.
+0x688:O Exult pode ficar inutilizável.
+0x689:Aplicar assim mesmo?
+0x68a:Ajustes aplicados.
+0x68b:Manter?
+0x68f:Resolução:
+0x698:Modo atual:
+0x699:Tamanho atual:
+0x69b:Entrelaçado
+0x69d:BilinearPlus
+0x6a0:Reverberação
+0x6a1:Efeito coro
+0x6a2:tipo de aparelho
+0x6a3:General Midi
+0x6a4:GS127
+0x6a5:MT32 simulado
+0x6a6:MT32 real
+0x6a7:Soundfont
+0x6a8:MIDI do Windows
+0x6a9:Porta ALSA
+0x6aa:CoreMIDI
+0x6b0:PRIMEIRA
+0x6b1:ANTERIOR
+0x6b2:PRÓXIMA
+0x6b3:ÚLTIMA
+0x6b4:VER MODS
+0x6b5:OPCOES
+0x6b6:CREDITOS
+0x6b7:FRASES
+0x6b9:SAIR
+0x6ba:VERSAO ERRADA DO EXULT
+0x6bb:VOLTAR AO MENU
+0x6bc:Bem-vindo ao Exult
+0x6be:Para jogar, você precisa dos arquivos de
+0x6f0:Oinc!
+0x6f1:Oinc
+0x6fa: Não foi possível salvar!
+0x6fb: Jogo salvo
+0x6fc: Não foi possível carregar!
+0x6fd: Jogo carregado
+0x6fe: Objeto criado
+0x700: Modo Deus ligado
+0x701: Modo Deus desligado
+0x702: Modo Arquimago ligado
+0x703: Modo Arquimago desligado
+0x704: Editor de mapa ligado
+0x705: Editor de mapa desligado
+0x706: Infravisão ligada
+0x707: Infravisão desligada
+0x708: Bater carteira ligado
+0x709: Bater carteira desligado
+0x70a: Mover livre ligado
+0x70b: Mover livre desligado
+0x70c: O Avatar agora é homem
+0x70d: O Avatar agora é mulher
+0x70e: Ovos visíveis
+0x70f: Ovos ocultos
+0x710: Subiu de nível!
+0x711: Nível máximo atingido
+0x712: Relógio avançado para 
+0x713: Teleporte!!!
+0x714: Mapa não encontrado
+0x715: Para o mapa #
+0x716: Mais 100 moedas de ouro
+0x717: Objeto criado
+0x718: Sem espaço
+0x719: Só cria de 'shapes.vga'
+0x71a: Objeto apagado
+0x71b: Grupo curado
+0x71c: Pegar NPC na ferramenta ligado
+0x71d: Pegar NPC na ferramenta desligado
+0x71e: Números dos NPCs ligados
+0x71f: Números dos NPCs desligados
+0x730: Combate retomado
+0x731: Combate pausado
+0x740: Capturas demais
+0x741: Captura de tela
+0x742: Falha na captura de tela
+0x743: Gama ajustado para
+0x74a: Comece um jogo novo primeiro.
+0x74b: Tecle ESC para voltar.
+0x754: Salvando o jogo
+0x800:Volume
+0x802:Salvar/abrir
+0x803:Salvar rápido
+0x804:Abrir rápido
+0x805:Sobre o Exult
+0x806:Lista de teclas
+0x807:Fechar janelas
+0x808:Menu do jogo
+0x809:Capturar a tela
+0x80a:Menu do jogo
+0x80b:Salvar/abrir
+0x80c:Aumentar a escala
+0x80d:Diminuir a escala
+0x80e:Mais brilho
+0x80f:Menos brilho
+0x810:Tela cheia
+0x811:Usar item
+0x812:Comer
+0x813:Chamar usecode
+0x814:Ligar/desligar combate
+0x859:Câmera lenta (combate tático)
+0x815:Pausar combate
+0x816:Modo alvo
+0x817:Ver inventário
+0x818:Testar chaves
+0x819:Ver atributos
+0x81a:Ver atributos de combate
+0x81b:Mudar painel dos rostos
+0x81c:Usar ataduras ou poções de cura
+0x81d:Abertura alternativa do SI
+0x81e:Ver o final
+0x81f:Rolar à esquerda
+0x820:Rolar à direita
+0x821:Rolar para cima
+0x822:Rolar para baixo
+0x823:Andar a oeste
+0x824:Andar a leste
+0x825:Andar ao norte
+0x826:Andar ao sul
+0x827:Andar a nordeste
+0x828:Andar a sudeste
+0x829:Andar a noroeste
+0x82a:Andar a sudoeste
+0x82b:Centralizar a tela
+0x82c:Navegador de formas
+0x82d:Teclas do navegador
+0x82e:Criar a última forma
+0x82f:Apagar objeto
+0x830:Mostrar ovos
+0x831:Modo Deus
+0x832:Mudar sexo
+0x833:Lista de trapaças
+0x834:Infravisão
+0x835:Mover livre
+0x836:Teleporte pelo mapa
+0x837:Teleportar para o cursor
+0x838:Cursor de teleporte
+0x839:Teleportar ao próximo mapa
+0x83a:Próximo período do dia
+0x83b:Modo Arquimago
+0x83c:Curar o grupo
+0x83d:Subir o nível do grupo
+0x83e:Tela de trapaças
+0x83f:Bater carteira
+0x840:Números dos NPCs
+0x841:Pegar NPC para trapaças
+0x842:Tocar música
+0x843:Modo pelado
+0x844:Modo Petra
+0x845:Mudar a cor da pele
+0x846:Ver o caderno
+0x847:Teste de som
+0x848:Teste
+0x849:Teclas do editor
+0x84a:Editor de mapa
+0x87d:Erro: nenhuma tecla definida
+0x87e: ou 
+0x87f: - no jogo, cria a última forma vista no shapes.vga.
+0x89c: Música
+0x89d: Efeitos
+0x89e: Voz
+0x901:Não
+0x902:Sim
+0x903: Aperte uma tecla
+0x907: Botão esquerdo
+0x908: Botão do meio
+0x909: Botão direito
+0x90a: Tecla 
+0x90b: Tecla desconhecida #
+0xb00:Tamanho:
+0xb01:Ampliação:
+0xb02:Preencher:
+0xb03:Filtro:
+0xb04:Mesmos ajustes para
+0xb05:todas as camadas:
+0xb06:Cheio
+0xb07:Médio
+0xb08:Auto
+0xb09:Cursor
+0xb0a:Conversas
+0xb0b:Janelas
+0xb0c:Painéis
+0xb0d:Textos
+0xb0e:Janelas modais
+0xb0f:Efeitos de texto
+0xb10:Paleta noturna:
+0xb11:Crepúsculo
+0xb12:Invisível
+0xb13:Nublado
+0xb14:Névoa
+0xb15:Magia
+0xb16:Vela
+0xb18:Relâmpago
+0xb19:Uma luz
+0xb1a:Muitas luzes

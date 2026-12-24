@@ -48,7 +48,7 @@
 084F|39|"Permite-me entregar teu medalhão da Irmandade." Batlin te dá o medalhão. "Por favor, usa teu medalhão o tempo todo, pois será um símbolo para todos que o virem de que caminhas com a Irmandade. Coloca-o no pescoço imediatamente! Ah, e... bem-vindo à Irmandade, Avatar."*
 084F|40|"Estás carregado demais para receber teu medalhão da Irmandade. Precisas aliviar tua carga."*
 084F|41|"Meu caro Avatar. Precisas compreender que deves saber tudo o que há para saber sobre a Irmandade antes que eu possa te iniciar. Por favor, estuda teu Livro da Irmandade e volta a mim."
-084F|42|Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
+084F|42|"Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
 0850|1|A cerimônia começa com Batlin diante dos membros reunidos da Irmandade. O salão se enche de aplausos estrondosos. Olham para ele com uma mistura de assombro e pura adoração. Batlin fica de pé, aproveitando a calorosa recepção por um momento, com um sorriso triunfante. Com um leve gesto da mão, a multidão se cala.
 0850|2|"É bom ver-vos aqui esta noite!", diz Batlin. "Vós me encheis de orgulho de fazer parte do que chamamos com amor de Irmandade." Há nova explosão de aplausos.
 0850|3|"Alegra teu coração, pois caminhas com a Irmandade! O povo de Britannia vive em um estado febril de pensamentos e emoções ilusórios. Mas aqueles que vejo aqui hoje buscam o que é bom e verdadeiro no mundo! Trilham o caminho que leva à verdadeira consciência. Mas como encontrar teu caminho? Pergunta a qualquer membro da Irmandade, e ele te dirá! O caminho para a consciência plena é fácil de achar. Basta aplicar à vida a Tríade da Força Interior.
@@ -77,12 +77,12 @@
 0851|3|"Excelente! Aqui está. Agora deves seguir teu caminho!"*
 0851|4|"Pelos céus! Tuas mãos estão cheias demais para pegar a caixa. Por favor, livra-te de alguns dos teus pertences."*
 0851|5|"Avatar, sei que já fizeste muitas missões. A busca espiritual costuma ser a mais temível e fugidia de todas, como nós dois sabemos. Não tenhas medo de ti mesmo, Avatar, pois é isso que nos impede de fazer o que devemos. Falaremos disso de novo quando reconsiderares. Pergunta-me sobre o pacote novamente amanhã."*
-0852|1|Segundo o Livro do Conhecimento Arcaico, menos de quantas pérolas em 10.000 são negras?
-0852|2|Segundo o Companheiro do Viajante, quantas partes do corpo se deve proteger com armadura?
-0852|3|No Livro da Irmandade, quantos bandidos cercam o velho na ilustração da página três?
-0852|4|Segundo o Livro do Conhecimento Arcaico, em quantos lugares a Raiz de Mandrágora ocorre naturalmente?
-0852|5|Quantas runas há na escrita arcaica da antiga língua britaniana?
-0852|6|Segundo o Livro do Conhecimento Arcaico, quantas vezes o ginseng deve ser refervido para servir como reagente mágico?
+0852|1|Segundo o Livro do Conhecimento Arcaico, menos de quantas pérolas em 10.000 são negras? (Resposta: 1)
+0852|2|Segundo o Companheiro do Viajante, quantas partes do corpo se deve proteger com armadura? (Resposta: 6)
+0852|3|No Livro da Irmandade, quantos bandidos cercam o velho na ilustração da página três? (Resposta: 6)
+0852|4|Segundo o Livro do Conhecimento Arcaico, em quantos lugares a Raiz de Mandrágora ocorre naturalmente? (Resposta: 2)
+0852|5|Quantas runas há na escrita arcaica da antiga língua britaniana? (Resposta: 31)
+0852|6|Segundo o Livro do Conhecimento Arcaico, quantas vezes o ginseng deve ser refervido para servir como reagente mágico? (Resposta: 40)
 0857|1|"Excelente! Trouxeste abóboras para mim?"
 0857|2|"Muito bem! Deixa-me ver quantas tens..."
 0857|3|"Mas não tens uma sequer! Estás tão doido quanto Mack!"*
@@ -477,11 +477,11 @@
 08E3|12|"Não consegues carregar tudo isso!"
 08E3|13|"Não tens ouro suficiente para isso!"
 08E3|14|"Queres mais alguma coisa?"
-08EC|1|"Hubert, o Leão, era altivo e vaidoso ~E da juba elegante era muito orgulhoso. ~Mas tanta presunção não fica nada bem, ~E uma queda a Hubert viria também.
-08EC|2|Um dia, afiando as garras numa rocha, ~Levou um grande susto, feio como uma tocha. ~Uma faísca em brasa ao ar disparou, ~Caiu em sua cabeça e o pelo incendiou.
-08EC|3|Com um rugido de espanto, saiu feito um raio, ~Pela selva até o Riacho Zamboozi, sem desmaio. ~Pulou e tchibum! entre bolhas sem fim, ~E voltou à tona com a juba assim.
-08EC|4|Primeiro, ficou olhando de boca aberta ~A nuvem de fumaça rumo ao sul, deserta. ~Depois apalpou atrás das orelhas com a pata ~E viu que seu maior medo era coisa exata.
-08EC|5|'Estou arruinado', gritou, 'o que vou fazer! ~Preferia ir para um zoológico, ou morrer! ~E se alguém me vir, que vergonha terei, ~Um bom esconderijo eu buscarei!'
+08EC|1|"Hubert, o Leão, era altivo e vaidoso" ~"E da juba elegante era muito orgulhoso." ~"Mas tanta presunção não fica nada bem," ~"E uma queda a Hubert viria também."
+08EC|2|"Um dia, afiando as garras numa rocha," ~"Levou um grande susto, feio como uma tocha." ~"Uma faísca em brasa ao ar disparou," ~"Caiu em sua cabeça e o pelo incendiou."
+08EC|3|"Com um rugido de espanto, saiu feito um raio," ~"Pela selva até o Riacho Zamboozi, sem desmaio." ~"Pulou e tchibum! entre bolhas sem fim," ~"E voltou à tona com a juba assim."
+08EC|4|"Primeiro, ficou olhando de boca aberta" ~"A nuvem de fumaça rumo ao sul, deserta." ~"Depois apalpou atrás das orelhas com a pata" ~"E viu que seu maior medo era coisa exata."
+08EC|5|"'Estou arruinado', gritou, 'o que vou fazer!" ~"Preferia ir para um zoológico, ou morrer!" ~"E se alguém me vir, que vergonha terei," ~"Um bom esconderijo eu buscarei!'"
 0946|1|doce
 0946|2|pãezinhos
 0946|3|bolo

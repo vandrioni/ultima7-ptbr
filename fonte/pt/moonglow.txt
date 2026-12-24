@@ -328,7 +328,7 @@
 049C|31|"Nossa filial está aberta aqui em Moonglow há aproximadamente meia década. Rankin esteve aqui o tempo todo, mas eu comecei nesta filial há apenas alguns meses."
 049C|32|"A Irmandade é uma sociedade de buscadores espirituais que se esforçam para alcançar os níveis mais elevados do potencial humano. Defendemos o neorrealismo por meio da Tríade da Força Interior. Além disso, gerimos e organizamos muitos festivais e também mantemos um abrigo para os necessitados.~"Rankin é o líder da filial aqui em Moonglow. Ele pode responder às tuas perguntas."
 049C|33|Tríade
-049C|34|A Tríade consiste basicamente em três princípios que, quando aplicados em conjunto, permitem ao indivíduo alcançar melhor a criatividade, a satisfação e o sucesso na vida."
+049C|34|"A Tríade consiste basicamente em três princípios que, quando aplicados em conjunto, permitem ao indivíduo alcançar melhor a criatividade, a satisfação e o sucesso na vida."
 049C|35|princípios
 049C|36|"Os três princípios são: Busca a Unidade, Confia em Teu Irmão -- e irmã -- e O Mérito Precede a Recompensa."
 049C|37|Mérito
@@ -627,7 +627,7 @@
 04A4|26|, conheci duas pessoas aqui, além de Nelson."
 04A4|27|Penni
 04A4|28|pessoas
-04A4|29|Conheci o taverneiro e o curandeiro."
+04A4|29|"Conheci o taverneiro e o curandeiro."
 04A4|30|curandeiro
 04A4|31|taverneiro
 04A4|32|"Phearcy é bastante simpático. Mas adora fofocar. Ele me ofereceu um trato pelo qual eu ganharia refeições de graça se descobrisse por que a assistente de Nelson reage de modo diferente a certo homem, ou algo assim. Não vou me dar ao trabalho, mas, por favor, não contes isso a Phearcy!"

@@ -11,7 +11,7 @@
 041A|11|"Permite-me entregar teu medalhão da Irmandade." Batlin te dá o medalhão. "Por favor, usa teu medalhão o tempo todo, pois será um símbolo para todos que o virem de que caminhas com a Irmandade. Coloca-o no pescoço imediatamente! Ah, e... bem-vindo à Irmandade, Avatar."*
 041A|12|"Estás carregado demais para receber teu medalhão da Irmandade. Precisas aliviar tua carga."*
 041A|13|"Meu caro Avatar. Precisas compreender que deves saber tudo o que há para saber sobre a Irmandade antes que eu possa te iniciar. Por favor, estuda teu Livro da Irmandade e volta a mim.
-041A|14|Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
+041A|14|"Tua mente parece confusa. Não me surpreenderia se não entendesses outra alma com quem falas."
 041A|15|"Volta quando estiveres pronto."*
 041A|16|adeus
 041A|17|ofício

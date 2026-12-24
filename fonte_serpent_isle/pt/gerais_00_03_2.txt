@@ -276,7 +276,7 @@
 0362|4|@Só brincando...@
 0363|1|meu filho
 0363|2|minha filha
-0363|3|Saudações, herói de outro mundo!"
+0363|3|"Saudações, herói de outro mundo!"
 0363|4|"Eu profetizei que nos encontraríamos novamente, embora não esperasse por ti no reino dos sonhos." *"Aquilo que vês diante de ti é o Olho da Lua. É teu objetivo no mundo desperto."
 0363|5|"Procura o verdadeiro Olho da Lua no Templo dos Antigos, nas terras gélidas ao norte. Ele te mostrará o que precisas saber..."
 0363|6|@Procura o Olho da Lua...@

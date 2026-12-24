@@ -247,7 +247,7 @@
 0437|26|@Toma isto!@
 0437|27|@Blasfemo!@
 0437|28|@Salvai a Rainha!@
-0437|29|""Estou tão feliz que tenhas vindo... Mas onde está o Bom Bardo Iolo?"
+0437|29|"Estou tão feliz que tenhas vindo... Mas onde está o Bom Bardo Iolo?"
 0437|30|"Desejo dar as boas-vindas tanto a ele quanto a ti. Volta quando ele estiver contigo!"
 0437|31|"Que marca interessante de Beleza tens... Sou Lady Yelinda, governante de Fawn -- a cidade da Beleza."
 0437|32|"Bem-vindo à cidade da Beleza. Sou Lady Yelinda, governante de Fawn."
@@ -601,7 +601,7 @@
 043A|190|"Ele é o estalajadeiro de Monitor. Se tiveres oportunidade de hospedar-te lá, manda lembranças de Olon de Fawn... um colega apreciador de cerveja de Fawn."
 043A|191|"Conheço umas muito boas -- assustadoras, sentimentais, ou só bem esquisitas. Posso contar-te sobre o Rei do Dragão Branco. Ou posso contar-te sobre a ilha dos gatos. Ou posso contar-te uma história de amor."
 043A|192|"Monstrinhos ferozes, esses goblins. Pouco cérebro, mas difíceis de enfrentar numa briga. Pomdirgun os manda em ondas até ficarmos tão cansados que mal podemos ficar de pé e lutar. Mesmo assim, prefiro lidar com goblins do que com Gwani."
-043A|195|"Ele não é como os outros goblins, não. ~É esperto e astuto. Quase me faz pensar que pode ser um Daemon de algum tipo, liderando-os para dominar o mundo. Cozinhar-nos-ão a todos se puderem, com certeza."
+043A|195|"Ele não é como os outros goblins, não." ~"É esperto e astuto. Quase me faz pensar que pode ser um Daemon de algum tipo, liderando-os para dominar o mundo. Cozinhar-nos-ão a todos se puderem, com certeza."
 043A|196|"Não vão cozinhar-te, Olon. Tu já estás em conserva!"
 043A|197|"E também não vão comer tua língua... É dura demais por excesso de uso!"
 043A|198|"Nunca ouviste falar dos Gwani? São primos dos goblins que vivem ao norte, além das montanhas geladas." *"Os Gwani fazem os goblins parecerem crianças inocentes."

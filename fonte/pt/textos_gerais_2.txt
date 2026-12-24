@@ -321,8 +321,8 @@
 063A|3|@Avatar?!@
 063D|1|"
 063D|2|@Oinc@
-063E|1|Pego no flagra, seu patife ladrão bastardo! Talvez a única coisa mais ridícula do que tua tentativa patética de destruir o Portal Negro sem pagar o devido tributo seja tua explicação inevitavelmente embaraçosa para o amigo a quem estás, sem dúvida, mostrando isto!
-063E|2|Pelo crime atroz de trapacear contra as virtudes de Britannia, declaro-te culpado.*
+063E|1|"Pego no flagra, seu patife ladrão bastardo! Talvez a única coisa mais ridícula do que tua tentativa patética de destruir o Portal Negro sem pagar o devido tributo seja tua explicação inevitavelmente embaraçosa para o amigo a quem estás, sem dúvida, mostrando isto!"
+063E|2|"Pelo crime atroz de trapacear contra as virtudes de Britannia, declaro-te culpado."*
 063E|3|Julgamento proferido.* Sentença escolhida:* Morte.*
 064E|3|Oeste
 064E|4|Leste
@@ -342,9 +342,9 @@
 0691|3|Esse último golpe talvez tenha sido forte demais; levará um tempo para martelar as imperfeições.
 0691|4|A lâmina foi trabalhada o melhor que podia ser. Será necessária alguma forma de magia para transformar esta lâmina bruta em uma arma utilizável.
 0696|1|Erethian parece irritado com tua pergunta: "Não é um obstáculo para alguém sensível o bastante para sentir o relevo que a tinta faz na página.
-0696|2|Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
+0696|2|"Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
 0696|3|Os olhos do mago começam a brilhar suavemente. "Minha magia é forte o bastante para rasgar o tecido da realidade e reconstruí-lo como eu achar melhor.
-0696|4|Para provar isso, assumirei a forma de um nobre gárgula alado..."
+0696|4|"Para provar isso, assumirei a forma de um nobre gárgula alado..."
 0696|5|Suas mãos movem-se em gestos que reconheces como mágicos, e então ele profere suavemente as palavras mágicas:
 0696|6|"Rel An-Quas Ailem In Garge".*
 0696|7|"Mesmo a forma do grande dragão não está além do meu poder." Erethian começa a falar suavemente, depois eleva a voz em um crescendo com as palavras:
@@ -353,11 +353,11 @@
 0696|10|"Chega dessas charadas tolas, estou realmente muito ocupado com meus estudos." Ele entoa as palavras:
 0696|11|"An Ort Rel"!*
 0696|12|Erethian parece irritado com tua pergunta: "Não é um obstáculo para alguém sensível o bastante para sentir o relevo que a tinta faz na página.
-0696|13|Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
+0696|13|"Achas que sou um inválido? Sabe que em minhas buscas enfrentei perigos que transformariam até mesmo alguém como tu em carne trêmula."
 0696|14|Os olhos do mago começam a brilhar suavemente. "Minha magia é forte o bastante para rasgar o tecido da realidade e reconstruí-lo como eu achar melhor."
 0696|15|"Rel An-Quas Ailem In Bet-Zen".*
 0696|16|O mago idoso parece um pouco perplexo após sua experiência como roedor. "Esse feitiço sempre costumava funcionar, mas com todas essas malditas ondas de éter, não consigo lembrar as palavras corretas?
-0696|17|Não tem importância, assumirei a forma de um grande dragão para provar meus poderes..." ele começa a falar suavemente, depois eleva a voz em um crescendo com as palavras:
+0696|17|"Não tem importância, assumirei a forma de um grande dragão para provar meus poderes..." ele começa a falar suavemente, depois eleva a voz em um crescendo com as palavras:
 0696|18|"Rel An-Quas Ailem In MOO"!*
 0696|19|O mago idoso parece bastante envergonhado: "Chega dessas charadas tolas, estou realmente muito ocupado com meus estudos." Ele se vira, com o rosto corando furiosamente.*
 0696|20|O velho mago parece prestes a dizer algo, para e então diz: "Não fossem os aposentos tão apertados aqui, eu te mostraria que minha cegueira de modo algum atrapalha minhas habilidades." Sua aflição parece ser um assunto delicado para o mago.*
@@ -381,7 +381,7 @@
 06BA|4|@Ohh!@
 06F5|1|O rosto de Erethian começa a assumir uma palidez cadavérica, mas ele parece contente com um trabalho bem-feito. "Como eu disse, eu mesmo tentei certa vez criar um artefato de grande poder. Forjei o punho a partir de uma substância escura que é imutável, salvo por meios mágicos. A lâmina, contudo, foi fundida com uma liga dessa substância e dos metais mais puros conhecidos em Britannia. Minhas habilidades artísticas serviram-me bem o bastante para moldar o punho, mas, infelizmente, não havia força em meu braço para bater uma boa têmpera na lâmina. Talvez possas terminar este grande artefato para mim..." Ele puxa do nada uma lâmina mal trabalhada com um belo punho. "Não temas tocar o punho quando a lâmina estiver quente, pois o calor aparentemente não se propaga bem através do meio da substância negra pura. Desejo-te boa sorte."
 06F5|2|Ele entrega a espada para ti e vira-se cansadamente.*
-06F5|3|Ele coloca a espada sobre a fornalha e vira-se cansadamente."*
+06F5|3|Ele coloca a espada sobre a fornalha e vira-se cansadamente.*
 06F6|1|"Sim, Mestre. Como posso servir-te?" A forma escura no espelho curva-se profundamente.
 06F6|2|Erethian
 06F6|3|o mago

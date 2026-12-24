@@ -620,7 +620,7 @@
 086E|2|"Quantas gemas gostarias de vender?"
 086E|3|gemas
 086E|4|gema
-086E|5|"Muito bem...~Aqui, toma teus 
+086E|5|"Muito bem..." ~"Aqui, toma teus 
 086E|6| guilders, e eu ficarei com 
 086E|8| em troca."
 086E|9|"Talvez noutra hora, então..."

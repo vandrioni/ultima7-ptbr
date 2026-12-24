@@ -526,7 +526,7 @@
 083F|39| filari? Não encontrarás melhor..."
 083F|40|"Não aceito menos de 
 083F|41|. O que achas?"
-083F|42|Não chegam suprimentos com estas tempestades. 
+083F|42|"Não chegam suprimentos com estas tempestades. 
 083F|43| filari, nada menos."
 083F|44|"Gente mais esperta que tu já tentou me passar a perna! 
 083F|45| filari."

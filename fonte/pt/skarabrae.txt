@@ -513,7 +513,7 @@
 08B1|3|Ele coloca seu cajado pessoal no chão. Parece ser mágico.~"Tenho algo para ti, Avatar, mas vejo que não podes carregá-lo agora. Vou deixá-lo aqui no chão para ti."
 08B1|4|Por um momento Horance parece abatido. "Sinto que parte da responsabilidade pelo que aconteceu nesta cidade recai sobre meus ombros. Pois, em minha busca para desvendar as verdades do universo, libertei inadvertidamente aquele espírito imundo que destruiu esta cidade. Passarei o resto de meus dias tentando restaurar esta cidade outrora tão bela.~~"Farei dela um exemplo reluzente de Espiritualidade, um santuário onde pessoas de bom coração possam viver em paz e harmonia. E, mais uma vez, agradeço-te por me dares esta chance. Adeus,
 08B2|1|Horance olha para ti com curiosidade: "Tua tarefa aqui em Skara Brae está cumprida. Tens meu respeito e minha eterna gratidão."
-08B2|2|Mas...", ele hesita aqui como se não soubesse como prosseguir, "...não deverias retornar à missão que te trouxe até aqui?"
+08B2|2|"Mas...", ele hesita aqui como se não soubesse como prosseguir, "...não deverias retornar à missão que te trouxe até aqui?"
 08B2|3|missão
 08B2|4|adeus
 08B2|6|"Ora, sim. Sinto que o espírito de Caine ainda não deixou a ilha. Ele não está aguardando teu retorno?"

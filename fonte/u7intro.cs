@@ -219,17 +219,17 @@ static class Intro {
 
 	static readonly string[] FalasGuardiao = {
 		"Avatar!",
-		"Sabe que Britannia acaba de entrar",
-		"numa nova era de iluminação.",
+		"Sabe que Britannia adentrou",
+		"uma nova era de iluminação.",
 		"Sabe que enfim chegou a hora",
-		"de o legítimo senhor de Britannia",
-		"tomar seu lugar à frente do povo!",
+		"do verdadeiro Senhor de Britannia",
+		"assumir o lugar à frente de seu povo!",
 		"Sob minha tutela, Britannia florescerá,",
-		"e todo o povo há de se alegrar",
-		"e honrar seu novo... Guardião!",
-		"Também te ajoelharás diante de mim, Avatar.",
-		"Logo reconhecerás minha autoridade,",
-		"pois serei teu companheiro...",
+		"e todo o povo se regozijará",
+		"e renderá homenagem ao seu novo Guardião!",
+		"Sabe que também te ajoelharás ante mim, Avatar.",
+		"Logo também reconhecerás minha autoridade,",
+		"pois eu serei teu companheiro...",
 		"teu provedor...",
 		"e teu mestre!"
 	};

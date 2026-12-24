@@ -100,9 +100,9 @@
 0417|111|. Senti uma grande perturbação no éter quando esta ilha emergiu do mar. A ilha é nada menos que a Ilha do Fogo, onde derrotaste o Exodus, a Cria do Inferno."
 0417|113|Ilha do Fogo
 0417|115|, deves saber que, quando criei os santuários das Virtudes, também pus nesta ilha três grandes santuários, dedicados aos Princípios da Verdade, do Amor e da Coragem.
-0417|116|Eles ficam dentro das muralhas do Castelo do Fogo. Nunca te revelei isso porque achei que estivessem perdidos para sempre quando a Ilha do Fogo misteriosamente afundou sob as ondas.
-0417|117|Os santuários são para uso exclusivo de um Avatar, e por isso será necessário um talismã para usá-los.
-0417|118|Os talismãs são guardados por provas que não devem ser problema para ti, se desejares buscar o conselho deles."
+0417|116|"Eles ficam dentro das muralhas do Castelo do Fogo. Nunca te revelei isso porque achei que estivessem perdidos para sempre quando a Ilha do Fogo misteriosamente afundou sob as ondas.
+0417|117|"Os santuários são para uso exclusivo de um Avatar, e por isso será necessário um talismã para usá-los.
+0417|118|"Os talismãs são guardados por provas que não devem ser problema para ti, se desejares buscar o conselho deles."
 0417|119|"Tua batalha com aquela estranha mistura de máquina e espírito agora é lendária. Toma cuidado se fores à ilha, pois os restos daquele ser agora estão em uma das câmaras do Castelo do Fogo."
 0417|120|"Adeus,
 0417|121|. Volta logo."*

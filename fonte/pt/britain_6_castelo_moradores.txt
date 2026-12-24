@@ -4,7 +4,7 @@
 0441|4|Vês uma imponente gárgula alada, de porte majestoso.
 0441|5|"Saudar-te de novo", diz Wislem.
 0441|6|"Ser conhecido como Wislem."
-0441|8|Ser a palavra para `homem sábio.'"
+0441|8|"Ser a palavra para `homem sábio.'"
 0441|9|"Ser conselheiro de Lord British e representante da minha raça aqui em Britain. Ter a honra de fazer parte de uma longa linhagem de conselheiros do rei."
 0441|10|conselheiro
 0441|11|"Garantir que a raça das gárgulas seja ouvida no castelo. Ter sido longo o caminho até a aceitação e a integração na sociedade britaniana."

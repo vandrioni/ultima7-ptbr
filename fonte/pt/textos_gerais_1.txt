@@ -10,7 +10,7 @@
 009A|8|"Não falarei mais contigo, Avatar!" Ele te ignora.*
 009A|9|Com a tua aproximação, o velho se endireita e, olhando diretamente para ti, diz: "Bem-vindo,
 009A|10|. Chamo-me Erethian. Embora não me conheças, eu te conheço bem.
-009A|11|Vi-te destruir o poder de Mondain e assim derrotar aquele mago desencaminhado, vi-te vencer a feiticeira Minax, e também vi, de um modo muito singular, como derrubaste a cria infernal Exodus."
+009A|11|"Vi-te destruir o poder de Mondain e assim derrotar aquele mago desencaminhado, vi-te vencer a feiticeira Minax, e também vi, de um modo muito singular, como derrubaste a cria infernal Exodus."
 009A|12|Ele se cala e percebes que os olhos do velho são de um branco leitoso.
 009A|13|adeus
 009A|14|Exodus
@@ -50,29 +50,29 @@
 009A|48|O mago te dá um meio sorriso: "Parece que a tua memória está te falhando,
 009A|49|. Como já disse, meu nome é Erethian."
 009A|50|"Sou um seguidor do princípio da Verdade. Mas, diferentemente daqueles do Lycaeum, prefiro buscar o conhecimento em vez de esperar que ele venha até mim.
-009A|51|É essa curiosidade que me trouxe a esta ilha de onde Exodus, a cria de Mondain e Minax, buscou governar o mundo.
-009A|52|Os livros e pergaminhos daqui ensinaram-me muito sobre a história de Britannia e outros... assuntos interessantes."
+009A|51|"É essa curiosidade que me trouxe a esta ilha de onde Exodus, a cria de Mondain e Minax, buscou governar o mundo.
+009A|52|"Os livros e pergaminhos daqui ensinaram-me muito sobre a história de Britannia e outros... assuntos interessantes."
 009A|53|Seus olhos nublados brilham com inteligência. Mas não consegues deixar de te perguntar de que servem livros e pergaminhos para um homem afligido pela cegueira.
 009A|54|cegueira
 009A|55|assuntos
 009A|56|"Se tens interesse, fica à vontade para inspecioná-los. Isto não é uma biblioteca." Como se lamentasse seu gesto generoso, ele acrescenta: "Contudo, confio que terás o máximo cuidado com os mais antigos." Ele para, prestes a dizer algo mais.
 009A|57|"És uma criança cansativa. Deixa-me em paz!" Ele ignora a tua presença.*
 009A|58|Erethian franze o cenho: "Aí estava um mago poderoso. Um tanto deturpado, mas quem sabe o que acontece à mente humana quando é submetida aos poderes que ele manejava.
-009A|59|Diz-se até que seu crânio sozinho tinha o poder de destruir inimigos... ele deve ter fixado uma matriz mágica nele, terei de pesquisar isso." Ele assente, parecendo fazer uma nota mental, e continua com um olhar nostálgico em suas feições envelhecidas:
+009A|59|"Diz-se até que seu crânio sozinho tinha o poder de destruir inimigos... ele deve ter fixado uma matriz mágica nele, terei de pesquisar isso." Ele assente, parecendo fazer uma nota mental, e continua com um olhar nostálgico em suas feições envelhecidas:
 009A|60|"Eu teria adorado estudar aquela fascinante Gema da Imortalidade, mas, infelizmente, nasci em uma era tardia demais."
 009A|61|crânio
 009A|62|Gema da Imortalidade
 009A|63|Um sorriso doce e triste surge no rosto do mago: "Ela já foi uma jovem bastante bela, com uma mente sempre inquisitiva." Sua expressão se fecha: "Mas então Mondain arrancou todo o bom senso dela.
-009A|64|Com o tempo, ela se tornou um poder por si só. Não acho que chegasse a rivalizar com seu antigo mentor, Mondain, mas ainda assim era uma força a ser respeitada.
-009A|65|E isso tu fizeste, com a Espada Veloz, Enilno. Esse feito provavelmente terá canções entoadas pelo próximo éon." Baixinho, ele acrescenta: "Mesmo que Iolo seja o único a cantá-las."
+009A|64|"Com o tempo, ela se tornou um poder por si só. Não acho que chegasse a rivalizar com seu antigo mentor, Mondain, mas ainda assim era uma força a ser respeitada.
+009A|65|"E isso tu fizeste, com a Espada Veloz, Enilno. Esse feito provavelmente terá canções entoadas pelo próximo éon." Baixinho, ele acrescenta: "Mesmo que Iolo seja o único a cantá-las."
 009A|66|Com um olhar de indignação, Iolo diz: "Perdão, senhor. Mas fica sabendo que as baladas do Avatar ainda abrilhantam todos os melhores estabelecimentos de bebida de Britannia."
 009A|67|"E que distinção duvidosa é essa." Os cantos da boca do mago se erguem num sorriso delicado.
 009A|68|Uma resposta irritada morre nos lábios de Iolo quando o velho mago ergue as mãos num gesto de paz.
 009A|69|"Por favor, perdoa a ofensa que causei. Deves saber que vi, quase em primeira mão, a bravura do Avatar diante da adversidade.
-009A|70|Não tenho senão o mais alto apreço pelo Destruidor da Era das Trevas e Arauto da Era do Iluminismo.
+009A|70|"Não tenho senão o mais alto apreço pelo Destruidor da Era das Trevas e Arauto da Era do Iluminismo.
 009A|71|Enilno
 009A|72|"Esse ser tornou-se uma paixão minha ultimamente." Ele quase brilha de entusiasmo. "De fato, foi o que me trouxe aqui. Enquanto estava no Lycaeum, deparei-me com uma passagem num manuscrito que descrevia uma Ilha de Fogo.
-009A|73|Após mais pesquisas, descobri que a entidade conhecida como Exodus não foi verdadeiramente destruída. A interface entre suas duas partes e o mundo foi apenas rompida."
+009A|73|"Após mais pesquisas, descobri que a entidade conhecida como Exodus não foi verdadeiramente destruída. A interface entre suas duas partes e o mundo foi apenas rompida."
 009A|74|interface
 009A|75|duas partes
 009A|76|"Uma parte, que chamaremos de sua psique, foi levada pelas gárgulas que vivem abaixo de nós em um reino do outro lado do mundo. Uma cultura verdadeiramente fascinante elas têm, mas divago..." Começas a te perguntar há quanto tempo este velho está fora de circulação.
@@ -82,26 +82,26 @@
 009A|80|psique
 009A|81|Núcleo Negro
 009A|82|Sua expressão é indecifrável: "A máquina que destruíste era o meio de comunicação e controle de Exodus sobre o mundo.
-009A|83|Quando foi destruída, sua psique não pôde mais manter o domínio sobre o Núcleo Negro.
-009A|84|Muitas vezes me perguntei se, caso outra interface fosse implementada, a psique retornaria, ou possivelmente seria regenerada..."
+009A|83|"Quando foi destruída, sua psique não pôde mais manter o domínio sobre o Núcleo Negro.
+009A|84|"Muitas vezes me perguntei se, caso outra interface fosse implementada, a psique retornaria, ou possivelmente seria regenerada..."
 009A|85|Quando seus devaneios ociosos começam a rumar para conclusões possivelmente perigosas, sua boca se fecha com um estalo audível.
 009A|86|"Criaturas interessantes; poderias chamá-las de balrons, mas não são as feras que a história fez delas.
-009A|87|As maiores, aladas, são inteligentes e mágicas por natureza, enquanto as menores, sem asas, parecem ser a força de trabalho da espécie."
+009A|87|"As maiores, aladas, são inteligentes e mágicas por natureza, enquanto as menores, sem asas, parecem ser a força de trabalho da espécie."
 009A|88|Ele vira a cabeça na tua direção com uma expressão intrigada nos olhos: "Tenho a estranha sensação de que já ouviste tudo isso antes..." Erethian fica em silêncio.
 009A|89|"Com o tempo, voltarei meus estudos para esse ser. As gárgulas o colocaram dentro de uma estátua, em um santuário que dedicaram ao seu princípio da Diligência.
 009A|90|"Sim, aqui está ele. É o cilindro sobre aquele pedestal ali." Ele aponta na direção do Núcleo Negro.
 009A|91|"Descobri que é um verdadeiro tesouro de fatos úteis. Seu único propósito parece ser o armazenamento de informações.
-009A|92|Grande parte da informação é trivial, como a descrição detalhada da cor do céu em um dia específico eras atrás,
-009A|93|enquanto outros trechos dão instruções para a manipulação do mundo.
-009A|94|Dentro dele encontrei até o conhecimento para erguer e sustentar esta ilha sobre a qual estamos. É realmente um artefato notável."
+009A|92|"Grande parte da informação é trivial, como a descrição detalhada da cor do céu em um dia específico eras atrás,
+009A|93|"enquanto outros trechos dão instruções para a manipulação do mundo.
+009A|94|"Dentro dele encontrei até o conhecimento para erguer e sustentar esta ilha sobre a qual estamos. É realmente um artefato notável."
 009A|95|Ele pensa por um momento e depois olha nervosamente na tua direção: "Por favor, tem cuidado perto dele. Artefatos parecem ter uma tendência a, digamos, desaparecer perto de ti."
 009A|96|"Ah, eis uma boa pergunta. Não ouvi nada sobre a existência dela desde que a Era das Trevas terminou. Quem me dera saber sua localização.
-009A|97|Diziam ser um grande item de magia. Achaste isso também?" Ele inclina a cabeça para o lado ao fazer a pergunta.
+009A|97|"Diziam ser um grande item de magia. Achaste isso também?" Ele inclina a cabeça para o lado ao fazer a pergunta.
 009A|98|"Sim, é uma pena perder tal relíquia da antiguidade. Talvez com o passar do tempo ela reapareça. Essas coisas têm o costume de surgir nos momentos mais estranhos."
 009A|99|"Não? Pareceu servir-te muito bem para despachar a feiticeira Minax. Mas suponho que só um mau bardo culpa o seu instrumento." Ele pisca maliciosamente na tua direção geral.
 009A|100|Olhos leitosos brilham para ti como duas bolas de gude: "Ah, sim. Mas tu sabes muito bem sobre essa pequena quinquilharia.
-009A|101|Afinal, foste tu quem a despedaçou nos fragmentos que te causaram tantos problemas durante a regência de Lord Blackthorn.
-009A|102|Tanto poder que, mesmo estilhaçada, sua magia ainda fluía. É triste perder tal artefato." Como se lembrasse de repente com quem está falando, ele emenda: "Muito melhor do que ter Mondain correndo por aí bagunçando as coisas, suponho."
+009A|101|"Afinal, foste tu quem a despedaçou nos fragmentos que te causaram tantos problemas durante a regência de Lord Blackthorn.
+009A|102|"Tanto poder que, mesmo estilhaçada, sua magia ainda fluía. É triste perder tal artefato." Como se lembrasse de repente com quem está falando, ele emenda: "Muito melhor do que ter Mondain correndo por aí bagunçando as coisas, suponho."
 009A|103|"Parece que alguém", ele faz uma pausa dramática, "deixou isso cair num vulcão..." Seu sorriso irônico desmente o tom despreocupado.
 009A|104|"Ah, então conheceste aquele velho falastrão. Na verdade, sinto que faria melhor em libertar-me daquela besta enfadonha, mas às vezes ele se mostra útil. Se não fosse pela sua choradeira, talvez ele e eu nos déssemos melhor."
 009A|105|libertar

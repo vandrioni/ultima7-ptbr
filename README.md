@@ -1,8 +1,26 @@
-# Ultima VII em português (Exult PtBr)
+# Ultima VII em português (Exult PtBr e Relit PtBr)
 
-Tradução completa para o português do Brasil de **Ultima VII: The Black Gate** com a expansão **Forge of Virtue** e de **Ultima VII Parte 2: Serpent Isle** com a expansão **The Silver Seed**, para jogar no [Exult](https://exult.info) 1.12.1.
+Tradução completa para o português do Brasil de **Ultima VII: The Black Gate** com a expansão **Forge of Virtue** e de **Ultima VII Parte 2: Serpent Isle** com a expansão **The Silver Seed**, em duas versões:
 
-**Tradução: Vinoni** · versão 2.0 · contato: vinicius@andrioni.com.br
+- **Relit PtBr 2.1**: o [Britannia Relit](https://britannia-relit.pages.dev) 0.3 em português, **com dublagem em português** nos dois jogos. Veja a seção [Relit PtBr](#relit-ptbr-com-dublagem).
+- **Exult PtBr 2.1**: o [Exult](https://exult.info) 1.12.1 em português, com as vozes originais em inglês e legendas.
+
+![Ultima VII em português: Exult + Britannia Relit + Brasil](fonte/arte/arte_relit_ptbr.png)
+
+**Tradução e dublagem: Vinoni** · versão 2.1 · contato: vinicius@andrioni.com.br
+
+## Relit PtBr (com dublagem)
+
+Baixe o `Instalar_Relit_PtBr.exe` na release [relit-2.1](../../releases/tag/relit-2.1), abra, indique as pastas do Black Gate e do Serpent Isle e deixe marcada a dublagem: o instalador baixa sozinho os dois `.zip` de vozes da mesma release (ou usa os que estiverem na mesma pasta dele).
+
+O que o Relit PtBr traz, além do Britannia Relit (iluminação, clima, mar e céu, sons):
+
+- **Dublagem em português dos dois jogos**: conversas, companheiros, Guardião, serpentes e introdução, com legenda. As vozes foram geradas por IA (Gemini TTS), uma voz para cada personagem, sem repetir voz na mesma cidade ou conversa.
+- **Barra de magias rápidas** (teclas 1, 2 e 3), **chaveiro** (tecla 4), **botão de esperar** no rosto de cada companheiro e **mapa do F3 com zoom** e nomes em português nos dois jogos.
+- Menus, opções e telas novas do Relit 0.3 (combate tático, tela CRT) em português.
+- Correções enviadas ao Britannia Relit (issues #9 a #12 e #14 a #16), entre elas a chuva caindo dentro de casa.
+
+O código das alterações no Britannia Relit está em [`relit_ptbr`](relit_ptbr) e os scripts da dublagem em [`dublagem`](dublagem).
 
 ## O que está traduzido
 
@@ -65,6 +83,8 @@ O Exult é software livre, sob a licença [GNU GPL versão 2](https://github.com
 | [`fonte`](fonte) | Black Gate: textos traduzidos e ferramentas (o `u7trad` monta o usecode e serve também ao Serpent Isle), instalador e pacote |
 | [`fonte_serpent_isle`](fonte_serpent_isle) | Serpent Isle: textos traduzidos e scripts próprios |
 | [`exult_ptbr`](exult_ptbr) | Alterações no código do Exult e scripts para aplicar as traduções e compilar |
+| [`relit_ptbr`](relit_ptbr) | Alterações no código do Britannia Relit 0.3 (`relit_ptbr.patch`) e scripts de tradução e compilação |
+| [`dublagem`](dublagem) | Scripts da dublagem (extração das falas, elenco, lotes do Gemini TTS, montagem do pacote e conferência pelo Whisper) |
 
 Black Gate (`fonte`):
 
@@ -99,6 +119,8 @@ Os scripts esperam ficar numa pasta `traducao` dentro da pasta de cada jogo.
 
 ## Créditos
 
-- Tradução, ferramentas e instalador: **Vinoni**
+- Tradução, dublagem, ferramentas e instaladores: **Vinoni**
+- Britannia Relit: <https://britannia-relit.pages.dev> (GPL v2)
+- Mapas do F3 do Relit PtBr: Black Gate por Kxmode (u7map, CC BY-NC-SA); Serpent Isle do SerpentMapper, de James Robert Haller, com autorização
 - Exult: a equipe do Exult (<https://exult.info>)
 - Ultima VII: Origin Systems. Ultima é marca da Electronic Arts. Este é um projeto de fãs, sem fins lucrativos e sem ligação com a Electronic Arts.

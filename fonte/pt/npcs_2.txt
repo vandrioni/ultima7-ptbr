@@ -183,7 +183,7 @@
 04F8|28|Ele olha para ti de modo estranho, dá de ombros e diz: "Ora, o Caddellite é um mineral que não é nativo de Britannia. Na verdade, só vem de meteoritos.~~ "E o último meteoro conhecido a atingir o planeta caiu em algum lugar no mar do Nordeste. Por que queres saber?"
 04F8|29|elmo
 04F8|30|"Queres um elmo feito de Caddellite?" Ele pensa com cuidado. "Talvez Zorn, em Minoc, tenha a habilidade para forjar um elmo como o que desejas. Se encontrares o Caddellite, leva-o até ele.~~"Ouvi rumores sobre uma ilha que existiu outrora no mar do Nordeste. Talvez meu irmão no Lycaeum possa ajudar com isso."
-04F8|31|O planetário? Ora, é um modelo de todos os planetas do nosso sistema solar, incluindo as duas luas de Britannia. O planetário se move para acompanhar as órbitas reais e atuais do nosso sistema verdadeiro.
+04F8|31|"O planetário? Ora, é um modelo de todos os planetas do nosso sistema solar, incluindo as duas luas de Britannia. O planetário se move para acompanhar as órbitas reais e atuais do nosso sistema verdadeiro."
 04F8|32|"Estou muito empolgado, pois em breve ocorrerá um evento raríssimo!"
 04F8|33|"Estás te referindo ao que nós do ramo chamamos de Alinhamento Astronômico. Os planetas e as luas vão alinhar-se perfeitamente, algo que acontece apenas uma vez a cada 800 anos!"
 04F8|34|"Bom dia,
@@ -200,7 +200,7 @@
 04F8|45|Ele te mostra uma pipa. "Fiz isto sozinho lendo um dos livros da biblioteca do meu irmão."
 04F8|46|"Para onde aquilo sumiu?" Ele coça o queixo, visivelmente intrigado. "Espero mesmo que não tenha desaparecido. Construí aquilo a partir de um livro da biblioteca do meu irmão."
 04F8|47|"Isto", diz ele, apresentando um conjunto de cristais que parecem presos de alguma maneira indeterminável, "é um visor de planetário. Permite ver meu planetário daqui de qualquer lugar em Britannia."~~Ele parece pensativo.~~"Sei que não podes ficar por aqui para ver o alinhamento.
-04F8|48|Gostarias de ficar com isto para ver meu planetário e prever melhor a posição do planeta?"
+04F8|48|"Gostarias de ficar com isto para ver meu planetário e prever melhor a posição do planeta?"
 04F8|49|Ele sorri com orgulho. "Imaginei que gostarias. Contudo, há um problema. Ainda preciso de mais um cristal para terminar completamente o visor. Se visitares a taberna, talvez encontres um dos mercadores ou viajantes de lá que às vezes me fornecem cristais. Se conseguires encontrar outro cristal, poderei dar-te o visor concluído."
 04F8|50|"Muito bem,
 04F8|51|. Espero que não te arrependas disso mais tarde."
@@ -305,7 +305,7 @@
 04FA|49|"Muito bem,
 04FA|50|, posso esperar até que tenhas descoberto mais."
 04FA|51|"Mesmo!", ele parece genuinamente surpreso. "Que, hã, maravilha." Então suponho que o assassinato tenha sido vingado."
-04FA|52|"Ele abre um sorriso, visivelmente sem graça. "Peço desculpas. Embora a filial tenha aberto aqui há vários anos, é a filial mais nova de Britannia. Ainda me considero um novo líder de filial aqui."
+04FA|52|Ele abre um sorriso, visivelmente sem graça. "Peço desculpas. Embora a filial tenha aberto aqui há vários anos, é a filial mais nova de Britannia. Ainda me considero um novo líder de filial aqui."
 04FA|53|"Ah, sim, Moonglow. É uma cidade agradável. É possível encontrar todo tipo de gente aqui."
 04FA|54|gente
 04FA|55|"Sinto muito, mas prefiro não fofocar."
@@ -581,31 +581,31 @@
 08C7|1|Enquanto os atores tomam seus lugares e colocam máscaras, tu te acomodas para assistir à ação.*
 08C7|2|Spark sussurra para ti: "Bem que podia haver um confeiteiro vendendo maçãs do amor!"*
 08C7|3|A música dá início à peça, enquanto Paul ocupa o centro do palco e se dirige à plateia.
-08C7|4|"Bem-vindos ao Nosso Conto, ~Tão fiel à nossa lida. ~É uma história de tragédia: ~Um homem perdeu a esposa querida.
-08C7|5|"Mas não precisa ser triste ~Quando a Irmandade aqui está. ~A Tríade da Força Interior ~Nenhum motivo para temer nos dá."*
+08C7|4|"Bem-vindos ao Nosso Conto," ~"Tão fiel à nossa lida." ~"É uma história de tragédia:" ~"Um homem perdeu a esposa querida."
+08C7|5|"Mas não precisa ser triste" ~"Quando a Irmandade aqui está." ~"A Tríade da Força Interior" ~"Nenhum motivo para temer nos dá."*
 08C7|6|Dustin entra em cena enquanto Paul se afasta. Meryl deita-se no chão diante dele e assume uma pose de morta.
-08C7|7|"É a ruína! O desespero! A morte! ~Minha amada esposa se foi! ~A doença levou-a embora ~E só uma canção me deixou depois."
+08C7|7|"É a ruína! O desespero! A morte!" ~"Minha amada esposa se foi!" ~"A doença levou-a embora" ~"E só uma canção me deixou depois."
 08C7|8|Dustin põe a cabeça entre as mãos e finge soluçar. Enquanto ele soluça, Meryl se ergue de sua "morte" como um fantasma e dirige-se a Dustin.*
-08C7|9|"Meu marido, meu amor! ~Não te desesperes! Não é o fim! ~Hás de te erguer acima ~Dessa melancolia tão ruim!"*
-08C7|10|"Quem fala comigo? ~Seria ela a me chamar? ~Ou terei mesmo enlouquecido? ~Mas quem mais -poderia- falar?"*
-08C7|11|"Meu marido, tens de escutar. ~Tens teu consolo em tua mão. ~Basta procurá-los agora - ~Na Irmandade acharás salvação!"*
+08C7|9|"Meu marido, meu amor!" ~"Não te desesperes! Não é o fim!" ~"Hás de te erguer acima" ~"Dessa melancolia tão ruim!"*
+08C7|10|"Quem fala comigo?" ~"Seria ela a me chamar?" ~"Ou terei mesmo enlouquecido?" ~"Mas quem mais -poderia- falar?"*
+08C7|11|"Meu marido, tens de escutar." ~"Tens teu consolo em tua mão." ~"Basta procurá-los agora -" ~"Na Irmandade acharás salvação!"*
 08C7|12|Meryl desliza para fora do palco, deixando Dustin sozinho.
-08C7|13|"A Irmandade, disse ela? ~Mas para que a vou querer? ~Tenho as oito virtudes e os curandeiros, ~Nada mais preciso ter!"*
+08C7|13|"A Irmandade, disse ela?" ~"Mas para que a vou querer?" ~"Tenho as oito virtudes e os curandeiros," ~"Nada mais preciso ter!"*
 08C7|14|Paul entra no palco com Meryl, que agora usa uma máscara diferente.
-08C7|15|"Mas é aí que te enganas! ~A Irmandade existe para te ajudar! ~A Tríade da Força Interior aqui está ~Para um senso de unidade te dar!"
-08C7|16|"Une-te a nós e logo verás. ~Une-te aos irmãos e ao nosso ideal ~Para promover os preceitos do grupo - ~Serás um homem sem igual."
+08C7|15|"Mas é aí que te enganas!" ~"A Irmandade existe para te ajudar!" ~"A Tríade da Força Interior aqui está" ~"Para um senso de unidade te dar!"
+08C7|16|"Une-te a nós e logo verás." ~"Une-te aos irmãos e ao nosso ideal" ~"Para promover os preceitos do grupo -" ~"Serás um homem sem igual."
 08C7|17|Nesse ponto, uma elaborada sequência de mímica mostra como Dustin entra para a Irmandade, recebe seu medalhão de um "líder de filial", interpretado por Paul, e recebe os parabéns de Meryl.
-08C7|18|"Busca a Unidade a todo instante, ~E Confia em Teu Irmão na dor imensa, ~Pois O Mérito Precede tua própria Recompensa ~Escuta nossas palavras - com toda a certeza!"*
-08C7|19|"Darei metade de minha riqueza a vós! ~Farei vossa vontade e vou esperar. ~Minha recompensa um dia virá ~E de meu triste fado me vai libertar."
+08C7|18|"Busca a Unidade a todo instante," ~"E Confia em Teu Irmão na dor imensa," ~"Pois O Mérito Precede tua própria Recompensa" ~"Escuta nossas palavras - com toda a certeza!"*
+08C7|19|"Darei metade de minha riqueza a vós!" ~"Farei vossa vontade e vou esperar." ~"Minha recompensa um dia virá" ~"E de meu triste fado me vai libertar."
 08C7|20|Dustin faz mímica de dar dinheiro a Paul. Paul sai, e então Dustin se deita no palco e finge dormir. Após um momento, Meryl entra no palco e dança ao redor do corpo de Dustin, espalhando algum tipo de pó brilhante sobre ele.*
 08C7|21|Iolo sussurra para ti: "Estou gostando especialmente dos efeitos visuais. O texto é meio fraco, não achas?"*
 08C7|22|Meryl deixa o palco e Dustin 'acorda'. E eis que ele encontra uma bolsa perto de onde dormia. Ao abri-la, descobre um punhado de ouro!
-08C7|23|"Por Lord British eu declaro! ~É minha recompensa! Do ar surgiu! ~A voz que ouvi à noite tinha razão ~Minha vida miserável já sumiu!
-08C7|24|"A voz veio a mim em um sonho ~Era minha voz 'interior', tão bela de ouvir. ~Agora tenho um companheiro e provedor, ~E um mestre a quem estimar e servir."
+08C7|23|"Por Lord British eu declaro!" ~"É minha recompensa! Do ar surgiu!" ~"A voz que ouvi à noite tinha razão" ~"Minha vida miserável já sumiu!"
+08C7|24|"A voz veio a mim em um sonho" ~"Era minha voz 'interior', tão bela de ouvir." ~"Agora tenho um companheiro e provedor," ~"E um mestre a quem estimar e servir."
 08C7|25|Ficas abalado com a escolha de palavras do ator - 'companheiro', 'provedor' e 'mestre'. Percebes que já as ouviste antes.*
 08C7|26|"Isto é horrível mesmo."*
 08C7|27|Paul e Meryl juntam-se a Dustin no palco e todos dão as mãos.*
-08C7|28|"A Irmandade pode dar-te propósito ~Entrar para ela é tua única opção ~Dedica-te à nossa justa causa ~E acha tua voz interior no coração."
+08C7|28|"A Irmandade pode dar-te propósito" ~"Entrar para ela é tua única opção" ~"Dedica-te à nossa justa causa" ~"E acha tua voz interior no coração."
 08C7|29|Nesse momento, os atores fazem uma reverência, e percebes que chegou ao fim. Aplaudes educadamente.*
 08C7|30|"O que eles querem dizer com a voz? Não sei bem se entendi. Foi uma peça confusa. Não gostei nada dela. Desperdiçamos nosso tempo e dinheiro! É a última vez que deixo que decidas a melhor forma de nos divertirmos!"*
 08CA|1|Após alguns momentos de perguntas, ele diz: "Sinto muito, mas não tens domínio suficiente das minhas teorias para que eu possa te instruir. Talvez quando tiveres tido mais tempo para estudar..."

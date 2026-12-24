@@ -219,32 +219,32 @@
 040A|23|"O Avatar! Que estranho acaso. Diz-me, Avatar, por qual nome és chamado?"
 040A|24|"Bem-vindo, 
 040A|25|"
-040A|26|Teu porte é nobre.
-040A|27|Talvez pudesses apresentar-me aos teus companheiros?"
+040A|26|"Teu porte é nobre."
+040A|27|"Talvez pudesses apresentar-me aos teus companheiros?"
 040A|28|"Não confio na Irmandade, e muito especialmente em 
 040A|29|"Não tenho apreço pela Irmandade. Falaremos disso quando eu te conhecer melhor."
 040A|30|"Sim. Talvez eu esteja me dirigindo ao ilustre 
 040A|31|?"
 040A|32|"Não faz muito tempo, a Irmandade começou a espalhar sua influência por toda Britannia.
 040A|33|"Nos primeiros dias, eles atraíram muitos jovens brilhantes e entusiasmados, entre eles meu amor, Lady M.
-040A|34|Uma mulher tão inteligente não poderia deixar de subir nas fileiras deles. Seu superior direto era 
+040A|34|"Uma mulher tão inteligente não poderia deixar de subir nas fileiras deles. Seu superior direto era 
 040A|35|.
-040A|36|Numa noite sombria, ela caiu gravemente enferma. Segundo amigos meus, 
+040A|36|"Numa noite sombria, ela caiu gravemente enferma. Segundo amigos meus, 
 040A|37| proibiu-a de visitar o curandeiro local. Quando soube disso, ela já havia falecido.
-040A|38|Ela descansa agora para sempre no cemitério de Yew, que seu sono seja em paz. Vasculhei a terra atrás de 
+040A|38|"Ela descansa agora para sempre no cemitério de Yew, que seu sono seja em paz. Vasculhei a terra atrás de 
 040A|39|, mas nunca encontrei minha presa. Na verdade, parece que toda vez que me aproximo de minha caça, eles já desapareceram! Minha busca nunca terminará de verdade."
 040A|40|Lady M.
 040A|41|Yew
 040A|42|tu manchas o título de Avatar!
 040A|43|"Canalha, 
 040A|44| não esqueci tua transgressão, nem o crime maligno que se seguiu a ela.
-040A|45|Ó alma negra como o breu!"
+040A|45|"Ó alma negra como o breu!"
 040A|46|"A juventude é dela para sempre."
 040A|47|"Viajo contigo, 
 040A|48|, para ajudar-te com minha arte florestal."
 040A|49|floresta
 040A|50|"Sou apenas um humilde lenhador. Ganho meu sustento da floresta e encontro conhecimento em suas profundezas.
-040A|51|Explorei toda esta região."
+040A|51|"Explorei toda esta região."
 040A|52|conhecimento
 040A|53|"Como eu disse, minha arte florestal abrange toda esta floresta, até mesmo as cavernas na montanha."
 040A|54|cavernas
@@ -261,8 +261,8 @@
 040A|65|"Por muitos anos morei junto às montanhas. Muitas léguas sumiram sob meus pés errantes. Às profundezas do pântano escuro eu fui, e aos cumes das montanhas. Conheço as árvores da floresta e os lugares secretos da terra."
 040A|66|pântano
 040A|67|"Ao norte do contraforte da montanha há um pântano denso. Limos mortais espreitam lá dentro, guardando uma fonte límpida. Ao redor, toda a água é fétida e nauseante.
-040A|68|Para dentro de tuas botas a mistura imunda se infiltrará, trazendo náusea e tontura. O viajante sábio usa botas de pântano em tais lugares.
-040A|69|Para leste, norte e oeste esse lamaçal é drenado. Através de Yew e passando pela Abadia corre o rio a oeste. Os outros dois curvam-se para o norte até o mar."
+040A|68|"Para dentro de tuas botas a mistura imunda se infiltrará, trazendo náusea e tontura. O viajante sábio usa botas de pântano em tais lugares.
+040A|69|"Para leste, norte e oeste esse lamaçal é drenado. Através de Yew e passando pela Abadia corre o rio a oeste. Os outros dois curvam-se para o norte até o mar."
 040A|70|mar
 040A|71|Abadia
 040A|72|"Abadia da Empatia é seu nome correto, 
@@ -270,7 +270,7 @@
 040A|74|"Cidadãos de natureza reclusa sentem-se em paz lá. Dentro da floresta ficam seus prédios, muitos tão cobertos de vegetação que parecem parte da mata."
 040A|75|"A leste de minha morada a mata é fechada, mas um viajante conhecedor da floresta pode encontrar as casas lá."
 040A|76|"O mar! Suas ondas acalmam um humor agitado, mas sua fúria é inigualável. Pergunta àqueles que vivem nele! É uma dádiva viver junto a ele e colher sua safra natural. Lanço uma linha quando posso.
-040A|77|Tu te perguntas que mistérios o mar deve guardar?"
+040A|77|"Tu te perguntas que mistérios o mar deve guardar?"
 040A|78|"Eu também me pergunto. Mas os feitos daqueles que viajam nele me são mais familiares. Já vi piratas desembarcarem na costa norte."
 040A|79|piratas
 040A|80|"Talvez não gostes tanto do mar quanto eu..."
@@ -289,12 +289,12 @@
 040A|93|"Abelhas como estas podem ser domadas com minhas flechas especiais!"
 040A|94|flechas
 040A|95|"Abelhas tais como nunca viste! Grandes como um lobo elas são, com asas que se estendem por mais de um palmo de comprimento.
-040A|96|Uma criatura picada por elas cairá num sono profundo, semelhante à morte."
+040A|96|"Uma criatura picada por elas cairá num sono profundo, semelhante à morte."
 040A|97|"Cacei-as em muitas ocasiões, pois uso o veneno delas em minhas flechas. E gosto do mel delas. Talvez juntos possamos viajar até a caverna para pegar um pouco?"
 040A|98|entrar no grupo
 040A|99|"Eu fabrico minhas flechas com os ferrões de abelhas gigantes. Com elas pode-se pôr um inimigo para dormir."
-040A|100|Devo transformar estes ferrões em flechas?
-040A|101|Se quiseres, eu ficaria feliz em dar-te uma dúzia de minhas flechas especiais. Estás interessado?
+040A|100|"Devo transformar estes ferrões em flechas?"
+040A|101|"Se quiseres, eu ficaria feliz em dar-te uma dúzia de minhas flechas especiais. Estás interessado?"
 040A|102|"Usa-as com cuidado, pois mesmo um arranhão pode fazer alguém dormir!" diz ele, entregando-te 
 040A|103| flecha
 040A|104|"Talvez quando estiveres carregando menos peso eu possa entregá-las a ti."
@@ -316,11 +316,11 @@
 040A|120|"Isso me faz lembrar de uma história. Gostarias de ouvi-la?"
 040A|121|"Um dia, enquanto caminhava pela beira do pântano, deparei-me com uma cena estranha. Uma raposa estava encurralada num pequeno monte no meio do pântano, e por todo o redor do monte contorcia-se limo verde.
 040A|122|Lentamente o limo rastejou em direção à raposa, quando de repente a raposa trotou diretamente sobre a superfície da gosma!
-040A|123|Ilesa, a raposa disparou para dentro da mata, deixando o limo contorcendo-se para trás. Por isso imagino que as vítimas do limo sejam aquelas pegas dormindo, ou desprevenidas."
+040A|123|"Ilesa, a raposa disparou para dentro da mata, deixando o limo contorcendo-se para trás. Por isso imagino que as vítimas do limo sejam aquelas pegas dormindo, ou desprevenidas."
 040A|124|"Talvez outra hora."
 040A|125|"Perdoa-me, 
 040A|126|, mas teu semblante traz à minha mente uma estátua que vi certa vez. Era a imagem do antigo herói conhecido como o Avatar.
-040A|127|Não és tu essa mesma alma honrada?"
+040A|127|"Não és tu essa mesma alma honrada?"
 040A|128|Aquele escultor fez-te justiça.
 040A|129|És muito mais bela do que qualquer imagem em pedra poderia retratar.
 040A|130|"Nobre herói, é uma honra conhecer-te. 

@@ -139,7 +139,7 @@
 04C2|31|"Na época, Pendaran era o único homem capaz de acompanhar Menion. Agora que Menion começou a instruir outros, não tem mais tempo para praticar com meu Senhor."
 04C2|32|"Bem, er, quero dizer, ele não teria se misturado bem -antes- de entrar, isto é", gagueja ela.
 04C2|33|"Não é nada, na verdade. Ele só era um pouco mais... individualista antes de entrar. Não acho que haja nada de errado com a Irmandade, necessariamente; mas eu não esperava que fosse algo que despertasse o interesse de Pendaran."
-04C2|34|Com poucas exceções, incluindo a mim mesma, todos os guerreiros aqui no Forte são cavaleiros. Talvez queiras falar com Lord John-Paul. Ele está no comando de Serpent's Hold e poderá te mostrar melhor o lugar.
+04C2|34|"Com poucas exceções, incluindo a mim mesma, todos os guerreiros aqui no Forte são cavaleiros. Talvez queiras falar com Lord John-Paul. Ele está no comando de Serpent's Hold e poderá te mostrar melhor o lugar.
 04C2|35|"Desejas comprar alguma coisa?"
 04C2|36|"Bem, talvez da próxima vez,
 04C2|37|"Uma hora melhor para comprar seria quando minha loja estiver aberta."

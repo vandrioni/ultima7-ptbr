@@ -1,19 +1,18 @@
 // Credito da traducao na tela "Lord British Presents" (ENDSHAPE.FLX, entrada 17, imagem 320x200).
-// Linha 1: fonte da legenda do Guardiao (patch\mainshp.flx, entrada 3, com acentos).
-// Linha 2: o e-mail, na mesma fonte; o @ (que a fonte nao tem) e desenhado aqui no mesmo estilo.
-// As duas sao recoloridas em dourado como a assinatura. Parte sempre da imagem original do STATIC.
-// Rode depois do u7endshape (que regrava o patch\endshape.flx) e do u7intro (que gera a fonte).
+// Letras pequenas desenhadas em u7letrinha.mjs, em dourado como a assinatura.
+// Parte sempre da imagem original do STATIC. Rode depois do u7endshape (que regrava o patch\endshape.flx).
 // Uso: node u7creditos.mjs [previa.png]
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+import { escreverCredito } from './u7letrinha.mjs';
 
-const DIREITA = 300, ESQUERDA = 20; // margens: linhas alinhadas a direita, ou a esquerda se tiverem esquerda: true
-// base = linha de base das letras; cores: cor da fonte -> dourado da paleta da tela (INTROPAL 3), 0 = preto
-const LINHAS = [
-  { texto: 'Tradução: Vinoni V1.0',fonte: 3, base: 181, junta: 2, sombra: false, cores: { 166: 209, 134: 148, 176: 189, 241: 234, 0: 0 } },
-  { texto: 'vinicius@andrioni.com.br', fonte: 3, base: 195, junta: 2, sombra: false, cores: { 166: 209, 134: 148, 176: 189, 241: 234, 0: 0 } },
+const VERSAO = 'V2.0';
+const DIREITA = 304; // linhas alinhadas a direita
+const LINHAS = [ // base = linha de base das letras
+  { texto: 'Tradução: Vinoni ' + VERSAO, base: 181 },
+  { texto: 'vinicius@andrioni.com.br', base: 193 },
 ];
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), JOGO = path.resolve(AQUI, '..');
@@ -70,55 +69,8 @@ function gravarForma(q) { // um quadro, linhas sem compressao (so trechos opacos
 const tela = quadros(lerFlex(path.join(JOGO, 'STATIC', 'ENDSHAPE.FLX')).e[17]);
 if (tela.length !== 1 || tela[0].w !== 320 || tela[0].h !== 200) throw new Error('ENDSHAPE 17 diferente do esperado');
 const q = tela[0];
-// @ no estilo da fonte 3: traco dourado de 1 pixel (cor 166), contorno preto em volta (4 vizinhos)
-// e o mesmo contorno deslocado 1 pixel para baixo e para a direita, como sombra; mesma altura do "o".
-function arroba() {
-  const TRACO = [
-    '..#####..',
-    '.#.....#.',
-    '#..###..#',
-    '#.#..#..#',
-    '#.#..#..#',
-    '#..####.#',
-    '.#.......',
-    '..#####..',
-  ];
-  const w = 12, h = 14, px = new Int16Array(w * h).fill(-1), ox = 1, oy = 2;
-  const ouro = new Set();
-  TRACO.forEach((l, y) => [...l].forEach((c, x) => { if (c === '#') ouro.add((y + oy) * w + x + ox); }));
-  for (const p of ouro) {
-    const x = p % w, y = (p - x) / w;
-    for (const [dx, dy] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) for (const s of [0, 1]) {
-      const nx = x + dx + s, ny = y + dy + s;
-      if (nx >= 0 && nx < w && ny >= 0 && ny < h) px[ny * w + nx] = 0;
-    }
-  }
-  for (const p of ouro) px[p] = 166;
-  return { xr: w - 1, xl: 0, yu: 10, yd: h - 11, w, h, px };
-}
-
-const mainshp = lerFlex(path.join(JOGO, 'patch', 'mainshp.flx'));
-const pintar = (x, y, cor) => { if (x >= 0 && x < 320 && y >= 0 && y < 200) q.px[y * 320 + x] = cor; };
-for (const L of LINHAS) {
-  const fonte = quadros(mainshp.e[L.fonte]);
-  if (L.fonte === 3 && fonte[64].w <= 1) fonte[64] = arroba(); // a fonte gotica nao tem @
-  const glifos = [...Buffer.from(L.texto, 'latin1')].map(c => fonte[c]);
-  if (glifos.some(g => !g || g.w <= 1)) throw new Error('fonte ' + L.fonte + ' sem alguma letra de: ' + L.texto);
-  const passo = g => g.w - L.junta; // na fonte 3 os contornos das letras se encostam
-  const x0 = L.esquerda ? ESQUERDA : DIREITA - (glifos.reduce((s, g) => s + passo(g), 0) + L.junta);
-  for (const camada of L.sombra ? ['sombra', 'letra'] : ['letra']) {
-    let x1 = x0;
-    for (const g of glifos) {
-      for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) {
-        const c = g.px[y * g.w + x]; if (c < 0) continue;
-        if (!(c in L.cores)) throw new Error('cor inesperada na fonte ' + L.fonte + ': ' + c);
-        const tx = x1 + x - g.xl, ty = L.base + y - g.yu;
-        if (camada === 'sombra') pintar(tx + 1, ty + 1, 0); else pintar(tx, ty, L.cores[c]);
-      }
-      x1 += passo(g);
-    }
-  }
-}
+const TOM = { preto: 0, claro: 234, medio: 209, escuro: 148 }; // paleta da tela (INTROPAL 3)
+escreverCredito(LINHAS, DIREITA, (x, y, tom) => { if (x >= 0 && x < 320 && y >= 0 && y < 200) q.px[y * 320 + x] = TOM[tom]; });
 
 const arq = path.join(JOGO, 'patch', 'endshape.flx');
 const flex = lerFlex(arq);
@@ -126,17 +78,30 @@ flex.e[17] = gravarForma(q);
 gravarFlex(arq, flex);
 console.log('ENDSHAPE 17: credito "' + LINHAS.map(L => L.texto).join(' / ') + '" gravado em patch/endshape.flx');
 
-// Creditos do menu ("Ver Creditos"): MAINSHP.FLX entrada 14, texto com \C = centralizado.
-// Acrescenta um bloco logo depois do titulo, partindo sempre do texto original do STATIC.
+// Creditos do menu ("Ver Creditos"): MAINSHP.FLX entrada 14, traduzidos em creditos/creditos_pt.txt
+// (com o bloco "Traduzido por / VINONI" depois de AGRADECIMENTOS). A fonte (MAINSHP 9) ja tem os acentos.
+// Larguras: \C ate 312 px; \R termina e \L comeca no centro, entao cada lado ate 156 px.
 {
-  const ANCORA = '\\CACKNOWLEDGEMENTS\r\n';
-  const BLOCO = '\r\n\r\n\\CTraduzido por\r\n\\CVINONI\r\n';
-  const orig = lerFlex(path.join(JOGO, 'STATIC', 'MAINSHP.FLX')).e[14].toString('latin1');
-  if (!orig.includes(ANCORA)) throw new Error('MAINSHP 14 diferente do esperado');
   const arqm = path.join(JOGO, 'patch', 'mainshp.flx'), m = lerFlex(arqm);
-  m.e[14] = Buffer.from(orig.replace(ANCORA, ANCORA + BLOCO), 'latin1');
+  const fonte9 = quadros(m.e[9]);
+  if (!fonte9[0xE7]) throw new Error('MAINSHP 9 sem acentos');
+  const larg = s => [...Buffer.from(s, 'latin1')].reduce((t, c) => t + (c === 32 ? fonte9[110].w : fonte9[c] ? fonte9[c].w : 0), 0);
+  const t = fs.readFileSync(path.join(AQUI, 'creditos', 'creditos_pt.txt'), 'utf8').replace(/^\uFEFF/, '').replace(/\r?\n/g, '\r\n');
+  let largos = 0;
+  for (const l of t.split('\r\n')) {
+    for (const ch of l) if (ch.charCodeAt(0) > 255) throw new Error('letra fora do Latin-1: ' + l);
+    for (const parte of l.split('|')) {
+      const al = (parte.match(/\\([CLR])/) || [])[1] || 'C';
+      const corpo = parte.replace(/\\[CLRP]\d?/g, '').replace(/#S/g, '');
+      for (const ch of corpo) if (ch.charCodeAt(0) > 32 && !fonte9[ch.charCodeAt(0)]) throw new Error('letra sem glifo "' + ch + '" em: ' + l);
+      const w = larg(corpo), lim = al === 'C' ? 312 : 156;
+      if (w > lim) { largos++; console.log('LARGO ' + w + 'px (' + al + '): ' + corpo); }
+    }
+  }
+  if (largos) throw new Error(largos + ' linhas largas demais');
+  m.e[14] = Buffer.from(t, 'latin1');
   gravarFlex(arqm, m);
-  console.log('MAINSHP 14: "Traduzido por VINONI" gravado em patch/mainshp.flx');
+  console.log('MAINSHP 14: creditos em portugues (' + m.e[14].length + ' bytes) gravados em patch/mainshp.flx');
 }
 
 const previa = process.argv[2];

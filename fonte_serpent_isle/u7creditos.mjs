@@ -2,8 +2,8 @@
 // 1. MAINSHP.FLX 14 (Ver Creditos), 16 (Ver Citacoes) e 21 (texto do final) com os textos de creditos\*.txt;
 //    os creditos ja trazem o bloco "Traduzido por / VINONI" depois de AGRADECIMENTOS.
 //    A fonte desses textos (MAINSHP 9) precisa dos acentos: u7intro fonte <mainshp> <saida> 9 (ferramenta do BG).
-// 2. Tela "Lord British Presents" (INTRO.DAT, FLIC "lblogo", um quadro so): escreve "Traducao: Vinoni V1.0" e o
-//    e-mail no canto de baixo, com a fonte gotica do Black Gate (patch\mainshp.flx 3 do BG) em dourado.
+// 2. Tela "Lord British Presents" (INTRO.DAT, FLIC "lblogo", um quadro so): escreve "Traducao: Vinoni V2.0" e o
+//    e-mail no canto de baixo, com as letras pequenas do u7letrinha.mjs (pasta traducao do BG) em dourado.
 //    Parte sempre da imagem original do STATIC e grava so essa entrada no patch\intro.dat (que ja tem a fonte
 //    acentuada do u7endfont).
 // Uso: node u7creditos.mjs [previa.png]
@@ -11,12 +11,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+import { escreverCredito } from '../../Ultima_7_-_Black_Gate_Plus_Addon-IND/traducao/u7letrinha.mjs';
 
-const VERSAO = 'V1.0';
-const DIREITA = 306; // linhas alinhadas a direita
-const LINHAS = [
-  { texto: 'Tradução: Vinoni ' + VERSAO, base: 177 },
-  { texto: 'vinicius@andrioni.com.br', base: 191 },
+const VERSAO = 'V2.0';
+const DIREITA = 304; // linhas alinhadas a direita
+const LINHAS = [ // base = linha de base das letras
+  { texto: 'Tradução: Vinoni ' + VERSAO, base: 181 },
+  { texto: 'vinicius@andrioni.com.br', base: 193 },
 ];
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), JOGO = path.resolve(AQUI, '..');
@@ -103,38 +104,12 @@ for (let r = q0 + 16, k = 0; k < nsub; k++) {
   r += ss;
 }
 
-// Fonte gotica do BG (com acentos) e o @ desenhado no mesmo estilo, como no u7creditos do BG.
-function arroba() {
-  const TRACO = ['..#####..', '.#.....#.', '#..###..#', '#.#..#..#', '#.#..#..#', '#..####.#', '.#.......', '..#####..'];
-  const w = 12, h = 14, a = new Int16Array(w * h).fill(-1), ox = 1, oy = 2, ouro = new Set();
-  TRACO.forEach((l, y) => [...l].forEach((c, x) => { if (c === '#') ouro.add((y + oy) * w + x + ox); }));
-  for (const p of ouro) { const x = p % w, y = (p - x) / w; for (const [dx, dy] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) for (const s of [0, 1]) { const nx = x + dx + s, ny = y + dy + s; if (nx >= 0 && nx < w && ny >= 0 && ny < h) a[ny * w + nx] = 0; } }
-  for (const p of ouro) a[p] = 166;
-  return { xr: w - 1, xl: 0, yu: 10, yd: h - 11, w, h, px: a };
-}
-const fonte3 = quadros(lerFlex(path.join(BG, 'patch', 'mainshp.flx')).e[3]);
-if (!fonte3[64] || fonte3[64].w <= 1) fonte3[64] = arroba();
-// Cores da fonte -> o dourado usado no BG (INTROPAL 3), levado para a cor mais proxima da paleta do lblogo.
+// Tons da letrinha -> o dourado usado no BG (INTROPAL 3), levado para a cor mais proxima da paleta do lblogo.
 const palBG = lerFlex(path.join(BG, 'STATIC', 'INTROPAL.DAT')).e[3];
 const rgbBG = i => [0, 1, 2].map(k => palBG[(i * 3 + k) * 2]); // INTROPAL guarda 6 bits em 16 bits
 const proxima = rgb => { let melhor = 0, d0 = 1e9; for (let i = 0; i < 256; i++) { const d = [0, 1, 2].reduce((s, k) => s + (pal[i * 3 + k] - rgb[k]) ** 2, 0); if (d < d0) { d0 = d; melhor = i; } } return melhor; };
-const CORES = {}; for (const [de, para] of [[166, 209], [134, 148], [176, 189], [241, 234]]) CORES[de] = proxima(rgbBG(para));
-CORES[0] = proxima([0, 0, 0]);
-for (const L of LINHAS) {
-  const glifos = [...Buffer.from(L.texto, 'latin1')].map(c => fonte3[c]);
-  if (glifos.some(g => !g || g.w <= 1)) throw new Error('fonte 3 sem alguma letra de: ' + L.texto);
-  const junta = 2, x0 = DIREITA - (glifos.reduce((s, g) => s + g.w - junta, 0) + junta);
-  let x1 = x0;
-  for (const g of glifos) {
-    for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) {
-      const c = g.px[y * g.w + x]; if (c < 0) continue;
-      if (!(c in CORES)) throw new Error('cor inesperada na fonte 3: ' + c);
-      const tx = x1 + x - g.xl, ty = L.base + y - g.yu;
-      if (tx >= 0 && tx < 320 && ty >= 0 && ty < 200) px[ty * 320 + tx] = CORES[c];
-    }
-    x1 += g.w - junta;
-  }
-}
+const TOM = { preto: proxima([0, 0, 0]), claro: proxima(rgbBG(234)), medio: proxima(rgbBG(209)), escuro: proxima(rgbBG(148)) };
+escreverCredito(LINHAS, DIREITA, (x, y, tom) => { if (x >= 0 && x < 320 && y >= 0 && y < 200) px[y * 320 + x] = TOM[tom]; });
 // BRUN de novo: repeticoes de 3+ bytes viram corrida, o resto vai literal.
 const linhas = [];
 for (let y = 0; y < 200; y++) {

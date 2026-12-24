@@ -1140,20 +1140,20 @@
 0417|126|"Vem à vinícola quando estivermos abertos e poderás provar nossos produtos então!"
 0417|127|"Então, soubeste das catacumbas, não é? Espero que não tenhas te aventurado até aquelas ruínas ao sul da cidade, são perigosas!
 0417|128|"Não me importa o que procuras, mas te direi que vais jogar tua vida fora lá embaixo.
-0417|129|As profundezas pertencem aos Homens-Rato, sem falar no calor escaldante. É por isso que o portão deve ficar sempre trancado."
+0417|129|"As profundezas pertencem aos Homens-Rato, sem falar no calor escaldante. É por isso que o portão deve ficar sempre trancado."
 0417|130|calor escaldante
 0417|131|Homens-Rato
 0417|132|"Há Homens-Rato demais para eliminar, então é meu dever garantir que o portão permaneça fechado. Tudo o que eu e os outros Patrulheiros podemos fazer para mantê-los pacificados é jogar restos de comida através do portão."
 0417|133|"Claro, meu trabalho é impedir que qualquer uma dessas criaturas entre na cidade,
-0417|134|mas eu poderia esquecer que vi alguém descendo lá, se o preço fosse bom o bastante..."
+0417|134|"mas eu poderia esquecer que vi alguém descendo lá, se o preço fosse bom o bastante..."
 0417|135|"Mas duvido que mesmo tu sobrevivesses ao calor lá embaixo. Embora os Homens-Rato prosperem nele, as temperaturas lá embaixo certamente te cozinhariam na tua própria carne.
 0417|136|"Apenas uma vez me aventurei nas catacumbas, com vinte Patrulheiros fortes na minha retaguarda. E antes de irmos longe, metade do nosso grupo já havia tombado só pelo calor..."
 0417|137|"Parecia que estávamos entrando numa forja de ferreiro! Tivemos que dar meia-volta, e ninguém mais entrou lá desde então."
-0417|138|Eu poderia ficar tentada a te 'emprestar' a chave por um preço...
-0417|139|...mas não até que tenhas encontrado um meio de te proteger das temperaturas escaldantes. Te dar a chave agora significaria morte certa se fosses imprudente o bastante para te aventurar lá.
-0417|140|Uma espada pode te proteger dos Homens-Rato, mas apenas magia pode te salvar do calor pavoroso.
-0417|141|Volta a mim pela chave quando tiveres encontrado os meios de sobreviver ao calor.
-0417|142|Ouvi dizer que tens magia para te proteger do calor nas catacumbas. Espero que tenhas pensado em levar reagentes suficientes, não que vás sobreviver aos Homens-Rato...
+0417|138|"Eu poderia ficar tentada a te 'emprestar' a chave por um preço..."
+0417|139|"...mas não até que tenhas encontrado um meio de te proteger das temperaturas escaldantes. Te dar a chave agora significaria morte certa se fosses imprudente o bastante para te aventurar lá."
+0417|140|"Uma espada pode te proteger dos Homens-Rato, mas apenas magia pode te salvar do calor pavoroso."
+0417|141|"Volta a mim pela chave quando tiveres encontrado os meios de sobreviver ao calor."
+0417|142|"Ouvi dizer que tens magia para te proteger do calor nas catacumbas. Espero que tenhas pensado em levar reagentes suficientes, não que vás sobreviver aos Homens-Rato..."
 0417|143|"Vou te 'emprestar' esta chave por, digamos... 40 guilders? Vale tanto assim se aventurar nas catacumbas?"
 0417|144|"Muito bem! Toma esta chave azul. Ela abrirá o portão das catacumbas para ti."
 0417|145|"Estás tentando brincar comigo? Tu não tens 40 guilders!"

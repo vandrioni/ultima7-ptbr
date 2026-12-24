@@ -208,10 +208,10 @@
 0427|81|"Temo que já conheças esta..." ~"Gostarias de ouvi-la de novo?"
 0427|82|"Podes cantar junto se desejares..."
 0427|83|"Acho que este é o tom certo..."
-0427|84|"Já fiz esta para ti antes..." "~Gostarias de ouvi-la de novo?"
+0427|84|"Já fiz esta para ti antes..." ~"Gostarias de ouvi-la de novo?"
 0427|85|"Muito bem..."
 0427|86|"Vais gostar do ritmo desta..."
-0427|87|"Tu conheces esta..." "~Gostarias de ouvi-la de novo?"
+0427|87|"Tu conheces esta..." ~"Gostarias de ouvi-la de novo?"
 0427|88|"Fico animado que gostes dela..."
 0427|89|"Escuta com atenção..."
 0427|90|@Adeus, menestrel!@

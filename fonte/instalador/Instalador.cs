@@ -28,7 +28,7 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Instalador Exult PtBr")]
 #endif
 [assembly: AssemblyProduct("Exult PtBr - Ultima VII em portugues (Vinoni)")]
-[assembly: AssemblyVersion("2.0.0.0")]
+[assembly: AssemblyVersion("2.1.0.0")]
 
 static class Programa {
 	[STAThread]
@@ -40,7 +40,7 @@ static class Programa {
 }
 
 class Janela : Form {
-	const string NOME = "Exult PtBr", VERSAO = "2.0";
+	const string NOME = "Exult PtBr", VERSAO = "2.1";
 	const string CHAVE = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\ExultPtBr";
 	static readonly string PADRAO = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), NOME);
 	static readonly string ANTIGA = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", NOME);

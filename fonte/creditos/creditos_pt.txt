@@ -1,0 +1,276 @@
+\P4
+
+\CULTIMA VII - THE BLACK GATE
+\CAGRADECIMENTOS
+
+
+\CTraduzido por
+\CVINONI
+
+
+\CProdução e Direção de
+\CRICHARD GARRIOTT
+
+
+\CProdutor Executivo
+\CDALLAS SNELL
+
+
+\CProdutor Associado
+\CALAN GARDNER
+
+
+\CDireção de Programação
+\CKEN DEMAREST III
+
+
+\CDireção de História e Roteiro
+\CRAYMOND BENSON
+
+
+\CDireção de Arte
+\CJEFF DEE
+
+
+\CDireção de Áudio
+\CMARTIN GALWAY
+
+
+\CEQUIPE DE PROGRAMAÇÃO
+
+
+\RProjecionista Vodu |\LBILL BALDWIN
+
+\RProgramação Vodu, |
+\RSequência Inicial |\LTONY BRATTON
+
+\RMestre dos Feitiços |\LPHILIP BROGDEN
+
+\RMestre dos Usáveis |\LERIC BROWN
+
+\RInstalação |\LREY CASTRO
+
+\RCódigo dos Efeitos |\LCHUCKLES
+
+\RLaço Principal |\LKEN DEMAREST III
+
+\RMenino Prodígio |\LJIM GREER
+
+\REscravo da Rede |\LWILL McBURNETT
+
+\RMestre dos Gumps |\LMIKE McSHAFFRY
+
+\RDados e Combate |\LPAUL MEYER
+
+\RFísica, Ferramentas, |
+\RCódigo de Som |\LHERMAN MILLER
+
+\R#SCético da |
+\R#SProgramação |\L#SZACHARY SIMPSON
+
+\RCaçador de Bugs |
+\Rda Biblioteca |\LPHIL SULAK
+
+\RResolve-Problemas |\LJOHN TAYLOR
+
+\RXamã Vodu |\LJEFF WILSON
+
+\RInteligência |
+\RArtificial |\LTONY ZUROVEC
+
+\RProgramador |
+\RConvidado |\LCHARLES CAFRELLI
+
+\RInterpolação |
+\Rde Gumps |\LARTHUR DiBIANCA
+
+
+\CEQUIPE DE ARTE
+
+
+\RFiguras |\LDANIEL BOURBONNAIS
+
+\RFundos, Cenários |\LBOB COOK
+
+\RPrédios, Animação |\LJEFF DEE
+
+\RRetratos, Itens |\LKARL DOLGENER
+
+\RPirotecnia |\LCHRIS DOUGLAS
+
+\RCriaturas, Figuras |\LGLEN JOHNSON
+
+\REfeitos do Guardião |\LBRUCE LEMONS
+
+\REfeitos 3-D, |
+\RRetratos |\LDENIS LOUBET
+
+\RRetratos, Itens |\LMICAEL PRIEST
+
+\REfeitos do |
+\RPortal Negro |\LJAKE RODGERS
+
+\RRetratos, |
+\RIlustrações |\LGARY WASHINGTON
+
+
+\CEQUIPE DE ÁUDIO
+
+
+\CMúsica Composta, Arranjada e Regida por
+\CDANA GLOVER - "A FERA"
+
+
+\R"Love Theme" de |\LRAYMOND BENSON
+\R"Wisp Call" de |\LHERMAN MILLER
+\R"Stones" de |\LDAVID WATSON
+\LKATHLEEN JONES
+\R"Seedy Tavern" e |
+\R"Sea Shanty" de |\LKIRK WINTERROWD
+
+
+\CVoz do "Guardião"
+\CBILL JOHNSON
+
+
+\CGravação e Tratamento de Voz
+\CMARTIN GALWAY e RANDY BUCK
+
+
+\RArtista de Foley |\LMARC SCHAEFGEN
+
+\RSom Adicional |\LNENAD VUGRINEC
+
+
+\CASSISTENTES DE CRIAÇÃO
+
+
+\RAssistência |
+\Rde Criação |\LBRIAN ADAMS
+
+\RMasmorras e Tipos |\LBRUCE ADAMS
+
+\RCoordenação |\LMICHELLE CADDEL
+
+\RCenários e |
+\RPaisagismo |\LSCOTT HAZLE
+
+\RSenhora do |
+\RMultiusuário |\LMARY-MARGARET IPSER
+
+\RDecoração |
+\Rde Interiores |\LBRIAN MARTIN
+
+\RAssistente |
+\Rdo Diretor |\LANA MORENO
+
+\RDeus dos Mapas |\LJOHN WATSON
+
+
+\CEQUIPE DE TEXTO
+
+
+\RConversas, |
+\RStoryboards |\LRAYMOND BENSON
+
+\RConversas, Coisas |
+\Rda Irmandade |\LJACK HERMAN
+
+\RMedievalização, |
+\RGuru do Usecode |\LBETH MILLER
+
+\RConversas, Cartão |
+\Rde Referência |\LANDREW P. MORRIS
+
+\RSenhor dos Mortos |\LJOHN WATSON
+
+
+\CEQUIPE DE CONTROLE DE QUALIDADE
+
+
+\CGerência de Serviços de Desenvolvimento
+\CSHERRY CAIN
+
+\RDiretora de CQ |\LKAREN E. CONROE
+
+\RSupervisor |
+\Rde Testes |\LJEFF J. SHELTON
+
+\RLíder do Projeto |\LMARK S. VITTEK
+
+
+\CTestadores
+
+\RRUSSELL BYRD |\L CHRIS L. CAIN
+\RMICHAEL CHENAULT |\L JARRETT CRIPPEN
+\RDON DEROUEN |\L TIMOTHY J. HARDY
+\RROBERT F. HILL |\L ANDREW HOFMANN
+\RJAMES L. NANCE |\L BEN POTTER
+\RSCOTT SHELTON |\L PERRY STOKES
+\CMICHAEL STURM
+
+\RApoio Promocional |\LMIKE HARRISON
+
+\RAgente de |
+\RViagens do U7 |\LROBIN McSHAFFRY
+
+\RBanda Oficial do U7 |\LE.R. SHORTS & T.F.T.
+
+\CComida fornecida por
+\RMr. Gatti's |\L Chinatown
+\RChuy's |\L The Salt Lick
+\REat-Out-In |\L Jason's Deli
+\CThe Emerald
+
+\RDocinhos |\LCHRIS ROBERTS
+
+
+\CAgradecimentos Especiais a
+\CStrike Commander, Serpent Isle
+\Ce
+\CNext Frontier
+\Cpela generosa doação de
+\Ctempo, pessoal e compreensão.
+
+
+
+\CA equipe de Ultima VII também
+\Cagradece a todas as esposas, maridos,
+\Cnamoradas, namorados, famílias e
+\Ccolegas que nos apoiaram e
+\Csofreram conosco durante esta
+\Cprodução. Sem eles nunca
+\Cteríamos sobrevivido.
+
+
+
+\CNenhum animal foi ferido durante
+\Ca produção de Ultima VII
+
+
+
+\CEsta é uma obra de ficção. Qualquer
+\Csemelhança com pessoas vivas ou mortas
+\Cé mera coincidência.
+
+\CCD da trilha sonora à venda na ORIGIN
+
+
+\CUMA PRODUÇÃO DE LORD BRITISH
+
+\P0
+
+\P1
+
+\P3
+
+
+
+
+
+
+
+
+
+\CDa ORIGIN SYSTEMS, INC.
+\C#2 MCMXCII

@@ -827,7 +827,7 @@
 04CA|17|impostores
 04CA|18|"Para assegurar que és um verdadeiro estudante da Ordem, pedir-te-ei que completes um trecho de um dos nossos maiores livros e deves nomear o livro."
 04CA|19|"Apenas um estudante devoto da Ordem saberia a resposta."
-04CA|20|"Qual livro nos diz: ~'Ser sincero e justo em todos os teus tratos dar-te-á mais poder do que jamais tiveste.'"*
+04CA|20|"Qual livro nos diz:" ~"'Ser sincero e justo em todos os teus tratos dar-te-á mais poder do que jamais tiveste.'"*
 04CA|21|"'Foste forte, tornar-te-ás mais forte. Tua força será exaltada na verdade.'"
 04CA|22|Regras da Disciplina
 04CA|23|Diretrizes da Vida
@@ -1372,7 +1372,7 @@
 04DA|25|"Conheço muitas canções..." ~"Desejas ouvir uma que já cantei?" ~"Ou desejas ouvir uma canção nova?"
 04DA|26|canção nova
 04DA|27|canção antiga
-04DA|28|"Sinto muito... ~Já ouviste todas as minhas canções."
+04DA|28|"Sinto muito..." ~"Já ouviste todas as minhas canções."
 04DA|29|contos
 04DA|30|"Para os de espírito aventureiro, posso contar-te sobre os selvagens do norte."
 04DA|31|"Para os que desejam ouvir sobre uma civilização perdida, posso contar-te sobre o povo que deixou as ruínas neste continente."
@@ -1383,7 +1383,7 @@
 04DA|36|"Assim que deixas as terras quentes do Homem, entras no reino dos selvagens do norte." ~"Essas criaturas têm rostos que lembram muito o de um homem normal, mas são cobertas da cabeça aos pés por um pelo felpudo."
 04DA|37|"Alguns dizem que essas criaturas são alguma tribo perdida do Homem que se adaptou ao frio." ~"Outros ainda afirmam que os selvagens são uma raça criada por magos que guarda algum grande segredo místico."
 04DA|38|"Ninguém sabe dizer se são inteligentes." ~"Não constroem estruturas nem falam língua reconhecível."
-04DA|39|"Há também uma canção sobre os selvagens do norte. ~Gostarias de ouvi-la?"
+04DA|39|"Há também uma canção sobre os selvagens do norte." ~"Gostarias de ouvi-la?"
 04DA|40|"Tudo bem, então..."
 04DA|41|"Talvez noutra ocasião, então."
 04DA|42|"Há muito tempo, antes que qualquer das cidades que conheces hoje fosse erguida, havia uma raça de Homens que cultuava três grandes serpentes elementais." ~"Alguns seguiam uma de fogo. Outros seguiam uma de gelo. E outros ainda seguiam uma de terra."
@@ -1434,7 +1434,7 @@
 04DB|4|"Não te intrometas naquilo que não compreendes, herói!" ~"Sou o Lorde Mago, e este homem é maligno."
 04DB|5|"Ele destruiu a vida de muitos." ~"Ele merece ser torturado por todo o mal que fez."
 04DB|6|"Ajuda-me, por favor! Eu te imploro... É ele quem é maligno, não eu." *"Não consigo sobreviver a muito mais desta tortura..."
-04DB|7|Ha, ha, ha, ha, ha!
+04DB|7|"Ha, ha, ha, ha, ha!"
 04DB|8|@Ha, ha, ha!@
 04DB|9|@Tem piedade!@
 04DE|1|@Estou salvo!@
