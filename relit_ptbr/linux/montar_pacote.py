@@ -39,7 +39,10 @@ for i in z.infolist():
         raise SystemExit('caminho estranho no pacote: ' + nome)
     os.makedirs(os.path.dirname(alvo), exist_ok=True)
     with z.open(i) as e, open(alvo, 'wb') as s:
-        shutil.copyfileobj(e, s)
+        if nome.endswith(('.txt', '.cube')):    # no Linux o "\r" do Windows viraria parte do texto
+            s.write(e.read().replace(b'\r\n', b'\n'))
+        else:
+            shutil.copyfileobj(e, s)
     contados[nome.split('/')[0]] = contados.get(nome.split('/')[0], 0) + 1
 print('do pacote do Windows:', contados)
 

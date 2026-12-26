@@ -107,7 +107,9 @@ jobs:
           mkdir -p saida
           python3 repo/relit_ptbr/linux/montar_pacote.py Instalar_Relit_PtBr.exe linux relit dublagens.json saida
           echo "--- dados compilados aqui x dados do Windows"
-          (cd dados_linux && find . -type f) | while read -r f; do cmp -s "dados_linux/$f" "saida/relit-ptbr/data/$f" || echo "diferente ou ausente: $f"; done
+          # (fonts_*.vga e shortcutbar.vga ja estao dentro do exult.flx e nao vao soltos em nenhum dos dois)
+          (cd dados_linux && find . -type f ! -name '*.vga') | while read -r f; do cmp -s "dados_linux/$f" "saida/relit-ptbr/data/$f" || echo "diferente ou ausente: $f"; done | tee diferentes.txt
+          test ! -s diferentes.txt
       - name: Testar a instalacao
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q xvfb mesa-vulkan-drivers imagemagick x11-utils
@@ -129,23 +131,41 @@ jobs:
           retention-days: 30
 
   distribuicoes:
-    name: Abrir no ${{ matrix.imagem }}
-    needs: compilar
+    name: Instalar no ${{ matrix.imagem }}
+    needs: montar
     runs-on: ubuntu-latest
     container: ${{ matrix.imagem }}
     strategy:
       fail-fast: false
       matrix:
-        imagem: ["archlinux:latest", "fedora:latest", "debian:12"]
+        # imagens minimas: as bibliotecas instaladas aqui ja vem em qualquer Linux com area de trabalho
+        include:
+          - imagem: archlinux:latest
+            preparar: pacman -Sy --noconfirm --needed freetype2
+          - imagem: fedora:latest
+            preparar: dnf install -y -q freetype tar gzip findutils python3
+          - imagem: debian:12
+            preparar: apt-get update -q && apt-get install -y -q --no-install-recommends libfreetype6 wget unzip ca-certificates
     steps:
       - uses: actions/download-artifact@v7
         with:
-          name: programa-linux
-      - run: |
-          command -v tar >/dev/null && command -v gzip >/dev/null || dnf install -y -q tar gzip
-          tar -xzf linux.tar.gz && ln -s ../../dados_linux linux/bin/data
-          ldd linux/bin/exult | grep "not found" || echo "nenhuma biblioteca faltando"
-          ./linux/bin/exult --version
+          name: relit-ptbr-linux
+      - name: Preparar
+        run: ${{ matrix.preparar }}
+      - name: Instalar com a dublagem do Black Gate e abrir
+        shell: bash
+        run: |
+          set -e
+          export HOME="$(mktemp -d)" RELIT_PTBR_ROOT=1
+          mkdir -p "$HOME/jogos/bg/STATIC" && touch "$HOME/jogos/bg/STATIC/USECODE" "$HOME/jogos/bg/STATIC/ENDGAME.DAT"
+          for p in unzip bsdtar python3 curl wget; do command -v $p || true; done
+          bash instalar_relit_ptbr.sh --sim --bg "$HOME/jogos/bg" > saida.txt 2>&1 || { tail -n 30 saida.txt; exit 1; }
+          tr '\r' '\n' < saida.txt | grep -v '^#\|%\|^ *$'
+          if grep -q "ATEN" saida.txt; then exit 1; fi
+          D="$HOME/.local/share/relit-ptbr"
+          test "$(find "$D/data/voice/blackgate" -name '*.ogg' | wc -l)" -gt 10000
+          "$D/relit-ptbr" --version | head -n 4
+          bash "$D/desinstalar.sh" --sim && test ! -e "$D" && test -z "$(ls -A "$HOME/jogos/bg/patch")"
 
   publicar:
     name: Publicar

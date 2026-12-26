@@ -32,9 +32,12 @@ for k, v in q.items():
 print('configuracao ok')
 P
 
-echo "== 2. instalar de novo por cima nao duplica nada"
+[ -z "$(find "$D/data" "$BG/patch" "$SI/patch" -maxdepth 2 \( -name '*.txt' -o -name '*.cube' \) -exec grep -l $'\r' {} +)" ] || falha "texto com quebra de linha do Windows"
+
+echo "== 2. instalar de novo por cima, respondendo as perguntas, nao duplica nada"
 cp "$HOME/.exult.cfg" "$HOME/cfg1"; cp "$D/instalado.txt" "$HOME/reg1"
-bash "$S/instalar_relit_ptbr.sh" --sim --sem-dublagem > /dev/null
+printf '\n\nn\n' | bash "$S/instalar_relit_ptbr.sh" > "$FOTOS/perguntas.txt" 2>&1 || { tail -n 20 "$FOTOS/perguntas.txt"; falha "a segunda instalacao deu erro"; }
+grep -q "Baixando Dublagem" "$FOTOS/perguntas.txt" && falha "baixou a dublagem recusada"
 cmp "$HOME/cfg1" "$HOME/.exult.cfg" && cmp "$HOME/reg1" "$D/instalado.txt" || falha "a segunda instalacao mudou o registro ou a configuracao"
 [ "$(ls -d "$BG"/patch/_antes_relit_ptbr_* | wc -l)" = 1 ] || falha "backup repetido"
 [ "$(find "$D/data/voice/blackgate" -name '*.ogg' | wc -l)" -gt 10000 ] || falha "perdeu as falas"

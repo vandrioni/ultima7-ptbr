@@ -302,6 +302,10 @@ Categories=Game;RolePlaying;
 FIM
 ! command -v update-desktop-database >/dev/null || update-desktop-database "$DADOS/applications" 2>/dev/null
 
+# bibliotecas que o Linux da pessoa deveria ter e não tem
+FALTAM="$(ldd ./bin/exult 2>/dev/null | sed -n 's/^[[:space:]]*\([^ ]*\) => not found.*/\1/p' | tr '\n' ' ')"
+[ -z "$FALTAM" ] || { diz ""; diz "ATENÇÃO: falta no seu sistema: $FALTAM"; diz "Instale pelo gerenciador de pacotes (libfreetype.so.6 está no pacote libfreetype6, freetype ou freetype2)."; }
+
 diz ""
 if [ -n "$FALHOU" ]; then diz "Instalado, mas faltou a dublagem:$FALHOU. Rode este instalador de novo para tentar outra vez."; else diz "Pronto!"; fi
 diz "Para jogar: procure \"$NOME\" no menu de aplicativos, ou rode \"$DESTINO/relit-ptbr\"."
