@@ -1,0 +1,16 @@
+Relit PtBr para Linux - Ultima VII em português, com dublagem (Vinoni)
+
+Feito com o Britannia Relit 0.3.2 (https://britannia-relit.pages.dev, código em
+https://github.com/britannia-relit/britannia-relit), que por sua vez é feito sobre o
+Exult (https://exult.info). Os dois são software livre (GNU GPL v2, veja COPYING.txt);
+as alterações desta versão estão na pasta codigo_das_alteracoes.
+
+Abrir:        relit-ptbr (ou "Relit PtBr" no menu de aplicativos)
+Remover:      desinstalar.sh
+Saves:        ~/.exult
+Configuração: ~/.exult.cfg
+
+É preciso ter o jogo original em inglês (por exemplo, o Ultima VII Complete da GOG).
+
+Se a tela ficar preta ou o jogo não abrir, atualize o driver de vídeo: a iluminação usa Vulkan.
+Contato: vinicius@andrioni.com.br

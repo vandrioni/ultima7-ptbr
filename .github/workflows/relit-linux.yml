@@ -1,0 +1,163 @@
+# Relit PtBr para Linux: compila o Britannia Relit com as alteracoes de relit_ptbr/relit_ptbr.patch, monta o pacote
+# com os mesmos dados do instalador do Windows (release relit-2.1) e testa a instalacao.
+# A receita da compilacao e a do proprio Britannia Relit (.github/workflows/release.yml, parte "linux").
+# So publica na release se "publicar" for marcado ao iniciar.
+name: Relit PtBr para Linux
+
+on:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: "Enviar o instalador e o pacote para a release relit-2.1"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  RELIT: v0.3.2
+  RELEASE: relit-2.1
+
+jobs:
+  compilar:
+    name: Compilar
+    # Debian 11: o programa precisa so da glibc 2.31 e roda na maioria das distribuicoes.
+    runs-on: ubuntu-latest
+    container: debian:bullseye
+    steps:
+      - name: Ferramentas e bibliotecas
+        run: |
+          rm -f /etc/apt/sources.list.d/*
+          echo "deb http://archive.debian.org/debian bullseye main" > /etc/apt/sources.list
+          echo "deb http://archive.debian.org/debian-security bullseye-security main" >> /etc/apt/sources.list
+          apt-get -o Acquire::Check-Valid-Until=false update
+          apt-get install -y --no-install-recommends ca-certificates git wget file build-essential python3 \
+            autoconf automake libtool autoconf-archive pkg-config cmake ninja-build \
+            libpng-dev zlib1g-dev libogg-dev libvorbis-dev libfreetype-dev \
+            libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxi-dev libxss-dev libxfixes-dev libxtst-dev \
+            libxkbcommon-dev libwayland-dev wayland-protocols libegl-dev libgl-dev libvulkan-dev libdrm-dev \
+            libgbm-dev libasound2-dev libpulse-dev libpipewire-0.3-dev libudev-dev libdbus-1-dev
+      - name: SDL 3
+        run: |
+          git clone -q --depth 1 -b release-3.4.18 https://github.com/libsdl-org/SDL "$RUNNER_TEMP/sdl"
+          cmake -S "$RUNNER_TEMP/sdl" -B "$RUNNER_TEMP/sdl/build" -G Ninja -DCMAKE_BUILD_TYPE=Release \
+            -DSDL_TESTS=OFF -DSDL_STATIC=OFF -DCMAKE_INSTALL_PREFIX=/usr/local
+          cmake --build "$RUNNER_TEMP/sdl/build"
+          cmake --install "$RUNNER_TEMP/sdl/build"
+          ldconfig
+      - uses: actions/checkout@v6
+        with:
+          path: repo
+      - name: Codigo do Relit com as nossas alteracoes
+        run: |
+          git clone -q --depth 1 -b "$RELIT" https://github.com/britannia-relit/britannia-relit relit
+          git -C relit apply --whitespace=nowarn "$PWD/repo/relit_ptbr/relit_ptbr.patch"
+      - name: Compilar
+        working-directory: relit
+        run: |
+          autoreconf -i
+          ./configure --prefix=/usr --datadir=/usr/share/britannia-relit --with-optimization=normal \
+            --with-debug=no --disable-tools --disable-alsa
+          make -j"$(nproc)"
+          make install DESTDIR="$PWD/AppDir"
+      - name: Juntar as bibliotecas
+        working-directory: relit
+        run: |
+          printf '[Desktop Entry]\nType=Application\nName=Relit PtBr\nExec=exult\nIcon=britannia-relit\nCategories=Game;\n' > britannia-relit.desktop
+          cp desktop/info.exult.exult.png britannia-relit.png
+          wget -q https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage
+          chmod +x linuxdeploy-x86_64.AppImage
+          APPIMAGE_EXTRACT_AND_RUN=1 ./linuxdeploy-x86_64.AppImage --appdir AppDir -e AppDir/usr/bin/exult -d britannia-relit.desktop -i britannia-relit.png
+          mkdir -p ../linux/bin ../linux/lib
+          cp AppDir/usr/bin/exult ../linux/bin/
+          cp -a AppDir/usr/lib/*.so* ../linux/lib/
+          # os dados compilados aqui, so para comparar com os do Windows
+          cp -r AppDir/usr/share/britannia-relit/exult ../dados_linux
+          ls -la ../linux/bin ../linux/lib
+          objdump -T ../linux/bin/exult ../linux/lib/*.so* | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1
+          tar -czf ../linux.tar.gz -C .. linux dados_linux
+      - uses: actions/upload-artifact@v7
+        with:
+          name: programa-linux
+          path: linux.tar.gz
+          if-no-files-found: error
+          retention-days: 14
+
+  montar:
+    name: Montar e testar
+    needs: compilar
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: repo
+      - uses: actions/download-artifact@v7
+        with:
+          name: programa-linux
+      - name: Montar o pacote
+        run: |
+          tar -xzf linux.tar.gz
+          git clone -q --depth 1 -b "$RELIT" https://github.com/britannia-relit/britannia-relit relit
+          git -C relit apply --whitespace=nowarn "$PWD/repo/relit_ptbr/relit_ptbr.patch"
+          gh release download "$RELEASE" --repo "$GITHUB_REPOSITORY" -p Instalar_Relit_PtBr.exe
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$RELEASE" --jq '[.assets[]|{key:.name,value:{size,digest}}]|from_entries' > dublagens.json
+          mkdir -p saida
+          python3 repo/relit_ptbr/linux/montar_pacote.py Instalar_Relit_PtBr.exe linux relit dublagens.json saida
+          echo "--- dados compilados aqui x dados do Windows"
+          (cd dados_linux && find . -type f) | while read -r f; do cmp -s "dados_linux/$f" "saida/relit-ptbr/data/$f" || echo "diferente ou ausente: $f"; done
+      - name: Testar a instalacao
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q xvfb mesa-vulkan-drivers imagemagick x11-utils
+          bash repo/relit_ptbr/linux/testar.sh saida "$PWD/fotos"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: teste-linux
+          path: fotos
+          retention-days: 14
+      - uses: actions/upload-artifact@v7
+        with:
+          name: relit-ptbr-linux
+          path: |
+            saida/RelitPtBr-Linux-x86_64.tar.gz
+            saida/instalar_relit_ptbr.sh
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 30
+
+  distribuicoes:
+    name: Abrir no ${{ matrix.imagem }}
+    needs: compilar
+    runs-on: ubuntu-latest
+    container: ${{ matrix.imagem }}
+    strategy:
+      fail-fast: false
+      matrix:
+        imagem: ["archlinux:latest", "fedora:latest", "debian:12"]
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: programa-linux
+      - run: |
+          command -v tar >/dev/null && command -v gzip >/dev/null || dnf install -y -q tar gzip
+          tar -xzf linux.tar.gz && ln -s ../../dados_linux linux/bin/data
+          ldd linux/bin/exult | grep "not found" || echo "nenhuma biblioteca faltando"
+          ./linux/bin/exult --version
+
+  publicar:
+    name: Publicar
+    if: ${{ inputs.publicar }}
+    needs: [montar, distribuicoes]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: relit-ptbr-linux
+      - run: gh release upload "$RELEASE" --repo "$GITHUB_REPOSITORY" --clobber RelitPtBr-Linux-x86_64.tar.gz instalar_relit_ptbr.sh

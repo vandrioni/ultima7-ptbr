@@ -1,2 +1,4 @@
 # O patch tem de ficar byte a byte igual (o codigo do Relit mistura quebras de linha CRLF e LF).
 relit_ptbr/relit_ptbr.patch -text
+relit_ptbr/linux/* text eol=lf
+.github/workflows/* text eol=lf
