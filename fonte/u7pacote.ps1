@@ -19,7 +19,7 @@ if (-not (Test-Path (Join-Path $ptbr 'Exult_pt.exe'))) { throw "falta $ptbr\Exul
 if (Test-Path (Join-Path $bg 'patch\introsnd.dat')) { Write-Warning 'patch\introsnd.dat existe no Black Gate e ficou de fora' }
 
 $leiame = @'
-Ultima VII em portugues (Brasil) - versao 2.0
+Ultima VII em portugues (Brasil) - versao 2.1
 The Black Gate + Forge of Virtue e Serpent Isle + The Silver Seed
 Traducao: Vinoni - contato: vinicius@andrioni.com.br
 
@@ -68,7 +68,7 @@ $zip = [IO.Compression.ZipFile]::Open($saida, 'Create')
 try {
   foreach ($a in $arqBG) { [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $bg "patch\$a"), "Black Gate/patch/$a", 'Optimal') | Out-Null }
   foreach ($a in $arqSI) { [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $si "patch\$a"), "Serpent Isle/patch/$a", 'Optimal') | Out-Null }
-  foreach ($f in Get-ChildItem $ptbr -Recurse -File) {
+  foreach ($f in Get-ChildItem $ptbr -Recurse -File | Where-Object { $_.Name -notmatch '\.bak' }) {
     $nome = 'Exult PtBr/' + $f.FullName.Substring($ptbr.Length + 1).Replace('\', '/')
     [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $f.FullName, $nome, 'Optimal') | Out-Null
   }

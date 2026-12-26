@@ -34,7 +34,7 @@ function Poe($origem, $nome) {
 foreach ($a in $arqBG) { Poe (Join-Path $bg "patch\$a") "patch_bg/$a" }
 foreach ($a in $arqSI) { Poe (Join-Path $si "patch\$a") "patch_si/$a" }
 $nExult = 0
-Get-ChildItem $ptbr -Recurse -File | ForEach-Object {
+Get-ChildItem $ptbr -Recurse -File | Where-Object { $_.Name -notmatch '\.bak' } | ForEach-Object {
   $rel = $_.FullName.Substring($ptbr.Length + 1).Replace('\', '/')
   Poe $_.FullName "exult/$rel"; $nExult++
 }

@@ -58,13 +58,13 @@ Get-ChildItem $relit -Recurse -File | ForEach-Object {
   if ($rel -match '^(stdout|stderr).*\.txt$') { return }
   Poe $zip $_.FullName "relit/$rel"; $n++
 }
-# codigo das alteracoes (GPL): diferenca do ramo ptbr para a versao 0.3.0 do Britannia Relit
+# codigo das alteracoes (GPL): diferenca do ramo ptbr para a versao 0.3.2 do Britannia Relit
 $patchGpl = Join-Path $tmp 'relit_ptbr.patch'
-cmd /c "git -C `"$src`" diff v0.3.0 ptbr -- > `"$patchGpl`""
+cmd /c "git -C `"$src`" diff --binary v0.3.2 ptbr -- > `"$patchGpl`""
 if ((Get-Item $patchGpl).Length -lt 1000) { throw 'git diff do Relit veio vazio' }
 Poe $zip $patchGpl 'relit/codigo_das_alteracoes/relit_ptbr.patch'
 $leiaGpl = Join-Path $tmp 'LEIA-ME_codigo.txt'
-[System.IO.File]::WriteAllText($leiaGpl, "Relit PtBr: Britannia Relit 0.3.0 (https://github.com/britannia-relit/britannia-relit, GPL v2)`r`ncom as alteracoes desta traducao. relit_ptbr.patch tem todas elas (git diff v0.3.0..ptbr).`r`n", [System.Text.Encoding]::UTF8)
+[System.IO.File]::WriteAllText($leiaGpl, "Relit PtBr: Britannia Relit 0.3.2 (https://github.com/britannia-relit/britannia-relit, GPL v2)`r`ncom as alteracoes desta traducao. relit_ptbr.patch tem todas elas (git diff v0.3.2..ptbr).`r`n", [System.Text.Encoding]::UTF8)
 Poe $zip $leiaGpl 'relit/codigo_das_alteracoes/LEIA-ME.txt'
 $zip.Dispose()
 "pacote: $($arqBG.Count) arquivos do Black Gate, $($arqSI.Count) do Serpent Isle, $n do Relit PtBr" + $(if ($SemMapaSI) { ' (sem o mapa do SI)' } else { '' })
@@ -134,7 +134,7 @@ if ($LASTEXITCODE -ne 0) { throw 'erro ao compilar o instalador de teste' }
 [System.IO.File]::WriteAllText((Join-Path $saida 'LEIA-ME.txt'), @'
 Relit PtBr - Ultima VII em português, com dublagem (Vinoni)
 
-Feito com o Britannia Relit 0.3 (https://britannia-relit.pages.dev, código em
+Feito com o Britannia Relit 0.3.2 (https://britannia-relit.pages.dev, código em
 https://github.com/britannia-relit/britannia-relit), que por sua vez é feito sobre o
 Exult (https://exult.info). Os dois são software livre (GNU GPL v2); as alterações
 desta versão estão em <pasta instalada>\codigo_das_alteracoes.
@@ -153,9 +153,11 @@ O que o Relit PtBr traz, além do Britannia Relit (iluminação, clima, mar e c�
 - Menus, opções, salvar/abrir e créditos em português, com acentos; ankh e ícone nas cores do Brasil.
   Também as telas novas do Relit 0.3: combate tático (painel de ordens e mensagens), tela CRT e
   movimento das criaturas. O editor de mundo (World Builder) continua em inglês.
-- Correções: rosto do Guardião preso na tela e legendas repetidas. Outras quatro que achamos
+- Correções: rosto do Guardião preso na tela, legendas repetidas, e telhados, pedras e plantas de novo com
+  a luz certa (o Relit os reconhecia pelo nome em inglês). Outras que achamos
   (travamento quando uma magia que explode abre uma conversa, tela vermelha presa na conversa, queda
-  com companheiro fora do mapa e venezianas do Serpent Isle) já vêm corrigidas no Relit 0.3.
+  com companheiro fora do mapa, venezianas do Serpent Isle, chuva dentro de casa e na bola de cristal,
+  fundo cinza do Guardião) já vêm corrigidas no Relit 0.3.2.
 
 1. Deixe estes arquivos juntos na mesma pasta (a dublagem precisa ficar ao lado do instalador):
      Instalar_Relit_PtBr.exe   o jogo (Britannia Relit em português), os mapas do F3 e a tradução
