@@ -2,7 +2,7 @@
 
 Tradução completa para o português do Brasil de **Ultima VII: The Black Gate** com a expansão **Forge of Virtue** e de **Ultima VII Parte 2: Serpent Isle** com a expansão **The Silver Seed**, em duas versões:
 
-- **Relit PtBr 2.1**: o [Britannia Relit](https://britannia-relit.pages.dev) 0.3 em português, **com dublagem em português** nos dois jogos. Veja a seção [Relit PtBr](#relit-ptbr-com-dublagem).
+- **Relit PtBr 2.1**: o [Britannia Relit](https://britannia-relit.pages.dev) 0.3.2 em português, **com dublagem em português** nos dois jogos. Veja a seção [Relit PtBr](#relit-ptbr-com-dublagem).
 - **Exult PtBr 2.1**: o [Exult](https://exult.info) 1.12.1 em português, com as vozes originais em inglês e legendas.
 
 ![Ultima VII em português: Exult + Britannia Relit + Brasil](fonte/arte/arte_relit_ptbr.png)
@@ -83,7 +83,7 @@ O Exult é software livre, sob a licença [GNU GPL versão 2](https://github.com
 | [`fonte`](fonte) | Black Gate: textos traduzidos e ferramentas (o `u7trad` monta o usecode e serve também ao Serpent Isle), instalador e pacote |
 | [`fonte_serpent_isle`](fonte_serpent_isle) | Serpent Isle: textos traduzidos e scripts próprios |
 | [`exult_ptbr`](exult_ptbr) | Alterações no código do Exult e scripts para aplicar as traduções e compilar |
-| [`relit_ptbr`](relit_ptbr) | Alterações no código do Britannia Relit 0.3 (`relit_ptbr.patch`) e scripts de tradução e compilação |
+| [`relit_ptbr`](relit_ptbr) | Alterações no código do Britannia Relit 0.3.2 (`relit_ptbr.patch`) e scripts de tradução e compilação |
 | [`dublagem`](dublagem) | Scripts da dublagem (extração das falas, elenco, lotes do Gemini TTS, montagem do pacote e conferência pelo Whisper) |
 
 Black Gate (`fonte`):
