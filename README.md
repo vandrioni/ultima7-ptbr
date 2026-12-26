@@ -13,6 +13,8 @@ Tradução completa para o português do Brasil de **Ultima VII: The Black Gate*
 
 Baixe o `Instalar_Relit_PtBr.exe` na release [relit-2.1](../../releases/tag/relit-2.1), abra, indique as pastas do Black Gate e do Serpent Isle e deixe marcada a dublagem: o instalador baixa sozinho os dois `.zip` de vozes da mesma release (ou usa os que estiverem na mesma pasta dele).
 
+**No Linux (em teste):** baixe o `instalar_relit_ptbr.sh` da mesma release e rode `bash instalar_relit_ptbr.sh`. Ele procura os jogos, instala em `~/.local/share/relit-ptbr` sem pedir senha de administrador e baixa a dublagem. Precisa de um computador x86_64 e de uma placa de vídeo com Vulkan. Se algo não funcionar, conte em [Issues](../../issues).
+
 O que o Relit PtBr traz, além do Britannia Relit (iluminação, clima, mar e céu, sons):
 
 - **Dublagem em português dos dois jogos**: conversas, companheiros, Guardião, serpentes e introdução, com legenda. As vozes foram geradas por IA (Gemini TTS), uma voz para cada personagem, sem repetir voz na mesma cidade ou conversa.
@@ -20,7 +22,7 @@ O que o Relit PtBr traz, além do Britannia Relit (iluminação, clima, mar e c�
 - Menus, opções e telas novas do Relit 0.3 (combate tático, tela CRT) em português.
 - Correções enviadas ao Britannia Relit (issues #9 a #12 e #14 a #16), entre elas a chuva caindo dentro de casa.
 
-O código das alterações no Britannia Relit está em [`relit_ptbr`](relit_ptbr) e os scripts da dublagem em [`dublagem`](dublagem).
+O código das alterações no Britannia Relit está em [`relit_ptbr`](relit_ptbr) (a parte do Linux em [`relit_ptbr/linux`](relit_ptbr/linux)) e os scripts da dublagem em [`dublagem`](dublagem).
 
 ## O que está traduzido
 
@@ -38,7 +40,7 @@ As letras acentuadas foram acrescentadas às fontes dos jogos.
 ## Requisitos
 
 - O jogo original em inglês (por exemplo, a versão do GOG): **The Black Gate** com **Forge of Virtue** e/ou **Serpent Isle** com **The Silver Seed**. Os jogos não estão incluídos.
-- Windows 10 ou 11.
+- Windows 10 ou 11. O Relit PtBr tem também uma versão para Linux, em teste.
 - Não é preciso ter o Exult: o instalador já traz o Exult PtBr.
 
 ## Como instalar
