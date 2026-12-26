@@ -3,12 +3,14 @@
 // - Painel de combate (shapes 58 a 63, 1 a 6 membros do grupo)
 // - Botoes SIM / NAO (shapes 52 e 53)
 // - Grimorio (shapes 28 a 35, 9 circulos x 8 feiticos = 72 feiticos)
+// - Pergaminhos de magia (shapes 66 a 74, os mesmos 72 feiticos): u7sipergaminhos.mjs
 // Os demais shapes sao copiados sem alteracao.
 // Uso: node u7sigumps.mjs [pasta para previas PNG]
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+import { EN as PERG_EN, PT as PERG_PT, traduzir as traduzirPergaminho } from './u7sipergaminhos.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const JOGO = path.resolve(AQUI, '..');
@@ -453,6 +455,25 @@ if (semEspaco.length) {
   throw new Error(semEspaco.length + ' nomes nao couberam');
 }
 console.log('grimorio traduzido: 72 feiticos (shapes 28 a 35)');
+
+// ---------------------------------------------------------------------------
+// 5. Pergaminhos de magia (shapes 66 a 74): o nome do feitico desenhado na imagem
+// ---------------------------------------------------------------------------
+{
+  const avisos = [];
+  for (let c = 0; c < 9; c++) {
+    const s = shapeDe(orig, 66 + c), corpos = [];
+    if ((s.readUInt32LE(4) - 4) / 4 !== 8) throw new Error('pergaminho inesperado: ' + (66 + c));
+    for (let k = 0; k < 8; k++) {
+      const q = lerQuadro(s, k);
+      traduzirPergaminho(q, PERG_EN[c][k], PERG_PT[c][k], avisos, `${66 + c}:${k}`);
+      corpos.push(gravarCorpoQuadro(q));
+    }
+    novos.set(66 + c, empacotarShape(corpos));
+  }
+  if (avisos.length) { avisos.forEach(a => console.log('PERGAMINHO:', a)); throw new Error(avisos.length + ' pergaminhos com problema'); }
+  console.log('pergaminhos de magia traduzidos: 72 (shapes 66 a 74)');
+}
 
 // ---------------------------------------------------------------------------
 // Grava patch\gumps.vga

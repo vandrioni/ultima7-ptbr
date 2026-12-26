@@ -60,7 +60,7 @@
 0614|21|"Procura a Trompa... a Trompa dos Gwani... procura-a nas profundezas sob as Montanhas Esmaga-Crânios."
 0614|22|"Bons sonhos, Avatar..."
 0614|23|"Ha ha hah hah!"
-0614|24|"Vê como recompenso aqueles que me falham!"
+0614|24|"Vê como recompenso aqueles que falham comigo!"
 0614|25|"Hah hah hah hah!"
 0614|26|"Paguei minha dívida contigo, e nosso acordo está concluído. Não te ajudarei novamente. Cuidado com os Flagelos do Caos, Avatar!"
 0614|27|"Avatar! Sou eu, Dupre! Minha alma foi fundida com a Serpente do Caos. Estou impedindo-a de te atacar, mas não sei por quanto tempo mais aguentarei! Depressa! Precisas ir para a Ilha do Nascer do Sol!"

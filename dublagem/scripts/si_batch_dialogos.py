@@ -52,8 +52,12 @@ def pack_clip_ogg(wav_path, out_ogg, fx="normal", speed=1.25):
         )
         cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-filter_complex", fc, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
     elif fx == "automaton":
-        af = f"atempo={speed:.4f},highpass=f=180,lowpass=f=3600,flanger=delay=4:depth=1.5:regen=30:speed=0.4,aecho=0.88:0.80:16|34:0.28|0.15,alimiter=limit=0.92"
-        cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-af", af, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
+        # "Robo (2)", escolhido em 25/12: voz achatada (afftfilt sem fase) misturada com metade da original.
+        fc = (f"[0:a]atempo={speed:.4f},asplit[a][b];"
+              "[a]afftfilt=real='hypot(re,im)*sin(0)':imag='hypot(re,im)*cos(0)':win_size=512:overlap=0.75,volume=0.9[r];"
+              "[b]volume=0.55[o];[r][o]amix=inputs=2:normalize=0,highpass=f=180,lowpass=f=3800,"
+              "aecho=0.8:0.85:5|11:0.4|0.3,alimiter=limit=0.92")
+        cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-filter_complex", fc, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
     elif fx == "goblin":
         fc = (
             f"[0:a]asplit=2[a][b];"
@@ -64,6 +68,26 @@ def pack_clip_ogg(wav_path, out_ogg, fx="normal", speed=1.25):
         cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-filter_complex", fc, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
     elif fx == "ghost":
         af = f"atempo={speed:.4f},highpass=f=140,aecho=0.84:0.86:55|125|210:0.32|0.18|0.09,apad=pad_dur=0.25,alimiter=limit=0.92"
+        cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-af", af, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
+    elif fx == "vampire":
+        # Vasculio: voz mais grave, uma segunda bem funda por baixo e um sopro por cima.
+        fc = (
+            f"[0:a]atempo={speed:.4f},aresample=24000,asplit=3[a][b][c];"
+            "[a]asetrate=22560,aresample=24000,atempo=1.0638,highpass=f=70[m];"
+            "[b]asetrate=18720,aresample=24000,atempo=1.2821,lowpass=f=500,volume=0.35[s];"
+            "[c]highpass=f=2500,volume=0.25[w];"
+            "[m][s][w]amix=inputs=3:normalize=0,aecho=0.85:0.8:35|80:0.22|0.12,apad=pad_dur=0.2,alimiter=limit=0.92"
+        )
+        cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-filter_complex", fc, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
+    elif fx == "phoenix":
+        # A Fenix: um pouco mais aguda, cintilante (chorus, brilho) e com eco.
+        fc = (f"[0:a]atempo={speed:.4f},aresample=24000,asetrate=24720,aresample=24000,atempo=0.9709,"
+              "chorus=0.6:0.85:25|40:0.3|0.25:0.5|0.8:1.2|1.6,treble=g=3:f=5000,"
+              "aecho=0.85:0.8:45|100:0.25|0.12,apad=pad_dur=0.25,alimiter=limit=0.92")
+        cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-filter_complex", fc, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
+    elif fx == "scroll":
+        # A voz que chega por um pergaminho magico: distante, com ecos (Rotoluncia).
+        af = f"atempo={speed:.4f},highpass=f=260,lowpass=f=4200,aecho=0.8:0.85:70|140|230:0.38|0.24|0.12,apad=pad_dur=0.25,volume=0.95,alimiter=limit=0.92"
         cmd = [FFMPEG, "-y", "-loglevel", "error", "-i", wav_path, "-af", af, "-c:a", "libvorbis", "-q:a", "5", out_ogg]
     elif fx == "ethereal":
         af = f"atempo={speed:.4f},aecho=0.86:0.85:48|110|185:0.26|0.14|0.07,apad=pad_dur=0.22,alimiter=limit=0.92"
